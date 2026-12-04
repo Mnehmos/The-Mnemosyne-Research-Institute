@@ -28,10 +28,26 @@ def density_coeff(r, a, mdot0, g=1.0):
     return mdot0 * g / np.sqrt(2.0 * r * (r * r + a * a))
 
 
+def _held_mask(r, flow):
+    """For a heterogeneous flow dict(kind='held_shell', r1, r2, density_factor): nodes with r1 <= r < r2 are held."""
+    return (r >= flow["r1"]) & (r < flow["r2"])
+
+
+def density_factor(r, flow):
+    if isinstance(flow, dict):
+        return np.where(_held_mask(r, flow), flow.get("density_factor", 1.0), 1.0)
+    return np.ones(np.shape(r))
+
+
 def flow_beta(r, th, a, flow):
-    """Fluid velocity relative to ZAMO (orthonormal r, theta, phi)."""
+    """Fluid velocity relative to ZAMO (orthonormal r, theta, phi).
+    flow: 'rain', 'zamo_static', or dict(kind='held_shell', r1, r2[, density_factor]) = rain with a held shell."""
     m = K.metric_functions(r, th, a)
     z = np.zeros(np.shape(r) + (3,))
+    if isinstance(flow, dict):
+        assert flow["kind"] == "held_shell"
+        z[..., 0] = np.where(_held_mask(r, flow), 0.0, -np.sqrt(np.clip(1.0 - m["alpha"] ** 2, 0, 1)))
+        return z
     if flow == "rain":
         z[..., 0] = -np.sqrt(np.clip(1.0 - m["alpha"] ** 2, 0, 1))
     elif flow != "zamo_static":
@@ -143,7 +159,7 @@ def gauss_nodes(s_end, panels, order):
 
 
 def single_scatter_ray(r0, a, E, L, Q, sr, sth, flow, mdot0, rng, h_eps=1e-3, panels=24, order=8,
-                       n_scat=256, theta_e=0.0, r_medium_out=20.0, nodes_mode="r"):
+                       n_scat=256, theta_e=0.0, r_medium_out=20.0, nodes_mode="r", return_nodes=False):
     """Escaping Killing energy (per unit launched Killing energy E) from one launched ray,
     and its optical depth, to first order in tau."""
     rp, _ = K.horizons(a)
@@ -151,7 +167,7 @@ def single_scatter_ray(r0, a, E, L, Q, sr, sth, flow, mdot0, rng, h_eps=1e-3, pa
     sol = ray_path(r0, np.pi / 2, a, lam, eta, sr, sth if sth != 0 else 1.0, rp + h_eps)
     s_end = sol.t[-1]
     if sol.t_events[1].size:
-        return dict(escaped_direct=True, tau=0.0, f=0.0, f_polar_bound=0.0, var=0.0, n_escape_samples=0,
+        return dict(nodes=None, escaped_direct=True, tau=0.0, f=0.0, f_polar_bound=0.0, var=0.0, n_escape_samples=0,
                     n_samples=0, anomalous=0, mean_energy_ratio=1.0, s_end=float(s_end))
     S, W = gauss_nodes(s_end, panels, order)
     Y = sol.sol(S)
@@ -162,7 +178,7 @@ def single_scatter_ray(r0, a, E, L, Q, sr, sth, flow, mdot0, rng, h_eps=1e-3, pa
     beta = flow_beta(r, th, a, flow)
     ef, pf = K._boost(-beta, Ez, pz)                       # fluid frame
     kin = pf / ef[:, None]
-    dtau_ds = density_coeff(r, a, mdot0) * ef * m["Sigma"] * (r < r_medium_out)
+    dtau_ds = density_coeff(r, a, mdot0) * density_factor(r, flow) * ef * m["Sigma"] * (r < r_medium_out)
     tau = float(np.sum(W * dtau_ds))
     # scattering outcomes
     kin_rep = np.repeat(kin[:, None, :], n_scat, axis=1)
@@ -186,6 +202,12 @@ def single_scatter_ray(r0, a, E, L, Q, sr, sth, flow, mdot0, rng, h_eps=1e-3, pa
     # variance proxy: per-node sample variance of gain
     var_gain = (E2 * esc).reshape(r.size, n_scat).var(axis=1) / n_scat
     var = float(np.sum((W * dtau_ds) ** 2 * var_gain))
-    return dict(escaped_direct=False, tau=tau, f=f, f_polar_bound=f_polar_bound, var=var, n_escape_samples=int(nesc.sum()),
+    nodes = None
+    if return_nodes:
+        esc_m = esc.reshape(r.size, n_scat)
+        nodes = dict(r=r, th=th, w=W * dtau_ds, gain=gain,
+                     esc_E=E2.reshape(r.size, n_scat)[esc_m],                    # escaping Killing energies (E_in = 1)
+                     esc_w=np.repeat(W * dtau_ds / n_scat, n_scat).reshape(r.size, n_scat)[esc_m])
+    return dict(nodes=nodes, escaped_direct=False, tau=tau, f=f, f_polar_bound=f_polar_bound, var=var, n_escape_samples=int(nesc.sum()),
                 n_samples=int(esc.size), anomalous=int(anom.sum()),
                 mean_energy_ratio=float(ratio.mean()), s_end=float(s_end))
