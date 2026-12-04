@@ -1,0 +1,26 @@
+unguarded {'peak_Te': 456.33646057344106, 'peak_time_s': 4500.0, 'peak_Te_during_fault': 456.33646057344106, 'peak_Te_after_fault': 455.5558969521019, 's_above': 1192, 'fault_work_J': 899999999.9999957, 'fault_work_fraction': 0.9999999999999952, 'energy_residual_rel': 4.257615825621614e-10, 'final': [371.7033876210404, 343.1311229958648]}
+NEON_CP01_guard_keep0.72_G2.2e4_t30 {'peak_Te': 400.90860334367005, 'peak_time_s': 4500.0, 'peak_Te_during_fault': 400.90860334367005, 'peak_Te_after_fault': 400.83398960114073, 's_above': 784, 'fault_work_J': 656399999.9999987, 'fault_work_fraction': 0.7293333333333318, 'energy_residual_rel': 5.595696295481208e-10, 'final': [371.700826696782, 343.1290247476042]}
+NEON_CP02_keep0.58_G2.2e4_t30 {'peak_Te': 384.2417662822163, 'peak_time_s': 4512.0, 'peak_Te_during_fault': 383.99869693332994, 'peak_Te_after_fault': 384.2417662822163, 's_above': 0, 'fault_work_J': 534599999.99999607, 'fault_work_fraction': 0.5939999999999956, 'energy_residual_rel': 1.2192682183721795e-09, 'final': [371.69977874998773, 343.12816612852646]}
+NEON_CP02_keep0.95_G4.2e4_t30 {'peak_Te': 408.38291920752994, 'peak_time_s': 4510.0, 'peak_Te_during_fault': 407.8357096772682, 'peak_Te_after_fault': 408.38291920752994, 's_above': 923, 'fault_work_J': 856499999.9999938, 'fault_work_fraction': 0.9516666666666598, 'energy_residual_rel': 2.4034720750389646e-10, 'final': [371.70149995109443, 343.12957636745915]}
+max_keep|G=1.4e+04|t=0 0.5295364554352991
+max_keep|G=1.4e+04|t=30 0.5258977564035737
+max_keep|G=2.2e+04|t=0 0.6315230452635298
+max_keep|G=2.2e+04|t=30 0.6290073013525559
+max_keep|G=3.5e+04|t=0 0.7143000306562534
+max_keep|G=3.5e+04|t=30 0.7124545342637705
+max_keep|G=7.0e+04|t=0 0.798947066660349
+max_keep|G=7.0e+04|t=30 0.797664394555456
+min_G|keep=0.58|t=0 17463.512193758692
+min_G|keep=0.58|t=30 17696.817069368186
+min_G|keep=0.72|t=0 36357.09312884255
+min_G|keep=0.72|t=30 36800.36027267893
+min_G|keep=0.95|t=0 None
+min_G|keep=0.95|t=30 None
+min_G|keep=1.0|t=0 None
+min_G|keep=1.0|t=30 None
+min_G_fault_only|keep=0.95|t=30 223405.5159603838
+min_G_fault_only|keep=1.0|t=30 1166900.3546609522
+max_t_resp_s|keep=0.58|G=2.2e+04 67.8172119842016
+max_t_resp_s|keep=0.5|G=2.2e+04 67.83469222956586
+max_t_resp_s|keep=0.95|G=7.0e+04 None
+max_t_resp_s|keep=0.72|G=3.5e+04 None
