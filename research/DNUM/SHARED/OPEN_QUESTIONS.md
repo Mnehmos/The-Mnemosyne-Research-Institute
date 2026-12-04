@@ -42,3 +42,23 @@ CP01 ballast (1.054×) and CP02 collector area (1.052×) share a ~5% factor. Is 
 **OQ-10 · Archive recovery.**
 The CP01 F05 files, CP02/CP03 bundles (C++ transport, lifecycle grid, EHT injection key) and NEON-CP00 were not supplied.
 H03-05…07 cannot be tested without them.
+
+---
+## Added at CLAUDE-DNUM CP02 (2026-12-04)
+
+**OQ-11 · Global Kerr bound for orbiting radiators.** The Schwarzschild static answer is exact (112π at fixed local T). For geodesic
+radiators in near-extremal Kerr we have only per-area numbers at the ISCO (CL-12). Needed: the supremum of ∫ g² dG over Class I + II
+(E>0) channels reachable by circular and plunging orbits, with E ≤ 0 channels kept in a separate orbital-energy ledger.
+
+**OQ-12 · Non-material support.** Static Tolman-temperature radiators beat the ceiling but cannot be supported by materials (CL-10).
+Can momentum-flux or field support (e.g. a dynamic ring, a stream-supported shell) reach x < 3 at finite cost, and what does that
+cost in energy and entropy?
+
+**OQ-13 · Kernel for other emitters.** E10 covers only the certified aperture, whose rays stay inside r_ISCO. Emitters with outward or
+off-plane launch directions will weight r > r_ISCO and higher latitudes. A kernel over launch direction is needed.
+
+**OQ-14 · Observational forward model.** E10-D spectra still lack absorption, extinction, instrument response and time dependence
+(orbital modulation). NEON should specify the reference natural-variability model to compare against.
+
+**OQ-15 · Ballast feasibility.** Ablation and shielding of cold ballast in 10⁹ K plasma; extraction and transport energy; the entropy
+ledger. Not executed.

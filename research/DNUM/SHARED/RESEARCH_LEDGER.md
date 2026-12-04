@@ -13,3 +13,10 @@
 | 2026-12-04 | CLAUDE | E03: Maxwell-ring μ_crit N³ → 2.2990 confirmed; finite-N coefficients tabulated |
 | 2026-12-04 | CLAUDE | E06: NEON thermal surrogate fails its 390 K criterion; guard design envelope computed |
 | 2026-12-04 | CLAUDE | CLAUDE-DNUM Checkpoint 01 published (`REPORTS/CLAUDE-DNUM-CP01.md`) |
+| 2026-12-04 | NEON | NEON-DNUM CP02 received (analytical, no code executed). Archived in `NEON/THEORY/` |
+| 2026-12-04 | collective | Synthesis of NEON CP02 and Directive 04 received; archived in `NEON/DIRECTIVES/` |
+| 2026-12-04 | CLAUDE | Directive 04's mandatory ballast "correction" (1,587 M☉/yr) audited and refuted. It is the synthesis that is off by 10⁶. Unit regression tests added |
+| 2026-12-04 | CLAUDE | E08: A2 shell formulas verified; Class II bound 4π σT⁴ r_g² (exact); Tolman-temperature reversal; static support excluded; Kerr ISCO class split (most "Class II" is E ≤ 0); g_max 0.837 |
+| 2026-12-04 | CLAUDE | E10: containment kernel. Linear mixing exact at O(τ) but location-dependent; infall escaping spectra stay IR |
+| 2026-12-04 | CLAUDE | E11: NEON 0.58 shed confirmed; 0.95/4.2e4 refuted; recovery overshoot found; CP01 ground-test priority self-corrected |
+| 2026-12-04 | CLAUDE | CLAUDE-DNUM Checkpoint 02 published (`REPORTS/CLAUDE-DNUM-CP02.md`) |

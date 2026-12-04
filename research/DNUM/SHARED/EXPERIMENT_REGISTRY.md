@@ -38,3 +38,12 @@ superseded runs are kept and marked. Paths are relative to `research/DNUM/`.
 
 ## Environment
 Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 cores. Wall times are recorded in each JSON.
+
+## Checkpoint 02 experiments (2026-12-04)
+| ID | Title | Script | Seeds | Output | Status |
+|---|---|---|---|---|---|
+| U-01 | Dimensional / unit audit (pint) | `CLAUDE/IMPLEMENTATIONS/dnum/units_audit.py` | — | `DATA/E07_units_audit.json` | complete |
+| T-02 | Unit regression tests (10) | `TESTS/test_units.py` | — | pytest | 22/22 total pass |
+| E08 | Global throughput: Schwarzschild shells, Class II integrals, static support, Tolman optimum, Kerr ISCO class split, captured-direction sky | `CLAUDE/EXPERIMENTS/E08_global_throughput.py` | deterministic (Fibonacci sky, 4×10⁵) | `DATA/E08_global_throughput.json`, `.log` | complete |
+| E10 | Spatially resolved containment kernel, heterogeneous transport, escaping spectra | `CLAUDE/EXPERIMENTS/E10_containment_kernel.py` | 11, 12; spectra rng 2026 | `DATA/E10_containment_kernel.json`, `.log` | complete |
+| E11 | Event-aware thermal qualification with energy closure | `CLAUDE/EXPERIMENTS/E11_thermal_qualification.py` | deterministic | `DATA/E11_thermal_qualification.json`, `.log` | complete |

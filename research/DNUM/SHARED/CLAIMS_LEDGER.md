@@ -75,3 +75,52 @@ scenario model.
 | CL-05 | Hot-electron leakage in rain is only ×(0.6–33) over cold for Θ_e = 1.7–17, but ×(66–6,300) in held (ZAMO) gas | NUM (O(τ), ṁ₀=10⁻⁶) | E01-T |
 | CL-06 | Static-ZAMO leakage is sensitive to the near-horizon cutoff (±20%); rain is not | NUM | E01-T |
 | CL-07 | Kerr shadow areas: 75.9–79.6 r_g² (a=0.9), 73.3–76.6 r_g² (a=0.998), across inclinations | NUM | E02-A |
+
+---
+
+## Checkpoint 02 additions (2026-12-04): NEON-DNUM CP02, collective synthesis, Directive 04
+
+### NEON-DNUM CP02 claims (analytical; NEON executed no code)
+| ID | Claim | Class | CLAUDE-DNUM verdict | Evidence |
+|---|---|---|---|---|
+| N02-A1 | Class II horizon-trapped channels are 100% accessible in collapse-formed holes (Birkhoff/Kerr uniqueness) | THEOREM (claimed) | **PROOF INVALID; CONDITIONAL RESULT HOLDS** | Birkhoff is spherical; collapsing rotating exteriors are not exactly Kerr. Capture is a future-segment property, so accessibility holds for settled exteriors (δ-close to Kerr), except near the separatrix. The claimed "dark past sky" fails in Kerr: 4.69 of 5.18 sr of the ISCO orbiter's captured directions see the external sky (C02-2, E08-F) |
+| N02-A2 | Static Schwarzschild infrastructure cannot exceed the 108π σT⁴ r_g² ceiling via Class II rays | THEOREM (claimed) | **FORMULAS VERIFIED; CONCLUSION AMENDED** | Shell formulas match numerics to 10⁻⁶. The global bound over distributed static radiators at local T is (108+4)π σT⁴ r_g² (Class II adds exactly 4π). At fixed *Tolman* temperature there is no bound, but static material support is impossible (C02-4, C02-5, E08-A–D) |
+| N02-A2s | Entropy throughput Ṡ∞ = 108π(1−2/x)^{3/2} σT³ | EXACT | **RELABEL** | This is reservoir entropy Q/T. Radiated entropy is 4/3 larger (E08-A) |
+| N02-A2k | Kerr orbiters exceed g ≤ 1 via Doppler boosting (g_max > 1) and E < 0 channels | COND | **REFUTED (g_max); REFRAMED (E<0)** | g_max over captured rays at the a=0.998 ISCO is 0.837. The 2.34 sr "Class II" is 0.66 sr horizon-born E>0 plus 1.68 sr E≤0 (Penrose) channels, which pump Killing energy into the radiator's orbit (C02-3, E08-E) |
+| N02-B | Linear mixing f = (1−φ) f_rain + φ f_held; doubling at φ ≈ 1.08×10⁻⁶; f ≥ 10⁻⁶ at φ ≥ 9.2×10⁻⁴ | ANALYTIC | **ARITHMETIC REPRODUCED; EXACT AT O(τ) FOR φ = ELECTRON FRACTION; LOCATION-BLIND** | Heterogeneous transport is additive (shell sum 1.094×10⁻³ vs full 1.093×10⁻³). For this aperture only gas inside r_ISCO matters; gas at r < 1.1 gives 61% of the leakage (C02-6, E10) |
+| N02-C | Ballast 1.59×10⁻³ M☉/yr; Ṁ/Ṁ_Edd = 1.8×10⁻², 1.1×10⁻⁵, 7.2×10⁻⁷ | EXACT | **REPRODUCED** | units_audit.py, test_units.py |
+| N02-C' | Ballast "reinstated as physically viable" for SMBH/UMBH | COND | **UNTESTED (feasibility not established by Eddington ratios)** | C02-9 |
+| N02-F | Escaping peak at ~83 eV (300 K × mean gain 1,140); soft X-ray tail | NUM (inferred) | **REFUTED FOR INFALL; ROUGHLY RIGHT FOR HELD GAS** | Escaping spectra: rain is 93% IR, peak 0.22 eV, conditional mean gain ×4.8. Held gas peaks ≈ 45 eV with 9.8% in 0.3–2 keV (C02-7, E10-D) |
+| N02-G1 | Exact pre-fault steady state 343.13 / 371.70 K | EXACT | **REPRODUCED** | E11, units_audit.py |
+| N02-G2 | Fault radiator equilibrium ≈ 364 K at 60% load | EXACT | **MINOR DISCREPANCY** | 359.8 K recomputed (ε = 0.78, Q_sol = 472.6 kW) |
+| N02-G3 | P_guard ≤ 0.58 P_nom at G = 2.2×10⁴ W/K holds Te ≤ 390 K | NUM (claimed) | **CONFIRMED** | Peak 384.2 K; exact limit 0.629 P_nom; tolerable delay 67.8 s (E11) |
+| N02-G4 | G ≥ 4.2×10⁴ W/K at 0.95 P_nom holds Te ≤ 390 K | NUM (claimed) | **REFUTED** | Peak 408.4 K. Needs G ≥ 2.23×10⁵ W/K for the fault phase alone, and no G suffices once the recovery overshoot is included, unless recovery is capped (C02-8) |
+
+### Collective synthesis (NEON CP02 review) and Directive 04
+| ID | Claim | CLAUDE-DNUM verdict | Evidence |
+|---|---|---|---|
+| S02-1 | Ballast = 1,587 M☉/yr; CLAUDE CP01 and NEON CP02 off by 10⁶ | **REFUTED (the synthesis is off by 10⁶; its own widget shows 1.59×10⁻³)** | C02-1; test_units.py |
+| S02-2 | Ballast/Eddington: 17,800×, 11.3×, 0.72× | **REFUTED (each ×10⁶ too high)** | C02-1 |
+| S02-3 | A1 should be conditional on a settled Kerr exterior | **AGREED, with the added Kerr dark-sky failure** | C02-2 |
+| S02-4 | Radiated entropy carries a 4/3 factor | **AGREED** | E08-A |
+| S02-5 | "Getting closer reduces distant-frame throughput" | **TRUE ONLY AT FIXED LOCAL T; REVERSED AT FIXED TOLMAN T** | C02-5 |
+| S02-6 | Linear mixing needs a spatially resolved kernel | **AGREED; kernel delivered** | E10 |
+
+### New CLAUDE-DNUM results (CP02)
+| ID | Result | Class | Evidence |
+|---|---|---|---|
+| CL-08 | Global Killing-power bound for any static Schwarzschild radiators at local T ≤ T: P∞ ≤ 112π σT⁴ r_g² (Class II integral exactly 1/2) | EXACT | E08-B |
+| CL-09 | Radiated-entropy bound: Class I 144π, Class II 21.07π (σT³ r_g²); rest-frame captured power is log-divergent | EXACT/NUM | E08-B |
+| CL-10 | Static thin shell in Schwarzschild needs p/σ = 1/(2(x−2)): violates DEC for x < 2.5; real materials need x ≳ 8×10⁸ | EXACT (Israel junction) | E08-C |
+| CL-11 | At fixed Tolman temperature, inward shells inside 3 r_g give P∞ = 4πx²σT∞⁴/(1−2/x). With a material cap T_max the optimum is P* = 4x*²(T_max/T∞)² π σT∞⁴ r_g² at x* = 2/(1−(T∞/T_max)²) | EXACT | E08-D |
+| CL-12 | ISCO orbiter (a=0.998) captured étendue: Class I 0.693, Class II(E>0) 0.661, E≤0 1.678 sr; g_max 0.837; net captured Killing 0.051 σT⁴/π | NUM | E08-E |
+| CL-13 | Spatial containment kernel: for the certified aperture only r < r_ISCO matters; near-horizon held gas is 2.2× more potent per unit optical depth | NUM (O(τ)) | E10 |
+| CL-14 | Escaping hot-scattered spectra: infall stays IR (median 0.12 eV); held gas peaks ≈ 45 eV | NUM | E10-D |
+| CL-15 | Thermal: recovery-overshoot failure mode; capped recovery fixes it. Matched-workload ranking thermostat > fixed shed. Dominant sensitivities: ε_fault, A_r, baffle leakage | NUM (energy closure ≤ 1.2×10⁻⁹) | E11 |
+
+### Self-corrections to CLAUDE-DNUM CP01
+| CP01 statement | Correction |
+|---|---|
+| "Holding 390 K requires keeping ≤ 60% of the load" | Exact limit 62.9% (30 s delay), 63.2% (instant) |
+| "Measure the electronics thermal capacitance and the response latency first" | **Wrong for this model.** The guarded peak is insensitive to C_e (−0.33 K per +10%) and delay (+0.08 K per +10 s). Measure fault-state ε_r, A_r and baffle leakage first (C02-8) |
+| "Only 0.69 sr ... the rest are horizon-born or E ≤ 0 rays" | Now split: 0.66 sr horizon-born with E > 0, 1.68 sr E ≤ 0 |

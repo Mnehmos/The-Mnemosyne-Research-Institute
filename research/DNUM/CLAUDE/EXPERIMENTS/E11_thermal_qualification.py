@@ -58,31 +58,65 @@ def simulate(p, keep=1.0, G_b=None, t_resp=30.0, thermostat=False, guard=True, c
         P0, G, eps, leak = coeffs(ph)
         Qs = leak * p["alpha"] * p["S"] * p["A_r"]
         thermo = (thermostat and ph == "fault_guarded") or (capped_recovery and ph == "recovery")
+        if thermo:
+            P0 = p["P_nom"]
+        TL = p["T_lim"]
 
-        def Pe_of(Te, Tr):
-            if not thermo:
-                return P0
-            # ideal thermostat: full load until Te reaches T_lim, then hold Te = T_lim
-            return float(np.clip(G * (p["T_lim"] - Tr), 0.0, p["P_nom"])) if Te >= p["T_lim"] - 1e-9 else p["P_nom"]
-
-        def rhs(t, z):
+        def rhs_free(t, z):
             Te, Tr, _, _ = z
-            Pe = Pe_of(Te, Tr)
             Qt = G * (Te - Tr)
             Qr = eps * SIG * p["A_r"] * (Tr ** 4 - 81.0)
-            dTe = (Pe - Qt) / p["C_e"]
-            if thermo and Te >= p["T_lim"] - 1e-9 and dTe > 0:
-                dTe = 0.0
-            return [dTe, (Qt + Qs - Qr) / p["C_r"], Pe, Pe + Qs - Qr]
+            return [(P0 - Qt) / p["C_e"], (Qt + Qs - Qr) / p["C_r"], P0, P0 + Qs - Qr]
 
-        s = solve_ivp(rhs, [t0, t1], [y[0], y[1], 0.0, 0.0], method="LSODA", rtol=1e-10, atol=1e-8,
-                      t_eval=np.arange(np.ceil(t0), t1, 1.0), max_step=5.0)
-        s_end = solve_ivp(rhs, [t0, t1], [y[0], y[1], 0.0, 0.0], method="LSODA", rtol=1e-10, atol=1e-8, max_step=5.0)
-        ts.append(s.t); Tes.append(s.y[0])
+        def rhs_clamped(t, z):
+            # ideal thermostat holding Te = T_lim: P_e = G (T_lim - Tr), clipped to [0, P_nom]
+            _, Tr, _, _ = z
+            Pe = min(max(G * (TL - Tr), 0.0), p["P_nom"])
+            Qr = eps * SIG * p["A_r"] * (Tr ** 4 - 81.0)
+            return [0.0, (Pe + Qs - Qr) / p["C_r"], Pe, Pe + Qs - Qr]
+
+        def hit_limit(t, z):
+            return z[0] - TL
+        hit_limit.terminal, hit_limit.direction = True, 1
+
+        def rhs_cool(t, z):
+            # thermostat started above the limit: shed all load until Te falls back to T_lim
+            Te, Tr, _, _ = z
+            Qt = G * (Te - Tr)
+            Qr = eps * SIG * p["A_r"] * (Tr ** 4 - 81.0)
+            return [(0.0 - Qt) / p["C_e"], (Qt + Qs - Qr) / p["C_r"], 0.0, Qs - Qr]
+
+        def back_to_limit(t, z):
+            return z[0] - TL
+        back_to_limit.terminal, back_to_limit.direction = True, -1
+
+        def release(t, z):
+            return G * (TL - z[1]) - p["P_nom"]
+        release.terminal, release.direction = True, 1
+
+        tcur, z = t0, [y[0], y[1], 0.0, 0.0]
+        mode = "free"
+        if thermo and y[0] > TL + 1e-6:
+            mode = "cool"
+        elif thermo and abs(y[0] - TL) <= 1e-6 and G * (TL - y[1]) < p["P_nom"]:
+            mode, z[0] = "clamped", TL
+        while tcur < t1 - 1e-9:
+            f, ev = {"clamped": (rhs_clamped, [release]), "cool": (rhs_cool, [back_to_limit]),
+                     "free": (rhs_free, [hit_limit] if thermo else [])}[mode]
+            sol = solve_ivp(f, [tcur, t1], z, method="LSODA", rtol=1e-10, atol=1e-8, max_step=5.0,
+                            events=ev or None, dense_output=True)
+            grid = np.arange(np.ceil(tcur), sol.t[-1], 1.0)
+            if grid.size:
+                ts.append(grid); Tes.append(sol.sol(grid)[0])
+            z = list(sol.y[:, -1]); tcur = sol.t[-1]
+            if sol.status == 1:          # event: switch mode
+                mode = "free" if mode == "clamped" else "clamped"
+                if mode == "clamped":
+                    z[0] = TL                # event located at Te = T_lim to solver tolerance
         if ph.startswith("fault"):
-            work += s_end.y[2, -1]
-        Ein += s_end.y[3, -1]
-        y = s_end.y[:2, -1]
+            work += z[2]
+        Ein += z[3]
+        y = np.array(z[:2])
     Te = np.concatenate(Tes); tt = np.concatenate(ts)
     inf = (tt >= p["t_fault"]) & (tt <= p["t_end_fault"])
     U1 = p["C_e"] * y[0] + p["C_r"] * y[1]
