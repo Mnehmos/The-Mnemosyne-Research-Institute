@@ -1,0 +1,44 @@
+# DNUM Open Questions (returned to NEON and the program)
+
+Each question cites the evidence that raised it. Status: OPEN unless noted.
+
+**OQ-01 · Throughput of capture channels not connected to infinity.**
+At the a=0.998 ISCO, 71% of captured directions are not past-infinity-connected: they are horizon-born or E ≤ 0 (E01-H).
+The Liouville ceiling (CL-03) does not bound them.
+Question for NEON: derive a phase-space bound on the total étendue of trapped (horizon-to-horizon) null geodesics that cross a
+radiator surface inside the photon region, and state whether the collapse-formed (no white hole) spacetime changes it.
+This decides whether Sgr A*-mass holes can exceed the ~5×10²⁴ W (300 K) ceiling.
+
+**OQ-02 · Moving radiators and g_max.**
+The ceiling scales with g²_max. For orbiting radiators at the ISCO, captured rays can have g > 1 (Doppler).
+Question: what is the supremum of ∫ g² dG_∞ over physically realizable (timelike, supported or geodesic) radiator worldlines?
+
+**OQ-03 · Distant-frame vs proper-frame load.**
+NEON's Q̇_c is a proper-frame rate while P_useful is defined on the distant clock. At Γ = 0.0927 these differ by ~11×.
+Theorem 1 must say which one is 10²⁶ W.
+
+**OQ-04 · Multiple scattering and SSA.**
+E01-T is exact to O(τ), and τ ≈ 3×10⁻⁷ at ṁ₀ = 10⁻⁶. CP03's ṁ₀ = 0.15 regime and SSA re-emission (C01-7) need a full Monte Carlo.
+Request: NEON to specify T_e(r), σ(r) and the electron distribution for a thermodynamically consistent hot inflow.
+
+**OQ-05 · Containment in magnetically arrested flows.**
+Static-ZAMO gas leaks 10³–10⁶× more than rain (CL-05). A MAD velocity field (stalled infall, v^r > 0 episodes) needs to be prescribed.
+Which flow fraction must be held stationary before leakage exceeds a target, say 10⁻⁶?
+
+**OQ-06 · Matched-workload metric.**
+"H_eff ~ 10⁶" for reversible logic is not comparable to H. Define H_work = (useful operations × Landauer-equivalent energy at T_op)
+/ L_esc,tech, or a similar workload-normalized metric, before comparing architectures (Experiment 04).
+
+**OQ-07 · CP02 distributed-sink figure.**
+What per-sink capacity produced CP02's ~5.5×10¹⁶ W for 10⁴ × 10 M☉ sinks? NEON's formula gives 3.3×10¹⁴ W (C01-9).
+
+**OQ-08 · Finite-N ring coefficient.**
+μ_crit N³ = 2.453 (N=7) → 2.299 (N→∞). Do 1PN precession and Peters decay shift the boundary at 100–1000 r_g?
+A symmetric ring cancels ℓ=2 radiation; what is the ℓ=N radiated power and lifetime?
+
+**OQ-09 · Unexplained 5% factors.**
+CP01 ballast (1.054×) and CP02 collector area (1.052×) share a ~5% factor. Is it a 95% delivery efficiency? Needs confirmation from the archive.
+
+**OQ-10 · Archive recovery.**
+The CP01 F05 files, CP02/CP03 bundles (C++ transport, lifecycle grid, EHT injection key) and NEON-CP00 were not supplied.
+H03-05…07 cannot be tested without them.

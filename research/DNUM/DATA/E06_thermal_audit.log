@@ -1,0 +1,111 @@
+{
+ "experiment": "E06",
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "neon_initial_condition": [
+  380.5,
+  351.9
+ ],
+ "true_prefault_steady_state": [
+  371.69876000858983,
+  343.1273314371613
+ ],
+ "fault_steady_state_no_guard": [
+  460.9048634174413,
+  389.47629198886983
+ ],
+ "fault_steady_state_guard": [
+  402.20168009382195,
+  369.4744073665492
+ ],
+ "time_constants_s": {
+  "electronics_fault": 128.57142857142858,
+  "radiator": 79.63382571430816
+ },
+ "E06-A_runs": {
+  "neon_ic|guard=False|DOP853|1.0": {
+   "peak_Te": 456.3364605820802,
+   "s_above_390": 1192,
+   "Te_at_3599": 371.69878945675896
+  },
+  "neon_ic|guard=False|DOP853|0.5": {
+   "peak_Te": 456.33646204633686,
+   "s_above_390": 1192,
+   "Te_at_3599": 371.69878945675896
+  },
+  "neon_ic|guard=False|Radau|1.0": {
+   "peak_Te": 456.3364624590971,
+   "s_above_390": 1192,
+   "Te_at_3599": 371.6987894567592
+  },
+  "neon_ic|guard=True|DOP853|1.0": {
+   "peak_Te": 400.9086046714245,
+   "s_above_390": 784,
+   "Te_at_3599": 371.69878945675896
+  },
+  "neon_ic|guard=True|DOP853|0.5": {
+   "peak_Te": 400.90860477498325,
+   "s_above_390": 784,
+   "Te_at_3599": 371.69878945675896
+  },
+  "neon_ic|guard=True|Radau|1.0": {
+   "peak_Te": 400.908604857995,
+   "s_above_390": 784,
+   "Te_at_3599": 371.6987894567592
+  },
+  "steady_ic|guard=False|DOP853|1.0": {
+   "peak_Te": 456.3364605643522,
+   "s_above_390": 1192,
+   "Te_at_3599": 371.69876000858983
+  },
+  "steady_ic|guard=False|DOP853|0.5": {
+   "peak_Te": 456.3364611414388,
+   "s_above_390": 1192,
+   "Te_at_3599": 371.69876000858983
+  },
+  "steady_ic|guard=False|Radau|1.0": {
+   "peak_Te": 456.336460673792,
+   "s_above_390": 1192,
+   "Te_at_3599": 371.69876000858983
+  },
+  "steady_ic|guard=True|DOP853|1.0": {
+   "peak_Te": 400.90860145341725,
+   "s_above_390": 784,
+   "Te_at_3599": 371.69876000858983
+  },
+  "steady_ic|guard=True|DOP853|0.5": {
+   "peak_Te": 400.9086032290861,
+   "s_above_390": 784,
+   "Te_at_3599": 371.69876000858983
+  },
+  "steady_ic|guard=True|Radau|1.0": {
+   "peak_Te": 400.9086032513289,
+   "s_above_390": 784,
+   "Te_at_3599": 371.69876000858983
+  }
+ },
+ "E06-B": {
+  "collector_area_simple_m2": 2633.526370816314,
+  "collector_area_stated_m2": 2771.0,
+  "radiator_area_1MW_350K_eps09_m2": 1305.790716097497,
+  "radiator_area_1075kW_350K_m2": 1404.0760388145127,
+  "radiator_area_stated_m2": 1439.0,
+  "collector_area_half_AU_simple_m2": 658.3815927040785,
+  "collector_area_half_AU_stated_m2": 693.0
+ }
+}
+{'shed_fraction_kept': 0.72, 'G_backup': 22000.0, 'peak_Te': 400.90860145341725, 's_above_390': 784, 'Te_at_3599': 371.69876000858983}
+{'shed_fraction_kept': 0.72, 'G_backup': 35000.0, 'peak_Te': 390.7028233607347, 's_above_390': 39, 'Te_at_3599': 371.69876000858983}
+{'shed_fraction_kept': 0.72, 'G_backup': 70000.0, 'peak_Te': 383.97281703634343, 's_above_390': 0, 'Te_at_3599': 371.69876000858983}
+{'shed_fraction_kept': 0.6, 'G_backup': 22000.0, 'peak_Te': 386.5552754695828, 's_above_390': 0, 'Te_at_3599': 371.69876000858983}
+{'shed_fraction_kept': 0.6, 'G_backup': 35000.0, 'peak_Te': 380.69029676299425, 's_above_390': 0, 'Te_at_3599': 371.69876000858983}
+{'shed_fraction_kept': 0.6, 'G_backup': 70000.0, 'peak_Te': 380.6902961766822, 's_above_390': 0, 'Te_at_3599': 371.69876000858983}
+{'shed_fraction_kept': 0.5, 'G_backup': 22000.0, 'peak_Te': 380.6902954719944, 's_above_390': 0, 'Te_at_3599': 371.69876000858983}
+{'shed_fraction_kept': 0.5, 'G_backup': 35000.0, 'peak_Te': 380.69029620306276, 's_above_390': 0, 'Te_at_3599': 371.69876000858983}
+{'shed_fraction_kept': 0.5, 'G_backup': 70000.0, 'peak_Te': 380.69029573149993, 's_above_390': 0, 'Te_at_3599': 371.69876000858983}
+{'shed_fraction_kept': 0.4, 'G_backup': 22000.0, 'peak_Te': 380.69029616585993, 's_above_390': 0, 'Te_at_3599': 371.69876000858983}
+{'shed_fraction_kept': 0.4, 'G_backup': 35000.0, 'peak_Te': 380.6902960955911, 's_above_390': 0, 'Te_at_3599': 371.69876000858983}
+{'shed_fraction_kept': 0.4, 'G_backup': 70000.0, 'peak_Te': 380.69029624386496, 's_above_390': 0, 'Te_at_3599': 371.69876000858983}
+{'shed_fraction_kept': 0.3, 'G_backup': 22000.0, 'peak_Te': 380.6902961367932, 's_above_390': 0, 'Te_at_3599': 371.69876000858983}
+{'shed_fraction_kept': 0.3, 'G_backup': 35000.0, 'peak_Te': 380.6902960415464, 's_above_390': 0, 'Te_at_3599': 371.69876000858983}
+{'shed_fraction_kept': 0.3, 'G_backup': 70000.0, 'peak_Te': 380.69029484220334, 's_above_390': 0, 'Te_at_3599': 371.69876000858983}

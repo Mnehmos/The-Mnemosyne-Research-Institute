@@ -1,0 +1,77 @@
+# DNUM Claims Ledger
+
+Claim IDs: **H01-xx / H02-xx / H03-xx** are historical DNUM Checkpoints 01–03; **N01-Cxx** is NEON-DNUM CP01; **CL-xx** are new
+CLAUDE-DNUM results. "Evidence" points to an experiment ID in `EXPERIMENT_REGISTRY.md`.
+
+**Verdicts:** REPRODUCED (independent computation agrees within stated uncertainty) · TIGHTENED (agrees and sharpened) ·
+CONSISTENT (no contradiction; weaker test) · DISCREPANT (small unexplained difference) · REFUTED (contradicted by
+computation or arithmetic) · UNTESTED · OPEN.
+
+**Classes:** [EXACT] analytic identity or theorem · [NUM] numerical result under stated model · [COND] conditional engineering or
+scenario model.
+
+## Historical claims
+
+| ID | Claim (source) | Class | Verdict | CLAUDE-DNUM evidence |
+|---|---|---|---|---|
+| H01-01 | a=0.998 prograde ISCO emitter: 58.80% isotropic photons escape; 5.850% of proper power per distant second; clock 0.09267; mean escaping shift 1.0735 (CP01) | NUM | REPRODUCED | E01-C, 2 seeds × 2²² rays: 58.79±0.02% / 58.81±0.02%; 5.848 / 5.850 ±0.003%; shift 1.0733; clock 0.0926703 (exact) |
+| H01-02 | a=0.999999: 55.014% / 0.4131% (CP01) | NUM | REPRODUCED | E01-C: 54.97±0.02% (2σ low) / 0.4129% |
+| H01-03 | Inward Lambertian: 43.5% photons, 4.737% power (CP01) | NUM | REPRODUCED | E01-C: 43.49±0.02%, 4.738±0.003% |
+| H01-04 | Inward emission at r ≤ r_ISCO cannot reach within 40.83° of either pole; ≥24.3% of sky (CP01/CP02) | EXACT | **TIGHTENED** | E01-E v2: supremum attained → cap = 40.830500° exactly, sky 24.3353%. Same for off-equatorial launches. Direct integration: 2830 escaping rays, none beyond 44.5° from the equator plane bound |
+| H01-05 | Rotational reservoir 27.1%, 1.94×10⁵³ J at Sgr A* (CP01) | EXACT | REPRODUCED | E01-A: 0.270886; 1.936×10⁵³ J |
+| H01-06 | Schwarzschild clock 10⁻⁴ orbit lies 177 m above photon orbit; 102 s / 0.010 s e-fold (CP01) | EXACT | REPRODUCED | E01-A: 177.2 m; 102.4 s |
+| H01-07 | ~34 proper days per distant year at the a=0.998 ISCO (CP01) | EXACT | REPRODUCED | 33.85 d |
+| H01-08 | Sgr A* r=20 filtered 300 K shell: area 1.75×10²³ m², capacity 4.40×10²⁴ W, 916 K for 1 L☉ (CP01) | EXACT | REPRODUCED | E02-C: 1.754×10²³, 4.404×10²⁴ W, 916.0 K |
+| H01-09 | Ballast 7.03×10⁷ kg/s for 20 TW at 0.3 MJ/kg; 0.0213 M☉/yr per L☉ (CP01) | EXACT | DISCREPANT (5%) | Straight division: 6.67×10⁷ kg/s; 0.0203 M☉/yr. Consistent factor 1.054 unexplained (possibly a delivery-loss factor) |
+| H01-10 | 12-ring at 1000 r_g: period 45.3 d, binding 1.07×10⁴⁶ J; Peters 4.88 Gyr / 488 kyr (CP01) | EXACT | REPRODUCED | E02-E: 45.31 d; 1.072×10⁴⁶ J; 4.878 Gyr; 487.8 kyr |
+| H01-11 | Equal-ring stability boundary m/M → 2.299/N³ (CP01) | NUM | REPRODUCED | E03-A: μ_crit N³ = 2.2990 at N=200; but 2.453 at N=7, 2.354 at N=12 (finite-N coefficient higher); N ≤ 6 unstable for all μ |
+| H01-12 | 12 × 10 M☉ around 4×10⁶ M☉ passes linear screening and a 40-orbit control (CP01) | NUM | REPRODUCED | E03-B: μ = 2.5×10⁻⁶ ≪ μ_crit(12) = 1.36×10⁻³; 40 orbits, max deviation 6×10⁻⁶, ΔE/E 10⁻¹¹ |
+| H01-13 | 300 K, 1 L☉ isotropic source: 1.08 mJy at 10 µm at Sgr A* (CP01) | EXACT | REPRODUCED | E02-F: 1.083 mJy (d = 8.178 kpc) |
+| H01-14 | Earth intercepts 1.74×10¹⁷ W (CP01) | EXACT | REPRODUCED | 1.735×10¹⁷ W |
+| H02-01 | Two isotropic runs 59.19% / 58.39% bracket 58.8% (CP02) | NUM | CONSISTENT | Our ±0.02% runs sit at 58.8%. CP02's spread (±0.4%) is larger than expected for its ray counts; not resolvable without its archive |
+| H02-02 | Sufficient exclusion 37.3388° for inward emission at r ≤ 1.316970655 (CP02) | EXACT | **TIGHTENED** | E01-E v2: supremum attained at r_t = r₀ → 37.338821°. CP02's "sufficient" bound is exact |
+| H02-03 | 14° aperture centred 22° retrograde-of-inward captures all directions at the ISCO (CP02) | EXACT | REPRODUCED | E01-G: 0 / 2,117,152 escapes; minimum radial-potential margin 0.850 > 0; min launch E = 0.0688 > 0; first escapes only when widened to 31° |
+| H02-04 | 1 MW node: 2,771 m² collector, 1,439 m² radiator (1 AU); 693 m² at 0.5 AU (CP02) | COND | DISCREPANT (2–5%) | E06-B: 2,634 / 658 m² from stated inputs (5% factor unexplained); radiator 1,404 m² with a 7% transfer-loss term |
+| H03-01 | Stationary rain-density control: 6.96×10⁻⁷ escaping/injected Killing power, ṁ₀=10⁻⁶ (CP03) | NUM | REPRODUCED (cutoff-dependent) | E01-T: (6.963±0.022)×10⁻⁷ at near-horizon cutoff h=10⁻³. Values 5.62 / 6.96 / 7.07 ×10⁻⁷ for h = 10⁻², 10⁻³, 10⁻⁴; converged ≈ 7.1×10⁻⁷ |
+| H03-02 | Radial rain: (1.505±0.034)×10⁻¹⁰; ~4,600× suppression (CP03) | NUM | REPRODUCED | E01-T, independent method (first-order path quadrature): (1.424±0.059) and (1.504±0.063) ×10⁻¹⁰, 2 seeds. Cutoff-insensitive (1.424×10⁻¹⁰ at h = 10⁻²…10⁻⁴). Quadrature-converged (48 vs 24 panels). Emission-law insensitive (Lambertian 1.419×10⁻¹⁰). Suppression ≈ 4,700× |
+| H03-03 | Hot-stream bound: 2.31×10²⁶ W enthalpy accepts entropy of only 6.60×10¹⁹ W at 300 K (CP03) | EXACT | REPRODUCED | E02-E: 2.309×10²⁶ W; 6.602×10¹⁹ W (Ṁ_a = 0.2 × 10⁻⁶ Ṁ_Edd) |
+| H03-04 | B ≈ 48 G gives magnetic energy ≈ rest energy at 6 r_g in the rain case (CP03) | EXACT | REPRODUCED | E02-F: 47.8 G with the B²/4π = ρc² convention |
+| H03-05 | 0.5 AU redundant-loop fault table (404.64 / 397.49 / 391.68 / 386.16 K) (CP03) | NUM | UNTESTED | CP03 model and parameters not in the archive. NEON's surrogate disagrees (see N01-C15) |
+| H03-06 | H ≈ 20.85 best quiet lifecycle value (CP03 2,160-point grid) | COND | UNTESTED | Grid inputs not archived. Agree with NEON that it is a grid optimum, not a bound |
+| H03-07 | Matched natural and engineered injections are indistinguishable on 2 days of EHT closure phases (CP03) | NUM | UNTESTED | E05 not executed this checkpoint. The TV bound (power ≤ α + TV) is a standard identity [EXACT] |
+
+## NEON-DNUM CP01 claims
+
+| ID | Claim | Class | Verdict | Evidence |
+|---|---|---|---|---|
+| N01-C01 | K = (log₁₀P − 6)/10; 10²⁶ W → K = 2.0 | EXACT | REPRODUCED | identity |
+| N01-C02 | a=0.998 ISCO 1.23697 r_g; clock 0.092670 | EXACT | REPRODUCED | E01-A; NEON script line 1 (verbatim run) |
+| N01-C03 | Heat pumping above T_c is suboptimal unless area-constrained; "T_rad,opt < T_c" | EXACT | **PARTLY REFUTED** | Conclusion holds for CP03 parameters. "T_opt < T_c" is unphysical: the optimum is the corner T = T_c. Exact criterion: pumping helps iff μ_HK σ_A > F_cap(T_c)/(4η−1); E02-D scan confirms both sides of the threshold (C01-4) |
+| N01-C04 | Theorem 1: M ≳ 1.7×10⁸ M☉ disposes of 10²⁶ W at 300 K through a 14° cone with zero pump work | COND | **REFUTED** | (i) Arithmetic: NEON's own script gives 5.49×10⁸ M☉. (ii) Premise: the 14° cone is not limiting; the ISCO admits a 74.8° all-capture cap and Π_cap = 3.03 sr (16.5×). (iii) 𝒢δ = 1 is arbitrary; replaced by the Liouville ceiling P ≤ (σT⁴/π) g²_max G_∞, giving the necessary condition M ≳ 1.7×10⁷ M☉ for infinity-connected channels (C01-1…3). Horizon-born channels open (OQ-01) |
+| N01-C05 | T_e ~ 5×10¹⁰ K electrons amplify escaping energy ~10³× (A = 1+4Θ+16Θ²), threatening cold-infall containment (→ 1.76×10⁻⁷) | NUM | **REFUTED for infall; CONFIRMED for held gas** | E01-T, Maxwell–Jüttner first-order transport in the same flow and aperture. Rain: 9.0×10⁻¹¹ (Θ=1.69), **1.18×10⁻⁹** (Θ=8.43; seed 2: 1.19×10⁻⁹), 4.74×10⁻⁹ (Θ=16.9). So ×8.3, not ×1172, and 150× below NEON's 1.76×10⁻⁷. Static-ZAMO gas: 4.6×10⁻⁵ / **1.09×10⁻³** / 4.36×10⁻³ (×1570). The formula A is also inexact: exact gain is 1+(4/3)⟨γ²β²⟩ (−14% at Θ=1) |
+| N01-C06 | Lifecycle H ≈ 20.85 is a grid optimum, not a bound; UMBH / high-T / reversible logic can exceed it | COND | CONSISTENT, with a new constraint | Any escape route must respect the Liouville ceiling (C01-3). Not quantified for H this checkpoint |
+| N01-C07 | Natural nuclear clusters can serve as distributed infrastructure without mega-scale assembly | COND | UNTESTED | No dynamical capture or station-keeping simulation yet (E03-C planned) |
+| N01-C08 | Ballast: 10²⁰ kg/s ≈ 1,585 M☉/yr, >10¹¹× Sgr A* supply | EXACT | **REFUTED (arithmetic, 10⁶)** | 1.59×10⁻³ M☉/yr; 1.6×10⁵× a 10⁻⁸ M☉/yr supply. Verdict "not viable at 10²⁶ W" survives (C01-6) |
+| N01-C09 | Carnot lift 300 K → 10⁹ K costs ≥ 3.3×10⁶ Q̇ | EXACT | REPRODUCED | 3.33×10⁶ |
+| N01-C10 | 1,500 K loads: 625× flux, 15.1 kW/m² through the 14° cone | EXACT | REPRODUCED (arithmetic) | 15.12 kW/m². The 14° premise is conservative (see N01-C04) |
+| N01-C11 | Reversible logic with ξ = 10⁻⁷: 10¹⁹ W fits under Sgr A*'s 5.3×10²¹ W; "H_eff ~ 10⁶" | COND | CONSISTENT / definitional concern | Arithmetic true. H_eff mixes workload-equivalent power into a metric defined on P_useful, so it is not comparable to CP03's H. NEON should define a matched-workload metric (OQ-06) |
+| N01-C12 | ISCO tidal acceleration ∝ M⁻²; 6.25×10⁸ from Sgr A* to 10¹¹ M☉ | EXACT | REPRODUCED | (10¹¹/4×10⁶)² = 6.25×10⁸. "Eliminates structural bottlenecks" untested |
+| N01-C13 | t_GW = 4.88 Gyr at 1000 r_g (4×10⁶ + 10 M☉) | EXACT | REPRODUCED | 4.878 Gyr |
+| N01-C14 | 300 K waste photons (~10¹³ Hz) are absorbed by synchrotron self-absorption and re-emitted at ~230 GHz | NUM | **REFUTED as stated** | E02-F: τ_SSA per r_g ≤ 7×10⁻⁸ at the 300 K Wien peak (all cases). The flow is optically thin, and SSA rivals Thomson only for σ ≳ 1, r ≲ 2, ν ≲ 10¹³ Hz. It is a second interaction channel of the same order as Thomson, not absorption (C01-7) |
+| N01-C15 | §8 0.5 AU two-node fault model (implied: 30 s guard keeps electronics safe) | NUM | **REFUTED / inconsistent with CP03** | Verbatim run: 456.3 K unguarded, 400.9 K guarded (784 s > 390 K). Off-equilibrium initial condition. Needs ≤ 60% load or G_backup ≥ 7×10⁴ W/K (C01-8) |
+| N01-C16 | Gaia BH1: 9.62 M☉, ~478 pc, non-accreting | — | CONSISTENT (literature) | Matches El-Badry et al. (2023) as recalled; not recomputed |
+| N01-C17 | MAD states halt infall and drive outflows that destroy aberration trapping | COND | **SUPPORTED as the dominant risk** | E01-T: removing inflow (static-ZAMO control) raises leakage 4,900× cold and ~10⁶× hot (Θ=8.43) relative to rain. Velocity structure, not T_e, controls containment |
+| N01-C18 | Multi-messenger discriminants (polarization, coherence, SED shelf, LISA multipoles) | COND | UNTESTED | Hypotheses; no injection yet |
+| N01-C19 | §3.1: per-sink capacity 3.3×10¹⁰ W explains CP02's ~5.5×10¹⁶ W for 10⁴ sinks | EXACT | **INCONSISTENT** | 10⁴ × 3.31×10¹⁰ = 3.3×10¹⁴ W, 166× below the CP02 figure (C01-9, OQ-07) |
+
+## New CLAUDE-DNUM results
+
+| ID | Result | Class | Evidence |
+|---|---|---|---|
+| CL-01 | Polar blind-zone caps of CP01/CP02 are suprema, attained by rays turning tangentially at r₀ (not merely sufficient) | EXACT (numerically certified) | E01-E v2 |
+| CL-02 | At the a=0.998 ISCO (orbiting frame) the largest all-capture cap is 74.8°, and the best planar captured projected solid angle is 3.03 sr, of which 0.69 sr is past-infinity-connected | NUM (0.41° grid) | E01-H |
+| CL-03 | Liouville capture ceiling P_rest ≤ (σT⁴/π) g²_max G_∞ for infinity-connected channels. G_∞ = 108π² r_g² (a=0), 0.887 × that at a=0.998 | EXACT (theorem) + NUM (G_∞) | E02-AB, C01-3 |
+| CL-04 | Exact heat-pump optimality criterion μσ_A > F_cap(T_c)/(4η−1) | EXACT | E02-D |
+| CL-05 | Hot-electron leakage in rain is only ×(0.6–33) over cold for Θ_e = 1.7–17, but ×(66–6,300) in held (ZAMO) gas | NUM (O(τ), ṁ₀=10⁻⁶) | E01-T |
+| CL-06 | Static-ZAMO leakage is sensitive to the near-horizon cutoff (±20%); rain is not | NUM | E01-T |
+| CL-07 | Kerr shadow areas: 75.9–79.6 r_g² (a=0.9), 73.3–76.6 r_g² (a=0.998), across inclinations | NUM | E02-A |

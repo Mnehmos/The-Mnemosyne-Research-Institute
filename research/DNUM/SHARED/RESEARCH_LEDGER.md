@@ -1,0 +1,15 @@
+# DNUM Research Ledger (dated, append-only)
+
+| date | agent | entry |
+|---|---|---|
+| 2026-12-04 | historical | DNUM CP01–CP03 PDFs received. Archived read-only in `HISTORICAL/` with SHA-256 sums. Code and data archives not supplied |
+| 2026-12-04 | NEON | NEON-DNUM CP01 received (equations partly lost in transmission). Archived in `NEON/THEORY/`. NEON-CP00 not supplied |
+| 2026-12-04 | CLAUDE | Directive 01 received; workspace established |
+| 2026-12-04 | CLAUDE | NEON §8 suite executed verbatim: Theorem-1 arithmetic discrepancy (5.49×10⁸ vs 1.7×10⁸ M☉); thermal model disagrees with CP03 |
+| 2026-12-04 | CLAUDE | E01 vacuum transport: CP01/CP02 reproduced; polar caps shown to be exact suprema (after F01 optimizer failure) |
+| 2026-12-04 | CLAUDE | E01-H: ISCO all-capture cap 74.8°, Π_cap 3.03 sr; 71% of captured directions not infinity-connected |
+| 2026-12-04 | CLAUDE | E01-T: CP03 static and rain leakage reproduced by first-order quadrature. Hot electrons ×8 in rain vs ×1570 in held gas; NEON N01-C05 refuted for infall |
+| 2026-12-04 | CLAUDE | E02: Liouville capture ceiling derived; G_∞(a) computed two ways; exact heat-pump criterion; NEON ballast arithmetic off by 10⁶; SSA optically thin |
+| 2026-12-04 | CLAUDE | E03: Maxwell-ring μ_crit N³ → 2.2990 confirmed; finite-N coefficients tabulated |
+| 2026-12-04 | CLAUDE | E06: NEON thermal surrogate fails its 390 K criterion; guard design envelope computed |
+| 2026-12-04 | CLAUDE | CLAUDE-DNUM Checkpoint 01 published (`REPORTS/CLAUDE-DNUM-CP01.md`) |

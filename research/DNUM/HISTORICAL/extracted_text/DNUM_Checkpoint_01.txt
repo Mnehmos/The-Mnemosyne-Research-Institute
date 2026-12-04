@@ -1,0 +1,178 @@
+ Black hole infrastructure and
+ astronomical visibility
+ DNUM Gravitational Civilizational Architecture | Checkpoint 01 | December 4, 2026
+
+ Historical report reconstructed from the Checkpoint 01 text supplied in conversation for the NEON
+ handoff. Numerical findings are reported historical results, not newly executed or independently
+ verified in this PDF.
+
+
+ 1. Reproduction and gravitational blind zones
+ An equatorial prograde Kerr ISCO emitter at spin 0.998 sends 58.80% of isotropic photons and
+ 5.850% of proper emitted power to infinity per distant second. The clock rate is 0.09267 and mean
+ escaping energy shift is 1.0735. At spin 0.999999, the corresponding fractions are 55.014% and
+ 0.4131%. The exactly extremal horizon orbit was excluded.
+
+ Radial ODE classification agreed on 880/880 selected launches; six Schwarzschild controls agreed on
+ 786,432/786,432 launches; a 55-digit implementation agreed on 400 near-extremal launches.
+ Captured samples satisfied the horizon area-flux inequality. These are numerical controls, not
+ observational tests of general relativity. Original F05 files were unavailable to the historical
+ investigators.
+
+ Inward-only emission at the reference ISCO cannot directly reach observers within 40.83° of either
+ spin pole, excluding at least 24.3% of the sky. The radial turning condition restricts axial angular
+ momentum and Carter constant, preventing polar access. This survives orbital phase averaging. Two
+ certified 25° capture cones had zero escapes in 262,144 IID launches each (95% upper sampling
+ bound 1.14 × 10⁻⁵); a separate sufficient geometric criterion establishes ideal vacuum capture.
+
+  Ray transport check                                        Reported result
+
+  Escaped trajectories mapped                                19,267 isotropic; 14,256 inward
+                                                             Lambertian
+
+  Brightest isotropic phase band                             3.70× mean
+
+  Empty bins at 2,048 / 8,192 / 32,768 launches              40 / 17 / 1
+
+  Inward Lambertian escape                                   43.5% of photons; 4.737% of power
+
+  Equator recrossing                                         100% of traced inward escapes
+
+  Median / 95th percentile retarded delay                    26.91 / 85.57 GM/c³; 8.84 / 28.1 min at
+                                                             Sgr A*
+
+ Outer-sphere convergence was checked at 800 and 3,200 gravitational radii for 40 rays. Disk
+ interactions, polarization and interferometric imaging remain open.
+
+
+ 2. Energy and thermodynamic closure
+ At spin 0.998 the rotational reservoir is 27.1% of mass energy, or 1.94 × 10⁵³ J for four million solar
+ masses. A hypothetical horizon inflow of 10⁻⁸ solar masses/year at 4% conversion yields about 2.3 ×
+
+
+
+DNUM / CHECKPOINT 01 / HISTORICAL RECONSTRUCTION                                                           1
+ 10³⁰ W. A separate 10⁻⁵ Eddington scenario with 25% takeoff yields about 330,000 solar-power
+ equivalents. These are conditional energy budgets, not demonstrated extraction or habitat
+ capacities.
+
+ The stationary Schwarzschild control volume at 20 gravitational radii uses a 300 K load and sink, one
+ solar luminosity of useful distant-frame power, 4% fuel conversion and 0.1% station overhead.
+ Escaping power includes upstream delivery losses.
+
+  Cooling option                                               Escaping fraction: ideal / 99% delivery
+
+  Isotropic thermal                                            98.56% / 99.57%
+
+  Inward Lambertian                                            94.03% / 95.04%
+
+  Filtered, stipulated 10⁻⁴ scatter and bypass                 0.120% / 1.131%
+
+  Heated ballast, stipulated 10⁻⁴ bypass                       0.110% / 1.121%
+
+ Maximum energy residual: 1.24 × 10⁻¹⁶ of input. Filter mass, lifetime and tolerance remain unknown.
+ At Sgr A*, the 300 K filtered radiator requires 1.52 × 10²⁵ m² versus a full shell area of 1.75 × 10²³
+ m². Full-shell capacity is 4.40 × 10²⁴ W. One solar luminosity requires approximately 916 K at sink
+ temperature or 1,329 K with ideal pumping from 300 K. At M87* the corresponding 300 K ceiling is
+ 1.16 × 10³¹ W. Static support at the Sgr A* reference radius requires about 4.0 × 10⁴ m/s² proper
+ acceleration.
+
+ At 0.3 MJ/kg added local heat, plunging ballast requires 7.03 × 10⁷ kg/s for 20 TW or 0.0213 solar
+ masses/year for one solar luminosity. Existing accretion streams could reduce additional ballast
+ demand, but shocks, outflows and radiation remain unresolved. A coherent carrier requires a
+ separate entropy-export stage.
+
+ A 25° retrograde cone at spin 0.998 exhibits negative captured Killing energy (−7.56 × 10²³ W for
+ one solar luminosity of proper emission) and positive horizon first-law term (3.75 × 10²⁴ W). Recoil is
+ approximately 3.18 × 10⁻⁹ N per proper watt. A complete engine must account for support and
+ torque.
+
+
+ 3. Environmental leakage
+ A cold-electron radial single-scatter model at optical depth 0.001 gives 0.0345–0.0712% leakage
+ depending on screen placement. A Kerr screen at 6 or 20 gravitational radii restores 0.0159–0.0195%
+ of incident direct escaped luminosity into previously inaccessible polar caps, equivalent to 7.55 ×
+ 10⁻⁶ to 9.24 × 10⁻⁶ of proper emitted power per distant second. Interior scattering, repeated
+ interactions and feedback remain open.
+
+
+ 4. Rings, clocks and computation
+ A twelve-satellite ring of 10 solar masses each around four million solar masses passed Newtonian
+ linear screening and a forty-orbit control. The equal-ring stability boundary approaches m/M ≈
+ 2.299/N³, corresponding to about 100 ten-solar-mass or 20 thousand-solar-mass objects. At 1,000
+ gravitational radii the twelve-object binding energy scale is 1.07 × 10⁴⁶ J and period 45.3 days.
+ Passive central photon interception is only 5.1 × 10⁻¹⁶. Short 1PN and 3D two-ring controls ran
+ twenty periods. Single-satellite Peters inspiral scales are 4.88 billion years at 1,000 gravitational radii
+ and 488,000 years at 100; symmetric rings cancel the leading rotating quadrupole, so these are
+
+
+
+DNUM / CHECKPOINT 01 / HISTORICAL RECONSTRUCTION                                                               2
+ comparison scales only.
+
+ A Schwarzschild circular geodesic with clock rate 10⁻⁴ lies about 177 m above the photon orbit for
+ the reference mass; radial perturbations grow with a 102 s distant / 0.010 s onboard e-fold time. The
+ stable high-spin Kerr reference gives about 34 proper days per distant year. Time dilation reduces
+ irreversible erasures per distant second at fixed proper power and temperature; fixed Killing power
+ requires separate accounting.
+
+
+ 5. Human engineering pathway
+ Near-term opportunities include solar-near autonomous collection, laboratory heat-routing balances,
+ delayed cooperative spacecraft, unstable-orbit control simulations and archival astronomical
+ injections. Earth intercepts 1.74 × 10¹⁷ W of sunlight, about 8,700 times a 20 TW load. Gaia BH1 at
+ about 480 pc implies approximately 1,570 years light transit or 15,700 years at 0.1c. A 20 TW load at
+ 4% conversion requires about 5.6 g/s fuel in mass terms; access and infrastructure dominate.
+
+
+ 6. Astronomical visibility and the Fermi paradox
+ The historical observational inputs include EHT Sgr A* continuum of 2.4 ± 0.2 Jy at 213–229 GHz, VLT
+ 2.17 µm upper-limit reference, Chandra quiescent models, Breakthrough Listen constraints and STScI
+ MIRI sensitivities. A 300 K isotropic source of one solar luminosity produces approximately 1.08 mJy
+ at 10 µm at Sgr A* and 0.257 nJy at M87* before extinction. MIRI F1000W 0.47 µJy reference
+ corresponds to 1.67 × 10²³ W and 7.01 × 10²⁹ W respectively; crowding, variability and host fitting
+ affect actual completeness.
+
+  Instrument                                                   Potential discriminator
+
+  EHT / ALMA                                                   Millimeter structure, orbital correlations
+
+  JWST / MIRI                                                  Warm excess and spectral residuals
+
+  Chandra                                                      X-ray emission and occultation
+
+  VLA / Breakthrough Listen                                    Narrowband or modulated signals
+
+  Gaia                                                         Dynamical companions with luminous
+                                                               tracers
+
+  LISA (planned)                                               Time-dependent compact-object
+                                                               multipoles
+
+ Eight synthetic population scenarios demonstrate sensitivity to assumed emergence, lifetime,
+ leakage and duty cycle. For 100,000 independent targets, a null survey yields approximate 95%
+ occurrence limits of 0.003% at perfect completeness and 0.30% at 1% completeness; at 0.001%
+ completeness there is no informative upper bound. Natural processes can mimic many proposed
+ signatures. No unique technological diagnostic or population estimate is established.
+
+
+ 7. Qualification and continuation
+ Checkpoint 01 establishes audited vacuum transport, conditional energy closure, a phase-space
+ bottleneck, finite-time orbital controls and observational selection limitations. Prioritize scattering
+ inside the emitter orbit, finite emitter thickness, wavelength-dependent absorption, GRMHD
+ transport, fuel and recoil closure, polarization, relativistic many-body evolution and archival
+
+
+DNUM / CHECKPOINT 01 / HISTORICAL RECONSTRUCTION                                                            3
+ injection/recovery with natural placebos. The historical report references CHECKPOINTS/CP01.md for
+ exact reproducibility state; that record was not supplied for this reconstruction.
+
+ Source: user-supplied Checkpoint 01 report in the DNUM conversation, dated December 4, 2026. This
+ condensed reconstruction preserves the reported principal numerical results and limitations; it is not
+ the original experimental archive.
+
+
+
+
+DNUM / CHECKPOINT 01 / HISTORICAL RECONSTRUCTION                                                          4
+

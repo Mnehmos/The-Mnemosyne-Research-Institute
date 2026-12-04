@@ -1,0 +1,40 @@
+# DNUM Experiment Registry
+
+Every CLAUDE-DNUM experiment has a unique ID, a script, a seed record, and an output file. IDs are permanent;
+superseded runs are kept and marked. Paths are relative to `research/DNUM/`.
+
+| ID | Title | Script | Seeds | Output | Status |
+|---|---|---|---|---|---|
+| E01-A | Exact Kerr geometry (ISCO, clocks, horizons, photon orbits, reservoir) | `CLAUDE/EXPERIMENTS/E01_vacuum_transport.py` | — | `DATA/E01_vacuum_transport.json` | complete |
+| E01-B | Schwarzschild analytic escape-cone controls (deterministic) | same | — | same | complete; |Δ| ≤ 2.4×10⁻⁶ (grid 5×10⁻⁶) |
+| E01-C | Kerr ISCO isotropic / inward-Lambert escape and power fractions, convergence 2¹⁶–2²² | same | 101, 202, 303 | same | complete |
+| E01-D | Root classifier vs direct Mino-time DOP853 integration | same | 404 | same | complete; 2000/2000 agree |
+| E01-E v1 | Polar cap via Nelder–Mead | same | 505 | same (`E01-E`) | **superseded (failed: local maximum), see F01** |
+| E01-E v2 | Polar cap: dense vectorized (r_t, λ) supremum + sampled bound | `CLAUDE/EXPERIMENTS/E01E_polar_cap_robust.py` | 9 | `DATA/E01E_polar_cap_robust.json` | complete |
+| E01-F | Asymptotic inclinations of escaping inward rays (direct integration to r = 10⁴) | `E01_vacuum_transport.py` | 606 | `DATA/E01_vacuum_transport.json` | complete; 2830/2830 resolved |
+| E01-G | Certified 14°/22° aperture: 2.1M launches + radial-potential margin + widening scan | same | 707, 140–400 | same | complete |
+| E01-H | Best inscribed capture cap ψ_max(r), best planar Π_cap, infinity-connected split | same | Fibonacci grid (deterministic) | same | complete (0.41° grid) |
+| E01-T | Optically thin single-scattering transport: static ZAMO / rain, cold / Maxwell–Jüttner | `CLAUDE/EXPERIMENTS/E01T_scattering_transport.py` | 11, 12 (×1000003 chunk offsets) | `DATA/E01T_scattering_transport.json` | complete |
+| E02-AB | Kerr shadow area (analytic and Monte Carlo) and capture étendue G_∞(a) | `CLAUDE/EXPERIMENTS/E02_etendue_thermo.py` | 0 | `DATA/E02_etendue_thermo.json` | complete (MC box bug fixed, F02-3) |
+| E02-C | Throughput ceilings and critical masses (NEON assumptions vs Liouville bound) | same | — | same | complete |
+| E02-D | Heat-pump optimality scan vs exact criterion | same | — | same | complete |
+| E02-E | Arithmetic audit (historical + NEON) | same | — | same | complete |
+| E02-F | Thermal synchrotron absorption vs Thomson for 300 K waste photons | `CLAUDE/EXPERIMENTS/E02F_synchrotron_absorption.py` | — | `DATA/E02F_synchrotron_absorption.json` | complete (order of magnitude) |
+| E03-A | Maxwell-ring linear stability, N = 6–200 | `CLAUDE/EXPERIMENTS/E03_ring_stability.py` | — | `DATA/E03_ring_stability.json` | complete |
+| E03-B | Nonlinear N-body ring integrations (40 orbits) | same | 0 | same | complete |
+| E06-A | NEON two-node 0.5 AU fault model: execution, steady state, guard scan | `CLAUDE/EXPERIMENTS/E06_thermal_audit.py` | — | `DATA/E06_thermal_audit.json` | complete |
+| E06-B | CP02 1 MW sizing arithmetic | same | — | same | complete |
+| V-NEON-01 | NEON-CP01 §8 suite executed verbatim | `CLAUDE/VALIDATION/neon_cp01_suite_verbatim.py` | — | `CLAUDE/VALIDATION/neon_cp01_suite_run.log` | complete |
+| T-01 | Regression tests (12) | `TESTS/test_core.py` | fixed | pytest | 12/12 pass |
+
+## Not yet executed (planned; see OPEN_QUESTIONS.md)
+| ID | Title | Blocker |
+|---|---|---|
+| E01-T2 | Multiple scattering / ṁ₀ ≳ 10⁻² regime; SSA + re-emission channel | Needs a full MC transport; single-scatter is exact only to O(τ) |
+| E01-T3 | Magnetized/MAD inflow with outflowing (v^r > 0) episodes | Needs a prescribed GRMHD-like velocity field (NEON spec requested) |
+| E03-C | 1PN / 3D cusp dynamics and Peters-driven ring evolution | Not started |
+| E04 | Matched-workload architecture comparison | Requires the CP02/CP03 lifecycle grid, which is not in the archive (only summary tables) |
+| E05 | EHT visibility injection | Public data access not attempted in this session; the CP03 bundle is not in the archive |
+
+## Environment
+Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 cores. Wall times are recorded in each JSON.
