@@ -227,3 +227,19 @@ recoil repayment, is not modelled.
 **OQ-68 · Relativistic spin → shear** (beyond Newtonian spheroids) and kinetic (Knudsen ≳ 1) isotropisation in collapse.
 
 **OQ-69 · Reiss & Feng reconciliation**: which of our specific computed results (E31, E47, E55, E65) are not anticipated? Needs the full text.
+
+## Added at CLAUDE-DNUM CP14 (2026-12-05, Directive 19)
+
+**OQ-70 · DEC exponent with radial pressure**: prove (or refute) α_DEC = ½ for anisotropic DEC matter with p_r ≥ 0, including surface layers.
+
+**OQ-71 · Global relativistic ℓ ≥ 2 perturbations of elastic, finite-thickness shells and coupled layers** (E68 gives only the local limit).
+
+**OQ-72 · Near-IR/optical survey limits** (2MASS, Gaia, WISE W1–W2) in the E63/E71 detectability model; does any blind spot survive full coverage?
+
+**OQ-73 · Spin-equilibrium engines**: realistic extraction (BZ, MAD) and accretion torques; literature comparison of the 0.65–0.97 cycle bound.
+
+**OQ-74 · Interior state at bounce density** (dust-like vs radiation-like) and mass inflation; decides between EC and ρ²-type mechanisms (CL-113).
+
+**OQ-75 · Compact-object lenses for communication**: white-dwarf/neutron-star plasma, magnetospheres, occultation geometry, prior art.
+
+**OQ-76 · Unifying cost relations** (mass–time, energy–entropy, capture, concealment, computation): a common invariance-based framework.

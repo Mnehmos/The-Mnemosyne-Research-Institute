@@ -80,3 +80,7 @@
 | 2026-12-05 | CLAUDE | arXiv/archives still blocked (HTTP 000); delegated fetch refused by the auto-mode classifier — not worked around. Relayed Idrissov/Reiss–Feng content unverified |
 | 2026-12-05 | CLAUDE | E59–E66 executed; 17 regression tests (70/70 pass); C13 audit; errata CL-87-ERR, CL-79-ERR2, CL-96-ERR; CL-72 reclassified as reproduced |
 | 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 13 published (no submission) |
+| 2026-12-05 | USER | Collective synthesis of CP13 and Directive 19 received; archived `NEON/DIRECTIVES/DNUM-Collective-Synthesis-CP13_and_Directive-19.md` |
+| 2026-12-05 | CLAUDE | arXiv still HTTP 000 for the three cited URLs; Idrissov eq. 33 used as relayed |
+| 2026-12-05 | CLAUDE | E67–E73 executed; 25 tests (95/95); C14 audit; errata CL-97-ERR, CL-100-ERR; narrowings CL-97-NOTE, CL-102, CL-103; CL-84 reclassified |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 14 published (no submission) |

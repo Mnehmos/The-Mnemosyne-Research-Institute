@@ -70,3 +70,9 @@ user's authorisation (Directive 12, item 3).
 - P04: blind spot depends on survey coverage (CL-102); model-dependent.
 - P06+P09: novelty frozen (Reiss & Feng relayed precedence).
 - **No submission without explicit authorisation.**
+
+### CP14 (2026-12-05)
+- P07 (cavities): core result is now the sharp mass–redshift bound (CL-106) and the radial-pressure extension (CL-107). Finite-q shell criterion is prior art (Idrissov). Novelty check against Einstein-cluster and anisotropic-bound literature (MSR item 26) required before any claim.
+- P01: normalisation reconciled (CL-109); E61 erratum CL-100-ERR applied. Candidate after a prior-art search.
+- P03/P04: thermal economics (CL-111) model-dependent; NIR/optical gap (OQ-72).
+- **No submission without explicit authorisation.**

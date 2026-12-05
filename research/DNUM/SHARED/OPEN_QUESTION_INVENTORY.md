@@ -70,3 +70,13 @@ value × tractability, ranked 1 (highest) to 3. "Result" cites the experiment th
 | OQ-60 | E64: SGL economics for one target; many targets → OQ-67 |
 | OQ-61 | E66: shear damping routes quantified; none available within their own validity → OQ-68 |
 | OQ-58 | Still blocked (network) → OQ-66 |
+
+## CP14 status updates (2026-12-05, Directive 19)
+| Q | Update |
+|---|---|
+| OQ-62 | Resolved for the radial criterion: eq. 33 (relayed) matches E52 to 1.4e-7 |
+| OQ-63 | Local relativistic dispersion and elastic estimate (E68); global → OQ-71 |
+| OQ-64 | (1+w) bound proved; DEC exponent conjecture → OQ-70 |
+| OQ-66 | Still blocked; hot-end artefact found → OQ-72 |
+| OQ-67 | Multi-target crossover ~5e6 (E72) |
+| OQ-68 | Open (relativistic spin → shear); mechanism comparison E73 |

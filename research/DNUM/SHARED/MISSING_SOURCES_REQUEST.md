@@ -40,3 +40,13 @@ not be shown in the mobile app. This needs the user's action in the environment 
 | 21 | Ashtekar & Wilson-Ewing 2009 (LQC Bianchi I) | E66 mechanism comparison | Recalled only |
 | 22 | WORK datasets referenced by the synthesis, and NEON Addendum D | Directive 18 item 11 | Not in repository |
 | 23 | Survey beam/PSF documentation (IRAS, AKARI, Planck PCCS2) | E63 beams recalled | Blocked |
+
+## CP14 additions (2026-12-05)
+| # | Item | Why | Status |
+|---|---|---|---|
+| 24 | Idrissov 2026 full text (arXiv:2610.17629), radius table and eq. 33 derivation | Confirm relayed formula used in E68 | Blocked (HTTP 000) |
+| 25 | Pitre–Schneider–Poisson 2026 (2604.05980); Yang–Bonga–Pan 2023 (2207.13754) full texts | Compare E68 local dispersion; global ℓ ≥ 2 equations (OQ-71) | Blocked |
+| 26 | Andréasson 2008 (anisotropic compactness bound); Ivanov 2002 (redshift bounds); Böhmer & Harko 2006/2007; Karlovini & Samuelsson 2003 (relativistic elasticity); Carter & Quintana 1972 | Closest prior art to CL-106/107; novelty check | Not retrieved (recalled only) |
+| 27 | Subluminal/physical warp-shell papers (e.g. Bobrick & Martire 2021; Fell & Heisenberg 2021; Fuchs et al. 2024 — recalled) | Directive 19 item 11 | Not retrieved |
+| 28 | Near-IR/optical point-source limits (2MASS PSC, Gaia DR3, WISE W1/W2) | OQ-72 | Blocked |
+| 29 | MAD/BZ efficiency and spin-equilibrium literature (e.g. Tchekhovskoy et al. 2011, recalled) | OQ-73 | Not retrieved |

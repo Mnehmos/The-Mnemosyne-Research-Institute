@@ -1,0 +1,699 @@
+{
+ "experiment": "E70",
+ "python": "3.13.18",
+ "A_kerr": {
+  "a=0.5": {
+   "OmH": 0.13397459621556135,
+   "Mirr": 0.9659258262890683,
+   "rot_frac": 0.03407417371093169,
+   "k_isotropic": 0.11535507165041059,
+   "r_isco": 4.233002529530826,
+   "E_isco": 0.9178820066607759,
+   "L_isco": 2.9028661532353777
+  },
+  "a=0.9": {
+   "OmH": 0.3133945031366293,
+   "Mirr": 0.84731632061293,
+   "rot_frac": 0.15268367938706995,
+   "k_isotropic": 0.9438769551391957,
+   "r_isco": 2.320883041761887,
+   "E_isco": 0.844247008005536,
+   "L_isco": 2.099784756123846
+  },
+  "a=0.998": {
+   "OmH": 0.4693317021457332,
+   "Mirr": 0.7291138191383827,
+   "rot_frac": 0.2708861808616173,
+   "k_isotropic": 10.534070187480623,
+   "r_isco": 1.2369706551751847,
+   "E_isco": 0.6790058343838,
+   "L_isco": 1.391813163460091
+  }
+ },
+ "B_ledgers": {
+  "a=0.9|eta_x=0.5|eta_l=0.5|cold producer site": {
+   "A_colocated_space": {
+    "reservoir": 2.0,
+    "rad_mass_kg_per_W": 0.002194860247826558,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 3.8877539102783913,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 4.0,
+    "rad_mass_kg_per_W": 5.290655923382685e-05,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 4.0,
+    "rad_mass_kg_per_W": 0.0022301312402769695
+   }
+  },
+  "a=0.9|eta_x=0.5|eta_l=0.5|central parsec producer": {
+   "A_colocated_space": {
+    "reservoir": 2.0,
+    "rad_mass_kg_per_W": 0.0021981892952759752,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 3.8877539102783913,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 4.0,
+    "rad_mass_kg_per_W": 5.2907213455113773e-05,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 4.0,
+    "rad_mass_kg_per_W": 0.0022301318944982565
+   }
+  },
+  "a=0.9|eta_x=0.5|eta_l=0.5|AGN-sky producer": {
+   "A_colocated_space": {
+    "reservoir": 2.0,
+    "rad_mass_kg_per_W": Infinity,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 3.8877539102783913,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 4.0,
+    "rad_mass_kg_per_W": 5.333860189563743e-05,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 4.0,
+    "rad_mass_kg_per_W": 0.00223056328293878
+   }
+  },
+  "a=0.9|eta_x=0.5|eta_l=0.9|cold producer site": {
+   "A_colocated_space": {
+    "reservoir": 2.0,
+    "rad_mass_kg_per_W": 0.002194860247826558,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 3.8877539102783913,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 2.155452413229983e-05,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 0.0021987792051754423
+   }
+  },
+  "a=0.9|eta_x=0.5|eta_l=0.9|central parsec producer": {
+   "A_colocated_space": {
+    "reservoir": 2.0,
+    "rad_mass_kg_per_W": 0.0021981892952759752,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 3.8877539102783913,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 2.1554790666898206e-05,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 0.002198779471710041
+   }
+  },
+  "a=0.9|eta_x=0.5|eta_l=0.9|AGN-sky producer": {
+   "A_colocated_space": {
+    "reservoir": 2.0,
+    "rad_mass_kg_per_W": Infinity,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 3.8877539102783913,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 2.1730541513037475e-05,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 0.00219895522255618
+   }
+  },
+  "a=0.9|eta_x=0.9|eta_l=0.5|cold producer site": {
+   "A_colocated_space": {
+    "reservoir": 1.1111111111111112,
+    "rad_mass_kg_per_W": 0.0021791842302757943,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 2.1598632834879954,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 2.1554524132299825e-05,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 0.0021987792051754423
+   }
+  },
+  "a=0.9|eta_x=0.9|eta_l=0.5|central parsec producer": {
+   "A_colocated_space": {
+    "reservoir": 1.1111111111111112,
+    "rad_mass_kg_per_W": 0.0021825130838818672,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 2.1598632834879954,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 2.1554790666898203e-05,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 0.002198779471710041
+   }
+  },
+  "a=0.9|eta_x=0.9|eta_l=0.5|AGN-sky producer": {
+   "A_colocated_space": {
+    "reservoir": 1.1111111111111112,
+    "rad_mass_kg_per_W": Infinity,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 2.1598632834879954,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 2.173054151303747e-05,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 0.00219895522255618
+   }
+  },
+  "a=0.9|eta_x=0.9|eta_l=0.9|cold producer site": {
+   "A_colocated_space": {
+    "reservoir": 1.1111111111111112,
+    "rad_mass_kg_per_W": 0.0021791842302757943,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 2.1598632834879954,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 1.2345679012345678,
+    "rad_mass_kg_per_W": 4.1367268536737025e-06,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 1.2345679012345678,
+    "rad_mass_kg_per_W": 0.0021813614078968163
+   }
+  },
+  "a=0.9|eta_x=0.9|eta_l=0.9|central parsec producer": {
+   "A_colocated_space": {
+    "reservoir": 1.1111111111111112,
+    "rad_mass_kg_per_W": 0.0021825130838818672,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 2.1598632834879954,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 1.2345679012345678,
+    "rad_mass_kg_per_W": 4.136778006778442e-06,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 1.2345679012345678,
+    "rad_mass_kg_per_W": 0.002181361459049921
+   }
+  },
+  "a=0.9|eta_x=0.9|eta_l=0.9|AGN-sky producer": {
+   "A_colocated_space": {
+    "reservoir": 1.1111111111111112,
+    "rad_mass_kg_per_W": Infinity,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 2.1598632834879954,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 1.2345679012345678,
+    "rad_mass_kg_per_W": 4.170507967148604e-06,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 1.2345679012345678,
+    "rad_mass_kg_per_W": 0.0021813951890102914
+   }
+  },
+  "a=0.998|eta_x=0.5|eta_l=0.5|cold producer site": {
+   "A_colocated_space": {
+    "reservoir": 2.0,
+    "rad_mass_kg_per_W": 0.002194860247826558,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 23.068140374961246,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 4.0,
+    "rad_mass_kg_per_W": 5.290655923382685e-05,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 4.0,
+    "rad_mass_kg_per_W": 0.0022301312402769695
+   }
+  },
+  "a=0.998|eta_x=0.5|eta_l=0.5|central parsec producer": {
+   "A_colocated_space": {
+    "reservoir": 2.0,
+    "rad_mass_kg_per_W": 0.0021981892952759752,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 23.068140374961246,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 4.0,
+    "rad_mass_kg_per_W": 5.2907213455113773e-05,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 4.0,
+    "rad_mass_kg_per_W": 0.0022301318944982565
+   }
+  },
+  "a=0.998|eta_x=0.5|eta_l=0.5|AGN-sky producer": {
+   "A_colocated_space": {
+    "reservoir": 2.0,
+    "rad_mass_kg_per_W": Infinity,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 23.068140374961246,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 4.0,
+    "rad_mass_kg_per_W": 5.333860189563743e-05,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 4.0,
+    "rad_mass_kg_per_W": 0.00223056328293878
+   }
+  },
+  "a=0.998|eta_x=0.5|eta_l=0.9|cold producer site": {
+   "A_colocated_space": {
+    "reservoir": 2.0,
+    "rad_mass_kg_per_W": 0.002194860247826558,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 23.068140374961246,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 2.155452413229983e-05,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 0.0021987792051754423
+   }
+  },
+  "a=0.998|eta_x=0.5|eta_l=0.9|central parsec producer": {
+   "A_colocated_space": {
+    "reservoir": 2.0,
+    "rad_mass_kg_per_W": 0.0021981892952759752,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 23.068140374961246,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 2.1554790666898206e-05,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 0.002198779471710041
+   }
+  },
+  "a=0.998|eta_x=0.5|eta_l=0.9|AGN-sky producer": {
+   "A_colocated_space": {
+    "reservoir": 2.0,
+    "rad_mass_kg_per_W": Infinity,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 23.068140374961246,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 2.1730541513037475e-05,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 0.00219895522255618
+   }
+  },
+  "a=0.998|eta_x=0.9|eta_l=0.5|cold producer site": {
+   "A_colocated_space": {
+    "reservoir": 1.1111111111111112,
+    "rad_mass_kg_per_W": 0.0021791842302757943,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 12.815633541645136,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 2.1554524132299825e-05,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 0.0021987792051754423
+   }
+  },
+  "a=0.998|eta_x=0.9|eta_l=0.5|central parsec producer": {
+   "A_colocated_space": {
+    "reservoir": 1.1111111111111112,
+    "rad_mass_kg_per_W": 0.0021825130838818672,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 12.815633541645136,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 2.1554790666898203e-05,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 0.002198779471710041
+   }
+  },
+  "a=0.998|eta_x=0.9|eta_l=0.5|AGN-sky producer": {
+   "A_colocated_space": {
+    "reservoir": 1.1111111111111112,
+    "rad_mass_kg_per_W": Infinity,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 12.815633541645136,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 2.173054151303747e-05,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 2.2222222222222223,
+    "rad_mass_kg_per_W": 0.00219895522255618
+   }
+  },
+  "a=0.998|eta_x=0.9|eta_l=0.9|cold producer site": {
+   "A_colocated_space": {
+    "reservoir": 1.1111111111111112,
+    "rad_mass_kg_per_W": 0.0021791842302757943,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 12.815633541645136,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 1.2345679012345678,
+    "rad_mass_kg_per_W": 4.1367268536737025e-06,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 1.2345679012345678,
+    "rad_mass_kg_per_W": 0.0021813614078968163
+   }
+  },
+  "a=0.998|eta_x=0.9|eta_l=0.9|central parsec producer": {
+   "A_colocated_space": {
+    "reservoir": 1.1111111111111112,
+    "rad_mass_kg_per_W": 0.0021825130838818672,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 12.815633541645136,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 1.2345679012345678,
+    "rad_mass_kg_per_W": 4.136778006778442e-06,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 1.2345679012345678,
+    "rad_mass_kg_per_W": 0.002181361459049921
+   }
+  },
+  "a=0.998|eta_x=0.9|eta_l=0.9|AGN-sky producer": {
+   "A_colocated_space": {
+    "reservoir": 1.1111111111111112,
+    "rad_mass_kg_per_W": Infinity,
+    "link_loss": 0.0
+   },
+   "B_dump_in_producer": {
+    "reservoir": 12.815633541645136,
+    "rad_mass_kg_per_W": 0.0,
+    "link_loss": 0.0
+   },
+   "C_beam_to_sink": {
+    "reservoir": 1.2345679012345678,
+    "rad_mass_kg_per_W": 4.170507967148604e-06,
+    "sink_heat_per_W": 1.0
+   },
+   "D_beam_to_cold_space": {
+    "reservoir": 1.2345679012345678,
+    "rad_mass_kg_per_W": 0.0021813951890102914
+   }
+  }
+ },
+ "B_note": "Radiators at 300 K. In B and C the producer-side conversion losses still need radiators (or a hole sink); B removes radiators only by paying k(a) ~ 10.5 J of reservoir per J (a = 0.998). C/D pay 1/eta_l in reservoir and link apertures, and help only when the producer site is hot (radiators there impossible or large).",
+ "C_sink_hub": {
+  "Ms=10|Tr=30": {
+   "cap_W": 3399645625.5148373,
+   "consumers_of_1e26W": 3.399645625514837e-17,
+   "space_radiator_area_for_cap_m2": 74025325419.07524
+  },
+  "Ms=10|Tr=300": {
+   "cap_W": 33996456255148.37,
+   "consumers_of_1e26W": 3.399645625514837e-13,
+   "space_radiator_area_for_cap_m2": 74017923626.71257
+  },
+  "Ms=10|Tr=3000": {
+   "cap_W": 3.399645625514837e+17,
+   "consumers_of_1e26W": 3.399645625514837e-09,
+   "space_radiator_area_for_cap_m2": 74017922886.60736
+  },
+  "Ms=1000|Tr=30": {
+   "cap_W": 33996456255148.37,
+   "consumers_of_1e26W": 3.399645625514837e-13,
+   "space_radiator_area_for_cap_m2": 740253254190752.4
+  },
+  "Ms=1000|Tr=300": {
+   "cap_W": 3.399645625514837e+17,
+   "consumers_of_1e26W": 3.399645625514837e-09,
+   "space_radiator_area_for_cap_m2": 740179236267125.6
+  },
+  "Ms=1000|Tr=3000": {
+   "cap_W": 3.399645625514837e+21,
+   "consumers_of_1e26W": 3.399645625514837e-05,
+   "space_radiator_area_for_cap_m2": 740179228866073.5
+  },
+  "Ms=1e+06|Tr=30": {
+   "cap_W": 3.3996456255148368e+19,
+   "consumers_of_1e26W": 3.399645625514837e-07,
+   "space_radiator_area_for_cap_m2": 7.402532541907523e+20
+  },
+  "Ms=1e+06|Tr=300": {
+   "cap_W": 3.399645625514837e+23,
+   "consumers_of_1e26W": 0.0033996456255148367,
+   "space_radiator_area_for_cap_m2": 7.401792362671256e+20
+  },
+  "Ms=1e+06|Tr=3000": {
+   "cap_W": 3.3996456255148367e+27,
+   "consumers_of_1e26W": 33.99645625514837,
+   "space_radiator_area_for_cap_m2": 7.401792288660735e+20
+  },
+  "Ms=4e+06|Tr=30": {
+   "cap_W": 5.439433000823739e+20,
+   "consumers_of_1e26W": 5.439433000823739e-06,
+   "space_radiator_area_for_cap_m2": 1.1844052067052037e+22
+  },
+  "Ms=4e+06|Tr=300": {
+   "cap_W": 5.439433000823739e+24,
+   "consumers_of_1e26W": 0.05439433000823739,
+   "space_radiator_area_for_cap_m2": 1.184286778027401e+22
+  },
+  "Ms=4e+06|Tr=3000": {
+   "cap_W": 5.439433000823739e+28,
+   "consumers_of_1e26W": 543.9433000823739,
+   "space_radiator_area_for_cap_m2": 1.1842867661857175e+22
+  },
+  "Ms=1e+09|Tr=30": {
+   "cap_W": 3.3996456255148373e+25,
+   "consumers_of_1e26W": 0.3399645625514837,
+   "space_radiator_area_for_cap_m2": 7.402532541907524e+26
+  },
+  "Ms=1e+09|Tr=300": {
+   "cap_W": 3.399645625514837e+29,
+   "consumers_of_1e26W": 3399.645625514837,
+   "space_radiator_area_for_cap_m2": 7.401792362671257e+26
+  },
+  "Ms=1e+09|Tr=3000": {
+   "cap_W": 3.399645625514837e+33,
+   "consumers_of_1e26W": 33996456.25514837,
+   "space_radiator_area_for_cap_m2": 7.401792288660736e+26
+  }
+ },
+ "C_note": "A sink hub accepts what a radiator of area 108 pi r_g^2 accepts; it is a cold sky patch of that area, nothing more.",
+ "D_spin_replenishment": {
+  "a=0.9|reversible (l = 1/Omega_H)": {
+   "dJ_per_unit_energy_M": 3.190866431897927,
+   "rest_mass_accreted_per_unit_extracted": 1.5196159618703933,
+   "accretion_luminosity": 0.2366847327438591,
+   "hole_mass_change": 0.28293122912653423,
+   "cycle_efficiency": 0.813813992333765,
+   "area_change_sign": 1.0
+  },
+  "a=0.9|BZ-like (Omega_F = Omega_H/2)": {
+   "dJ_per_unit_energy_M": 6.381732863795854,
+   "rest_mass_accreted_per_unit_extracted": 3.0392319237407865,
+   "accretion_luminosity": 0.4733694654877182,
+   "hole_mass_change": 1.5658624582530685,
+   "cycle_efficiency": 0.4847834921641144,
+   "area_change_sign": 1.0
+  },
+  "a=0.998|reversible (l = 1/Omega_H)": {
+   "dJ_per_unit_energy_M": 2.1306892234811956,
+   "rest_mass_accreted_per_unit_extracted": 1.5308730219106677,
+   "accretion_luminosity": 0.4914013083325654,
+   "hole_mass_change": 0.0394717135781022,
+   "cycle_efficiency": 0.9742162066917621,
+   "area_change_sign": 1.0
+  },
+  "a=0.998|BZ-like (Omega_F = Omega_H/2)": {
+   "dJ_per_unit_energy_M": 4.261378446962391,
+   "rest_mass_accreted_per_unit_extracted": 3.0617460438213353,
+   "accretion_luminosity": 0.9828026166651308,
+   "hole_mass_change": 1.0789434271562044,
+   "cycle_efficiency": 0.6476051861539811,
+   "area_change_sign": 1.0
+  }
+ },
+ "E_reliability": {
+  "p_out=0.001|K=1": {
+   "P_all_up": 0.999,
+   "P_at_least_K_minus_1": 0.999,
+   "overbuild_for_N_minus_1": 1.0
+  },
+  "p_out=0.001|K=2": {
+   "P_all_up": 0.998001,
+   "P_at_least_K_minus_1": 0.9999990000000001,
+   "overbuild_for_N_minus_1": 2.0
+  },
+  "p_out=0.001|K=4": {
+   "P_all_up": 0.996005996001,
+   "P_at_least_K_minus_1": 0.999994007997,
+   "overbuild_for_N_minus_1": 1.3333333333333333
+  },
+  "p_out=0.001|K=8": {
+   "P_all_up": 0.992027944069944,
+   "P_at_least_K_minus_1": 0.9999721117902238,
+   "overbuild_for_N_minus_1": 1.1428571428571428
+  },
+  "p_out=0.01|K=1": {
+   "P_all_up": 0.99,
+   "P_at_least_K_minus_1": 0.99,
+   "overbuild_for_N_minus_1": 1.0
+  },
+  "p_out=0.01|K=2": {
+   "P_all_up": 0.9801,
+   "P_at_least_K_minus_1": 0.9999,
+   "overbuild_for_N_minus_1": 2.0
+  },
+  "p_out=0.01|K=4": {
+   "P_all_up": 0.96059601,
+   "P_at_least_K_minus_1": 0.9994079699999999,
+   "overbuild_for_N_minus_1": 1.3333333333333333
+  },
+  "p_out=0.01|K=8": {
+   "P_all_up": 0.9227446944279201,
+   "P_at_least_K_minus_1": 0.9973099222604793,
+   "overbuild_for_N_minus_1": 1.1428571428571428
+  }
+ },
+ "verdict": {
+  "reduces": "Specialisation REDUCES total cost only where co-location is physically blocked: hot producer sites (central parsec, AGN sky), or where the producer reservoir is the binding resource and heat would otherwise be dumped into it (penalty 10.5 J/J at a = 0.998).",
+  "transfers": "In cold environments it TRANSFERS cost: reservoir draw rises by 1/eta_l, link apertures are added, and the consumer still needs the same radiator area (a sink hub is equivalent to a radiator of area 108 pi r_g^2).",
+  "spin_supply": "Rotational energy is a stock; a long-lived producer must re-spin by accretion (~1.5 rest-mass units per unit extracted at a = 0.998, reversible; ~3 for BZ-like extraction). Harvesting both the extracted power and the accretion luminosity gives a spin-equilibrium cycle efficiency of up to 0.97 (reversible, ideal) or ~0.65 (BZ-like) of rest mass at a = 0.998, vs 0.32 for accretion alone. Idealised upper bounds; literature check needed (MAD jet efficiencies > 100% are known transiently, recalled)."
+ }
+}

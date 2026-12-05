@@ -348,3 +348,21 @@ scenario model.
 | CL-79-ERR2 | Erratum: E49-B fuel used binding efficiencies (CL-41 repeated); a = 0.998 fuel 18 → 19 M⊕ | ERRATUM | E61 |
 | CL-96-ERR | Erratum: E58 heuristic Σ ~ a*² was the vorticity; derived Σ = 1.03 a*⁴ moves the spin bound from 1e-21–1e-29 to 4.6e-11–4.6e-15; fine-tuning stands | ERRATUM | E66 |
 | CL-92-NOTE | 18 of 36 E55 D_max entries exceed D_mb (unbound-unstable domain, E > 1); disturbances there mean escape; bound-domain caps recorded in E65 | NARROWING | E65 |
+
+### CP14 (2026-12-05, Directive 19)
+| ID | Claim | Status | Source |
+|---|---|---|---|
+| CL-106 | Sharp mass–redshift bound for static p_r = 0 matter with 2m/r ≤ C: 2M/R_c ≥ 1 − D⁻² for D ≤ (1−C)^−1/2, C[D√(1−C)]^{2(1−C)/C} above; equality by a thin shell at R_c (low) or shell + constant-C envelope (high); exact identity ln D = ∫g(x) dm/m; finite density ρ_max gives the sharp bound via r(m) = (R_c³ + 3m/4πρ_max)^1/3 | verified (independent proof); novelty unconfirmed | E67 |
+| CL-107 | With 0 ≤ p_r ≤ wρ: ln D ≤ (1+w)∫m/[r(r−2m)]dr (identity ∫m′/(r−2m) = ∫m/(r(r−2m))); exponent 2(1−C)/[C(1+w)] attained by a self-similar anisotropic envelope; under DEC that envelope needs C ≤ 4/(4+(1+w)²), α_DEC = (1+w)/2; smooth DEC optimisation finds ≤ +0.14 in ln D from p_r (conjecture α_DEC = ½) | verified (bound) / conjecture (DEC) | E67 |
+| CL-108 | Static thin shell p/σ (exact Israel) = 0.183 at C = 2/3 (2.2× Newtonian C/8), 0.382 at the causal-stable radius; local dispersion ω² = (κ_b k⁴ − p k²)/σ; stabilising elastic layer needs h/R ≥ 0.37 and prestrain ≥ 17 % at C = 2/3 even with c_L = c | exploratory (local; global ℓ ≥ 2 relativistic not computed) | E68 |
+| CL-109 | Capture coefficients: 27πM² collimated beam; 108πσT∞⁴M² isotropic Class I; 112π static-emitter supremum (local T); Kerr 95.83π at a = 0.998; geometric optics valid (Mω ≥ 5e7) | reproduced (P01) | E69 |
+| CL-110 | Specialisation reduces total cost only where co-location is blocked (hot sites) or the producer reservoir binds; otherwise it transfers cost (1/η_link reservoir, link apertures; a sink hub ≡ radiator of area 108πr_g²). Spin-equilibrium cycle (extraction + ISCO re-spin + harvested accretion light) converts ≤ 0.97 (reversible) / 0.65 (BZ-like) of rest mass at a = 0.998 | conditional / idealised | E70 |
+| CL-111 | Refrigeration never beats the rejection temperature (heat per bit at T_r = kT_r ln 2 for any T_c). With sub-mm coverage, the in-band (≤ 1000 K) stealth optimum stays at 28.6 K: ×1.2e4 radiator mass for 4.4× less distance (fixed power), ×1150 mass for 14× (fixed bit rate); without sub-mm coverage colder always wins | model-dependent | E71 |
+| CL-112 | Lens links: gain ≥ 10 windows 0.6–6 ms (10 M⊙) and 3.7–37 min (4e6 M⊙) per pass; co-orbiting antipodal nodes aligned permanently; white dwarf (0.6 M⊙) focal distance 0.145 AU, gain 7e10 at 1 μm; SGL beats equal-area arrays below ~5e6 targets | conditional | E72 |
+| CL-113 | Under Bianchi-I shear ∝ a⁻⁶: EC torsion bounces iff S < B for every w (fine-tuned); ρ²-type corrections bounce for any shear when w > 0, fine-tuned only for dust | reproduced in form (scaling) | E73 |
+| CL-97-ERR | Erratum: E59 power-law bound valid only for D ≥ (1−C)^−1/2; weak-field branch 2M/R_c ≥ 1 − D⁻² (CL-106) | ERRATUM | E67 |
+| CL-97-NOTE | DEC ⇔ x ≤ 4/5 holds for p_r = 0 continua only; a core surface layer (x ≤ 0.96 DEC; 0.8437 causal) lowers the minimum mass ×0.802 / ×0.868 | NARROWING | E67 |
+| CL-100-ERR | Erratum: E61/E62 étendue cap is 108πσT⁴M² (×4 vs 27π); T_min ÷ √2 (1e26 W: 3.9e5 K, 621 K, 12.4 K) | ERRATUM | E69 |
+| CL-102-NARROW | 28.6 K is a local minimum between MIR and sub-mm coverage; E63 has no NIR/optical surveys | NARROWING | E71 |
+| CL-103-NARROW | E64's 1e-14–1e-13 s is the Airy-core time at 1 μm, not a useful-gain window; co-orbiting nodes are permanently aligned | NARROWING | E72 |
+| CL-84-RECLASS | E52 per-shell finite-q radial criterion = Idrissov eq. 33 (relayed; agreement 1.4e-7) → reproduced prior work | RECLASSIFICATION | E68 |

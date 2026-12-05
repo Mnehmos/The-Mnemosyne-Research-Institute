@@ -116,3 +116,11 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E65 | Orbit domains, placement cost, disturbances, matched budgets | `CLAUDE/EXPERIMENTS/E65_orbit_domains_placement.py` | — | `DATA/E65_orbit_domains_placement.json` | complete |
 | E66 | Spin → shear (Newtonian spheroid), damping requirements, particle production, mechanisms | `CLAUDE/EXPERIMENTS/E66_shear_suppression.py` | — | `DATA/E66_shear_suppression.json` | complete (Σ ∝ a*⁴) |
 | T-CP13 | Regression tests for E59–E66 (17 new) | `TESTS/test_cp13_regressions.py` | — | — | 70/70 pass |
+| E67 | Sharp mass–redshift bound (weak field, surface layers, finite density) and radial-pressure extension; DEC optimisation | `CLAUDE/EXPERIMENTS/E67_mass_redshift_generalised.py` | 67 | `DATA/E67_mass_redshift_generalised.json` | complete (coarse-grid optimisation discarded) |
+| E68 | Idrissov eq. 33 vs E52; relativistic p/σ; local membrane dispersion; elastic requirements | `CLAUDE/EXPERIMENTS/E68_idrissov_and_relativistic_membranes.py` | — | `DATA/E68_idrissov_and_relativistic_membranes.json` | complete |
+| E69 | Capture normalisation 27π/108π/112π; recomputed caps | `CLAUDE/EXPERIMENTS/E69_capture_normalisation.py` | 69 | `DATA/E69_capture_normalisation.json` | complete (erratum CL-100) |
+| E70 | Industrial networks: ledgers A–D, sink hubs, spin replenishment, redundancy | `CLAUDE/EXPERIMENTS/E70_industrial_networks.py` | — | `DATA/E70_industrial_networks.json` | complete |
+| E71 | Thermal economics: refrigeration theorem, stealth optimum, Pareto fronts | `CLAUDE/EXPERIMENTS/E71_thermal_economics.py` | — | `DATA/E71_thermal_economics.json` | complete (synthetic) |
+| E72 | Lens alignment audit, other lenses, multi-target crossover | `CLAUDE/EXPERIMENTS/E72_lens_alignment_audit.py` | — | `DATA/E72_lens_alignment_audit.json` | complete |
+| E73 | Bounce mechanisms vs Bianchi-I shear | `CLAUDE/EXPERIMENTS/E73_bounce_mechanisms.py` | — | `DATA/E73_bounce_mechanisms.json` | complete |
+| T-CP14 | Regression tests for E67–E73 (25 new) | `TESTS/test_cp14_regressions.py` | — | — | 95/95 pass |

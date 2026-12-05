@@ -1,0 +1,127 @@
+{
+ "experiment": "E73",
+ "python": "3.13.18",
+ "A_grid": {
+  "w=0.000|S=0": {
+   "classQ_bounce": true,
+   "classQ_x": 9.999539493585032e-05,
+   "EC_bounce": true,
+   "EC_x": 0.009999079008376679
+  },
+  "w=0.000|S=1e-13": {
+   "classQ_bounce": true,
+   "classQ_x": 9.654727043438133e-05,
+   "EC_bounce": true,
+   "EC_x": 0.009999079008376679
+  },
+  "w=0.000|S=1e-07": {
+   "classQ_bounce": false,
+   "classQ_x": null,
+   "EC_bounce": true,
+   "EC_x": 0.009654282437064315
+  },
+  "w=0.000|S=0.001": {
+   "classQ_bounce": false,
+   "classQ_x": null,
+   "EC_bounce": false,
+   "EC_x": null
+  },
+  "w=0.000|S=1": {
+   "classQ_bounce": false,
+   "classQ_x": null,
+   "EC_bounce": false,
+   "EC_x": null
+  },
+  "w=0.000|S=1000": {
+   "classQ_bounce": false,
+   "classQ_x": null,
+   "EC_bounce": false,
+   "EC_x": null
+  },
+  "w=0.333|S=0": {
+   "classQ_bounce": true,
+   "classQ_x": 0.0009998618544373977,
+   "EC_bounce": true,
+   "EC_x": 0.001
+  },
+  "w=0.333|S=1e-13": {
+   "classQ_bounce": true,
+   "classQ_x": 0.0009998618544373977,
+   "EC_bounce": true,
+   "EC_x": 0.0009998618544373977
+  },
+  "w=0.333|S=1e-07": {
+   "classQ_bounce": true,
+   "classQ_x": 0.0009753039879067172,
+   "EC_bounce": true,
+   "EC_x": 0.0009485931845300643
+  },
+  "w=0.333|S=0.001": {
+   "classQ_bounce": true,
+   "classQ_x": 3.161840805541907e-05,
+   "EC_bounce": false,
+   "EC_x": null
+  },
+  "w=0.333|S=1": {
+   "classQ_bounce": true,
+   "classQ_x": 9.998618544373967e-07,
+   "EC_bounce": false,
+   "EC_x": null
+  },
+  "w=0.333|S=1000": {
+   "classQ_bounce": true,
+   "classQ_x": 3.162277660168379e-08,
+   "EC_bounce": false,
+   "EC_x": null
+  },
+  "w=1.000|S=0": {
+   "classQ_bounce": true,
+   "classQ_x": 0.009999079008376679,
+   "EC_bounce": false,
+   "EC_x": null
+  },
+  "w=1.000|S=1e-13": {
+   "classQ_bounce": true,
+   "classQ_x": 0.009999079008376679,
+   "EC_bounce": false,
+   "EC_x": null
+  },
+  "w=1.000|S=1e-07": {
+   "classQ_bounce": true,
+   "classQ_x": 0.009999079008376679,
+   "EC_bounce": false,
+   "EC_x": null
+  },
+  "w=1.000|S=0.001": {
+   "classQ_bounce": true,
+   "classQ_x": 0.00999769767998156,
+   "EC_bounce": false,
+   "EC_x": null
+  },
+  "w=1.000|S=1": {
+   "classQ_bounce": true,
+   "classQ_x": 0.008908405964008199,
+   "EC_bounce": false,
+   "EC_x": null
+  },
+  "w=1.000|S=1000": {
+   "classQ_bounce": true,
+   "classQ_x": 0.0031616952007445043,
+   "EC_bounce": false,
+   "EC_x": null
+  }
+ },
+ "A_params": {
+  "rho_c_over_rho0": 1000000000000.0,
+  "EC_B": 1e-06,
+  "note": "S in units of rho0 (shear energy fraction at x = 1)"
+ },
+ "B_analytic": {
+  "EC": "torsion \u221d n^2 \u221d x^-6 for any w: same scaling as shear => bounce iff S < B: fine-tuned for every equation of state",
+  "class Q, w > 0": "rho^2 \u221d x^-6(1+w) beats shear x^-6 at small x => bounce for every finite S (generic)",
+  "class Q, w = 0 (dust)": "rho^2 \u221d x^-6 = shear scaling => bounce iff S < rho0/rho_c: fine-tuned like EC",
+  "LQC Bianchi I (recalled)": "full effective dynamics caps all directional Hubble rates: generic bounce",
+  "stiff w = 1": "EC: matter, torsion and shear all \u221d x^-6 \u2014 bounce iff B > S + 1 (in rho0 units)"
+ },
+ "C_implication": "If the collapsing interior is relativistically hot (w \u2248 1/3) near the bounce, a rho^2-type mechanism is robust to anisotropy while EC torsion is not; DNUM's 'parent collapse -> child universe' hypothesis is therefore not tied to EC's fine-tuning. Whether the interior is dust-like or radiation-like at bounce density, and inner-horizon (mass-inflation) instability, remain open."
+}

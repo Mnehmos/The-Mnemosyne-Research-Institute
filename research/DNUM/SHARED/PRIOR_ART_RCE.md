@@ -80,3 +80,8 @@ re-checked (do not cite until checked) · ❌ not found.
 | L55 | Reiss & Feng, arXiv:2510.00377 — time-dilated civilisations (precedence) | P06+P09 novelty | — | ⚠️ relayed; novelty frozen |
 | L56 | Zoelly (1915) spherical-shell buckling h/R ≈ √(3(1−ν²)) ε | E60-B | E60 | ⚪ recalled |
 | L57 | Buchdahl 1959; Andréasson 2008; Einstein 1939 / Böhmer & Harko 2007; Ashtekar & Wilson-Ewing 2009 | E59, E66 | E59, E66 | ⚪ recalled |
+| L58 | Idrissov 2026 eq. 33 β_crit² = (x²+y²+u−3u³)/[4u²(1+3u)] | E52-A finite-q criterion | E68 | ⚠️ relayed; reproduced to 1.4e-7 |
+| L59 | Andréasson 2008; Ivanov 2002; Böhmer & Harko 2006/2007 (anisotropic compactness/redshift bounds) | CL-106/107 | E67 | ⚪ recalled — must be read before any novelty claim |
+| L60 | Karlovini & Samuelsson 2003; Carter & Quintana 1972 (relativistic elasticity) | E68 | E68 | ⚪ recalled |
+| L61 | Braneworld/LQC anisotropic bounces (Maartens et al.; Ashtekar & Wilson-Ewing 2009) | CL-113 | E73 | ⚪ recalled |
+| L62 | Tchekhovskoy, Narayan & McKinney 2011 (MAD jet efficiency > 100 %) | CL-110 spin cycle | E70 | ⚪ recalled |
