@@ -35,3 +35,4 @@
 | 2026-12-05 | CLAUDE | E21: H12 node break-evens (N2, N3 fail); H13 counterexample (N^−1/2 detectability) |
 | 2026-12-05 | CLAUDE | Preliminary prior-art search for P01–P03 (not systematic) |
 | 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 04 published (`REPORTS/CLAUDE-DNUM-CP04.md`, PDF) |
+| 2026-12-05 | CLAUDE | Session synthesis of CP01–CP04 published (`REPORTS/CLAUDE-DNUM-Session-Synthesis.md`, PDF); transcribed from checkpoint reports and ledgers, no new computation |
