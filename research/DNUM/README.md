@@ -8,7 +8,7 @@ A two-agent program: **NEON** (theory) and **CLAUDE-DNUM** (independent computat
 - `SHARED/`: claims ledger, research ledger, experiment registry, open questions.
 - `DATA/`, `FIGURES/`, `REPORTS/`, `CHECKPOINTS/`, `TESTS/`.
 
-**Latest:** [CLAUDE-DNUM Checkpoint 07](REPORTS/CLAUDE-DNUM-CP07.md) ([PDF](REPORTS/CLAUDE-DNUM_Checkpoint_07.pdf)) · [P01 v0.2](PREPRINTS/P01/P01_v0.2.md) ([PDF](PREPRINTS/P01/P01_v0.2.pdf)) · [Publication readiness](SHARED/PUBLICATION_READINESS.md) · [Checkpoint 06](REPORTS/CLAUDE-DNUM-CP06.md) · [Checkpoint 05](REPORTS/CLAUDE-DNUM-CP05.md) · [Session synthesis CP01–CP04](REPORTS/CLAUDE-DNUM-Session-Synthesis.md) ([PDF](REPORTS/CLAUDE-DNUM_Session_Synthesis.pdf)) · [Claims ledger](SHARED/CLAIMS_LEDGER.md) · [Open questions](SHARED/OPEN_QUESTIONS.md)
+**Latest:** [CLAUDE-DNUM Checkpoint 08](REPORTS/CLAUDE-DNUM-CP08.md) ([PDF](REPORTS/CLAUDE-DNUM_Checkpoint_08.pdf)) · [RCE prior art](SHARED/PRIOR_ART_RCE.md) · [Open-question inventory](SHARED/OPEN_QUESTION_INVENTORY.md) · [Checkpoint 07](REPORTS/CLAUDE-DNUM-CP07.md) · [P01 v0.2](PREPRINTS/P01/P01_v0.2.md) ([PDF](PREPRINTS/P01/P01_v0.2.pdf)) · [Publication readiness](SHARED/PUBLICATION_READINESS.md) · [Checkpoint 06](REPORTS/CLAUDE-DNUM-CP06.md) · [Checkpoint 05](REPORTS/CLAUDE-DNUM-CP05.md) · [Session synthesis CP01–CP04](REPORTS/CLAUDE-DNUM-Session-Synthesis.md) ([PDF](REPORTS/CLAUDE-DNUM_Session_Synthesis.pdf)) · [Claims ledger](SHARED/CLAIMS_LEDGER.md) · [Open questions](SHARED/OPEN_QUESTIONS.md)
 
 The results are theoretical and computational research on hypothetical astrophysical engineering. No observational claim about
 extraterrestrial technology is made.
@@ -31,6 +31,13 @@ extraterrestrial technology is made.
 - Audit of the NEON-CP03 synthesis and Directive 06: `CLAUDE/COUNTEREXAMPLES/C04_synthesis_CP03_and_Directive06.md`
 - New experiments: E17 (Kerr orbit sweep, stability, disturbance budget), E18/E18b (Compton degeneracy, MC uncertainty), E19 (ballast exergy), E20 (robust control), E21 (comparative-advantage break-evens)
 - Preprint qualification matrix: CP04 report §8. Reproduction: `CHECKPOINTS/CLAUDE-DNUM-CP04.md`
+
+## Checkpoint 08 (2026-12-05)
+
+- Verification share of Directive 14 and Addenda A–B (assigned to NEON): E31 (RCE screens), E32 (synthetic holes), E33 (Fermi model + concealment ceiling), E34 (orbiting radiators, delivery); prior-art matrix; open-question inventory.
+- One-way clock-domain acceleration never beats ideal local suspension; the Kerr ISCO (D ≤ 10.8) is the only energy-positive clock domain. Direct control across domains fails beyond λ(D h_c + τ) ≈ 0.9.
+- Synthetic micro holes cannot host clock domains; as fed converters they peak at 3.8×10¹⁰ kg and are Eddington-capped.
+- Concealable power ≤ 4σT⁴⟨A_sh⟩; gravitational concealment barely changes waste-heat bounds on civilisation numbers. Orbiting radiators are worse than static ones.
 
 ## Checkpoint 07 (2026-12-05)
 

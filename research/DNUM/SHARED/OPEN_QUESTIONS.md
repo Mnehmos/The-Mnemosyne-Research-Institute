@@ -147,3 +147,14 @@ radiators; the AGN dust cavity keeps a dark polar cone. Remaining → OQ-37.
 
 **OQ-39 · Multiobjective break-even framework (P03).** Pareto axes from E30 plus construction energy, materials,
 reliability, latency and exposure, with no invented costs.
+
+**OQ-38 · Orbiting radiators — PARTLY CLOSED (CP08, E34-A).** Schwarzschild orbiters capture less and absorb more than
+static radiators; Kerr orbits remain open.
+
+**OQ-40 · Kerr and plasma channel effects for clock-domain links (E31 extension).**
+
+**OQ-41 · Feeding and gravitational positioning of micro holes (Q09).**
+
+**OQ-42 · Survey selection functions in the Fermi model (E33 extension).** Replace the single threshold P_det.
+
+See also `SHARED/OPEN_QUESTION_INVENTORY.md` (Q01–Q25, Directive 14 Addendum B).

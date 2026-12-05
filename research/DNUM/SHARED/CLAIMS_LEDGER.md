@@ -251,3 +251,20 @@ scenario model.
 | CL-41 | Accretion vs fusion energy per unit fuel: 8.0× (a = 0) to 45× (a = 0.998) | EXACT | E30 |
 | CL-42 | Power per unit central mass: holes and stars both Eddington-capped (6.32 W/kg, Thomson) | EXACT | E30 |
 | P01-v0.2 | Corrected manuscript with all reviewer fixes | — | `PREPRINTS/P01/P01_v0.2.md/.pdf`; human review outstanding |
+
+## CLAUDE CP08 (2026-12-05) — Directive 14 screens
+| ID | Claim | Status | Evidence |
+|---|---|---|---|
+| CL-43 | One-way clock-domain acceleration: client speed-up S = D/(1 + t_rt/t_job) ≤ D, never above an ideally suspended local client (duty cycle 1/D) | EXACT (AN), NEGATIVE | E31-B |
+| CL-44 | No static region's clock runs faster than the asymptotic one under the strong energy condition (lapse subharmonic, N ≤ 1) | AN (standard maximum principle) | — |
+| CL-45 | Clock ratio without continuous power: static DEC shell D ≤ 2.236; stable Schwarzschild orbit ≤ 1.414; Kerr ISCO 10.8 at a = 0.998 and the only energy-releasing route; SR flight (D−1)mc² | EXACT | E31-A, E27 I2 |
+| CL-46 | Direct feedback across clock domains is design-unstable beyond λ(D h_c + τ) ≈ 0.9; autonomy ratio must be ≥ D | CV (test case) | E31-C, D |
+| CL-47 | External isotropic photon dose per coordinate time on a static slow-clock archive is ×1.97 (D = 1.41), ×3.10 (D = 2), ×16.8 (D = 10) | EXACT | E31-E |
+| CL-48 | Synthetic micro holes cannot host clock domains for hardware: ≥ 0.8 M☉ (1 µm), ≥ 800 M☉ (1 m) at 10⁴ m s⁻² tidal tolerance | AN, NEGATIVE | E32 |
+| CL-49 | Fed micro-hole converter optimum M = 3.83×10¹⁰ kg, 2.42×10¹¹ W, 6.32 W/kg (= Eddington per kg) | EXACT (photon-only Hawking) | E32 |
+| CL-50 | EM positioning of a hole needs M ≳ 2.3×10²¹ kg even at 10⁻⁶ m s⁻² and the Schwinger field | AN, NEGATIVE | E32 |
+| CL-51 | Concealment ceiling: total concealable power ≤ 4σT⁴⟨A_sh⟩; e.g. 3.4×10¹⁷ W (10 M☉, 3000 K), 6.3×10²⁸ W (Sgr A*, 3000 K) | EXACT | E33-A |
+| CL-52 | Gravitational concealment loosens null-result bounds on N by ≤ 1.09× under sampled host mixes; ≤ 49× only if every civilisation sits at one 4×10¹⁰ M☉ hole with 3000 K radiators | CV (assumption-dependent) | E33-B |
+| CL-53 | Orbiting radiators capture 10–36 % less Killing energy than static ones at r = 20–4 and absorb 8–137 % more isotropic background | CV (converged ≤ 10⁻⁴) | E34-A |
+| CL-54 | Fuel delivery binds at stellar holes: Bondi supply in warm ISM ≈ 2×10²⁴ W (10 M☉) | AN (assumed environment) | E34-B |
+| RCE-ABANDON | "Gravitational coprocessors raise intrinsic computational performance"; "fast-clock regions"; "micro-hole clock domains" | REFUTED / ABANDONED | CL-43, CL-44, CL-48 |

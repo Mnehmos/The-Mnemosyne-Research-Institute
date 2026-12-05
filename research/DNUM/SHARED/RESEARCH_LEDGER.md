@@ -55,3 +55,9 @@
 | 2026-12-05 | CLAUDE | E30: accretion 8–45× fusion per fuel; Eddington caps both; rotational stock up to 29 % Mc² |
 | 2026-12-05 | CLAUDE | P01 v0.2 manuscript + PDF; bibliography check; publication-readiness matrix created |
 | 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 07 published |
+| 2026-12-05 | CLAUDE | Directive 14 + Addenda A–B (assigned to NEON) archived; CLAUDE executes the verification share |
+| 2026-12-05 | CLAUDE | RCE prior-art matrix (`SHARED/PRIOR_ART_RCE.md`); open-question inventory Q01–Q25 |
+| 2026-12-05 | CLAUDE | E31: one-way clock-domain acceleration ≡ suspension; Kerr ISCO the only energy-positive route (D ≤ 10.8) |
+| 2026-12-05 | CLAUDE | E32: micro holes excluded as clock domains; converter optimum 3.8×10¹⁰ kg, Eddington-capped |
+| 2026-12-05 | CLAUDE | E33: concealment ceiling; concealment barely affects waste-heat bounds. E34: orbiting radiators worse than static |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 08 published |
