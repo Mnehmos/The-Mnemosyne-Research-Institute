@@ -68,3 +68,7 @@ re-checked (do not cite until checked) · ❌ not found.
 | L43 | Popławski 2014 (arXiv:1410.3881); Desai & Popławski 2015 (arXiv:1510.08834); 2020 (arXiv:2008.02136) | Particle production at the torsion bounce; inflation-like expansion | E51 | 🟡 abstract level |
 | L44 | Smolin, astro-ph/9712189 and arXiv:0802.2997; PSR J0740+6620 (~2.08 M⊙) | CNS neutron-star mass test | E51-D | 🟡 secondary/encyclopedic |
 | L45 | Giovannetti et al. 2004 | Classical capacity of the pure-loss bosonic channel g(ηN) | E48 | ⚠️ recalled, not checked |
+| L46 | Galactic Centre / CMZ radiation-field energy densities (search snippets; e.g. arXiv:1011.0206, arXiv:1405.7059, arXiv:1701.02488) | ISRF floors in E54-A | E54 | 🟡 search level; values: local 0.6–1.3, CMZ 8–82, central pc ~5.8e4 eV cm⁻³ |
+| L47 | IRAS PSC Explanatory Supplement; AllWISE Explanatory Supplement §2.3a; AKARI FIS BSC v1 release note; Planck PCCS2 (Planck Legacy Archive) | Survey limits in E54-C | E54 | ✅ search (documentation pages) |
+| L48 | Solar gravitational lens gain 4π²r_s/λ; focal 548 AU (Turyshev & Toth, recalled) | E56-C | E56 | ⚠️ form recalled; recomputed numerically |
+| L49 | Ellis 1967 (shear-free rotating dust); Wald 1974 / Chandrasekhar (Penrose limit) | E57/E58 | E57, E58 | ⚠️ recalled; Penrose limit reproduced numerically |

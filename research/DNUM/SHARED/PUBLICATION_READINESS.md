@@ -56,3 +56,10 @@ user's authorisation (Directive 12, item 3).
 - P07: E46 cavity stability (CL-72–74). Idrissov 2026 is closest prior art for the single-shell threshold; publishable
   only after comparison (OQ-51).
 - **No submission without explicit authorisation.**
+
+### CP12 (2026-12-05)
+- P07 (cavities): E52 adds the layered constructive example (CL-85). Still blocked on Idrissov 2026 full text (OQ-51) and non-radial stability (OQ-57).
+- P06+P09 (orbital preservation): E55 shows passive Kerr orbits beat active station keeping for Gyr missions; narrows the claim.
+- P01: E57 closes the ledger-level energy cycle; heat-sink identity is a candidate short note after a prior-art search.
+- P04: E54 uses real survey limits but synthetic sources; real-catalogue work blocked (network).
+- **No submission without explicit authorisation.**

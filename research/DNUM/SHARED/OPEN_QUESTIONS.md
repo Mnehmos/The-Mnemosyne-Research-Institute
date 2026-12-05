@@ -198,3 +198,14 @@ already known (multi-shell Einstein–Vlasov steady states).
 recoil repayment, is not modelled.
 
 **OQ-56 · Addendum D** and the WORK data archive remain missing (request filed).
+
+### CP12 (2026-12-05)
+**OQ-57 · Non-radial stability of layered cavities** (ℓ ≥ 1 modes, finite thickness, nonlinear basins, assembly) — E52 covers radial only.
+
+**OQ-58 · Real-catalogue concealment and cold-radiator tests** (Directive 17 items 3–4) — blocked by network; datasets listed in the missing-sources request.
+
+**OQ-59 · Orbit-control environment terms**: gravitational-wave, tidal, drag and thermal disturbances in the nonlinear E55 model; correlated navigation noise.
+
+**OQ-60 · Does any economical communication architecture exploit lens gain** (SGL or compact-object) beyond equal-cost arrays?
+
+**OQ-61 · Shear damping in EC collapse** (viscosity, particle production) — the only route around CL-96 fine-tuning; plus inner-horizon/mass-inflation modelling (OQ-54).

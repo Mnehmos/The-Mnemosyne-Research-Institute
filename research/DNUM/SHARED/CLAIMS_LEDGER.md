@@ -311,3 +311,22 @@ scenario model.
 | CL-81 | Curvature inheritance for OS parents: |Ω_k| = (2GM/R₀c²)(M_obs/M_child)^{2/3}; no-production children need M ≥ M_obs and R₀ ≥ 200 R_s; stellar parents need production amplification ≥ 1e22 | AN (derived; identity checked) | E51-A |
 | CL-82 | Rotation obstruction: the EC bounce precedes the Kerr inner horizon only if a* < √(2R_b/r_g) (2.6e-7 for 10 M⊙; ≤ 6e-9 for ≥ 1e6 M⊙) | AN (necessary condition; not a rotating model) | E51-B |
 | CL-70-NARROW | CL-70 narrowed: which parameters silence constrains depends on the survey set (MIR vs FIR/sub-mm) and attribution priors | NARROWING | E50 |
+
+### CP12 (2026-12-05, Directive 17)
+| ID | Claim | Status | Source |
+|---|---|---|---|
+| CL-83 | Concentric thin shells in spherical symmetry decouple exactly (Birkhoff) until they cross: collective radial stability is the conjunction of single-shell stabilities with Schwarzschild interiors; failure propagates inward only | AN (established GR; numerically reproduced) | E52 |
+| CL-84 | Per-shell max lapse jump falls with mass ratio q = m_in/m_out: DEC 4.92→1.23, causal-stable 2.53→1.11, collisionless 1.37→1.03 (q = 0→0.9); "5^K" is the q → 0 limit only | N (thin shell, linear EOS) | E52 |
+| CL-85 | Constructive example: six causal (p/σ ≤ 0.39), radially stable shells (q = 0.1) give D_core = 179 at outer 2M/R = 0.835 — arbitrarily large central redshift with bounded compactness is possible in the radial thin-shell model | N (radial only; non-radial, thickness, nonlinear basins, assembly not analysed) | E52 |
+| CL-86 | Mass for a 1 m core: D = 10/100/1000 needs 0.0023/0.023/0.23 M⊙ (causal-stable continuum), 0.0009/0.0027/0.0086 M⊙ (DEC), 1.1/1.1e4/1.2e8 M⊙ (collisionless) | N | E52 |
+| CL-79-ERR | Erratum: E49-B radiator 2.18e23 m² assumed Q = P_u; with locally consumed work Q = P_u/η_c → 4.54e23 m² (η_c = 0.48) | ERRATUM | E53 |
+| CL-87 | With material-temperature-limited thermal conversion, radiator area, entropy rate and replacement mass are source-independent (star = fusion = accretion); a hole's advantages are fuel (45× vs fusion) and power concentration (> 1 star above ~L⊙); replacement mass (~114 M⊕/Gyr at 1e26 W, 95 % recycling) exceeds accretion fuel (38 M⊕) | M (μ, lifetime, recycling assumed) | E53 |
+| CL-88 | Radiation floor: grey radiators cannot reject heat below T_eff = 4.0 K (local ISRF), 10.8 K (CMZ), 59 K (central parsec); spectrally selective ones approach the CMB | AN (field energy densities from literature, search level) | E54-A |
+| CL-89 | Optimal waste-heat temperature for an energy-limited irreversible computer under a material budget: T*⁴ = Pμ/(σM) + T_CMB⁴ (e.g. 23 K for 1e26 W, μ = 1e-3 kg m⁻², Earth-mass radiators) | AN | E54-B |
+| CL-90 | With real all-sky point-source limits (IRAS, AllWISE W4, AKARI FIS, Planck PCCS2), a 1e26 W radiator at 3.5–300 K is detectable to 0.5–2.5 kpc (1–2 % of the Galactic disc); 1e28 W to most of the disc except near 30 K (12 %) | M (synthetic sources; confusion/cirrus not modelled; not a census) | E54-C |
+| CL-91 | Nonlinear Kerr station keeping: polar motion is stable (ω_θ² > 0) on all tested unstable circular orbits; recovery needs a_max ≈ 2–5 λ²δr₀; outage tolerance ≈ ln(a_max/λ²δr₀)/λ | N | E55-A/B |
+| CL-92 | Lifecycle: station-keeping Δv ∝ D·T·σ_nav; at 4e6 M⊙, a = 0.998, σ = 1 mm, D_max = 3.7 for 1 Gyr (passive ISCO gives 10.8); stellar-mass holes infeasible for ≥ 1e3 yr | C (white navigation noise only) | E55-D |
+| CL-93 | The photon ring is an IIR comb filter (27.3 dB per half orbit): delay yes, addressable memory no, computation no (LTI passive); communication gain (SGL 1.2e11 at 1 μm, 548 AU) is the only candidate genuine advantage | AN | E56 |
+| CL-94 | Penrose split with photon-fate checks: η ≤ 0.2021 at a = 0.99999 (→ 0.207), 0.1655 at a = 0.998; captured photons satisfy E − Ω_H L ≥ 0; spin-to-infinity fraction 0.57–0.98 | N (reproduces Wald limit) | E57-A |
+| CL-95 | A hole is a destructive waste-heat sink for a spin economy: dumping isotropic (L = 0) heat into an a = 0.998 hole lowers the extractable reservoir by 10.5 J per J (0.12 at a = 0.5); only co-rotating dumping at L = E/Ω_H is reversible | AN (identity) | E57-C |
+| CL-96 | EC torsion and Bianchi-I shear both scale as a⁻⁶: bounce iff Σ₀ < n₀/n_C; at horizon formation Σ₀ < 5e-42 (10 M⊙) to 5e-58 (1e9 M⊙); rotation implies shear (Ellis, recalled) — the bounce is fine-tuned against anisotropy | AN (toy-validated; not a rotating model) | E58 |

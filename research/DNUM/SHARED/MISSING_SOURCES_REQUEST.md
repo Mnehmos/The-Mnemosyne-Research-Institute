@@ -21,3 +21,12 @@ or text exports under `research/DNUM/SOURCES/` (not yet created), or paste them 
 
 Alternative: the environment's network allowlist could add `arxiv.org` and `export.arxiv.org`. An earlier proposal could
 not be shown in the mobile app. This needs the user's action in the environment settings.
+
+## CP12 additions (2026-12-05)
+| # | Item | Why | Status |
+|---|---|---|---|
+| 13 | Idrissov 2026, arXiv:2610.17629 — full text: stability criterion section, causal radius value, EOS assumptions | Compare with our 2.3704 M (OQ-51); unfreezes P07 novelty | Abstract only; fetch refused by session permissions, arXiv blocked |
+| 14 | IRAS PSC v2.1 rows (VizieR II/125) + AKARI FIS BSC v2 (II/298) + AllWISE W4 (II/328) + Planck PCCS2/PCCS2E (VIII/100) for 2–3 test fields | Directive 17 items 3–4: real-catalogue injection–recovery, confusion and cirrus | Archives blocked (HTTP 000) |
+| 15 | SEDs for nearby quiet nuclei, AGN, dusty, super-Eddington and MAD hosts (NED photometry for a short named list) | E45 misspecification/real-data test | Blocked |
+| 16 | Turyshev & Toth SGL papers (gain/PSF, coronal noise) | E56 lens-gain comparison | Not retrieved |
+| 17 | Ellis 1967 J. Math. Phys. 8, 1171 (shear-free dust) | E58 rotation ⇒ shear | Recalled only |

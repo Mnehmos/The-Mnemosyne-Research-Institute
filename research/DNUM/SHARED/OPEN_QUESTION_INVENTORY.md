@@ -52,3 +52,11 @@ value × tractability, ranked 1 (highest) to 3. "Result" cites the experiment th
 | Q12 | E45: spectral degeneracy is host-dependent; spatial/temporal channels break it in dusty and AGN hosts (if resolved / reverberating) |
 | Q17 | E49-A: radiative Penrose ledger closed (first law per photon); extraction ≤ 0.34 per local joule, delivered as orbital energy |
 | Q22 | E51: curvature inheritance identity; rotation obstruction; production required for stellar parents |
+
+### CP12 updates
+| Q | Update |
+|---|---|
+| OQ-51/OQ-57 | E52: collective radial stability solved (Birkhoff decoupling); non-radial open |
+| OQ-55 | E57: cycle closed at ledger level (reservoir, first law, heat-sink identity); conversion hardware still not modelled |
+| OQ-54 | E58: anisotropy fine-tuning quantified; rotating model + inner horizon still open |
+| Q17 | E57: Penrose with photon-fate checks reproduces the 0.207 limit |

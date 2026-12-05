@@ -1,0 +1,568 @@
+{
+ "experiment": "E54",
+ "python": "3.13.18",
+ "A_radiation_floor": {
+  "local ISRF (1 eV/cm3)": {
+   "T_eff_grey_K": 4.042096152067392,
+   "T_eff_selective_K_assuming_10pct_far_IR": 2.9560543586072114
+  },
+  "CMZ (65 eV/cm3)": {
+   "T_eff_grey_K": 10.842453463448056,
+   "T_eff_selective_K_assuming_10pct_far_IR": 6.15121189405587
+  },
+  "central parsec (5.8e4 eV/cm3)": {
+   "T_eff_grey_K": 59.327261257098556,
+   "T_eff_selective_K_assuming_10pct_far_IR": 33.3625050625413
+  }
+ },
+ "B_area_mass": {
+  "P=1e+26|T=3": {
+   "area_m2_grey_local": Infinity,
+   "area_m2_selective": 6.830281050879464e+31,
+   "mass_kg_mu_cg": 6.830281050879463e+29,
+   "radius_AU_if_sphere": 15584.13715004146
+  },
+  "P=1e+26|T=5": {
+   "area_m2_grey_local": 4.925406837220256e+30,
+   "area_m2_selective": 3.094930510359173e+30,
+   "mass_kg_mu_cg": 3.094930510359173e+28,
+   "radius_AU_if_sphere": 3317.331905080435
+  },
+  "P=1e+26|T=10": {
+   "area_m2_grey_local": 1.811920959616019e+29,
+   "area_m2_selective": 1.773337449072858e+29,
+   "mass_kg_mu_cg": 1.773337449072858e+27,
+   "radius_AU_if_sphere": 794.0706921643166
+  },
+  "P=1e+26|T=30": {
+   "area_m2_grey_local": 2.1779425945613364e+27,
+   "area_m2_selective": 2.1773731513794629e+27,
+   "mass_kg_mu_cg": 2.177373151379463e+25,
+   "radius_AU_if_sphere": 87.98930881412701
+  },
+  "P=1e+26|T=100": {
+   "area_m2_grey_local": 1.7635568121017153e+25,
+   "area_m2_selective": 1.7635530774586982e+25,
+   "mass_kg_mu_cg": 1.7635530774586983e+23,
+   "radius_AU_if_sphere": 7.918770235473349
+  },
+  "P=1e+26|T=300": {
+   "area_m2_grey_local": 2.1772248919059825e+23,
+   "area_m2_selective": 2.177224834984307e+23,
+   "mass_kg_mu_cg": 2.1772248349843068e+21,
+   "radius_AU_if_sphere": 0.8798631197379869
+  },
+  "P=1e+26|T=3000": {
+   "area_m2_grey_local": 2.17722482015937e+19,
+   "area_m2_selective": 2.1772248201536782e+19,
+   "mass_kg_mu_cg": 2.1772248201536784e+17,
+   "radius_AU_if_sphere": 0.008798631167412998
+  },
+  "P=1e+28|T=3": {
+   "area_m2_grey_local": Infinity,
+   "area_m2_selective": 6.830281050879464e+33,
+   "mass_kg_mu_cg": 6.830281050879464e+31,
+   "radius_AU_if_sphere": 155841.3715004146
+  },
+  "P=1e+28|T=5": {
+   "area_m2_grey_local": 4.925406837220256e+32,
+   "area_m2_selective": 3.0949305103591726e+32,
+   "mass_kg_mu_cg": 3.0949305103591726e+30,
+   "radius_AU_if_sphere": 33173.31905080435
+  },
+  "P=1e+28|T=10": {
+   "area_m2_grey_local": 1.811920959616019e+31,
+   "area_m2_selective": 1.7733374490728579e+31,
+   "mass_kg_mu_cg": 1.773337449072858e+29,
+   "radius_AU_if_sphere": 7940.706921643166
+  },
+  "P=1e+28|T=30": {
+   "area_m2_grey_local": 2.177942594561336e+29,
+   "area_m2_selective": 2.1773731513794624e+29,
+   "mass_kg_mu_cg": 2.1773731513794626e+27,
+   "radius_AU_if_sphere": 879.8930881412699
+  },
+  "P=1e+28|T=100": {
+   "area_m2_grey_local": 1.7635568121017152e+27,
+   "area_m2_selective": 1.7635530774586982e+27,
+   "mass_kg_mu_cg": 1.7635530774586982e+25,
+   "radius_AU_if_sphere": 79.18770235473349
+  },
+  "P=1e+28|T=300": {
+   "area_m2_grey_local": 2.1772248919059824e+25,
+   "area_m2_selective": 2.1772248349843066e+25,
+   "mass_kg_mu_cg": 2.1772248349843065e+23,
+   "radius_AU_if_sphere": 8.79863119737987
+  },
+  "P=1e+28|T=3000": {
+   "area_m2_grey_local": 2.1772248201593697e+21,
+   "area_m2_selective": 2.1772248201536778e+21,
+   "mass_kg_mu_cg": 2.177224820153678e+19,
+   "radius_AU_if_sphere": 0.08798631167412997
+  },
+  "P=1e+30|T=3": {
+   "area_m2_grey_local": Infinity,
+   "area_m2_selective": 6.830281050879463e+35,
+   "mass_kg_mu_cg": 6.830281050879464e+33,
+   "radius_AU_if_sphere": 1558413.7150041459
+  },
+  "P=1e+30|T=5": {
+   "area_m2_grey_local": 4.925406837220256e+34,
+   "area_m2_selective": 3.094930510359173e+34,
+   "mass_kg_mu_cg": 3.0949305103591733e+32,
+   "radius_AU_if_sphere": 331733.19050804345
+  },
+  "P=1e+30|T=10": {
+   "area_m2_grey_local": 1.811920959616019e+33,
+   "area_m2_selective": 1.7733374490728578e+33,
+   "mass_kg_mu_cg": 1.7733374490728579e+31,
+   "radius_AU_if_sphere": 79407.06921643166
+  },
+  "P=1e+30|T=30": {
+   "area_m2_grey_local": 2.1779425945613365e+31,
+   "area_m2_selective": 2.177373151379463e+31,
+   "mass_kg_mu_cg": 2.1773731513794628e+29,
+   "radius_AU_if_sphere": 8798.9308814127
+  },
+  "P=1e+30|T=100": {
+   "area_m2_grey_local": 1.7635568121017153e+29,
+   "area_m2_selective": 1.763553077458698e+29,
+   "mass_kg_mu_cg": 1.7635530774586982e+27,
+   "radius_AU_if_sphere": 791.8770235473348
+  },
+  "P=1e+30|T=300": {
+   "area_m2_grey_local": 2.1772248919059825e+27,
+   "area_m2_selective": 2.1772248349843068e+27,
+   "mass_kg_mu_cg": 2.177224834984307e+25,
+   "radius_AU_if_sphere": 87.98631197379868
+  },
+  "P=1e+30|T=3000": {
+   "area_m2_grey_local": 2.17722482015937e+23,
+   "area_m2_selective": 2.177224820153678e+23,
+   "mass_kg_mu_cg": 2.177224820153678e+21,
+   "radius_AU_if_sphere": 0.8798631167412998
+  }
+ },
+ "B_optimal_T_star": {
+  "P=1e+26|mu=0.001|M=asteroid belt": 155.710095254198,
+  "P=1e+26|mu=0.001|M=Earth": 23.314374616648053,
+  "P=1e+26|mu=0.001|M=Jupiter": 5.599880567285511,
+  "P=1e+26|mu=0.001|M=Sun": 2.736383148867692,
+  "P=1e+26|mu=0.1|M=asteroid belt": 492.398544245472,
+  "P=1e+26|mu=0.1|M=Earth": 73.7231178606237,
+  "P=1e+26|mu=0.1|M=Jupiter": 17.457144276325415,
+  "P=1e+26|mu=0.1|M=Sun": 3.463172980468152,
+  "P=1e+28|mu=0.001|M=asteroid belt": 492.39854424547195,
+  "P=1e+28|mu=0.001|M=Earth": 73.7231178606237,
+  "P=1e+28|mu=0.001|M=Jupiter": 17.457144276325412,
+  "P=1e+28|mu=0.001|M=Sun": 3.4631729804681517,
+  "P=1e+28|mu=0.1|M=asteroid belt": 1557.1009160051365,
+  "P=1e+28|mu=0.1|M=Earth": 233.1328608658836,
+  "P=1e+28|mu=0.1|M=Jupiter": 55.19621772680156,
+  "P=1e+28|mu=0.1|M=Sun": 9.718785268266913,
+  "P=1e+30|mu=0.001|M=asteroid belt": 1557.1009160051365,
+  "P=1e+30|mu=0.001|M=Earth": 233.1328608658836,
+  "P=1e+30|mu=0.001|M=Jupiter": 55.19621772680156,
+  "P=1e+30|mu=0.001|M=Sun": 9.718785268266913,
+  "P=1e+30|mu=0.1|M=asteroid belt": 4923.985441299324,
+  "P=1e+30|mu=0.1|M=Earth": 737.2308343589352,
+  "P=1e+30|mu=0.1|M=Jupiter": 174.545509420825,
+  "P=1e+30|mu=0.1|M=Sun": 30.68634298546373
+ },
+ "B_note": "For T < T* the material budget binds (radiators too large); for T > T* energy binds. Since bits/J \u221d 1/T, an energy-limited civilisation computes at T* \u2014 so the waste-heat temperature is set by the ratio P mu / M.",
+ "C_observability": {
+  "P=1e+26|T=3.5": {
+   "d_max_pc": {
+    "IRAS 12um": 6.866330564097915e-68,
+    "IRAS 25um": 9.806160423854551e-30,
+    "IRAS 60um": 1.6218852609286869e-09,
+    "IRAS 100um": 0.0005215553441063281,
+    "WISE W4 22um": 1.5314235781787186e-33,
+    "AKARI 90um": 8.39318295722868e-05,
+    "Planck 857GHz": 208.60528859320783,
+    "Planck 545GHz": 1024.9505569446014,
+    "Planck 353GHz": 2492.2432582202773
+   },
+   "best_survey": "Planck 353GHz",
+   "best_dmax_pc": 2492.2432582202773,
+   "fraction_of_MW_disc_within": 0.0208375,
+   "sphere_radius_AU": 8129.530210841525,
+   "angular_radius_arcsec_at_dmax": 3.261958666286824
+  },
+  "P=1e+26|T=5": {
+   "d_max_pc": {
+    "IRAS 12um": 5.8025875937024396e-46,
+    "IRAS 25um": 2.0605623499533262e-19,
+    "IRAS 60um": 1.9229956792212636e-05,
+    "IRAS 100um": 0.10138332563817573,
+    "WISE W4 22um": 9.295592778090941e-22,
+    "AKARI 90um": 0.032369833849625045,
+    "Planck 857GHz": 504.94766311957704,
+    "Planck 545GHz": 1362.005974160039,
+    "Planck 353GHz": 2389.95183544318
+   },
+   "best_survey": "Planck 353GHz",
+   "best_dmax_pc": 2389.95183544318,
+   "fraction_of_MW_disc_within": 0.0189275,
+   "sphere_radius_AU": 3317.331905080435,
+   "angular_radius_arcsec_at_dmax": 1.3880439293796913
+  },
+  "P=1e+26|T=10": {
+   "d_max_pc": {
+    "IRAS 12um": 1.5073972591993342e-20,
+    "IRAS 25um": 1.5492202805888632e-07,
+    "IRAS 60um": 0.7415760663510499,
+    "IRAS 100um": 32.30733910675509,
+    "WISE W4 22um": 3.5362964335670434e-08,
+    "AKARI 90um": 22.941167008583765,
+    "Planck 857GHz": 953.1898324272571,
+    "Planck 545GHz": 1256.3690127113412,
+    "Planck 353GHz": 1488.7946454418975
+   },
+   "best_survey": "Planck 353GHz",
+   "best_dmax_pc": 1488.7946454418975,
+   "fraction_of_MW_disc_within": 0.006715,
+   "sphere_radius_AU": 794.0706921643166,
+   "angular_radius_arcsec_at_dmax": 0.5333690402937775
+  },
+  "P=1e+26|T=30": {
+   "d_max_pc": {
+    "IRAS 12um": 0.00038003387500613856,
+    "IRAS 25um": 3.6817590368449973,
+    "IRAS 60um": 243.3349930854104,
+    "IRAS 100um": 435.0272793231465,
+    "WISE W4 22um": 11.497064199352394,
+    "AKARI 90um": 525.4262492004755,
+    "Planck 857GHz": 477.71789401635715,
+    "Planck 545GHz": 420.35181263154743,
+    "Planck 353GHz": 400.58686144335167
+   },
+   "best_survey": "AKARI 90um",
+   "best_dmax_pc": 525.4262492004755,
+   "fraction_of_MW_disc_within": 0.00057,
+   "sphere_radius_AU": 87.98930881412701,
+   "angular_radius_arcsec_at_dmax": 0.16746404413283894
+  },
+  "P=1e+26|T=100": {
+   "d_max_pc": {
+    "IRAS 12um": 40.645253923804574,
+    "IRAS 25um": 273.49658324958716,
+    "IRAS 60um": 376.7433753936403,
+    "IRAS 100um": 239.18680107562096,
+    "WISE W4 22um": 2131.7798984510205,
+    "AKARI 90um": 340.9757269986893,
+    "Planck 857GHz": 103.33676170478806,
+    "Planck 545GHz": 81.61595976679368,
+    "Planck 353GHz": 73.1392901011471
+   },
+   "best_survey": "WISE W4 22um",
+   "best_dmax_pc": 2131.7798984510205,
+   "fraction_of_MW_disc_within": 0.014685,
+   "sphere_radius_AU": 7.918770235473349,
+   "angular_radius_arcsec_at_dmax": 0.0037146578117466956
+  },
+  "P=1e+26|T=300": {
+   "d_max_pc": {
+    "IRAS 12um": 248.02536811595812,
+    "IRAS 25um": 223.68871133964723,
+    "IRAS 60um": 119.65281622752782,
+    "IRAS 100um": 60.74870708021143,
+    "WISE W4 22um": 2223.2171859732985,
+    "AKARI 90um": 89.71011954221133,
+    "Planck 857GHz": 21.36494483349742,
+    "Planck 545GHz": 16.42775718049773,
+    "Planck 353GHz": 14.488287190095368
+   },
+   "best_survey": "WISE W4 22um",
+   "best_dmax_pc": 2223.2171859732985,
+   "fraction_of_MW_disc_within": 0.016165,
+   "sphere_radius_AU": 0.8798631197379869,
+   "angular_radius_arcsec_at_dmax": 0.00039576433771635813
+  },
+  "P=1e+26|T=3000": {
+   "d_max_pc": {
+    "IRAS 12um": 25.860572558498887,
+    "IRAS 25um": 11.724623334391579,
+    "IRAS 60um": 4.589041832486505,
+    "IRAS 100um": 2.150093227181144,
+    "WISE W4 22um": 126.17773013707249,
+    "AKARI 90um": 3.216992053975954,
+    "Planck 857GHz": 0.6970546966013167,
+    "Planck 545GHz": 0.5298672613303533,
+    "Planck 353GHz": 0.46407325718917647
+   },
+   "best_survey": "WISE W4 22um",
+   "best_dmax_pc": 126.17773013707249,
+   "fraction_of_MW_disc_within": 1.25e-05,
+   "sphere_radius_AU": 0.008798631167412998,
+   "angular_radius_arcsec_at_dmax": 6.973259649335862e-05
+  },
+  "P=1e+28|T=3.5": {
+   "d_max_pc": {
+    "IRAS 12um": 6.866330564097914e-67,
+    "IRAS 25um": 9.80616042385455e-29,
+    "IRAS 60um": 1.621885260928687e-08,
+    "IRAS 100um": 0.005215553441063281,
+    "WISE W4 22um": 1.5314235781787183e-32,
+    "AKARI 90um": 0.000839318295722868,
+    "Planck 857GHz": 2086.052885932078,
+    "Planck 545GHz": 10249.505569446013,
+    "Planck 353GHz": 24922.43258220277
+   },
+   "best_survey": "Planck 353GHz",
+   "best_dmax_pc": 24922.43258220277,
+   "fraction_of_MW_disc_within": 0.9965325,
+   "sphere_radius_AU": 81295.30210841526,
+   "angular_radius_arcsec_at_dmax": 3.261958666286824
+  },
+  "P=1e+28|T=5": {
+   "d_max_pc": {
+    "IRAS 12um": 5.802587593702439e-45,
+    "IRAS 25um": 2.060562349953326e-18,
+    "IRAS 60um": 0.00019229956792212634,
+    "IRAS 100um": 1.0138332563817574,
+    "WISE W4 22um": 9.29559277809094e-21,
+    "AKARI 90um": 0.32369833849625046,
+    "Planck 857GHz": 5049.47663119577,
+    "Planck 545GHz": 13620.059741600391,
+    "Planck 353GHz": 23899.5183544318
+   },
+   "best_survey": "Planck 353GHz",
+   "best_dmax_pc": 23899.5183544318,
+   "fraction_of_MW_disc_within": 0.995085,
+   "sphere_radius_AU": 33173.31905080435,
+   "angular_radius_arcsec_at_dmax": 1.3880439293796911
+  },
+  "P=1e+28|T=10": {
+   "d_max_pc": {
+    "IRAS 12um": 1.5073972591993345e-19,
+    "IRAS 25um": 1.549220280588863e-06,
+    "IRAS 60um": 7.415760663510499,
+    "IRAS 100um": 323.0733910675508,
+    "WISE W4 22um": 3.536296433567043e-07,
+    "AKARI 90um": 229.4116700858376,
+    "Planck 857GHz": 9531.898324272572,
+    "Planck 545GHz": 12563.690127113412,
+    "Planck 353GHz": 14887.946454418976
+   },
+   "best_survey": "Planck 353GHz",
+   "best_dmax_pc": 14887.946454418976,
+   "fraction_of_MW_disc_within": 0.9040175,
+   "sphere_radius_AU": 7940.706921643166,
+   "angular_radius_arcsec_at_dmax": 0.5333690402937775
+  },
+  "P=1e+28|T=30": {
+   "d_max_pc": {
+    "IRAS 12um": 0.0038003387500613853,
+    "IRAS 25um": 36.81759036844996,
+    "IRAS 60um": 2433.3499308541036,
+    "IRAS 100um": 4350.272793231464,
+    "WISE W4 22um": 114.97064199352393,
+    "AKARI 90um": 5254.262492004754,
+    "Planck 857GHz": 4777.178940163571,
+    "Planck 545GHz": 4203.518126315474,
+    "Planck 353GHz": 4005.8686144335156
+   },
+   "best_survey": "AKARI 90um",
+   "best_dmax_pc": 5254.262492004754,
+   "fraction_of_MW_disc_within": 0.1176575,
+   "sphere_radius_AU": 879.8930881412699,
+   "angular_radius_arcsec_at_dmax": 0.16746404413283897
+  },
+  "P=1e+28|T=100": {
+   "d_max_pc": {
+    "IRAS 12um": 406.4525392380458,
+    "IRAS 25um": 2734.9658324958714,
+    "IRAS 60um": 3767.433753936403,
+    "IRAS 100um": 2391.8680107562095,
+    "WISE W4 22um": 21317.798984510206,
+    "AKARI 90um": 3409.7572699868933,
+    "Planck 857GHz": 1033.367617047881,
+    "Planck 545GHz": 816.1595976679367,
+    "Planck 353GHz": 731.392901011471
+   },
+   "best_survey": "WISE W4 22um",
+   "best_dmax_pc": 21317.798984510206,
+   "fraction_of_MW_disc_within": 0.98814,
+   "sphere_radius_AU": 79.18770235473349,
+   "angular_radius_arcsec_at_dmax": 0.0037146578117466956
+  },
+  "P=1e+28|T=300": {
+   "d_max_pc": {
+    "IRAS 12um": 2480.2536811595814,
+    "IRAS 25um": 2236.887113396472,
+    "IRAS 60um": 1196.5281622752784,
+    "IRAS 100um": 607.4870708021142,
+    "WISE W4 22um": 22232.171859732985,
+    "AKARI 90um": 897.1011954221133,
+    "Planck 857GHz": 213.6494483349742,
+    "Planck 545GHz": 164.2775718049773,
+    "Planck 353GHz": 144.8828719009537
+   },
+   "best_survey": "WISE W4 22um",
+   "best_dmax_pc": 22232.171859732985,
+   "fraction_of_MW_disc_within": 0.99128,
+   "sphere_radius_AU": 8.79863119737987,
+   "angular_radius_arcsec_at_dmax": 0.00039576433771635813
+  },
+  "P=1e+28|T=3000": {
+   "d_max_pc": {
+    "IRAS 12um": 258.6057255849888,
+    "IRAS 25um": 117.24623334391578,
+    "IRAS 60um": 45.89041832486505,
+    "IRAS 100um": 21.500932271811436,
+    "WISE W4 22um": 1261.7773013707247,
+    "AKARI 90um": 32.16992053975954,
+    "Planck 857GHz": 6.970546966013166,
+    "Planck 545GHz": 5.298672613303532,
+    "Planck 353GHz": 4.640732571891764
+   },
+   "best_survey": "WISE W4 22um",
+   "best_dmax_pc": 1261.7773013707247,
+   "fraction_of_MW_disc_within": 0.0046825,
+   "sphere_radius_AU": 0.08798631167412997,
+   "angular_radius_arcsec_at_dmax": 6.973259649335862e-05
+  },
+  "P=1e+30|T=3.5": {
+   "d_max_pc": {
+    "IRAS 12um": 6.866330564097915e-66,
+    "IRAS 25um": 9.80616042385455e-28,
+    "IRAS 60um": 1.621885260928687e-07,
+    "IRAS 100um": 0.05215553441063281,
+    "WISE W4 22um": 1.5314235781787181e-31,
+    "AKARI 90um": 0.008393182957228679,
+    "Planck 857GHz": 20860.52885932078,
+    "Planck 545GHz": 102495.05569446014,
+    "Planck 353GHz": 249224.32582202766
+   },
+   "best_survey": "Planck 353GHz",
+   "best_dmax_pc": 249224.32582202766,
+   "fraction_of_MW_disc_within": 1.0,
+   "sphere_radius_AU": 812953.0210841525,
+   "angular_radius_arcsec_at_dmax": 3.261958666286824
+  },
+  "P=1e+30|T=5": {
+   "d_max_pc": {
+    "IRAS 12um": 5.802587593702439e-44,
+    "IRAS 25um": 2.0605623499533257e-17,
+    "IRAS 60um": 0.0019229956792212637,
+    "IRAS 100um": 10.138332563817572,
+    "WISE W4 22um": 9.295592778090941e-20,
+    "AKARI 90um": 3.2369833849625045,
+    "Planck 857GHz": 50494.76631195771,
+    "Planck 545GHz": 136200.5974160039,
+    "Planck 353GHz": 238995.183544318
+   },
+   "best_survey": "Planck 353GHz",
+   "best_dmax_pc": 238995.183544318,
+   "fraction_of_MW_disc_within": 1.0,
+   "sphere_radius_AU": 331733.19050804345,
+   "angular_radius_arcsec_at_dmax": 1.3880439293796911
+  },
+  "P=1e+30|T=10": {
+   "d_max_pc": {
+    "IRAS 12um": 1.5073972591993343e-18,
+    "IRAS 25um": 1.549220280588863e-05,
+    "IRAS 60um": 74.15760663510498,
+    "IRAS 100um": 3230.7339106755085,
+    "WISE W4 22um": 3.5362964335670432e-06,
+    "AKARI 90um": 2294.116700858376,
+    "Planck 857GHz": 95318.9832427257,
+    "Planck 545GHz": 125636.90127113413,
+    "Planck 353GHz": 148879.46454418974
+   },
+   "best_survey": "Planck 353GHz",
+   "best_dmax_pc": 148879.46454418974,
+   "fraction_of_MW_disc_within": 1.0,
+   "sphere_radius_AU": 79407.06921643166,
+   "angular_radius_arcsec_at_dmax": 0.5333690402937775
+  },
+  "P=1e+30|T=30": {
+   "d_max_pc": {
+    "IRAS 12um": 0.038003387500613856,
+    "IRAS 25um": 368.1759036844997,
+    "IRAS 60um": 24333.49930854104,
+    "IRAS 100um": 43502.72793231464,
+    "WISE W4 22um": 1149.7064199352392,
+    "AKARI 90um": 52542.62492004754,
+    "Planck 857GHz": 47771.78940163571,
+    "Planck 545GHz": 42035.18126315474,
+    "Planck 353GHz": 40058.68614433516
+   },
+   "best_survey": "AKARI 90um",
+   "best_dmax_pc": 52542.62492004754,
+   "fraction_of_MW_disc_within": 1.0,
+   "sphere_radius_AU": 8798.9308814127,
+   "angular_radius_arcsec_at_dmax": 0.16746404413283894
+  },
+  "P=1e+30|T=100": {
+   "d_max_pc": {
+    "IRAS 12um": 4064.525392380458,
+    "IRAS 25um": 27349.658324958717,
+    "IRAS 60um": 37674.33753936402,
+    "IRAS 100um": 23918.680107562093,
+    "WISE W4 22um": 213177.98984510204,
+    "AKARI 90um": 34097.57269986893,
+    "Planck 857GHz": 10333.676170478808,
+    "Planck 545GHz": 8161.595976679367,
+    "Planck 353GHz": 7313.92901011471
+   },
+   "best_survey": "WISE W4 22um",
+   "best_dmax_pc": 213177.98984510204,
+   "fraction_of_MW_disc_within": 1.0,
+   "sphere_radius_AU": 791.8770235473348,
+   "angular_radius_arcsec_at_dmax": 0.0037146578117466956
+  },
+  "P=1e+30|T=300": {
+   "d_max_pc": {
+    "IRAS 12um": 24802.53681159581,
+    "IRAS 25um": 22368.87113396472,
+    "IRAS 60um": 11965.281622752784,
+    "IRAS 100um": 6074.870708021143,
+    "WISE W4 22um": 222321.7185973299,
+    "AKARI 90um": 8971.011954221132,
+    "Planck 857GHz": 2136.4944833497425,
+    "Planck 545GHz": 1642.7757180497726,
+    "Planck 353GHz": 1448.828719009537
+   },
+   "best_survey": "WISE W4 22um",
+   "best_dmax_pc": 222321.7185973299,
+   "fraction_of_MW_disc_within": 1.0,
+   "sphere_radius_AU": 87.98631197379868,
+   "angular_radius_arcsec_at_dmax": 0.0003957643377163581
+  },
+  "P=1e+30|T=3000": {
+   "d_max_pc": {
+    "IRAS 12um": 2586.0572558498884,
+    "IRAS 25um": 1172.4623334391579,
+    "IRAS 60um": 458.9041832486505,
+    "IRAS 100um": 215.0093227181144,
+    "WISE W4 22um": 12617.773013707247,
+    "AKARI 90um": 321.69920539759534,
+    "Planck 857GHz": 69.70546966013166,
+    "Planck 545GHz": 52.98672613303533,
+    "Planck 353GHz": 46.40732571891765
+   },
+   "best_survey": "WISE W4 22um",
+   "best_dmax_pc": 12617.773013707247,
+   "fraction_of_MW_disc_within": 0.80854,
+   "sphere_radius_AU": 0.8798631167412998,
+   "angular_radius_arcsec_at_dmax": 6.973259649335862e-05
+  }
+ },
+ "D_spectral_index_353_857": {
+  "T=5|beta=0.0": -2.427226942006447,
+  "T=5|beta=1.5": -0.9272269420064471,
+  "T=5|beta=2.0": -0.4272269420064468,
+  "T=10|beta=0.0": 0.07266786438070258,
+  "T=10|beta=1.5": 1.5726678643807024,
+  "T=10|beta=2.0": 2.0726678643807026,
+  "T=20|beta=0.0": 1.162650404396358,
+  "T=20|beta=1.5": 2.662650404396358,
+  "T=20|beta=2.0": 3.162650404396358,
+  "T=30|beta=0.0": 1.4751907913525018,
+  "T=30|beta=1.5": 2.975190791352502,
+  "T=30|beta=2.0": 3.475190791352502
+ },
+ "D_note": "Index difference between beta = 0 and beta = 1.5 at the same T is exactly 1.5 (emissivity law), but T and beta are degenerate in two bands: a 3-band (or more) fit with ~5 % fluxes is needed; gas tracers (CO, [CII]) and morphology (resolved radiator vs diffuse cloud) are independent handles."
+}

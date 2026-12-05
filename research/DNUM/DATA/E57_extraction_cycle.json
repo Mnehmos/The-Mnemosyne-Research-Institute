@@ -1,0 +1,343 @@
+{
+ "experiment": "E57",
+ "python": "3.13.18",
+ "A_penrose": {
+  "a=0.9": [
+   {
+    "r": 1.4364540044597132,
+    "eta_max": null,
+    "feasible": false
+   },
+   {
+    "r": 1.4415309954105266,
+    "eta_max": null,
+    "feasible": false
+   },
+   {
+    "r": 1.4471720964669859,
+    "eta_max": null,
+    "feasible": false
+   },
+   {
+    "r": 1.4528131975234453,
+    "eta_max": null,
+    "feasible": false
+   },
+   {
+    "r": 1.464095399636364,
+    "eta_max": null,
+    "feasible": false
+   },
+   {
+    "r": 1.4753776017492826,
+    "eta_max": null,
+    "feasible": false
+   },
+   {
+    "r": 1.4923009049186604,
+    "eta_max": null,
+    "feasible": false
+   },
+   {
+    "r": 1.5487119154832538,
+    "eta_max": null,
+    "feasible": false
+   },
+   {
+    "r": 1.605122926047847,
+    "eta_max": null,
+    "feasible": false
+   }
+  ],
+  "a=0.99": [
+   {
+    "r": 1.1419262924368623,
+    "eta_max": null,
+    "feasible": false
+   },
+   {
+    "r": 1.1496566861986923,
+    "eta_max": null,
+    "feasible": false
+   },
+   {
+    "r": 1.1582460126007257,
+    "eta_max": null,
+    "feasible": false
+   },
+   {
+    "r": 1.1668353390027593,
+    "eta_max": null,
+    "feasible": false
+   },
+   {
+    "r": 1.184013991806826,
+    "eta_max": null,
+    "feasible": false
+   },
+   {
+    "r": 1.201192644610893,
+    "eta_max": 0.14517667991260286,
+    "L_in": 2.2003470346725726,
+    "E_cap": -0.1451766799126076,
+    "L_cap": -0.39116555937605496,
+    "first_law": 0.024512646689155843,
+    "spin_to_infinity_fraction": 0.8555439686157544
+   },
+   {
+    "r": 1.226960623816993,
+    "eta_max": 0.13836590627863266,
+    "L_in": 2.201030591887416,
+    "E_cap": -0.1383659062786238,
+    "L_cap": -0.3934454063937574,
+    "first_law": 0.03231242790807645,
+    "spin_to_infinity_fraction": 0.8106823103116838
+   },
+   {
+    "r": 1.3128538878373273,
+    "eta_max": 0.11713020710555466,
+    "L_in": 2.2229784669647166,
+    "E_cap": -0.11713020710555687,
+    "L_cap": -0.40000024145844554,
+    "first_law": 0.05639164313579491,
+    "spin_to_infinity_fraction": 0.6750170479547117
+   },
+   {
+    "r": 1.3987471518576613,
+    "eta_max": 0.09788181190888867,
+    "L_in": 2.255615708166543,
+    "E_cap": -0.0978818119088888,
+    "L_cap": -0.4072648455930652,
+    "first_law": 0.07879145530689781,
+    "spin_to_infinity_fraction": 0.5540272925916807
+   }
+  ],
+  "a=0.998": [
+   {
+    "r": 1.0641507085945994,
+    "eta_max": null,
+    "feasible": false
+   },
+   {
+    "r": 1.0725817832919453,
+    "eta_max": null,
+    "feasible": false
+   },
+   {
+    "r": 1.0819496440667742,
+    "eta_max": null,
+    "feasible": false
+   },
+   {
+    "r": 1.0913175048416028,
+    "eta_max": null,
+    "feasible": false
+   },
+   {
+    "r": 1.1100532263912606,
+    "eta_max": null,
+    "feasible": false
+   },
+   {
+    "r": 1.1287889479409183,
+    "eta_max": 0.1655468431804623,
+    "L_in": 2.097545791285436,
+    "E_cap": -0.16554684318046356,
+    "L_cap": -0.4033459944191302,
+    "first_law": 0.023756218933930234,
+    "spin_to_infinity_fraction": 0.8745069484424155
+   },
+   {
+    "r": 1.1568925302654047,
+    "eta_max": 0.15741328751932393,
+    "L_in": 2.108360774073792,
+    "E_cap": -0.15741328751931621,
+    "L_cap": -0.4036819494581637,
+    "first_law": 0.032047448945391604,
+    "spin_to_infinity_fraction": 0.8308491271416476
+   },
+   {
+    "r": 1.2505711380136932,
+    "eta_max": 0.1323110314608067,
+    "L_in": 2.151686812188571,
+    "E_cap": -0.1323110314608008,
+    "L_cap": -0.4059263892994404,
+    "first_law": 0.058203091774977095,
+    "spin_to_infinity_fraction": 0.6944946086598227
+   },
+   {
+    "r": 1.3442497457619815,
+    "eta_max": 0.10988085086353183,
+    "L_in": 2.197700831164301,
+    "E_cap": -0.10988085086352704,
+    "L_cap": -0.41068376472167906,
+    "first_law": 0.0828660594769164,
+    "spin_to_infinity_fraction": 0.5700784031736104
+   }
+  ],
+  "a=0.99999": [
+   {
+    "r": 1.00546765264986,
+    "eta_max": null,
+    "feasible": false
+   },
+   {
+    "r": 1.0144274035268883,
+    "eta_max": 0.20205044657385107,
+    "L_in": 1.9999955601296793,
+    "E_cap": -0.20205044657359517,
+    "L_cap": -0.41426362955891877,
+    "first_law": 0.004157110960949284,
+    "spin_to_infinity_fraction": 0.9798401619676191
+   },
+   {
+    "r": 1.024382682279142,
+    "eta_max": 0.1986138723734847,
+    "L_in": 1.9999955601296793,
+    "E_cap": -0.19861387237457193,
+    "L_cap": -0.4143641287848226,
+    "first_law": 0.007643710550639338,
+    "spin_to_infinity_fraction": 0.9629409477109458
+   },
+   {
+    "r": 1.0343379610313956,
+    "eta_max": 0.195218348551077,
+    "L_in": 1.9999955601296793,
+    "E_cap": -0.1952183485509567,
+    "L_cap": -0.4145147303261734,
+    "first_law": 0.011114199140135561,
+    "spin_to_infinity_fraction": 0.9461345325082933
+   },
+   {
+    "r": 1.054248518535903,
+    "eta_max": 0.1885462798027142,
+    "L_in": 1.9999955601296793,
+    "E_cap": -0.18854627980282454,
+    "L_cap": -0.41496247894608035,
+    "first_law": 0.01800914323312669,
+    "spin_to_infinity_fraction": 0.9128120532086336
+   },
+   {
+    "r": 1.0741590760404103,
+    "eta_max": 0.18202627248735936,
+    "L_in": 1.9999955601296793,
+    "E_cap": -0.18202627248739559,
+    "L_cap": -0.415599650043468,
+    "first_law": 0.024846314514563983,
+    "spin_to_infinity_fraction": 0.8798955682111297
+   },
+   {
+    "r": 1.1040249122971713,
+    "eta_max": 0.17296976383109497,
+    "L_in": 2.0598162387721564,
+    "E_cap": -0.17296976383107351,
+    "L_cap": -0.40825138480782475,
+    "first_law": 0.030245085155189727,
+    "spin_to_infinity_fraction": 0.8511669530742105
+   },
+   {
+    "r": 1.2035776998197076,
+    "eta_max": 0.14453710190323843,
+    "L_in": 2.114712030895112,
+    "E_cap": -0.1445371019032411,
+    "L_cap": -0.4074191745539951,
+    "first_law": 0.058263498687670306,
+    "spin_to_infinity_fraction": 0.7127054924003937
+   },
+   {
+    "r": 1.3031304873422442,
+    "eta_max": 0.11942825475118068,
+    "L_in": 2.167779801866264,
+    "E_cap": -0.11942825475117838,
+    "L_cap": -0.4104438436544912,
+    "first_law": 0.08487793209703393,
+    "spin_to_infinity_fraction": 0.5845552530423695
+   }
+  ],
+  "wald_target": 0.20710678118654757
+ },
+ "B_reservoir": {
+  "a=0.5": {
+   "rotational_fraction": 0.03407417371093169,
+   "E_isco_efficiency": 0.0821179933392241
+  },
+  "a=0.9": {
+   "rotational_fraction": 0.15268367938706995,
+   "E_isco_efficiency": 0.15575299199446402
+  },
+  "a=0.998": {
+   "rotational_fraction": 0.2708861808616173,
+   "E_isco_efficiency": 0.3209941656162
+  },
+  "a=1.0": {
+   "rotational_fraction": 0.2928932188134524,
+   "E_isco_efficiency": -Infinity
+  }
+ },
+ "C_entropy_sink": {
+  "a=0.5|l=0 (isotropic)": {
+   "d_extractable_per_unit_heat": -0.11535504329529545,
+   "d_Mirr_per_unit_heat": 1.1153550438791626
+  },
+  "a=0.5|l=1/Omega_H (threshold)": {
+   "d_extractable_per_unit_heat": 1.0000007777399844,
+   "d_Mirr_per_unit_heat": -7.771561172376096e-07
+  },
+  "a=0.5|l=-b_c retro": {
+   "d_extractable_per_unit_heat": -1.1613583272840344,
+   "d_Mirr_per_unit_heat": 2.1613583278679016
+  },
+  "a=0.9|l=0 (isotropic)": {
+   "d_extractable_per_unit_heat": -0.9438762527125277,
+   "d_Mirr_per_unit_heat": 1.943876253296395
+  },
+  "a=0.9|l=1/Omega_H (threshold)": {
+   "d_extractable_per_unit_heat": 1.0000002470533786,
+   "d_Mirr_per_unit_heat": -2.4646951146678475e-07
+  },
+  "a=0.9|l=-b_c retro": {
+   "d_extractable_per_unit_heat": -5.20826345162817,
+   "d_Mirr_per_unit_heat": 6.208263452212037
+  },
+  "a=0.998|l=0 (isotropic)": {
+   "d_extractable_per_unit_heat": -10.533791264810688,
+   "d_Mirr_per_unit_heat": 11.533791265394555
+  },
+  "a=0.998|l=1/Omega_H (threshold)": {
+   "d_extractable_per_unit_heat": 1.0000006522847826,
+   "d_Mirr_per_unit_heat": -6.517009154549669e-07
+  },
+  "a=0.998|l=-b_c retro": {
+   "d_extractable_per_unit_heat": -48.421545495447305,
+   "d_Mirr_per_unit_heat": 49.42154549603117
+  }
+ },
+ "D_routes": {
+  "accretion (thin disc)": {
+   "value": 0.3209941656162,
+   "basis": "computed 1 - E_isco, a=0.998",
+   "draws_on": "rest mass"
+  },
+  "Penrose single split": {
+   "value": 0.20205044657385107,
+   "basis": "computed, near-horizon limit",
+   "draws_on": "spin reservoir"
+  },
+  "ideal tether lowering": {
+   "value": "-> 1 as lowering point -> static limit (ergosurface)",
+   "basis": "model-dependent: massless rope at DEC",
+   "draws_on": "rest mass"
+  },
+  "superradiance": {
+   "value": "max amplification scalar ~0.4 %, EM ~4.4 %, grav ~138 % per scattering",
+   "basis": "literature, recalled, not re-derived",
+   "draws_on": "spin reservoir"
+  },
+  "Blandford\u2013Znajek": {
+   "value": "jet power can exceed accretion power (GRMHD)",
+   "basis": "literature, recalled",
+   "draws_on": "spin reservoir + accreted field"
+  }
+ },
+ "D_no_double_counting": "Every route draws on (i) the rest mass of matter brought in, bounded by m per unit mass with all routes combined, and (ii) the shared rotational reservoir M - M_irr. Penrose 'efficiency' > 0 is spin drawdown, not extra rest-mass conversion; adding accretion efficiency and Penrose efficiency for the same infalling mass double-counts the rest-mass part."
+}

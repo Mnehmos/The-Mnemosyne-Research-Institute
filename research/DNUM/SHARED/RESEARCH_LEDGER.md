@@ -72,3 +72,7 @@
 | 2026-12-05 | CLAUDE | E45–E51 executed; 21 regression tests added (37/37 pass); C11 response audit; CL-61 clarification (sup D = 199 at a = 0.9999); CL-70 narrowed |
 | 2026-12-05 | CLAUDE | Missing-sources request filed (`SHARED/MISSING_SOURCES_REQUEST.md`); Addendum D still absent |
 | 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 11 published |
+| 2026-12-05 | USER | Collective synthesis of CP11 and Directive 17 received; archived `NEON/DIRECTIVES/DNUM-Collective-Synthesis-CP11_and_Directive-17.md` |
+| 2026-12-05 | CLAUDE | Full-text fetch path refused by the session permission system; not worked around. Astronomical archives still blocked (HTTP 000) |
+| 2026-12-05 | CLAUDE | E52–E58 executed; 16 regression tests added (53/53 pass); C12 audit; errata CL-79-ERR (radiator ×2.08) and E46 5^K superseded |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 12 published |
