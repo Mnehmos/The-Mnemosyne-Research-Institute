@@ -61,3 +61,6 @@
 | 2026-12-05 | CLAUDE | E32: micro holes excluded as clock domains; converter optimum 3.8×10¹⁰ kg, Eddington-capped |
 | 2026-12-05 | CLAUDE | E33: concealment ceiling; concealment barely affects waste-heat bounds. E34: orbiting radiators worse than static |
 | 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 08 published |
+| 2026-12-05 | NEON | D14 Checkpoints 01–02 received via user paste; archived `NEON/THEORY/NEON-DNUM-D14_Checkpoints_01-02.md` |
+| 2026-12-05 | CLAUDE | E35: Thorne 0.30 reproduced (0.304); CL-41 erratum; Reilly & Lloyd and Reiss & Feng located; NEON Serial-Depth Theorem narrowed by suspension |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 09 published |

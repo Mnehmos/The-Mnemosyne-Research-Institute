@@ -158,3 +158,8 @@ static radiators; Kerr orbits remain open.
 **OQ-42 · Survey selection functions in the Fermi model (E33 extension).** Replace the single threshold P_det.
 
 See also `SHARED/OPEN_QUESTION_INVENTORY.md` (Q01–Q25, Directive 14 Addendum B).
+
+**OQ-43 · Read Reiss & Feng 2025 in full** and state exactly what E31/P06 adds (route costs, suspension equivalence,
+control limits). Blocked here: arXiv not reachable.
+
+**OQ-44 · Escaping efficiency with returning radiation absorbed by the disk** (E35-B treats the disk as transparent).

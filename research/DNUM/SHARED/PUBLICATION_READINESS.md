@@ -45,7 +45,7 @@ user's authorisation (Directive 12, item 3).
 | P03 | Gravitational industrial economics (H17, H31–H36) | ❌ closed-form screens only (E24, E27–E30); needs a multiobjective break-even framework |
 | P04 | Gravitational urbanisation and the Fermi paradox | 🟡 E33 population model + concealment ceiling (CP08); survey selection functions open |
 | P05 | Ground thermal analogue | 🟡 unqualified; WORK hardware gate fails one preserved fault |
-| P06+P09 (proposed merge) | Finite clock-domain computing: acceleration, communication and control | 🟡 E31 gives the quantitative core (mostly negative); prior-art matrix not systematic; Kerr/plasma channel open |
+| P06+P09 (proposed merge) | Finite clock-domain computing: acceleration, communication and control | 🟡 E31 gives the quantitative core (mostly negative); NEON CP01 independently agrees. **Novelty frozen** until Reiss & Feng 2025 (arXiv:2510.00377) is read in full (OQ-43); NEON's Serial-Depth Theorem must carry the suspension caveat (C09-2) |
 | P07 | Physical limits of synthetic gravitational computing hardware | 🟡 E32 negative-results map; Hawking species factors and feeding open |
 | P08 | Resource allocation in curved spacetime | ❌ no results |
 | P10 | Comparative economics | ❌ no results; no costs invented |

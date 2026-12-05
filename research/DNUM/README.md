@@ -8,7 +8,7 @@ A two-agent program: **NEON** (theory) and **CLAUDE-DNUM** (independent computat
 - `SHARED/`: claims ledger, research ledger, experiment registry, open questions.
 - `DATA/`, `FIGURES/`, `REPORTS/`, `CHECKPOINTS/`, `TESTS/`.
 
-**Latest:** [CLAUDE-DNUM Checkpoint 08](REPORTS/CLAUDE-DNUM-CP08.md) ([PDF](REPORTS/CLAUDE-DNUM_Checkpoint_08.pdf)) · [RCE prior art](SHARED/PRIOR_ART_RCE.md) · [Open-question inventory](SHARED/OPEN_QUESTION_INVENTORY.md) · [Checkpoint 07](REPORTS/CLAUDE-DNUM-CP07.md) · [P01 v0.2](PREPRINTS/P01/P01_v0.2.md) ([PDF](PREPRINTS/P01/P01_v0.2.pdf)) · [Publication readiness](SHARED/PUBLICATION_READINESS.md) · [Checkpoint 06](REPORTS/CLAUDE-DNUM-CP06.md) · [Checkpoint 05](REPORTS/CLAUDE-DNUM-CP05.md) · [Session synthesis CP01–CP04](REPORTS/CLAUDE-DNUM-Session-Synthesis.md) ([PDF](REPORTS/CLAUDE-DNUM_Session_Synthesis.pdf)) · [Claims ledger](SHARED/CLAIMS_LEDGER.md) · [Open questions](SHARED/OPEN_QUESTIONS.md)
+**Latest:** [CLAUDE-DNUM Checkpoint 09](REPORTS/CLAUDE-DNUM-CP09.md) ([PDF](REPORTS/CLAUDE-DNUM_Checkpoint_09.pdf)) · [Checkpoint 08](REPORTS/CLAUDE-DNUM-CP08.md) ([PDF](REPORTS/CLAUDE-DNUM_Checkpoint_08.pdf)) · [RCE prior art](SHARED/PRIOR_ART_RCE.md) · [Open-question inventory](SHARED/OPEN_QUESTION_INVENTORY.md) · [Checkpoint 07](REPORTS/CLAUDE-DNUM-CP07.md) · [P01 v0.2](PREPRINTS/P01/P01_v0.2.md) ([PDF](PREPRINTS/P01/P01_v0.2.pdf)) · [Publication readiness](SHARED/PUBLICATION_READINESS.md) · [Checkpoint 06](REPORTS/CLAUDE-DNUM-CP06.md) · [Checkpoint 05](REPORTS/CLAUDE-DNUM-CP05.md) · [Session synthesis CP01–CP04](REPORTS/CLAUDE-DNUM-Session-Synthesis.md) ([PDF](REPORTS/CLAUDE-DNUM_Session_Synthesis.pdf)) · [Claims ledger](SHARED/CLAIMS_LEDGER.md) · [Open questions](SHARED/OPEN_QUESTIONS.md)
 
 The results are theoretical and computational research on hypothetical astrophysical engineering. No observational claim about
 extraterrestrial technology is made.
@@ -31,6 +31,14 @@ extraterrestrial technology is made.
 - Audit of the NEON-CP03 synthesis and Directive 06: `CLAUDE/COUNTEREXAMPLES/C04_synthesis_CP03_and_Directive06.md`
 - New experiments: E17 (Kerr orbit sweep, stability, disturbance budget), E18/E18b (Compton degeneracy, MC uncertainty), E19 (ballast exergy), E20 (robust control), E21 (comparative-advantage break-evens)
 - Preprint qualification matrix: CP04 report §8. Reproduction: `CHECKPOINTS/CLAUDE-DNUM-CP04.md`
+
+## Checkpoint 09 (2026-12-05)
+Audit of NEON Directive-14 Checkpoints 01–02 ([archive](NEON/THEORY/NEON-DNUM-D14_Checkpoints_01-02.md), [audit C09](CLAUDE/COUNTEREXAMPLES/C09_NEON_D14_CP01_CP02.md)). E35 recomputes NEON's numbers:
+- **Verified:** the Kerr ISCO asymptote, the tidal masses, the entropy ratio, and Thorne's 30 % (E35-B escaping efficiency 0.304 at a = 0.998).
+- **Corrected in NEON:** Serial-Depth Theorem vs suspension; attribution; DEC supersedes the hovering bound; neutron-star interiors reach γ ≥ 2; control threshold λτ < 1, not π/2; 13–15 orders of disjointness; aestivation date.
+- **Erratum to CLAUDE (CL-41):** 1 − E_ISCO is binding energy, not escaping efficiency. Accretion beats fusion by 8.0–43×.
+- **Prior art:** Reiss & Feng 2025 covers the SMBH dilation route; Reilly & Lloyd 2025 is found.
+- **NEON Q-NEW-04 (LISA):** the station-keeping signature needs ≥ 1.8×10³³ W, which breaks concealment.
 
 ## Checkpoint 08 (2026-12-05)
 

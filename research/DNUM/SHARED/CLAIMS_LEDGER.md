@@ -268,3 +268,14 @@ scenario model.
 | CL-53 | Orbiting radiators capture 10–36 % less Killing energy than static ones at r = 20–4 and absorb 8–137 % more isotropic background | CV (converged ≤ 10⁻⁴) | E34-A |
 | CL-54 | Fuel delivery binds at stellar holes: Bondi supply in warm ISM ≈ 2×10²⁴ W (10 M☉) | AN (assumed environment) | E34-B |
 | RCE-ABANDON | "Gravitational coprocessors raise intrinsic computational performance"; "fast-clock regions"; "micro-hole clock domains" | REFUTED / ABANDONED | CL-43, CL-44, CL-48 |
+
+## CLAUDE CP09 (2026-12-05) — audit of NEON Directive-14 CP01–CP02
+| ID | Claim | Status | Evidence |
+|---|---|---|---|
+| CL-55 | Escaping thin-disk efficiency (Novikov–Thorne flux, Lambertian, exact Kerr capture, transparent disk): 0.0569, 0.0814, 0.1519, **0.3042** at a = 0, 0.5, 0.9, 0.998 (captured share 0.4–5.2 %) | CV; agrees with Thorne 1974 (0.30) | E35-B |
+| CL-41-ERRATUM | CL-41 and C07-5 call 1 − E_ISCO the accretion "efficiency". It is the binding energy; the escaping efficiency is CL-55. The ratio vs fusion becomes 8.0×–43× (was 8–45×) | ERRATUM (NEON C-01 accepted) | E35-B |
+| CL-56 | Kerr ISCO γ ε^{1/3} → 1.4548 (= 4^{2/3}/√3); ε(γ = 10³) = 3.07×10⁻⁹ | EXACT (numerical limit) | E35-A |
+| CL-57 | Static feedback x' = λx + u(t−τ) is stabilisable iff λτ < 1 | AN + CV | E35-F |
+| CL-58 | Uniform-density compact-star centres reach γ ≥ 2 (2.18 for 2 M☉, 10 km); surfaces ≤ 1.85 for causal compactness (lit) and ≤ 3 (Buchdahl) | AN | E35-D |
+| CL-59 | A 1 rad LISA phase signature from station keeping costs ≥ 1.8×10³³ W (photon rocket), ≥ 4.5 decades above the Sgr A* concealment ceiling | AN (Newtonian + Peters) | E35-G |
+| NEON-SDT | NEON "Serial-Depth Theorem": true vs parallel clusters, dominated by local suspension | NARROWED | C09-2 item 1 |
