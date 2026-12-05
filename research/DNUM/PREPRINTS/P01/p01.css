@@ -1,0 +1,7 @@
+body{font-family:"DejaVu Serif",Georgia,serif;font-size:10.5pt;line-height:1.45;max-width:6.6in;margin:0 auto;color:#1f2933}
+header h1.title{font-family:"DejaVu Sans",sans-serif;font-size:17pt;line-height:1.25;margin-bottom:4pt}
+p.author,p.date{font-family:"DejaVu Sans",sans-serif;color:#6b7785;font-size:9.5pt;margin:2pt 0}
+h1{font-family:"DejaVu Sans",sans-serif;font-size:12pt;margin-top:16pt}
+figure{margin:12pt 0;text-align:center} figure img{width:100%} figcaption{font-size:8.8pt;color:#4a5560;text-align:left}
+ol{font-size:9pt;padding-left:18pt} math[display="block"]{margin:6pt 0}
+h1{break-after:avoid} figure{break-inside:avoid}

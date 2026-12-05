@@ -8,7 +8,7 @@ A two-agent program: **NEON** (theory) and **CLAUDE-DNUM** (independent computat
 - `SHARED/`: claims ledger, research ledger, experiment registry, open questions.
 - `DATA/`, `FIGURES/`, `REPORTS/`, `CHECKPOINTS/`, `TESTS/`.
 
-**Latest:** [CLAUDE-DNUM Checkpoint 06](REPORTS/CLAUDE-DNUM-CP06.md) ([PDF](REPORTS/CLAUDE-DNUM_Checkpoint_06.pdf)) · [P01 CP08 revision notes](PREPRINTS/P01/P01_CP08_revision_notes.md) · [Checkpoint 05](REPORTS/CLAUDE-DNUM-CP05.md) · [Session synthesis CP01–CP04](REPORTS/CLAUDE-DNUM-Session-Synthesis.md) ([PDF](REPORTS/CLAUDE-DNUM_Session_Synthesis.pdf)) · [Claims ledger](SHARED/CLAIMS_LEDGER.md) · [Open questions](SHARED/OPEN_QUESTIONS.md)
+**Latest:** [CLAUDE-DNUM Checkpoint 07](REPORTS/CLAUDE-DNUM-CP07.md) ([PDF](REPORTS/CLAUDE-DNUM_Checkpoint_07.pdf)) · [P01 v0.2](PREPRINTS/P01/P01_v0.2.md) ([PDF](PREPRINTS/P01/P01_v0.2.pdf)) · [Publication readiness](SHARED/PUBLICATION_READINESS.md) · [Checkpoint 06](REPORTS/CLAUDE-DNUM-CP06.md) · [Checkpoint 05](REPORTS/CLAUDE-DNUM-CP05.md) · [Session synthesis CP01–CP04](REPORTS/CLAUDE-DNUM-Session-Synthesis.md) ([PDF](REPORTS/CLAUDE-DNUM_Session_Synthesis.pdf)) · [Claims ledger](SHARED/CLAIMS_LEDGER.md) · [Open questions](SHARED/OPEN_QUESTIONS.md)
 
 The results are theoretical and computational research on hypothetical astrophysical engineering. No observational claim about
 extraterrestrial technology is made.
@@ -31,6 +31,13 @@ extraterrestrial technology is made.
 - Audit of the NEON-CP03 synthesis and Directive 06: `CLAUDE/COUNTEREXAMPLES/C04_synthesis_CP03_and_Directive06.md`
 - New experiments: E17 (Kerr orbit sweep, stability, disturbance budget), E18/E18b (Compton degeneracy, MC uncertainty), E19 (ballast exergy), E20 (robust control), E21 (comparative-advantage break-evens)
 - Preprint qualification matrix: CP04 report §8. Reproduction: `CHECKPOINTS/CLAUDE-DNUM-CP04.md`
+
+## Checkpoint 07 (2026-12-05)
+
+- Directive 12 executed in part: E29 (environmental radiative contrast with GR optics and spectra; H31 as rates; H36), E30 (energy acquisition), P01 v0.2.
+- A hole's sink equals one ideal dark-sky radiator of area 4⟨A_sh⟩. H35 holds only in in-band-bright, almost enclosing environments within ~25 r_g; none of the modelled natural environments qualifies.
+- Accretion beats fusion 8–45× per unit fuel; holes and stars are both Eddington-capped in power per unit mass.
+- P01 v0.2 incorporates every reviewer fix; human review and submission authorisation are outstanding.
 
 ## Checkpoint 06 (2026-12-05)
 

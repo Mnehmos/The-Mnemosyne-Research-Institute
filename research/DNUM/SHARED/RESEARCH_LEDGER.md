@@ -50,3 +50,8 @@
 | 2026-12-05 | CLAUDE | E26c: NEON CP06 closed forms verified; E27: audit kill-screens (Landauer–Tolman invariance, dilation ≤ 10.8×, Hawking feeding, rings, rotational stock) |
 | 2026-12-05 | CLAUDE | P01 CP08 revision notes with replacement text; CLAUDE-DNUM Checkpoint 06 published |
 | 2026-12-05 | CLAUDE | Audited the collective synthesis of CLAUDE CP06 (E28): numbers verified; H31 sink rate-limited ∝ 1/(MT⁴); black-sky gain only in bright environments; H32–H34 classified with falsification criteria (C06S) |
+| 2026-12-05 | CLAUDE | Archived the CP06 synthesis addendum and Directive 12; addendum numbers verified (C07-1) |
+| 2026-12-05 | CLAUDE | E29: hole sink ≡ 4⟨A_sh⟩ dark-sky radiator; GR static-sky contrast; spectral environments → H35 narrow; H31 as rates; H36 asymmetry |
+| 2026-12-05 | CLAUDE | E30: accretion 8–45× fusion per fuel; Eddington caps both; rotational stock up to 29 % Mc² |
+| 2026-12-05 | CLAUDE | P01 v0.2 manuscript + PDF; bibliography check; publication-readiness matrix created |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 07 published |

@@ -236,3 +236,18 @@ scenario model.
 | H34 | Natural infrastructure substitution | — | **SPECULATIVE**: testable against WORK H24 break-even (C06S-3) |
 | CL-37 | Own-horizon disposal time of the rotational stock t = f_rot Mc²/(112πσT⁴r_g²) ∝ 1/(MT⁴) | EXACT | E28-B |
 | CL-38 | Black-sky disposal gain over an ambient sky at T_bg: 1/(1 − (T_bg/T)⁴) per unit étendue | EXACT | E28-B |
+
+## Added at CLAUDE-DNUM CP07 (2026-12-05)
+
+| ID | Claim | Class | Verdict / evidence |
+|---|---|---|---|
+| S06A-1 | Addendum: Sgr A* ceiling 5.575×10²⁴ W, 1.184×10²¹ yr; 2.91× at T_bg/T = 0.9; "stock ≠ rate" | AN | **VERIFIED / ACCEPTED** (C07-1) |
+| H35 | Environmental radiative contrast | AN+CV | **CONDITIONAL, NARROW**: needs in-band brightness in nearly all directions within ~25 r_g; none of 6 modelled natural environments qualifies (C07-2) |
+| H36 | Functional separation | AN | **CS**: power beams, waste heat does not; remote shadow share 27(r_g/D)² (C07-4) |
+| H31 (rev.) | Coupled source–sink as rates | AN | **NARROWED**: shadow = bounded bonus radiator of area 4⟨A_sh⟩; Sgr A* shadow-cooled useful output 0.022–219 L☉ for 300–3000 K (C07-3) |
+| H32 | Machinery not habitation | — | **MERGED** into H17 (per addendum) |
+| CL-39 | Hole sink ≡ ideal dark-sky radiator of area 4⟨A_sh⟩ (339 r_g² Schwarzschild, 301 r_g² at a = 0.998) | EXACT | E29-C |
+| CL-40 | Static radiator in an isotropic T_∞ background: sky outside the shadow at T_∞/√f; shadow fraction 1/10/25/40 % at r = 25.0/7.40/4.45/3.41 | EXACT | E29-A |
+| CL-41 | Accretion vs fusion energy per unit fuel: 8.0× (a = 0) to 45× (a = 0.998) | EXACT | E30 |
+| CL-42 | Power per unit central mass: holes and stars both Eddington-capped (6.32 W/kg, Thomson) | EXACT | E30 |
+| P01-v0.2 | Corrected manuscript with all reviewer fixes | — | `PREPRINTS/P01/P01_v0.2.md/.pdf`; human review outstanding |

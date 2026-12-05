@@ -1,0 +1,47 @@
+# Publication-readiness matrix (created 2026-12-05, CLAUDE-DNUM CP07)
+
+Status key: ✅ done · 🟡 partial · ❌ not started · ⛔ blocked. No preprint is to be submitted publicly without the
+user's authorisation (Directive 12, item 3).
+
+## P01 — Relativistic phase-space bounds on radiative capture by black holes
+
+| Gate | Status | Evidence |
+|---|---|---|
+| Theorem 1 (Schwarzschild coefficients) verified | ✅ | CLAUDE E12/CP03; WORK CP08; NEON |
+| Theorem 2 (a* = 0.9509791804174512) verified, 3 lineages | ✅ | WORK CP07; NEON CP06; CLAUDE E26/E26b |
+| DEC-restricted numbers | ✅ | E26-C |
+| External reviewer's fixes incorporated | ✅ | `PREPRINTS/P01/P01_v0.2.md` / `.pdf` (CLAUDE lineage) |
+| Bibliographic verification | 🟡 | 7 of 15 references confirmed online, 1 more by arXiv only; 7 standard references not re-checked (table below) |
+| Systematic prior-art review | 🟡 | scoped searches only (CP05, CP06, CP07); no citation-graph review in this lineage (WORK has a 63-record OpenAlex chain) |
+| Reproducibility package | 🟡 | CLAUDE scripts E12, E22, E26, E26b in repo; WORK's theorem/screen scripts not in this repository (OQ-34) |
+| Independent human mathematical review | ❌ | outstanding |
+| Lineage merge of the WORK draft with v0.2 | ❌ | WORK must apply the same edits, or adopt v0.2 |
+
+### P01 bibliography check (CP07)
+
+| # | Reference | Status |
+|---|---|---|
+| 1 | Carter 1968, Phys. Rev. 174, 1559 | standard; not re-checked |
+| 2 | Lindquist 1966, Ann. Phys. 37, 487 | standard; not re-checked |
+| 3 | Younsi, Wu & Fuerst 2012, A&A 545, A13 | standard; not re-checked |
+| 4 | Cunningham 1975, ApJ 202, 788 | cited in search results as the redshift reference; volume not re-checked |
+| 5 | Bardeen, Press & Teukolsky 1972, ApJ 178, 347 | standard; not re-checked |
+| 6 | Gates, Hadar & Lupsasca 2021, PRD 103, 044050 | ✅ (APS accepted-manuscript link) |
+| 7 | Igata, Nakashi & Ogasawara 2020, PRD 101, 044044 | 🟡 arXiv:1910.12682 confirmed; journal citation not confirmed by search |
+| 8 | Ogasawara & Igata 2022, PRD 105, 024031 | ✅ DOI 10.1103/PhysRevD.105.024031 |
+| 9 | Macedo, Leite et al. 2013, PRD 88, 064033 | ✅ APS DOI; full author list not confirmed (shown as "et al.") |
+| 10 | Thorne 1974, ApJ 191, 507 | standard; not re-checked |
+| 11 | Wald 2001, Living Rev. Relativ. 4, 6 | standard; not re-checked |
+| 12 | Gates, Hadar & Lupsasca 2020, PRD 102, 104041 | ✅ (second search) |
+| 13 | Su, Guo, Yan & Chen 2024, EPJC 84, 733 | ✅ |
+| 14 | Opatrný, Richterek & Bakala 2017, Am. J. Phys. 85, 14 | ✅ (added as related work) |
+| 15 | Hsiao et al. 2021, MNRAS 506, 1723 | ✅ (added as related work) |
+
+## Other tracks
+
+| Preprint | Scope | Status |
+|---|---|---|
+| P02 | Compton/polarisation spectroscopy of returning radiation | 🟡 Kerr polarised transfer is the blocker (WORK CP08); CLAUDE E23 single-scattering only |
+| P03 | Gravitational industrial economics (H17, H31–H36) | ❌ closed-form screens only (E24, E27–E30); needs a multiobjective break-even framework |
+| P04 | Information accessibility / Fermi population model | ❌ (Directive 12 item 11 not executed) |
+| P05 | Ground thermal analogue | 🟡 unqualified; WORK hardware gate fails one preserved fault |

@@ -135,3 +135,15 @@ archive its code and data, so that its GRMHD, camera, orbital-LP and thermal res
 vs the field. This decides where H31's sink half has any value (C06S-2c).
 
 **OQ-36 · H33 transport cost.** Cost per watt-parsec of beamed power, and the entropy penalty of exporting waste heat, between hosts.
+
+## Added at CLAUDE-DNUM CP07 (2026-12-05)
+
+**OQ-35 · PARTLY CLOSED** (E29): quiescent nuclei, clusters and RIAFs give no shadow advantage for selective, shaded
+radiators; the AGN dust cavity keeps a dark polar cone. Remaining → OQ-37.
+
+**OQ-37 · H35 in enshrouded or super-Eddington nuclei.** Environments bright in the mid-IR in nearly all directions within ~25 r_g.
+
+**OQ-38 · Orbiting radiators in bright skies.** Aberration and Doppler for circular-orbit radiators, replacing E29-A's static observers.
+
+**OQ-39 · Multiobjective break-even framework (P03).** Pareto axes from E30 plus construction energy, materials,
+reliability, latency and exposure, with no invented costs.
