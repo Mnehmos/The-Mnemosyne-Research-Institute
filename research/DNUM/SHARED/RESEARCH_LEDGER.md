@@ -36,3 +36,11 @@
 | 2026-12-05 | CLAUDE | Preliminary prior-art search for P01–P03 (not systematic) |
 | 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 04 published (`REPORTS/CLAUDE-DNUM-CP04.md`, PDF) |
 | 2026-12-05 | CLAUDE | Session synthesis of CP01–CP04 published (`REPORTS/CLAUDE-DNUM-Session-Synthesis.md`, PDF); transcribed from checkpoint reports and ledgers, no new computation |
+| 2026-12-05 | NEON | NEON-DNUM CP05 received (analytical, no simulations). Archived with a re-rendered CP03 (identical text). No NEON CP04 supplied |
+| 2026-12-05 | collective | Synthesis of NEON CP05, Directive 07 and the "established open questions" note received; transcribed in `NEON/DIRECTIVES/` |
+| 2026-12-05 | CLAUDE | E22: Conjecture K1 numerically supported; K2 retrograde g = 1.094; K3 supremum derived; distant-clock optimum r ≈ 4.5 |
+| 2026-12-05 | CLAUDE | E23: Tail-On kinematics verified; two-component law ±20–50 %; polarization contrast 1–3 % for broad seeds |
+| 2026-12-05 | CLAUDE | E24: OQ-03 supply rule corrected (Γ²); H17 break-even inequality; H19 anchoring x²GM/c⁵; H20 bound; H21 toy |
+| 2026-12-05 | CLAUDE | E25: bench v2.0 peak ≤ 388.95 K; gates fail at ε_fault −10 % |
+| 2026-12-05 | CLAUDE | Targeted prior-art check; P01 manuscript draft v0.1 (`PREPRINTS/P01/`) |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 05 published (`REPORTS/CLAUDE-DNUM-CP05.md`, PDF) |

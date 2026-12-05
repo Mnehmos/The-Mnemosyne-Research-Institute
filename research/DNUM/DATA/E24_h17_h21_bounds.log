@@ -1,0 +1,205 @@
+{
+ "experiment": "E24",
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "A": {
+  "r_isco": 1.2369706551751847,
+  "e": 0.6790058343838,
+  "l": 1.391813163460091,
+  "Omega": 0.42127459447271126,
+  "Gamma": 0.09267030836536898,
+  "inv_Gamma": 10.790942834217452,
+  "P_loc_for_1e26W_distant": 1.0790942834217452e+27,
+  "Edot_inf_exact": 0.0629236800542314,
+  "Ldot_inf_exact": 0.12897975504482634,
+  "helical_check_per_proper_time": -1.5265566588595902e-16,
+  "NEON_rule2_external": 0.14700620236706782,
+  "corrected_rule2_external": 0.06292368005423143,
+  "NEON_rule2_onboard": 0.0629236800542314,
+  "note": "NEON's two supply expressions must agree for this emitter; they do only with Gamma^2 P_loc (or with all rates per proper time). With Ldot per distant time the first term is too large by 1/Gamma = 10.79."
+ },
+ "B": {
+  "M87_schw_108pi_W": 1.4357003919136267e+31,
+  "M87_kerr_95p83pi_W": 1.2739235447892557e+31,
+  "M87_kerr_1pct_W": 1.2739235447892557e+29,
+  "earths_20TW": 6369617723946278.0,
+  "typeII_1e26": 1273.9235447892556,
+  "SgrA_Erot_J": 2.0816885568352983e+53,
+  "SgrA_Erot_over_Mc2": 0.2708861808616173,
+  "LEdd_W": 5.418e+37,
+  "collected_W": 5.418000000000001e+34,
+  "typeII": 541800000.0000001,
+  "kardashev": 2.8733839000697152,
+  "spin_down_time_at_collected_power_yr": 121751070118.96661,
+  "note_mixing": "the explorer's collected power is an accretion-luminosity scenario; it neither draws on nor is bounded by Erot",
+  "Tstar_range_NEON_sweep_K": [
+   27.68960447126601,
+   1557.100887236834
+  ],
+  "Tstar_300_1000K_requires_mg_over_Sr": [
+   5.878506580031419e-05,
+   0.007257415530902986
+  ]
+ },
+ "C": {
+  "Sun@1AU": {
+   "kg_per_W_intercepted": 5.624777586007551e-07,
+   "d_over_rg": 101307605.62662104
+  },
+  "SgrA*@1pc": {
+   "kg_per_W_intercepted": 0.005565281866852816,
+   "d_over_rg": 4859579.91765866
+  },
+  "SgrA*@1e3rg": {
+   "kg_per_W_intercepted": 2.356620806769746e-10,
+   "d_over_rg": 999.9999999999999
+  },
+  "M87*@1pc": {
+   "kg_per_W_intercepted": 3.6816480042257094e-06,
+   "d_over_rg": 3214.7990224511136
+  },
+  "M87*@1kpc": {
+   "kg_per_W_intercepted": 3.6816480042257096,
+   "d_over_rg": 3214799.022451114
+  },
+  "M87*@1e3rg": {
+   "kg_per_W_intercepted": 3.5623337776751977e-07,
+   "d_over_rg": 1000.0
+  },
+  "formula": "m/P_int = eta_mom d^2/(c G M) = eta_mom x^2 G M / c^5 at d = x r_g",
+  "equal_to_Sun_at_1AU_requires_d": "d = 1 AU * sqrt(M/Msun): Sgr A* 2.07e3 AU (0.0101 pc); M87* 8.1e4 AU (0.39 pc)",
+  "M87_jet_power_literature_W": "1e36-1e37 (kinetic, order of magnitude; not audited)",
+  "SgrA*_d_equal_Sun1AU_pc": 0.010053310465618822,
+  "M87*_d_equal_Sun1AU_pc": 0.3908692857006499
+ },
+ "D": {
+  "Gamma_r3": 0.519923349060749,
+  "inv_Gamma_r3": 1.9233604372769912,
+  "grid": {
+   "0.0001|0.1": {
+    "T_star": 492.39853503374036,
+    "mass_per_W_star": 0.00013333333333333334,
+    "mg_BH_breakeven": 3.5989779874766535e-05,
+    "ratio_required": 0.3598977987476653
+   },
+   "0.0001|1": {
+    "T_star": 875.6221763838296,
+    "mass_per_W_star": 0.00013333333333333334,
+    "mg_BH_breakeven": 3.598977987476652e-05,
+    "ratio_required": 0.3598977987476652
+   },
+   "0.0001|10": {
+    "T_star": 1557.100887236834,
+    "mass_per_W_star": 0.00013333333333333334,
+    "mg_BH_breakeven": 3.5989779874766515e-05,
+    "ratio_required": 0.35989779874766514
+   },
+   "0.001|0.1": {
+    "T_star": 276.89604471266006,
+    "mass_per_W_star": 0.0013333333333333335,
+    "mg_BH_breakeven": 0.00035989779874766537,
+    "ratio_required": 0.35989779874766537
+   },
+   "0.001|1": {
+    "T_star": 492.39853503374036,
+    "mass_per_W_star": 0.0013333333333333333,
+    "mg_BH_breakeven": 0.0003598977987476654,
+    "ratio_required": 0.3598977987476654
+   },
+   "0.001|10": {
+    "T_star": 875.6221763838296,
+    "mass_per_W_star": 0.0013333333333333335,
+    "mg_BH_breakeven": 0.00035989779874766537,
+    "ratio_required": 0.35989779874766537
+   },
+   "0.01|0.1": {
+    "T_star": 155.7100887236834,
+    "mass_per_W_star": 0.013333333333333334,
+    "mg_BH_breakeven": 0.0035989779874766527,
+    "ratio_required": 0.35989779874766525
+   },
+   "0.01|1": {
+    "T_star": 276.89604471266006,
+    "mass_per_W_star": 0.013333333333333334,
+    "mg_BH_breakeven": 0.003598977987476653,
+    "ratio_required": 0.3598977987476653
+   },
+   "0.01|10": {
+    "T_star": 492.3985350337403,
+    "mass_per_W_star": 0.013333333333333334,
+    "mg_BH_breakeven": 0.0035989779874766527,
+    "ratio_required": 0.35989779874766525
+   },
+   "0.1|0.1": {
+    "T_star": 87.56221763838296,
+    "mass_per_W_star": 0.13333333333333336,
+    "mg_BH_breakeven": 0.035989779874766537,
+    "ratio_required": 0.35989779874766537
+   },
+   "0.1|1": {
+    "T_star": 155.7100887236834,
+    "mass_per_W_star": 0.13333333333333336,
+    "mg_BH_breakeven": 0.035989779874766537,
+    "ratio_required": 0.35989779874766537
+   },
+   "0.1|10": {
+    "T_star": 276.89604471266006,
+    "mass_per_W_star": 0.13333333333333336,
+    "mg_BH_breakeven": 0.035989779874766537,
+    "ratio_required": 0.35989779874766537
+   },
+   "1|0.1": {
+    "T_star": 49.239853503374036,
+    "mass_per_W_star": 1.3333333333333333,
+    "mg_BH_breakeven": 0.3598977987476653,
+    "ratio_required": 0.3598977987476653
+   },
+   "1|1": {
+    "T_star": 87.56221763838296,
+    "mass_per_W_star": 1.3333333333333335,
+    "mg_BH_breakeven": 0.35989779874766537,
+    "ratio_required": 0.35989779874766537
+   },
+   "1|10": {
+    "T_star": 155.7100887236834,
+    "mass_per_W_star": 1.3333333333333335,
+    "mg_BH_breakeven": 0.3598977987476653,
+    "ratio_required": 0.3598977987476653
+   },
+   "10|0.1": {
+    "T_star": 27.68960447126601,
+    "mass_per_W_star": 13.333333333333332,
+    "mg_BH_breakeven": 3.598977987476653,
+    "ratio_required": 0.3598977987476653
+   },
+   "10|1": {
+    "T_star": 49.239853503374036,
+    "mass_per_W_star": 13.333333333333332,
+    "mg_BH_breakeven": 3.598977987476653,
+    "ratio_required": 0.3598977987476653
+   },
+   "10|10": {
+    "T_star": 87.56221763838296,
+    "mass_per_W_star": 13.333333333333334,
+    "mg_BH_breakeven": 3.598977987476653,
+    "ratio_required": 0.3598977987476653
+   }
+  },
+  "rule": "A Kerr-powered node at r = 3 r_g beats the stellar node at matched distant-clock power only if its power system is lighter per local watt by more than the factor Gamma(3) = 0.520, after the radiator term"
+ },
+ "E": {
+  "omega_H": 0.4693317021457332,
+  "kappa": 0.05,
+  "Lambda_per_tg": 0.006487553173414096,
+  "tau_for_Lambda_1_tg": 154.14131850170975,
+  "tg_SgrA_s": 21.180251544032465,
+  "tg_M87_s": 32016.65931074675,
+  "MAD_efficiency_phi50": 2.1910885549097356,
+  "caveats": "flux must be advected by accretion; MAD saturation (phi ~ 50) caps authority; energy to assemble the flux is a lower bound on control cost; dissipation, reconnection and delays not modelled"
+ },
+ "F": {
+  "max_fraction_disposal_at_ISCO": 0.3209941656162,
+  "Schwarzschild_ISCO": 0.057190958417936644,
+  "statement": "sum over stages of extracted Killing energy <= m c^2 (1 - E_final); feedstock removed from the stream reduces m; momentum exchange only moves energy and angular momentum between stages; heat disposed into the hole is not also work"
+ }
+}

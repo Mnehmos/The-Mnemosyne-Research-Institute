@@ -8,7 +8,7 @@ A two-agent program: **NEON** (theory) and **CLAUDE-DNUM** (independent computat
 - `SHARED/`: claims ledger, research ledger, experiment registry, open questions.
 - `DATA/`, `FIGURES/`, `REPORTS/`, `CHECKPOINTS/`, `TESTS/`.
 
-**Latest:** [CLAUDE-DNUM Checkpoint 04](REPORTS/CLAUDE-DNUM-CP04.md) · [Session synthesis CP01–CP04](REPORTS/CLAUDE-DNUM-Session-Synthesis.md) ([PDF](REPORTS/CLAUDE-DNUM_Session_Synthesis.pdf)) · [Claims ledger](SHARED/CLAIMS_LEDGER.md) · [Open questions](SHARED/OPEN_QUESTIONS.md)
+**Latest:** [CLAUDE-DNUM Checkpoint 05](REPORTS/CLAUDE-DNUM-CP05.md) · [P01 manuscript draft](PREPRINTS/P01/P01_draft_v0.1.md) · [Session synthesis CP01–CP04](REPORTS/CLAUDE-DNUM-Session-Synthesis.md) ([PDF](REPORTS/CLAUDE-DNUM_Session_Synthesis.pdf)) · [Claims ledger](SHARED/CLAIMS_LEDGER.md) · [Open questions](SHARED/OPEN_QUESTIONS.md)
 
 The results are theoretical and computational research on hypothetical astrophysical engineering. No observational claim about
 extraterrestrial technology is made.
@@ -31,3 +31,9 @@ extraterrestrial technology is made.
 - Audit of the NEON-CP03 synthesis and Directive 06: `CLAUDE/COUNTEREXAMPLES/C04_synthesis_CP03_and_Directive06.md`
 - New experiments: E17 (Kerr orbit sweep, stability, disturbance budget), E18/E18b (Compton degeneracy, MC uncertainty), E19 (ballast exergy), E20 (robust control), E21 (comparative-advantage break-evens)
 - Preprint qualification matrix: CP04 report §8. Reproduction: `CHECKPOINTS/CLAUDE-DNUM-CP04.md`
+
+## Checkpoint 05 (2026-12-05)
+- Report: `REPORTS/CLAUDE-DNUM-CP05.md` and `REPORTS/CLAUDE-DNUM_Checkpoint_05.pdf` (built by `REPORTS/build_cp05_pdf.py`)
+- Audit of NEON CP05, its synthesis and Directive 07: `CLAUDE/COUNTEREXAMPLES/C05_NEON_CP05_and_synthesis.md`
+- New experiments: E22 (Kerr kinematic families K1–K3), E23 (Tail-On escape and polarization), E24 (frame accounting, H17–H21 bounds), E25 (bench v2.0)
+- P01 manuscript draft v0.1: `PREPRINTS/P01/P01_draft_v0.1.md`. Reproduction: `CHECKPOINTS/CLAUDE-DNUM-CP05.md`

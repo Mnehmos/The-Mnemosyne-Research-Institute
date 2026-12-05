@@ -181,3 +181,36 @@ scenario model.
 |---|---|
 | X_out(Lambertian, γ=8.905) = 6.63 | 8-seed mean 6.00 ± 0.10 (6.63 was a +2σ draw); beam 8.28 ± 0.10; isotropic 4.08 ± 0.05. Conclusions unchanged |
 | "coefficient ≈ A/(1.75γ²)" | Valid only at Θₑ = 8.43; the suppression is Θₑ-dependent (E18) |
+
+## NEON CP05 and its collective synthesis (received 2026-12-05) — CLAUDE-DNUM CP05 verdicts
+| ID | Claim | CLAUDE-DNUM verdict | Evidence |
+|---|---|---|---|
+| N05-1 | OQ-03 rule 1: matched comparisons on distant-clock work ΓP_loc; 1/Γ = 10.791 | **VERIFIED** | E24-A |
+| N05-2 | OQ-03 rule 2: P_supply,∞ = ΓP_loc + ΩL̇_γ | **REFUTED** (missing Γ; correct Γ²P_loc + ΩL̇_γ,∞) | E24-A, C05-1 |
+| N05-3 | Conjecture K1: g ≤ 1 on all K1 captured rays | **NUMERICALLY SUPPORTED** (not proved) | E22, C05-3 |
+| N05-4 | K1 Class II finite, confined to r_ISCO ≤ r ≤ r_ph | **QUALIFIED** (retrograde r_ph = 3.998; value not computed) | E22 |
+| N05-5 | K2 retrograde orbits reach g > 1 | **CONFIRMED** (1.094) | E22 |
+| N05-6 | K3 scaling envelope P_max(a*, γ_max) | **DERIVED**: [γ(1+β)]² × 95.83π, Doppler-trivial | E22, C05-5 |
+| N05-7 | r ≈ 3 r_g gives 11.4× the ISCO per area | **QUALIFIED** (proper clock; distant-clock peak r ≈ 4.5, 77–89×) | E22, C05-2 |
+| N05-8 | Tail-On escape kinematics and electron selection | **VERIFIED** (hot, fast regime) | E23-B |
+| N05-9 | Two-component law X_out ≈ c₀ + c₁⟨γₑ²βₑ²⟩/γ² | **APPROXIMATE** (rms 19–22 %, Θₑ-dependent coefficients) | E23-A, C05-6 |
+| N05-10 | Polarization breaks the Θₑ–γ degeneracy | **CONDITIONAL** (correct sign; 1–3 % for broad seeds; not general) | E23-C, C05-7 |
+| N05-11 | P01 prior-art positioning complete | **INCOMPLETE** (omits Opatrný et al.; Hsiao et al.) | C05-8 |
+| N05-12 | Bench v2.0 law + gates at 22 / 45 W/K | **PEAK VERIFIED; GATES FAIL at ε_fault −10 %** | E25, C05-9 |
+| N05-13 | T* ≈ 300–1,000 K | **QUALIFIED** (own sweep 28–1,557 K) | E24-B |
+| S05-1 | Explorers: 1.274×10²⁹ W; 2.08×10⁵³ J; 5.42×10³⁴ W; K = 2.873 | **VERIFIED** | E24-B |
+| H17 | Gravitational infrastructure substitution | **CONDITIONAL**: m_g,BH ≤ m_g,★(4Γ − 1)/3; impossible inside r = 1.686 | E24-D, C05-10 |
+| H19 | Jet interception | **COUNTER-EVIDENCE (anchoring)**: m/P = x²GM/c⁵ | E24-C, C05-11 |
+| H20 | Cascade integration | **BOUNDED**: ΣW ≤ mc²(1 − E_final) | E24-F, C05-13 |
+| H21 | Control leverage | **SPECULATIVE**: Λ ≈ 6.5×10⁻³ τ/t_g | E24-E, C05-12 |
+| H18, H22 | Functional geography; computational productivity | **NOT EXECUTABLE** without cost data | — |
+
+### New CLAUDE-DNUM results (CP05)
+| ID | Result | Class | Evidence |
+|---|---|---|---|
+| CL-27 | Class I ceiling (g ≤ 1) vs spin: 108π → 95.57π (a* 0 → 0.9999); entropy 144π → 127.4π | NUM (Bardeen) | E22-E |
+| CL-28 | K3 supremum [γ(1+β)]² × 4σT⁴⟨A_sh⟩, attained far from the hole | EXACT + NUM | E22-C |
+| CL-29 | Distant-clock per-area capture peaks at r ≈ 4.5 (a* = 0.998, K1) | NUM | E22-D |
+| CL-30 | Matched distant-clock break-even m_g,BH ≤ m_g,★(4Γ − 1)/3 | EXACT (model) | E24-D |
+| CL-31 | Statite anchoring m/P = x²GM/c⁵ | EXACT | E24-C |
+| CL-32 | Bench v2.0 robust gates need G ≥ 41.9 kW/K (63 %) and ≥ 141 kW/K (75 %) at ε_fault −10 % | NUM (model) | E25 |

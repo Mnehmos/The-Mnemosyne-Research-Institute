@@ -89,3 +89,30 @@ unbounded without a kinematic constraint → OQ-16.
 **OQ-22 · Θₑ-independent velocity diagnostics.** Polarization or line features that break the (Θₑ, γ) degeneracy.
 
 **OQ-23 · Athermal decay.** Are there archive-decay channels for which time dilation beats cryogenic storage?
+
+## Added at CLAUDE-DNUM CP05 (2026-12-05)
+
+**OQ-03 closed with correction.** NEON CP05's rules adopted. The external-supply rule is corrected to Γ²P_loc + ΩL̇_γ,∞ (C05-1).
+
+**OQ-16 update.** K1 g ≤ 1 numerically supported on 20 radii (E22). K3 supremum derived: [γ(1+β)]² × 4σT⁴⟨A_sh⟩.
+K2 equatorial envelope ≤ 114.7π. Remaining parts → OQ-24…27.
+
+**OQ-17 / OQ-22 update.** Tail-On kinematics verified. The averaged law holds to rms ≈ 20 %, max 56 %. The flat-space polarization contrast
+is 1–3 % for broad seeds and up to 6 % (17 % at grazing escape) for beamed seeds (E23) → OQ-28.
+
+**OQ-24 · Proof of K1.** Analytic proof that g ≤ 1 on every captured ray of prograde circular emitters, for all a* and r ≥ r_ISCO.
+
+**OQ-25 · K1 Class II global value.** The étendue of horizon-born rays with turning points ≥ r_ISCO, and its g-weighted bound.
+
+**OQ-26 · Inclined K2.** Spherical (non-equatorial) bound orbits.
+
+**OQ-27 · Energy-charged K3.** Captured power per unit power spent holding the emitter's Lorentz factor against radiation recoil.
+
+**OQ-28 · GR polarized transport.** Multiple scattering, returning radiation and disk seeds, compared with Chan, Begelman & Dexter
+(2025).
+
+**OQ-29 · Bench gates.** A measured ε_fault tolerance, and a pump-heat scaling model, are needed before the 63 % / 75 % gates
+are meaningful.
+
+**OQ-30 · H21 flux retention.** Retention and expulsion timescales of injected magnetic flux near MAD saturation (needs GRMHD
+literature or models).
