@@ -1,0 +1,357 @@
+D N U M / P 01 M AN U S C RIP T
+
+
+Relativistic Phase-Space Bounds on
+Radiative Energy and Entropy
+Capture by Black Holes
+Private continuation draft for review · 4 December 2026
+
+
+Emission constraints and invariant measure
+Take a fixed stationary, asymptotically flat spacetime and normalize Killing time at infinity. Use
+𝐺 = 𝑐 = 𝑀 = 1 in geodesic equations, with 𝑟 = 𝐺𝑀/𝑐 in dimensional rates. Work in vacuum
+                                                                                       2
+                                                                              𝑔
+
+
+geometrical optics. A positive-Killing-energy directed ray can connect past null infinity to the
+future horizon (Class I) or occupy an inner allowed region disconnected from infinity (Class II).
+Each captured channel is counted once. Its photon occupation is bounded at a passive
+emitting surface by the Planck distribution at a prescribed local temperature 𝑇. Passive
+absorbing and emitting sheets with no active amplification satisfy a convex transfer update, so
+a ray crossing multiple sheets has an upper occupation set by the largest source occupation
+along its path. Brighter external illumination would alter this bound. Geodesic flow and
+invariant radiance follow [1, 2, 3, 4].
+
+On a timelike emitter world tube use the outward unit normal 𝑁 perpendicular to the material
+four-velocity. The directed mass-shell flux measure is
+                                           𝑑𝐴 𝑑𝜏. Its conserved value on a fixed Killing-
+             3       0             2
+ ( 𝑝 ⋅ 𝑁 ) ( 𝑑 𝑝/𝑝 ) 𝑑𝐴 𝑑𝜏 = 𝐸 𝑑𝐸 cos 𝜃 𝑑𝛺
+                                   loc       loc            𝑒           loc
+
+
+normalized transverse section is 𝐸 𝑑𝐸 𝑑𝒢 𝑑𝑡. An independent canonical form follows on a fixed-𝑟
+                                                        2
+
+
+
+section: substituting 𝐸 = −𝑝 for 𝑝 in the mass-shell flux cancels the factor |𝑝 /𝑝 | because
+                                         𝑡          𝑟
+                                                                                                                                  𝑟       𝑡
+
+
+
+                 𝑟
+|𝜕𝐸/𝜕𝑝 | = |𝑝 /𝑝 |
+       𝑟
+                     𝑡
+                         . The section measure becomes 𝑑𝐸 𝑑𝑝 𝑑𝑝 𝑑𝜃 𝑑𝜙 𝑑𝑡. The transformation is
+                                                                                           𝜃       𝜙
+
+
+understood away from grazing intersections and then by measure limits. At fixed ray label
+𝐸 = 𝑔𝐸  , so cancellation gives 𝛤 𝑑𝒢 = 𝑔 𝑑𝒢, where 𝛤 = 𝑑𝜏/𝑑𝑡 and 𝑑𝒢 = cos 𝜃 𝑑𝛺 𝑑𝐴. Thus the
+       loc                                              loc
+                                                                         3
+                                                                                                                        loc           𝑒       loc
+
+
+saturated contributions are
+                                                                    4                                       3
+                                                            𝜎𝑇                     ̇
+                                                                                                   4𝜎𝑇
+                                                                         4                                       3
+                                               𝑑𝑃       =               𝑔 𝑑𝒢,     𝑑𝑆           =                𝑔 𝑑𝒢.
+                                                    𝑡                                  rad
+                                                                𝜋                                      3𝜋
+
+
+The first obtains one further factor of 𝑔 from energy per photon. The second follows from the
+cubic blackbody entropy integral and monotonicity of Bose entropy in occupation. In a static
+emitter frame 𝛤 = 𝑔, so the projected local measure alone scales as 𝑔 . For a fixed local                                     2
+
+
+
+element a captured energy rate instead transforms by 𝛤𝑔. Negative Killing energy requires a
+signed local flux rather than the positive-energy asymptotic screen.
+
+
+Schwarzschild bounds
+                                                                                                                              √
+Put 𝑓 = 1 − 2/𝑟, with 𝑟 and 𝑏 dimensionless. For a static emitter 𝑔 = 𝛤 = 𝑓 . The spherical section
+measure is 4𝜋 𝑑 ( 𝑏 ) 𝑟 . Indeed at fixed angular position the momentum measure in the two
+                     2     2   2
+                               𝑔
+
+
+orthonormal tangent directions is proportional to the planar impact-parameter measure, and
+
+
+
+
+                                                                                                                                                    DNUM / 1
+integrating its azimuth and the full position sphere gives the coefficient. For Class I, 0 < 𝑏 < 27,                                                                                   2
+
+
+
+the supremal static shift is one as 𝑟 goes to infinity. This yields 108𝜋 for power and 144𝜋 for
+entropy.
+
+For Class II a channel with 𝑏 > 27 has an inner turning point 𝑟 ∈ ( 2, 3 ) and 𝑏 = 𝑟 / ( 𝑟 − 2 ) . Its
+                                                      2
+                                                                                                                                            𝑡
+                                                                                                                                                                  2        3
+                                                                                                                                                                           𝑡       𝑡
+
+peak shift is √𝑓 ( 𝑟 ) . Count one directed inward section per channel, including rays emitted
+                             𝑡
+
+before their turn. Then
+                3    2           2                        3
+             ∫ 𝑓 |𝑑 ( 𝑏              )|       = ∫ 2 (3− 𝑟                             ) 𝑑𝑟𝑡 = 1,
+                                                                                  𝑡
+                2                                         2
+
+                3                                1 √                                   √                                                                              √
+                     3/2             2                            2
+                                                          2
+             ∫ 𝑓           |𝑑 ( 𝑏        )|   = ∫ 4  2 + 𝑢 ( 1 − 𝑢 ) 𝑑𝑢 = 6 arsinh ( 1/  2 ),                                                                   𝑢 =       𝑟𝑡 − 2 .
+                2                                         0
+
+
+                                                                                                                                                                  √
+Multiplying by the angular and blackbody factors yields 4𝜋 and 32𝜋 arsinh ( 1/ 2 ) in the
+respective units. The sums give conditional upper bounds of 112𝜋 and 165.071326…𝜋. For a single
+static opaque shell, the Class II power coefficient is 4𝜋𝑓 [ 𝑟 / ( 𝑟 − 2 ) − 27 ] for 2 < 𝑟 < 3. Its
+                                                                                                                               2    3
+
+
+
+maximum is about 0.925𝜋. This gap illustrates the effect of simultaneous occupancy and
+geometry. A test shell that needs tangential pressure to surface energy density 1/ [ 2 ( 𝑟 − 2 ) ]
+has a dominant-energy threshold of 𝑟 ≥ 2.5, which further restricts the ideal calculation.
+
+
+Equatorial prograde capture criterion
+The Kerr radial potential for 0 ≤ 𝑎 ≤ 1 in units of 𝐸 is
+                                                                                                              2
+
+
+
+
+                                                                              2
+                                              2           2                                                                2                                               2
+                     𝑅 ( 𝑟 ) = (𝑟                 + 𝑎         − 𝑎𝜆 )              − 𝛥[𝑞 + ( 𝜆 − 𝑎 )                            ],               𝜆 = 𝐿 /𝐸,   𝑞 = 𝑄/𝐸 .
+                                                                                                                                                       𝑧
+
+
+
+
+At an equatorial emission event 𝑞 ≥ 0. For a stable equatorial prograde circular orbit 𝑥 = √𝑟 ,
+                    −1
+𝛺 = (𝑥
+       3
+           + 𝑎)          and
+                                                                                                  3           3
+                                                                                              𝑥       (𝑥          − 3𝑥 + 2𝑎 )
+                                                                                             √
+                                                                      𝑔 (𝜆 ) =                                                              .
+                                                                                                          3
+                                                                                                      𝑥       + 𝑎− 𝜆
+
+
+These are established circular-orbit and photon-curve ingredients . We seek the supremum of
+𝑔 on the captured family. Let 𝑦 = 𝑟    with 𝑎 = 𝑦 ( 3 − 𝑦 ) /2, and 𝜆 = 𝑎 + 𝑦 . For 𝑎 < 1, a stable
+                                                          2                                                                2                                3
+                                                                      ph, +                                                                        𝑐
+
+
+orbit lies outside 𝑦 . At ( 𝜆 , 0 ) the radial polynomial factorizes as
+                             2
+                                              𝑐
+
+
+                                                                                                                      2
+                                                                                                              2                         2
+                                                                  𝑅       ( 𝑟 ) = 𝑟(𝑟− 𝑦                          )       ( 𝑟 + 2𝑦          ).
+                                                                      𝑐
+
+
+
+
+The first parenthesis 𝑃 = 𝑟 + 𝑎 − 𝑎𝜆 is positive at the prograde photon orbit and at the
+                                                  2           2
+                                                                          𝑐
+
+horizon. A zero between them would give 𝑅 < 0 since 𝛥 > 0. A zero on the subextremal          𝑐
+
+
+horizon would contradict 𝑅 ( 𝑟 ) > 0. For 𝑎 > 0 the horizon generator gives 𝜆 ≤ 1/𝛺 . At 𝑟 = 𝑦 ,
+                                                      𝑐       +                                                                                                                𝐻
+                                                                                                                                                                                                   2
+
+
+
+𝑃 is positive throughout 𝜆 ∈ [ 𝜆 , 1/𝛺 ] , and the derivative 𝜕 𝑅 = −2𝑎𝑃 − 2𝛥 ( 𝜆 − 𝑎 ) is negative.
+                                                              𝑐           𝐻                                                             𝜆
+
+
+Thus 𝜆 > 𝜆 cannot be captured from an exterior equatorial emitter. At 𝑎 = 0 the same
+            𝑐
+
+conclusion follows from the impact parameter bound. For equatorial inward rays with 𝜆 < 𝜆                                                                                                      𝑐
+
+sufficiently close and 𝑞 = 0, 𝑃 > 0 and 𝑅 > 𝑅 over the entire exterior, giving strict capture.
+                                                                                             𝑐
+
+
+Continuity also permits small positive 𝑞. The supremal shift at fixed radius is therefore 𝑔 ( 𝜆 ) .                                                                                        𝑐
+
+
+
+Since 𝑥 > 𝑦, the denominator at 𝜆 is positive. Squaring 𝑔 ( 𝜆 ) ≤ 1 gives
+                                                                  𝑐                                                                     𝑐
+
+
+                                                                                         4                3                                 2
+                                                          𝐷 ( 𝑥 ) = 3𝑥                       − 2𝜆 𝑥           + (𝑎− 𝜆                   )       ≥ 0.
+                                                                                                      𝑐                             𝑐
+
+
+
+
+                                                                                                                                                                                       DNUM / 2
+Over the full stable or marginal family the minimum is at max ( √𝑟                                                                ISCO
+                                                                                                                                           , 𝜆 /2 )
+                                                                                                                                                𝑐
+                                                                                                                                                      , from
+𝐷′ = 6𝑥
+            2
+                   . The latter point gives a negative minimum whenever it lies on the physical
+                ( 2𝑥 − 𝜆
+                             𝑐
+                                 )
+
+interval and exceeds 𝑦, because 𝐷 ( 𝑦 ) = 0. A transition is therefore on the ISCO. Setting
+𝑠 = 𝑥/𝑦 > 1 gives 𝐷/𝑦 = ( 𝑠 − 1 ) [ 3𝑠 − 𝑦 ( 𝑠 + 𝑠 + 1 ) ] . Substitute 𝑦 = 3𝑠 / ( 𝑠 + 𝑠 + 1 ) into
+                                          4                            3      2     2                                            2          3         2
+
+
+
+𝑥
+ 4
+     − 6𝑥
+         2
+                + 8𝑎𝑥 − 3𝑎
+                                     2
+                                         = 0   to obtain
+                                                      7           6           5          4            3            2
+                                                 4𝑠       + 12𝑠       + 24𝑠       + 3𝑠       − 16𝑠         − 34𝑠       − 20𝑠 − 9 = 0.
+
+
+There is one positive root by Descartes’ rule and a sign change above 𝑠 = 1. It maps to the
+physical prograde ISCO branch at 𝑎 = 0.95097918041745…. Below it a strict captured ray with
+                                                                       *
+
+
+𝑔 > 1 exists, including on a nearby strictly stable orbit. At and above it 𝑔 ≤ 1 over the entire
+
+specified family. At the transition the marginal orbit’s supremum equals one and the critical
+ray is a limiting trajectory. A high-precision radial-minimum test constructs strictly stable,
+strictly captured rays with 𝑞 > 0 as close as 10    in spin below the root.              −30
+
+
+
+
+At 𝑎 = 1, the horizon generator gives 𝜆 ≤ 2. The same quartic factorization at 𝜆 = 2 and
+positivity for near-critical 𝜆 < 2 give the supremum at every timelike circular radius 𝑟 > 1.
+                                                                                                                                       2
+Cancelling the common factor yields 𝑔 ( 2 )                                                                                                         . As 𝑎 → 1 from
+                                                                                    2
+                                                                                                 3                       2
+                                                                                         = 𝑥         ( 𝑥 + 2 ) /(𝑥           + 𝑥+ 1)       < 1
+
+below, 𝑥                     scales as ( 1 − 𝑎 )                        , while 𝑦 − 1 scales as ( 1 − 𝑎 ) . Using
+                                                                  1/3                                                           1/2
+                       − 1
+                ISCO
+                                                                                                                                 √
+𝑥
+ 3
+     − 3𝑥 + 2𝑎 = ( 𝑥 − 𝑦 ) ( 𝑥
+                                                 2
+                                                     + 𝑥𝑦 + 𝑦
+                                                                  2
+                                                                      − 3)   yields 𝑔 ( 𝜆 ) at the subextremal ISCO tending to 1/ 3 .
+                                                                                                      𝑐
+
+
+At 𝑎 = 0 and 𝑟 = 6, the supremal shift is 1.093836…. Both limits concern captured rays rather than
+maximum shifts among escaped rays [6, 8].
+
+
+Restricted Kerr numerics and limitations
+For 𝑎 = 0.998 and Class I, a uniform 𝑔 ≤ 1 bound over the admissible emitters yields
+95.83047𝜋𝜎𝑇 𝑟 by direction-integrated shadow quadrature [9]. The per-channel relaxed
+                   4   2
+                       𝑔
+
+
+equatorial retrograde envelope is 96.45290𝜋𝜎𝑇 𝑟 , with independent radius choices per ray and4   2
+                                                                                                 𝑔
+
+
+no simultaneous placement guarantee. The first rotating-shell control at 𝑟 = 9 tests the
+normalization using local and screen coefficients 61.24008 and 61.24208. A separate
+rectangular screen method samples the radial capture mask and solves polar transport with
+Jacobi functions. Across four geometries its power and entropy agree within 2 × 10 of the                                                                  −4
+
+
+
+local integrals. Using a squared factor as the screen bolometric weight changes the first shell’s
+result to approximately 75.625.
+
+Radiative and angular momentum fluxes alter the black hole’s state [10]. For subextremal
+quasistationary Kerr, the first-law heat flux is 𝐸 − 𝛺 𝐿 and the associated horizon entropy  ̇
+                                                                                                       𝐻
+                                                                                                           ̇
+
+
+
+change uses the Hawking temperature [11]. This budget differs from gross radiated entropy
+and from reservoir entropy removal. Finite area, support, occlusion, incoming radiation and
+torque requirements restrict usable power. Inclined, eccentric and powered emitters require
+different velocity bounds. A globally sharp positive- and negative-energy Class II Kerr
+occupation bound remains open.
+
+
+Qualification and reproducibility
+The archive includes the symbolic elimination, high-precision orbit and radial-root tests, shell
+samplers, raw results and a prior-art matrix. The critical curves and shift relations are
+established. The explicit stable-family algebraic threshold is presented as a derived corollary
+
+
+                                                                                                                                                                  DNUM / 3
+for external review. The original interrupted E22 calculation remains inaccessible, and
+publication novelty awaits external review.
+
+
+References
+1. B. Carter (1968), Phys. Rev. 174, 1559. DOI.
+2. R. W. Lindquist (1966), Ann. Phys. 37, 487–518. Article.
+3. Z. Younsi, K. Wu and S. V. Fuerst (2012), A&A 545, A13. DOI.
+4. C. T. Cunningham (1975), ApJ 202, 788. ADS.
+5. J. M. Bardeen, W. H. Press and S. A. Teukolsky (1972), ApJ 178, 347. ADS.
+6. D. E. A. Gates, S. Hadar and A. Lupsasca (2021), Phys. Rev. D 103, 044050. DOI.
+7. T. Igata, K. Nakashi and K. Ogasawara (2020), Phys. Rev. D 101, 044044. DOI.
+8. K. Ogasawara and T. Igata (2022), Phys. Rev. D 105, 024031. DOI.
+9. C. F. B. Macedo et al. (2013), Phys. Rev. D 88, 064033. DOI.
+0. K. S. Thorne (1974), ApJ 191, 507. ADS.
+1. R. M. Wald (2001), Living Rev. Relativ. 4, 6. arXiv.
+
+
+
+
+                                                                                          DNUM / 4
+

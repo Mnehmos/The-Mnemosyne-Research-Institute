@@ -214,3 +214,18 @@ scenario model.
 | CL-30 | Matched distant-clock break-even m_g,BH ≤ m_g,★(4Γ − 1)/3 | EXACT (model) | E24-D |
 | CL-31 | Statite anchoring m/P = x²GM/c⁵ | EXACT | E24-C |
 | CL-32 | Bench v2.0 robust gates need G ≥ 41.9 kW/K (63 %) and ≥ 141 kW/K (75 %) at ε_fault −10 % | NUM (model) | E25 |
+
+## Added at CLAUDE-DNUM CP06 (2026-12-05)
+
+| ID | Claim | Class | Verdict / evidence |
+|---|---|---|---|
+| P01-T2 | Captured-ray g ≤ 1 for all stable prograde circular emitters iff a ≥ a* = 0.9509791804174512 (WORK/P01 CP08) | EXACT | **VERIFIED** E26, E26b; closes OQ-24 |
+| P01-DEC | DEC-restricted Class II: π (power), 2.6911π (entropy); totals 109π, 146.69π; single shell 0.68π | EXACT (shell model) | **VERIFIED** E26-C |
+| CL-05-ERR | CP05 "K2 envelope ≤ 114.7π" and K3 power [γ(1+β)]² × 95.83π used a g² weight; fixed-screen weight is g⁴ | — | **ERRATUM** C06-1: 137.2π uniform, 96.45π ray-wise (WORK); K3 power [γ(1+β)]⁴ × 95.83π |
+| N06-1 | Delay law τ_d,crit/τ = arccos(−1/K)/√(K²−1) | EXACT (PA) | **VERIFIED** E26c |
+| N06-2 | Spin specialisation: low spin +69 % disposal per plate area; mechanisms; "do not co-locate" | — | ratio verified; mechanisms and architecture **SPECULATIVE** |
+| N06-3 | No prior publications of the threshold | — | **UNVERIFIABLE** |
+| CL-33 | Landauer–Tolman invariance: bits per distant second ≤ P_∞/(kT_∞ ln 2) at any static depth with a Tolman sink | EXACT | E27-I1 |
+| CL-34 | Stable-orbit clock dilation ≤ 10.8× at a = 0.998 (30.5× at 0.9999) | EXACT | E27-I2 |
+| CL-35 | Thomson-Eddington feeding of a Hawking source fails below ≈ 3.8×10¹⁰ kg (P ≈ 2.4×10¹¹ W) | OoM | E27-I3 |
+| CL-36 | 10 M☉ ring members around Sgr A* need ≳ 10³ r_g for Gyr survival; N ≲ 100 | EXACT (Peters, E03) | E27-I4 |

@@ -116,3 +116,17 @@ are meaningful.
 
 **OQ-30 · H21 flux retention.** Retention and expulsion timescales of injected magnetic flux near MAD saturation (needs GRMHD
 literature or models).
+
+## Added at CLAUDE-DNUM CP06 (2026-12-05)
+
+**OQ-24 · CLOSED** by P01 Theorem 2 (WORK proof; CLAUDE E26 verification). Threshold a* = 0.9509791804174512.
+The CP05 K2 envelope ≤ 114.7π is withdrawn (C06-1); use WORK's 96.45π ray-wise envelope.
+
+**OQ-31 · Energy conditions for non-shell supports.** The r ≥ 2.5 DEC threshold assumes a self-supported static shell.
+
+**OQ-32 · Hawking feeding.** A feeding mechanism for M ≲ 4×10¹⁰ kg holes under Klein–Nishina opacity and multi-species emission.
+
+**OQ-33 · Cold sink + rotational stock vs stellar infrastructure.** The first DNUM-ECON lifecycle comparison, at equal resource cost.
+
+**OQ-34 · Lineage merge.** The WORK lineage (commits 5ffa76a, c38f110, c1588ce) is not in this repository. Merge it, or
+archive its code and data, so that its GRMHD, camera, orbital-LP and thermal results can be rerun.

@@ -44,3 +44,8 @@
 | 2026-12-05 | CLAUDE | E25: bench v2.0 peak ≤ 388.95 K; gates fail at ε_fault −10 % |
 | 2026-12-05 | CLAUDE | Targeted prior-art check; P01 manuscript draft v0.1 (`PREPRINTS/P01/`) |
 | 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 05 published (`REPORTS/CLAUDE-DNUM-CP05.md`, PDF) |
+| 2026-12-05 | CLAUDE | Archived NEON CP06, WORK CP05–CP08, four WORK P01 drafts, the P01 review and the research audit (`WORK/PROVENANCE_CP06.md`) |
+| 2026-12-05 | CLAUDE | E26/E26b: P01 Theorem 2 verified; reviewer's DEC numbers confirmed; corrected transition figure; one false counterexample from a coarse grid found and fixed |
+| 2026-12-05 | CLAUDE | ERRATUM to CP05: K2 envelope 114.7π used g² weight; correct 137.2π uniform / 96.45π ray-wise (C06-1) |
+| 2026-12-05 | CLAUDE | E26c: NEON CP06 closed forms verified; E27: audit kill-screens (Landauer–Tolman invariance, dilation ≤ 10.8×, Hawking feeding, rings, rotational stock) |
+| 2026-12-05 | CLAUDE | P01 CP08 revision notes with replacement text; CLAUDE-DNUM Checkpoint 06 published |

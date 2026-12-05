@@ -1,0 +1,128 @@
+ DNUM / WORK RESEARCH CONTINUATION
+
+
+ Checkpoint 07
+ Capture bounds and resource trade-offs
+ Directive 09 / 4 December 2026 / Base commit c1588ce
+
+ P01 independently checked
+ Symbolic elimination reproduces the seventh-degree polynomial and isolates the physical transition at a* =
+ 0.9509791804174512. A separate 95-digit radial-minimum calculation finds strictly stable emitters with
+ strictly captured rays and g > 1 at spin offsets down to 10−30 below it. At exact extremality, the bound holds
+ for exterior timelike equatorial prograde circular emitters. The subextremal ISCO limit of the captured-ray
+ supremum is 1/√3.
+
+ The closest prior art, Gates, Hadar and Lupsasca, gives the finite-radius escape curve and the endpoint
+ ordering of critical-ray shifts. P01 presents the all-stable-radii transition as a corollary of that established
+ geometry. The scoped full-text search did not locate the same algebraic classification. External review and
+ novelty qualification remain open.
+
+ Independent screen check and emitter constraints
+ A rectangular screen sample classified radial capture and propagated polar motion with Jacobi functions.
+ Its largest replicate average agreed with all four archived local-shell controls to within 0.0197% for power
+                                                             4      3
+ and entropy. It independently supports the fixed-screen g and g weights. The theoretical transformation
+ and its static g2 projected-measure case are stated in the preprint.
+
+ The eccentric sample at a*=0.8 and r=14 gave maximum captured-ray shifts of 1.0466 while moving inward
+ and 0.8577 while moving outward for the same prograde orbit. The tested high-spin retrograde plate has a
+ captured-power coefficient of 0.1757 in units of sigma T4 per proper area and stationary time. An exactly
+ zero deposited photon torque drops its directional-mask optimum to 0.04289. Supports, all-ray recoil and
+ other fluxes remain separate.
+
+
+
+
+ Plots show the ISCO captured-ray supremum and sampled inward plate maxima. The capture coefficient and binding
+ efficiency have different resource denominators.
+
+
+
+
+DNUM WORK CP07 / Directive 09                                                                                       1
+ H27 and P02 / From a slab to a distant camera
+ A Schwarzschild primary image applies circular-orbit redshift and gravitational bending to the preserved
+ slab pair. The finite camera reports energy and image position at one inclination. At 70° and the broader
+ tested PSF, spectral total variation was 0.0449, and spectrum-plus-image separation was 0.1845. The
+ replicate image variation was 0.0537. At 20°, the added separation was small. Inclination, angular
+ averaging and resolution materially affect the result.
+
+ A separate pure-polarization-vector Thomson simulation checked the cold limit of the Mueller calculation.
+ The Schwarzschild disk-return kernel sent 218 of 4,096 sampled photons from r=6 back into the r=6–24
+ annulus, and 42 of 4,096 from r=18. These are geometry-specific counts. The checkpoint does not solve
+ how these returned photons are reprocessed through a curved polarized plasma or jointly estimate detector
+ noise and astrophysical nuisance parameters.
+
+ H25 / MAD and SANE jet-power prediction
+ Added 150 snapshots from three public Illinois GRMHD models. Each state uses 25 training and 25 later
+ held-out snapshots; one cadence is about 20 GM/c3. The modeled target is polar electromagnetic power
+ near r=20. Forecasts use contemporaneously available features. The target history baseline uses the last
+ available target.
+
+  State                         20 GM/c³ forecast                    60 and 120 GM/c³ forecast
+
+  MAD a*=0.50                   Persistence beats the squared-flux   Squared flux wins at both horizons. At 60, RMSE is
+                                model.                               0.0314 versus persistence 0.0745.
+
+  SANE a*=0.50                  Persistence wins.                    Persistence wins at 60; the historical mean wins at 120.
+
+  SANE a*=0.9375                Persistence wins.                    Persistence wins at 60; the historical mean narrowly wins
+                                                                     at 120.
+
+ The ridge model did not lead any of the nine held-out comparisons. The same-spin MAD/SANE result
+ shows that one forecast rule does not transport across the tested states. The data give neither controlled
+ intervention nor an actuator-power estimate.
+
+ H26 / Resource economics
+ From spin 0 to 0.998, the ISCO binding fraction rises from 0.0572 to 0.3210 while the sampled one-sided
+ plate peak drops from 0.2269 to 0.1343 at fixed proper area and temperature. The latter is a finite-aperture
+ Killing-power coefficient after conversion to a common clock. The report archive maps local capture,
+ entropy, rotation stock, binding energy and common-clock rate separately. Phase-space ceilings,
+ engineered occupancy and lifecycle access remain different accounting levels.
+
+
+
+
+DNUM WORK CP07 / Directive 09                                                                                                   2
+ H28 and P05 / The extended thermal holdout
+ CP06's 2.05 m² configuration and its original passing tests remain in the archive. CP07 adds a finite
+ 80–220 K effective shroud and a delayed compound fault that reduces emissivity and increases external
+ heating. All configurations share a 1 kW supply and report both pump power and useful delivered work.
+
+  Configuration                                 CP07 development     Interpretation
+                                                passes
+
+  2.05 m², 45 W/K, fixed command, linear pump   218/256              Original area misses the expanded work gate.
+
+  2.05 m², up to 60 W/K, variable command,      233/256              Higher command range helps, with higher mean
+  linear pump                                                        pump draw.
+
+  2.85 m², 45 W/K, fixed command, linear pump   256/256              Frozen choice passed 256/256 fresh cases. Worst
+                                                                     work 77.13%; worst peak 386.88 K.
+
+  2.85 m², 45 W/K, fixed command, cubic pump    255/256              Pump-law sensitivity changes qualification.
+
+  3.05 m², 45 W/K, fixed command, cubic pump    256/256              Development-only sensitivity case.
+
+ The physical test requires measured conductance, pump electricity, view factors, effective heat capacities
+ and calibrated chamber boundaries. The ground-test specification includes a published chamber-cost
+ example and a quote-based total-cost formula. The archive also parameterizes the passive capital
+ premium that energy and maintenance savings could justify. Reliability rates, downtime and material life
+ remain inputs.
+
+ Provenance and publication
+ The CP07 archive contains the CP06 and prior recoverable lineage, source code, seeds, refinement
+ controls, predicted versus measured values and negative results. The recovered PR #11 still ends at the
+ Claude CP01–CP04 synthesis. E22–E25, C05 and the original P01 draft remain unavailable. The narrower
+ P01 preprint is private and includes a prior-art matrix, an internal adversarial proof check and a defined
+ external-review gate.
+
+ Highest-value continuation: external proof review and prior-art chaining; globally consistent Kerr Class II
+ occupancy and torque; end-to-end polarized Kerr image transfer; independent GRMHD runs; and actual
+ pump and shroud calibration.
+
+
+
+
+DNUM WORK CP07 / Directive 09                                                                                          3
+

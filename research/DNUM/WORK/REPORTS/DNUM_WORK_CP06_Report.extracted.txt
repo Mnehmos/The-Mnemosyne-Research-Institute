@@ -1,0 +1,95 @@
+ DNUM / WORK RESEARCH CONTINUATION
+
+
+
+ Checkpoint 06
+ Kerr normalization and accessible
+ resources
+ Directive 08 / 4 December 2026 / Base commit c38f110
+
+
+ Kerr phase-space normalization
+ A directed crossing of an emitting world tube conserves the kinetic measure Eloc2 dEloc cos(theta) dOmega
+ dA dtau. Matching to the Killing-energy measure leaves a factor g3 after the local frequency coordinate is
+ changed. On the fixed screen, bolometric power uses g4, and gross entropy uses g3. A static frame has
+ Gamma = g, so its local projected area-solid-angle measure alone contributes g2.
+
+  Result                                Power coefficient           Interpretation
+
+  Restricted high-spin Kerr             95.83047                    Global Class I screen integral with g ≤ 1.
+
+  Work retrograde                       96.45290                    Relaxed ray-wise envelope in the equatorial retrograde family.
+
+  Historical-scale benchmark            114.67909                   Restricted screen times the critical retrograde shift squared.
+
+  Uniform fourth-power benchmark        137.23498                   Same restricted screen times the fourth power of that critical
+                                                                    shift.
+
+  Direct r = 9 rotating shell           61.24008 local / 61.24208   Same rigid shell rated with independently integrated local and
+                                        screen                      asymptotic measures.
+
+ Power coefficients multiply pi sigma T4 rg2. The four shell controls agree within 0.0035% in power and gross
+ entropy at the finest integration. On the same r = 9 shell, substituting g2 for g4 gives 75.62506. The
+ 114.67909 benchmark explains the reported scale, and the missing E22 files leave the historical convention
+ unconfirmed.
+
+ Prograde criterion and counterexample
+ For stable or marginal equatorial prograde circular emitters in subextremal Kerr, the captured-ray g ≤ 1
+ condition has a spin transition at a* ≈ 0.9509791804. At a* = 0.5, a strictly captured equatorial ray gives g ≈
+ 1.08548. The proof combines a radial potential barrier with a single positive-root criterion. Inclined sampling
+ and inner-shell Class II runs extend the coverage. A global Kerr Class II ceiling remains open.
+
+
+
+
+DNUM WORK CP06 / Directive 08                                                                                                        1
+ Transport, controls and the ground analogue
+  Track                         Executed result                                       Evidence and limit
+
+  P02 polarized Compton         Klein-Nishina recoil, multiple scatterings and a      Conditional histogram comparison. Joint-angle
+  slab                          simplified disk-return boundary were implemented.     information in the simulation is richer than a
+                                For one pair of regimes, held-out spectral TV was     single distant line of sight. The largest
+                                0.055 and spectrum-angle TV was 0.342.                cold-beam polarization weakened for diffuse
+                                                                                      seed fields.
+
+  H25 GRMHD                     Two 30-snapshot windows from a public a* =            Later-window RMSE 0.229, against 0.209 for
+                                0.9375 MAD run. The frozen squared-flux fit selects   persistence and 3.478 for the old-window mean.
+                                a lag of 40 GM/c³.                                    Lag identifies a predictive association under the
+                                                                                      assumed model.
+
+  H25 stochastic control        Normalized jet RMS 0.120 without control, 0.034 at    Six forcing seeds. Authority defined in
+                                gain 4 with immediate feedback, and 0.168 with        normalized flux units. Watt-level intervention
+                                delay of one relaxation time.                         cost depends on actuator calibration.
+
+  P05 thermal model             The 1.85 m² training candidate failed one held-out    For the 1 kW similarity-scaled rig, fresh worst
+                                case. A 2.05 m² / 45 W/K revision passed 128 fresh    observations were 386.88 K and 79.19% fault
+                                holdouts and all 128 development corners.             work. Component curves and shroud boundary
+                                                                                      need measurement.
+
+ The hot Thomson extrapolation produced extremely heavy energy tails. The recoil-aware model reduced the
+ hot optically thicker disk-seed example to mean observed photon energy 0.148 mec2. These are local slab
+ controls. Curved transport, physical disk returns and independent Stokes validation remain qualification
+ gates.
+
+ Productivity and access
+ H23 keeps local event throughput, reference-time throughput, and destination energy in separate terms. In a
+ constrained-work control, changing the clock shifted the preferred radius within the sampled grid. H24
+ normalizes delivered output to a declared resource boundary and common accounting period. If delivery,
+ extraction and availability multiply, break-even requires delivery above overhead divided by extraction times
+ availability. The release includes resource-specific denominator definitions and parameterized surfaces.
+
+ Provenance and next qualification
+ PR #11 still ends at Claude's CP01–CP04 synthesis. The original E22–E25, C05 and P01 remain
+ inaccessible. This checkpoint prepares a private revised manuscript with a proof, adversarial audit, identified
+ literature and reproducibility records. Priority follow-ups are the original E22 convention, simultaneous Kerr
+ capacity with occupancy and torque, a second polarized transfer implementation, further GRMHD states and
+ measured thermal hardware.
+
+ GRMHD source: Dhruv, Prather, Wong and Gammie, ApJS 277, 16 (2025), doi:10.3847/1538-4365/adaea6. Public snapshot
+ URLs and byte ranges are in the archive.
+
+
+
+
+DNUM WORK CP06 / Directive 08                                                                                                          2
+

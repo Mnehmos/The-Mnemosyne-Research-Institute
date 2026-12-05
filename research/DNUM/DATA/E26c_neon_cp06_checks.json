@@ -1,0 +1,25 @@
+{
+ "delay_crit_K4": 0.4708196289360753,
+ "char_eq_residual_at_boundary": 6.887662211849341e-41,
+ "Re_root_td_x0.99": -0.013069526637148852,
+ "Re_root_td_x1.01": 0.012670852290723207,
+ "near_extremal": {
+  "1e-6": {
+   "x_isco_minus1_over_eps13": 0.8015594222503454,
+   "target": 0.7937005259840998,
+   "y_minus1_over_sqrt": 0.9998639635126578
+  },
+  "1e-9": {
+   "x_isco_minus1_over_eps13": 0.7944878204047763,
+   "target": 0.7937005259840998,
+   "y_minus1_over_sqrt": 0.9999956967314665
+  },
+  "1e-12": {
+   "x_isco_minus1_over_eps13": 0.7937792694872327,
+   "target": 0.7937005259840998,
+   "y_minus1_over_sqrt": 0.9999998639172828
+  }
+ },
+ "spin_specialisation_ratio": 1.6895011169024572,
+ "pump_exponent": 3.75
+}

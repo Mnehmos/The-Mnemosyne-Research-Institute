@@ -1,0 +1,120 @@
+ DNUM / WORK RESEARCH CONTINUATION
+
+
+ Checkpoint 08
+ Horizon bounds and orbital-cycle
+ engineering
+ Directive 10 / 4 December 2026 / Base commit 5ffa76a
+
+ P01 and the supplied NEON audit
+ NEON CP06 independently reproduces the seventh-degree polynomial and supplies two clean lemmas. The
+ revised private P01 draft incorporates both, adds a conventional introduction, explicit theorem statements, a
+ transition figure, and corrected references. The OpenAlex chain yielded 20 accessible forward and 43
+ backward records from the closest prior-art paper. The scoped search distinguishes the established critical
+ curve from the stable-family corollary. No external human referee has reviewed this manuscript.
+
+ Finite Kerr bound on an occupied horizon section
+ With explicit maximum source radius, bounded local speed and passive thermal occupation, one horizon
+ crossing per cell gives a finite outer bound for positive and negative Killing energy, angular momentum and
+ gross radiation entropy. It applies to Class II as well as Class I. The derivation uses the regular ingoing
+ horizon section and a conserved canonical momentum box. It deliberately overcounts inaccessible cells. It
+ leaves sharp simultaneous occupancy and net reservoir disposal open.
+
+ The Schwarzschild section audit independently reproduces Class I and II coefficients of 108 and 4 in units of
+ pi sigma T4 rg2, and 144 and 21.07132635 for gross entropy in pi sigma T3 rg2. Counting the outgoing and
+ returning crossings of the same trapped ray as separate final modes would count its horizon occupation
+ twice.
+
+ H29 / Full orbit against matched circular controls
+ At a* = 0.8, rp = 10 rg and ra = 22 rg, the 48-phase calculation closes periodic electricity and thermal
+ inventories on a distant clock. With the larger storage allowance and an 18% captured-energy requirement,
+ the eccentric schedule reaches 0.2785 units of uniform useful work, versus 0.2567 at equal circular binding
+ energy, 0.1399 in the distant circular control and 0.6122 at periapsis. With the smaller storage allowance it
+ falls below the binding-matched control.
+
+
+
+
+DNUM WORK CP08 / Directive 10                                                                                    1
+ Radiation capture and station recoil
+ At a*=0.998 and r=10 rg, zero horizon torque plus zero aggregate emitter axial and radial recoil drives the
+ single inward-face control to zero. Sharing equal area across outward and inward faces permits finite
+ throughput. The positive-Killing-power coefficient is 0.02615 for the tested prograde station and 0.02194 for
+ the equal-area counterrotating pair. The paired example demonstrates feasibility in the directional-mask
+ model. It does not improve on the tested prograde control. Individual station-keeping, support power and
+ mass costs remain unmeasured.
+
+ P02 / Kerr camera and returning radiation
+ The primary Kerr image uses vacuum Walker–Penrose polarization transport and a polarized,
+ multiple-scattering Klein–Nishina slab. A first equatorial-return ray kernel computes receiver angle and
+ redshift, then feeds a one-bounce local Compton closure. The idealized camera includes an optical blur,
+ unpolarized background and modulation response. It lacks full volume Kerr scattering, repeated disk returns,
+ independent polarized transfer validation and instrument-specific calibration.
+
+  Viewing geometry                               Spectrum TV            Spectrum + image TV     Including modulation TV
+
+  20°, a*=0.9                                    0.0271                 0.0399                  0.0401
+
+  70°, a*=0.9                                    0.0261                 0.1357                  0.1357
+
+  70°, with full test return admixture           0.0256                 0.1347                  0.1347
+
+ At 70° the replicate image TV was 0.0128 before adding the return. The spatial gain persists in this case,
+ while polarization adds little after angular averaging for this tested slab pair. In the idealized 300-photon test
+ at 70°, frozen templates achieved 70.1% balanced accuracy from energy and 99.3% from energy plus image
+ position. At 20° the corresponding scores were 68.5% and 77.6%. Detector counts, continuum and
+ optical-depth shifts are synthetic nuisance controls.
+
+ H30 / Select, schedule or intervene
+ Added 120 Illinois GRMHD snapshots from MAD −0.5, SANE −0.5 and MAD zero-spin runs. The fixed
+ squared-flux forecast did not beat persistence in any of these three added states at the tested leads. At a 60
+ GM/c³ lead in MAD −0.5, persistence RMSE was 0.0387 versus 0.0534 for squared flux. Passive,
+ scheduling and intervention comparisons use per-site normalized units. No normalization puts these sites on
+ an absolute delivered-power scale.
+
+ The abstract delay-control replay also changes rank with the input. With one relaxation-time delay and a
+ mismatched Smith predictor, the predictor aided MAD −0.5 relative to low gain, but degraded the zero-spin
+ MAD replay above the open-loop RMS. This is a scalar sensitivity experiment using exogenous forcing, not
+ a GRMHD intervention or a physical energy-cost estimate.
+
+
+
+
+DNUM WORK CP08 / Directive 10                                                                                         2
+ P05 / Fresh holdouts preserve a hardware blocker
+ Five prespecified 1 kW variants were each evaluated on 512 new simulated compound faults. All five failed
+ the useful work gate on the same case, zero-based index 52, while staying below 390 K. The 2.85 m² linear
+ pump and 3.05 m² cubic pump variants retained the earlier CP07 records and each passed 511/512 new
+ cases.
+
+  Candidate                                               Minimum useful work           Highest temperature
+
+  2.85 m² / 45 W/K / linear pump                          71.32%                        387.05 K
+
+  2.85 m² / 45 W/K / cubic pump                           69.70%                        387.04 K
+
+  3.05 m² / 45 W/K / cubic pump                           72.35%                        387.04 K
+
+ The ground-test package defines the common supply cap, measured mass comparisons, shroud and
+ calorimetry requirements, pump and conductance measurements, a preserved fault trace, and an itemized
+ quote request. Hardware procurement should use measured pump electricity, conductance and radiative
+ boundary curves rather than assume a linear or cubic pump law. The proposed rig remains unqualified.
+
+ H26 / Resource atlas limits
+ The archive provides 311 geometry points with separate spin stock, binding cost, common-clock
+ productivity, gross captured entropy, and radial stability proxies. The six-axis geometry-only Pareto front
+ contains 168 sampled points. It excludes extraction machinery, environmental damage, radial support and
+ reservoir conversion. It does not assign a single preferred host or establish a technosignature.
+
+ Reproducibility and scientific review
+ CP08 preserves the unmodified supplied NEON report, all earlier available research, raw numerical inputs,
+ exclusions, the orbital LP results, the camera and GRMHD outputs, and the thermal failure. The original
+ interrupted Claude E22–E25 and C05 remain unavailable. The P01 review draft is private. External referee
+ review, a sharp unrestricted Kerr Class II result, full coupled Kerr transport and physical component
+ measurements remain open.
+
+
+
+
+DNUM WORK CP08 / Directive 10                                                                                  3
+
