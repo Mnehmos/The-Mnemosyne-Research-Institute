@@ -1,0 +1,39 @@
+unguarded {'peak_Te': 456.33646057344106, 'peak_time_s': 4500.0, 'peak_Te_during_fault': 456.33646057344106, 'peak_Te_after_fault': 455.5558969521019, 's_above': 1192, 'fault_work_J': 899999999.9999957, 'fault_work_fraction': 0.9999999999999952, 'energy_residual_rel': 4.257615825621614e-10, 'final': [371.7033876210404, 343.1311229958648]}
+NEON_CP01_guard_keep0.72_G2.2e4_t30 {'peak_Te': 400.90860334367005, 'peak_time_s': 4500.0, 'peak_Te_during_fault': 400.90860334367005, 'peak_Te_after_fault': 400.83398960114073, 's_above': 784, 'fault_work_J': 656399999.9999987, 'fault_work_fraction': 0.7293333333333318, 'energy_residual_rel': 5.595696295481208e-10, 'final': [371.700826696782, 343.1290247476042]}
+NEON_CP02_keep0.58_G2.2e4_t30 {'peak_Te': 384.2417662822163, 'peak_time_s': 4512.0, 'peak_Te_during_fault': 383.99869693332994, 'peak_Te_after_fault': 384.2417662822163, 's_above': 0, 'fault_work_J': 534599999.99999607, 'fault_work_fraction': 0.5939999999999956, 'energy_residual_rel': 1.2192682183721795e-09, 'final': [371.69977874998773, 343.12816612852646]}
+NEON_CP02_keep0.95_G4.2e4_t30 {'peak_Te': 408.38291920752994, 'peak_time_s': 4510.0, 'peak_Te_during_fault': 407.8357096772682, 'peak_Te_after_fault': 408.38291920752994, 's_above': 923, 'fault_work_J': 856499999.9999938, 'fault_work_fraction': 0.9516666666666598, 'energy_residual_rel': 2.4034720750389646e-10, 'final': [371.70149995109443, 343.12957636745915]}
+max_keep|G=1.4e+04|t=0 0.5295364554352991
+max_keep|G=1.4e+04|t=30 0.5258977564035737
+max_keep|G=2.2e+04|t=0 0.6315230452635298
+max_keep|G=2.2e+04|t=30 0.6290073013525559
+max_keep|G=3.5e+04|t=0 0.7143000306562534
+max_keep|G=3.5e+04|t=30 0.7124545342637705
+max_keep|G=7.0e+04|t=0 0.798947066660349
+max_keep|G=7.0e+04|t=30 0.797664394555456
+min_G|keep=0.58|t=0 17463.512193758692
+min_G|keep=0.58|t=30 17696.817069368186
+min_G|keep=0.72|t=0 36357.09312884255
+min_G|keep=0.72|t=30 36800.36027267893
+min_G|keep=0.95|t=0 None
+min_G|keep=0.95|t=30 None
+min_G|keep=1.0|t=0 None
+min_G|keep=1.0|t=30 None
+min_G_fault_only|keep=0.95|t=30 223405.5159603838
+min_G_fault_only|keep=1.0|t=30 1166900.3546609522
+max_t_resp_s|keep=0.58|G=2.2e+04 67.8172119842016
+max_t_resp_s|keep=0.5|G=2.2e+04 67.83469222956586
+max_t_resp_s|keep=0.95|G=7.0e+04 None
+max_t_resp_s|keep=0.72|G=3.5e+04 None
+fixed_shed_at_threshold_G2.2e4 {'keep': 0.6290073013525559, 'peak_Te': 389.92408464739094, 'peak_time_s': 4501.0, 'peak_Te_during_fault': 389.92167699319157, 'peak_Te_after_fault': 389.92408464739094, 's_above': 0, 'fault_work_J': 576689115.8245363, 'fault_work_fraction': 0.6407656842494848, 'energy_residual_rel': 1.5321254477678487e-10, 'final': [371.7001577953781, 343.12847669368796]}
+keep0.95_G1.0e+06_capped_recovery {'peak_Te': 390.0, 'peak_time_s': 4508.0, 'peak_Te_during_fault': 386.75940144604186, 'peak_Te_after_fault': 390.0, 's_above': 0, 'fault_work_J': 856499999.9999893, 'fault_work_fraction': 0.9516666666666548, 'energy_residual_rel': 2.4000485803157167e-10, 'final': [371.70038847243126, 343.12866569538915]}
+keep0.95_G1.0e+06_capped_recovery+thermostat {'peak_Te': 390.0, 'peak_time_s': 4431.0, 'peak_Te_during_fault': 390.0, 'peak_Te_after_fault': 390.0, 's_above': 0, 'fault_work_J': 899508376.2044338, 'fault_work_fraction': 0.9994537513382598, 'energy_residual_rel': 5.241719138594325e-10, 'final': [371.70040448414954, 343.12867881434227]}
+keep0.95_G7.0e+04_capped_recovery {'peak_Te': 399.0937393508923, 'peak_time_s': 4500.0, 'peak_Te_during_fault': 399.0937393508923, 'peak_Te_after_fault': 398.8247195903079, 's_above': 642, 'fault_work_J': 856499999.9999974, 'fault_work_fraction': 0.9516666666666638, 'energy_residual_rel': 4.212366620003024e-10, 'final': [371.700412322216, 343.1286852363404]}
+keep0.95_G7.0e+04_capped_recovery+thermostat {'peak_Te': 390.0, 'peak_time_s': 3831.0, 'peak_Te_during_fault': 390.0, 'peak_Te_after_fault': 390.0, 's_above': 0, 'fault_work_J': 790224461.7342838, 'fault_work_fraction': 0.8780271797047597, 'energy_residual_rel': 1.3819618183403637e-10, 'final': [371.7003484203728, 343.12863287935465]}
+keep0.72_G3.5e+04_capped_recovery {'peak_Te': 390.0, 'peak_time_s': 4505.0, 'peak_Te_during_fault': 389.40725412714414, 'peak_Te_after_fault': 390.0, 's_above': 0, 'fault_work_J': 656399999.9999982, 'fault_work_fraction': 0.7293333333333314, 'energy_residual_rel': 8.464217276815459e-10, 'final': [371.70027494357186, 343.12857267726946]}
+keep0.72_G3.5e+04_capped_recovery+thermostat {'peak_Te': 390.0, 'peak_time_s': 3741.0, 'peak_Te_during_fault': 390.0, 'peak_Te_after_fault': 390.0, 's_above': 0, 'fault_work_J': 689062797.0309851, 'fault_work_fraction': 0.7656253300344279, 'energy_residual_rel': 1.549510730611288e-10, 'final': [371.70028032284716, 343.128577084696]}
+conductance_boost_keep1.0 {'G_b': None, 'peak_Te': 405.32240280399986, 'peak_time_s': 4519.0, 'peak_Te_during_fault': 403.12840366939326, 'peak_Te_after_fault': 405.32240280399986, 's_above': 867, 'fault_work_J': 899999999.9999974, 'fault_work_fraction': 0.9999999999999971, 'energy_residual_rel': 5.602656016157377e-10, 'final': [371.7013783845731, 343.1294767639688]}
+ideal_thermostat_G1.4e+04_t30 {'peak_Te': 390.00000000000006, 'peak_time_s': 4500.0, 'peak_Te_during_fault': 390.00000000000006, 'peak_Te_after_fault': 389.8367326510106, 's_above': 1, 'fault_work_J': 503694451.8683192, 'fault_work_fraction': 0.5596605020759102, 'energy_residual_rel': 1.2279185403408556e-09, 'final': [371.6999416208158, 343.1282995743204]}
+ideal_thermostat_G2.2e+04_t30 {'peak_Te': 390.0031650016669, 'peak_time_s': 4501.0, 'peak_Te_during_fault': 390.0, 'peak_Te_after_fault': 390.0031650016669, 's_above': 2, 'fault_work_J': 599848248.3128818, 'fault_work_fraction': 0.6664980536809798, 'energy_residual_rel': 6.137672445650501e-10, 'final': [371.7001644299808, 343.128482129648]}
+ideal_thermostat_G3.5e+04_t30 {'peak_Te': 391.2517713999627, 'peak_time_s': 4520.0, 'peak_Te_during_fault': 390.0, 'peak_Te_after_fault': 391.2517713999627, 's_above': 52, 'fault_work_J': 689062797.0309851, 'fault_work_fraction': 0.7656253300344279, 'energy_residual_rel': 7.637816154361139e-10, 'final': [371.70035473978294, 343.12863805706587]}
+{'reference_peak': 400.90860334367005, 'dPeak_per_10pct_C_e': -0.32527056338972216, 'dPeak_per_10pct_C_r': -0.11789011243922687, 'dPeak_per_10pct_G_fault': -0.008017763627321983, 'dPeak_per_10pct_eps_fault': -8.407031609376304, 'dPeak_per_10pct_leak_fault': 3.5108270340135164, 'dPeak_per_10pct_A_r': -5.346912656007476, 'dPeak_per_10s_response': 0.08024570156783284}
+done

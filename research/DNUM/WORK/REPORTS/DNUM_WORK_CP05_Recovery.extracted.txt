@@ -1,0 +1,186 @@
+D N U M / WORK C ON TIN U ATION
+
+
+Checkpoint 05 recovery and
+qualification
+Claude lineage · commit 5f08afa · 4 December 2026
+
+
+Recovery
+Draft PR #11 and the Claude branch point to the same remote commit. The checkout recovers
+original historical CP01–03, Claude CP01–04 with source, raw records, counterexamples and
+PDFs, and the CP01–04 session synthesis. NEON CP01–03 and supplied CP05 are available.
+NEON CP04 was never supplied. Seven archival digests and 22 inherited tests passed. The
+interrupted working tree was inaccessible. E22–E25, their raw JSON, C05, the original P01 draft,
+the original CP05 report and a CP05 commit or PDF were absent from the accessible PR history.
+The handoff figure remains evidence of what was reported. This report documents a
+continuation on the recovered branch.
+
+
+Clock correction verified
+For a stationary circular emitter, 𝐸 = −𝑝 , 𝐿 = 𝑝 , 𝛤 = 𝑑𝜏/𝑑𝑡, and 𝐸 − 𝛺𝐿 = 𝛤𝐸 . Thus the
+                                           𝑡        𝜙                        loc
+
+
+captured Killing-energy rate per distant second is 𝛤 times the reported rate per emitter
+second. This is separate from the energy shift 𝑔 = 𝐸/𝐸 . On the inherited E17 grid the peak
+                                                        loc
+
+shifts from 3 to 4.5 𝑟 . With an independently implemented quartic classifier, 384,000 directions
+                    𝑔
+
+
+per radius, and 0.05 𝑟 spacing around the peaks, the maxima are 3.30 and 4.45 𝑟 . Distant rate
+                        𝑔                                                          𝑔
+
+
+per unit area at the peak is 0.548 𝜎𝑇 /𝜋. On the original grid the gain over ISCO is about 77-fold
+                                     4
+
+
+
+per distant second, versus 11.4-fold per proper second. The calculation fixes local
+temperature, orbit family and orientation criterion. It gives no lifecycle optimum.
+
+
+
+
+Left: a one-sided Lambert plate oriented for projected geometric capture, 𝑎 = 0.998. Right:
+                                                                              *
+
+
+ideal state feedback, 30-second detection delay, 10% additional relative emissivity loss and
+pump heat scaled with conductance.
+
+
+
+
+                                                                                            DNUM / 1
+Radiative bounds and thermodynamic accounting
+Quantity                    Result          Qualification
+
+Schwarzschild Class I /     108𝜋/4𝜋         Exact ideal-static units of 𝜎𝑇 𝑟 .
+                                                                          4   2
+                                                                              𝑔
+
+
+II energy
+
+Schwarzschild Class I /     144𝜋/21.0713𝜋   Exact gross radiative entropy in units of 𝜎𝑇 𝑟 .
+                                                                                        3   2
+                                                                                            𝑔
+
+
+II entropy
+
+Kerr Class I at 𝑎 = 0.998
+                *
+                            95.83047𝜋       Independent shadow quadrature with 𝑔 ≤ 1.
+
+K1 prograde capture         𝑔 ≤ 1           Radial barrier and circular-clock inequality at the stated spin.
+
+Retrograde Class I          96.45𝜋          Computed relaxed equatorial ray-wise envelope with a fixed
+                                            screen measure and bolometric 𝑔 weighting.
+                                                                                  4
+
+
+
+
+Retrograde rays exceed 𝑔 = 1 (sampled 𝑔     = 1.09374). Multiplying the restricted ceiling by the
+                                                max
+
+square of that sampled maximum gives about 114.6𝜋, consistent in scale with the historical
+114.7𝜋. The absent E22 source prevents establishing its normalization. On the fixed Killing-
+
+normalized screen the bolometric weight is 𝑔 , and replacing all ray-wise shifts by one peak
+                                                      4
+
+
+
+gives a different, looser uniform bound. A moving-plane control at 0.9𝑐 reproduces the local-
+frame energy and entropy flux when the same fixed-screen mapping is used. The computed
+96.45𝜋 relaxes radiator placement and occultation. It is neither a full K2 result nor a
+
+constructed infrastructure capacity.
+
+Escaping power, horizon Killing power, angular momentum, black hole entropy increase and
+reservoir heat removal require distinct ledgers. For classical horizon-crossing rays 𝐸 − 𝛺 𝐿 ≥ 0      𝐻
+
+
+is the relevant horizon budget even when 𝐸 is negative. Absorbed external radiation and re-
+emission enter net heat disposal. The gross calculation assumes vacuum geometric optics and
+passive thermal occupation.
+
+
+
+
+                                                                                                     DNUM / 2
+Other executed checks
+Compton filtering. W03 extends the recovered single-scattering Thomson kernel across six
+temperatures and six bulk speeds, three seeds and 200,000 samples per cell. At held-out 𝛾 = 3
+and 6, relative RMS errors were 14.2% (beam), 16.7% (Lambertian) and 17.3% (isotropic).
+Static extrapolation errors were 54.9–64.9%. This qualifies a low-dimensional approximation
+on this grid. The missing polarized E23 implementation and realistic plasma transport remain
+open.
+
+Human thermal engineering. The ideal-state model allows at most 58.1% fault work at 22
+kW/K and 69.3% at 45 kW/K for 1,447 m under the specified compound fault. At 45 kW/K,
+                                         2
+
+
+
+1,580.3 m reaches 75% with exact states and zero control margin. The passive sizing
+            2
+
+
+
+benchmark retains the same thermal masses, illumination and initial steady-state convention.
+A ground analogue should match normalized thermal time constants and disturbance ratios,
+measure pump-power curves, and demonstrate both 390 K and 75% gates on withheld
+disturbances. No hardware test was performed.
+
+Flux control and economics. A scalar flux model with 𝑃 /𝑃 = ( 1 + 𝑥 ) lowered RMS
+                                                           jet   0
+                                                                          2
+
+
+
+
+variations from 9.86% to 2.74% at gain 4 with zero delay. At delay 0.75 flux relaxation times it
+raised variations to 11.98%. The linear delay limit is 0.471 for gain 4. The model assumes an
+external flux actuator and fixed spin. It establishes no energy leverage in watts. For matched
+useful output, compare each candidate’s annualized capital, supply, operating and
+maintenance cost using the same clock, reliability and lifetime. Natural throughput substitutes
+for hardware only where the saved lifecycle cost exceeds the access, regulation and delivery
+costs. These inputs remain unmeasured. In the W07 Sgr A* scale example, a 300 K plate at
+4.5𝑟 delivers roughly 80 W/m of captured Killing power per distant second. At the ISCO the
+                             2
+   𝑔
+
+
+corresponding rate is roughly 1 W/m . A target of 10 W extrapolates to 1.25 × 10 versus
+                                     2              22                           20
+
+
+       21
+9.62 × 10 m . This compares plate area at fixed temperature. It supplies neither infrastructure
+                2
+
+
+
+cost nor evidence that either area can be placed without occlusion.
+
+
+Next qualification
+Reconcile the historical E22 normalization and C05 with the fixed-screen calculation, then test
+the screen-to-local Jacobian with a direct emitting world tube and extend it to inclined
+emitters. For conventional astrophysics, prioritize held-out polarimetric modeling of plunging-
+region heating and flux-response calibration using GRMHD time series. Retain natural
+alternatives in comparative observations. Detection of an astrophysical feature and attribution
+of its origin remain separate.
+
+
+
+
+                                                                                         DNUM / 3
+

@@ -1,0 +1,235 @@
+{
+ "experiment": "E34",
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "A_check_static_vs_analytic": {
+  "3.5": 1.7101497016835943e-06,
+  "6.0": 8.90593273739082e-07,
+  "10.0": 2.6224235731078793e-06
+ },
+ "A_radiators": {
+  "r=2.5|static": {
+   "v_local": 0.0,
+   "number_captured": 0.6843875,
+   "energy_captured_static_frame": 0.6843875,
+   "killing_energy_emitted_per_emitted_energy": 0.44721359549995787,
+   "shadow_fraction": 0.6843875,
+   "background_absorbed_rel_far": 7.890312500000005,
+   "convergence_number_captured": 8.249999999998536e-05
+  },
+  "r=3.5|static": {
+   "v_local": 0.0,
+   "number_captured": 0.3823225,
+   "energy_captured_static_frame": 0.3823225,
+   "killing_energy_emitted_per_emitted_energy": 0.6546536707079772,
+   "shadow_fraction": 0.3823225,
+   "background_absorbed_rel_far": 3.3629108333333333,
+   "convergence_number_captured": 2.500000000016378e-06
+  },
+  "r=3.5|orbit": {
+   "v_local": 0.8164965809277261,
+   "number_captured": 0.30661,
+   "energy_captured_static_frame": 0.2517932131077082,
+   "killing_energy_emitted_per_emitted_energy": 1.133893419027682,
+   "shadow_fraction": 0.306615,
+   "background_absorbed_rel_far": 12.530533759378988,
+   "convergence_number_captured": 1.0000000000010001e-05
+  },
+  "r=4.0|static": {
+   "v_local": 0.0,
+   "number_captured": 0.30234625,
+   "energy_captured_static_frame": 0.30234625,
+   "killing_energy_emitted_per_emitted_energy": 0.7071067811865476,
+   "shadow_fraction": 0.30234625,
+   "background_absorbed_rel_far": 2.790615,
+   "convergence_number_captured": 3.6249999999959925e-05
+  },
+  "r=4.0|orbit": {
+   "v_local": 0.7071067811865475,
+   "number_captured": 0.240075,
+   "energy_captured_static_frame": 0.1926566315094082,
+   "killing_energy_emitted_per_emitted_energy": 0.9999999999999998,
+   "shadow_fraction": 0.24006625,
+   "background_absorbed_rel_far": 6.622869023189866,
+   "convergence_number_captured": 1.4999999999987246e-05
+  },
+  "r=5.0|static": {
+   "v_local": 0.0,
+   "number_captured": 0.2033525,
+   "energy_captured_static_frame": 0.2033525,
+   "killing_energy_emitted_per_emitted_energy": 0.7745966692414834,
+   "shadow_fraction": 0.2033525,
+   "background_absorbed_rel_far": 2.2129097222222227,
+   "convergence_number_captured": 1.7500000000003624e-05
+  },
+  "r=5.0|orbit": {
+   "v_local": 0.5773502691896258,
+   "number_captured": 0.16495875,
+   "energy_captured_static_frame": 0.13418656921117633,
+   "killing_energy_emitted_per_emitted_energy": 0.9486832980505139,
+   "shadow_fraction": 0.16496625,
+   "background_absorbed_rel_far": 3.7327749612717867,
+   "convergence_number_captured": 4.625000000002544e-05
+  },
+  "r=6.0|static": {
+   "v_local": 0.0,
+   "number_captured": 0.1464475,
+   "energy_captured_static_frame": 0.1464475,
+   "killing_energy_emitted_per_emitted_energy": 0.816496580927726,
+   "shadow_fraction": 0.1464475,
+   "background_absorbed_rel_far": 1.9204931249999997,
+   "convergence_number_captured": 2.7500000000013625e-05
+  },
+  "r=6.0|orbit": {
+   "v_local": 0.5,
+   "number_captured": 0.1220475,
+   "energy_captured_static_frame": 0.1017941534265625,
+   "killing_energy_emitted_per_emitted_energy": 0.9428090415820634,
+   "shadow_fraction": 0.12202,
+   "background_absorbed_rel_far": 2.7962490684651264,
+   "convergence_number_captured": 4.750000000000587e-05
+  },
+  "r=8.0|static": {
+   "v_local": 0.0,
+   "number_captured": 0.08660125,
+   "energy_captured_static_frame": 0.08660125,
+   "killing_energy_emitted_per_emitted_energy": 0.8660254037844386,
+   "shadow_fraction": 0.08660125,
+   "background_absorbed_rel_far": 1.6238200000000003,
+   "convergence_number_captured": 1.250000000008189e-06
+  },
+  "r=8.0|orbit": {
+   "v_local": 0.4082482904638631,
+   "number_captured": 0.07524875,
+   "energy_captured_static_frame": 0.06539392117511594,
+   "killing_energy_emitted_per_emitted_energy": 0.9486832980505139,
+   "shadow_fraction": 0.07523875,
+   "background_absorbed_rel_far": 2.064622998914148,
+   "convergence_number_captured": 3.374999999999906e-05
+  },
+  "r=10.0|static": {
+   "v_local": 0.0,
+   "number_captured": 0.05728375,
+   "energy_captured_static_frame": 0.05728375,
+   "killing_energy_emitted_per_emitted_energy": 0.8944271909999159,
+   "shadow_fraction": 0.05728375,
+   "background_absorbed_rel_far": 1.4729941406249998,
+   "convergence_number_captured": 1.3749999999999873e-05
+  },
+  "r=10.0|orbit": {
+   "v_local": 0.35355339059327373,
+   "number_captured": 0.0511825,
+   "energy_captured_static_frame": 0.045734051315553914,
+   "killing_energy_emitted_per_emitted_energy": 0.9561828874675149,
+   "shadow_fraction": 0.05117625,
+   "background_absorbed_rel_far": 1.757128429599926,
+   "convergence_number_captured": 7.500000000000562e-06
+  },
+  "r=20.0|static": {
+   "v_local": 0.0,
+   "number_captured": 0.01542125,
+   "energy_captured_static_frame": 0.01542125,
+   "killing_energy_emitted_per_emitted_energy": 0.9486832980505138,
+   "shadow_fraction": 0.01542125,
+   "background_absorbed_rel_far": 1.2155293209876543,
+   "convergence_number_captured": 2.8750000000000997e-05
+  },
+  "r=20.0|orbit": {
+   "v_local": 0.23570226039551587,
+   "number_captured": 0.014605,
+   "energy_captured_static_frame": 0.013828720330006017,
+   "killing_energy_emitted_per_emitted_energy": 0.9761870601839528,
+   "shadow_fraction": 0.0145975,
+   "background_absorbed_rel_far": 1.3112246148649993,
+   "convergence_number_captured": 0.0
+  },
+  "r=50.0|static": {
+   "v_local": 0.0,
+   "number_captured": 0.00259625,
+   "energy_captured_static_frame": 0.00259625,
+   "killing_energy_emitted_per_emitted_energy": 0.9797958971132712,
+   "shadow_fraction": 0.00259625,
+   "background_absorbed_rel_far": 1.0822523328993057,
+   "convergence_number_captured": 1.249999999999949e-06
+  },
+  "r=50.0|orbit": {
+   "v_local": 0.14433756729740646,
+   "number_captured": 0.00254375,
+   "energy_captured_static_frame": 0.0024911554763802,
+   "killing_energy_emitted_per_emitted_energy": 0.9901643964084418,
+   "shadow_fraction": 0.00254125,
+   "background_absorbed_rel_far": 1.1129760022098518,
+   "convergence_number_captured": 6.250000000000179e-06
+  }
+ },
+ "B_nested": {
+  "TDE rate=1e-05/yr|eta=0.057": {
+   "mean_mdot_kg_s": 3.151253580753923e+17,
+   "mean_power_W": 1.6143571208728512e+33,
+   "mean_power_Lsun": 4217233.858079549
+  },
+  "TDE rate=1e-05/yr|eta=0.321": {
+   "mean_mdot_kg_s": 3.151253580753923e+17,
+   "mean_power_W": 9.091379575441848e+33,
+   "mean_power_Lsun": 23749685.411290094
+  },
+  "TDE rate=0.0001/yr|eta=0.057": {
+   "mean_mdot_kg_s": 3.151253580753923e+18,
+   "mean_power_W": 1.6143571208728516e+34,
+   "mean_power_Lsun": 42172338.5807955
+  },
+  "TDE rate=0.0001/yr|eta=0.321": {
+   "mean_mdot_kg_s": 3.151253580753923e+18,
+   "mean_power_W": 9.091379575441847e+34,
+   "mean_power_Lsun": 237496854.1129009
+  },
+  "Bondi|warm ISM (0.3 cm^-3, 8000 K, 40 km/s)|M=10": {
+   "mdot_kg_s": 203721676.51971242,
+   "power_eta_0p1_W": 1.830959117930383e+24,
+   "eddington_ratio": 1.4561611663969584e-08
+  },
+  "Bondi|warm ISM (0.3 cm^-3, 8000 K, 40 km/s)|M=1000": {
+   "mdot_kg_s": 2037216765197.1243,
+   "power_eta_0p1_W": 1.8309591179303827e+28,
+   "eddington_ratio": 1.4561611663969583e-06
+  },
+  "Bondi|molecular cloud (1e3, 20 K, 5 km/s)|M=10": {
+   "mdot_kg_s": 371472216072966.6,
+   "power_eta_0p1_W": 3.338625779524209e+30,
+   "eddington_ratio": 0.026552079517592888
+  },
+  "Bondi|molecular cloud (1e3, 20 K, 5 km/s)|M=1000": {
+   "mdot_kg_s": 3.7147221607296666e+18,
+   "power_eta_0p1_W": 3.338625779524209e+34,
+   "eddington_ratio": 2.655207951759289
+  },
+  "Bondi|Galactic-centre hot gas (100, 1e7 K, 100 km/s)|M=10": {
+   "mdot_kg_s": 115568682.92865165,
+   "power_eta_0p1_W": 1.0386795228191891e+24,
+   "eddington_ratio": 8.260614727272871e-09
+  },
+  "Bondi|Galactic-centre hot gas (100, 1e7 K, 100 km/s)|M=1000": {
+   "mdot_kg_s": 1155686829286.5164,
+   "power_eta_0p1_W": 1.038679522819189e+28,
+   "eddington_ratio": 8.260614727272871e-07
+  },
+  "Bondi|dense core (1e5, 20 K, 1 km/s)|M=10": {
+   "mdot_kg_s": 3.505165001881741e+18,
+   "power_eta_0p1_W": 3.1502851977682614e+34,
+   "eddington_ratio": 250.542075087431
+  },
+  "Bondi|dense core (1e5, 20 K, 1 km/s)|M=1000": {
+   "mdot_kg_s": 3.505165001881741e+22,
+   "power_eta_0p1_W": 3.150285197768262e+38,
+   "eddington_ratio": 25054.207508743104
+  },
+  "encounter within 1 AU (n=1e6/pc3, sigma=100 km/s)": {
+   "rate_per_object_per_yr": 2.2294357852153654e-08,
+   "mean_interval_yr": 44854397.98856548
+  },
+  "encounter within 100 AU (n=1e6/pc3, sigma=100 km/s)": {
+   "rate_per_object_per_yr": 7.699319324116595e-05,
+   "mean_interval_yr": 12988.161133513424
+  }
+ }
+}

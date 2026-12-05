@@ -1,0 +1,332 @@
+{
+ "experiment": "E59",
+ "python": "3.13.18",
+ "idrissov_check_R_crit_q0": 2.3703931482397667,
+ "A_q_to_1": {
+  "DEC": [
+   {
+    "q": 0.0,
+    "x_min": 2.0833333333263724,
+    "C": 0.9600000000032076,
+    "p_over_sigma": 1.000000000050119,
+    "continuum_pt_over_rho": 6.000000000501191,
+    "lapse_jump": 5.000000000200476,
+    "exponent_ln1q_over_lnj": null,
+    "continuum_exponent": 0.08333333332637236
+   },
+   {
+    "q": 0.5,
+    "x_min": 2.1608919423801085,
+    "C": 0.9255437353323209,
+    "p_over_sigma": 0.999999999875449,
+    "continuum_pt_over_rho": 3.107675826417373,
+    "lapse_jump": 2.686140661401548,
+    "exponent_ln1q_over_lnj": 0.7014910908324994,
+    "continuum_exponent": 0.16089194238010848
+   },
+   {
+    "q": 0.9,
+    "x_min": 2.3879461848203603,
+    "C": 0.8375398125441657,
+    "p_over_sigma": 0.9999999999539091,
+    "continuum_pt_over_rho": 1.2888385543255871,
+    "lapse_jump": 1.2310708435058622,
+    "exponent_ln1q_over_lnj": 0.5068226290142014,
+    "continuum_exponent": 0.38794618482036014
+   },
+   {
+    "q": 0.98,
+    "x_min": 2.4755047417381855,
+    "C": 0.8079160448691737,
+    "p_over_sigma": 0.9999999999227487,
+    "continuum_pt_over_rho": 1.0515142250154506,
+    "lapse_jump": 1.0412113800767049,
+    "exponent_ln1q_over_lnj": 0.5002549322289802,
+    "continuum_exponent": 0.4755047417381854
+   },
+   {
+    "q": 0.995,
+    "x_min": 2.4937813270801357,
+    "C": 0.8019949376803284,
+    "p_over_sigma": 1.0000000001204083,
+    "continuum_pt_over_rho": 1.0125939815436866,
+    "lapse_jump": 1.0100751851376577,
+    "exponent_ln1q_over_lnj": 0.5000157028129869,
+    "continuum_exponent": 0.49378132708013567
+   },
+   {
+    "q": 0.999,
+    "x_min": 2.4987512505979455,
+    "C": 0.8003997995084163,
+    "p_over_sigma": 1.0000000000510527,
+    "continuum_pt_over_rho": 1.0025037519215392,
+    "lapse_jump": 1.002003001496346,
+    "exponent_ln1q_over_lnj": 0.5000006255991405,
+    "continuum_exponent": 0.4987512505979453
+   }
+  ],
+  "causal_stable": [
+   {
+    "q": 0.0,
+    "x_min": 2.370393148593096,
+    "C": 0.8437418920093757,
+    "p_over_sigma": 0.3824391232529989,
+    "continuum_pt_over_rho": 1.3499169784840879,
+    "lapse_jump": 2.5297564930119956,
+    "exponent_ln1q_over_lnj": null,
+    "continuum_exponent": 0.370393148593096
+   },
+   {
+    "q": 0.5,
+    "x_min": 2.52310272374703,
+    "C": 0.7926748210353575,
+    "p_over_sigma": 0.45667032261183654,
+    "continuum_pt_over_rho": 0.9558352065507455,
+    "lapse_jump": 1.7063617474326749,
+    "exponent_ln1q_over_lnj": 1.2971455169131163,
+    "continuum_exponent": 0.52310272374703
+   },
+   {
+    "q": 0.9,
+    "x_min": 2.8611670269301115,
+    "C": 0.6990154650796111,
+    "p_over_sigma": 0.4982515932075569,
+    "continuum_pt_over_rho": 0.5806074598355213,
+    "lapse_jump": 1.1100644053090831,
+    "exponent_ln1q_over_lnj": 1.009026019335168,
+    "continuum_exponent": 0.8611670269301114
+   },
+   {
+    "q": 0.98,
+    "x_min": 2.970417165666518,
+    "C": 0.6733061009466761,
+    "p_over_sigma": 0.49994231955146423,
+    "continuum_pt_over_rho": 0.5152423284439551,
+    "lapse_jump": 1.0204015808864257,
+    "exponent_ln1q_over_lnj": 1.0003194033551692,
+    "continuum_exponent": 0.9704171656665179
+   },
+   {
+    "q": 0.995,
+    "x_min": 2.992279319165717,
+    "C": 0.6683868003865441,
+    "p_over_sigma": 0.5001200692272142,
+    "continuum_pt_over_rho": 0.503890376774543,
+    "lapse_jump": 1.005026272062323,
+    "exponent_ln1q_over_lnj": 0.9997724823310419,
+    "continuum_exponent": 0.9922793191657169
+   },
+   {
+    "q": 0.999,
+    "x_min": 2.9969276518516983,
+    "C": 0.6673501106255498,
+    "p_over_sigma": 0.5007881836388424,
+    "continuum_pt_over_rho": 0.5015409082808544,
+    "lapse_jump": 1.0010025792340016,
+    "exponent_ln1q_over_lnj": 0.9984266143770646,
+    "continuum_exponent": 0.9969276518516981
+   }
+  ],
+  "collisionless": [
+   {
+    "q": 0.0,
+    "x_min": 4.264605921351845,
+    "C": 0.46897650964336146,
+    "p_over_sigma": 0.09307031571543328,
+    "continuum_pt_over_rho": 0.22078896610034804,
+    "lapse_jump": 1.372281262861733,
+    "exponent_ln1q_over_lnj": null,
+    "continuum_exponent": 2.264605921351845
+   },
+   {
+    "q": 0.5,
+    "x_min": 4.789949485190449,
+    "C": 0.41754093778725515,
+    "p_over_sigma": 0.11826128251181545,
+    "continuum_pt_over_rho": 0.1792147143359009,
+    "lapse_jump": 1.1655168075458209,
+    "exponent_ln1q_over_lnj": 4.525505105617807,
+    "continuum_exponent": 2.7899494851904483
+   },
+   {
+    "q": 0.9,
+    "x_min": 5.7098383627345966,
+    "C": 0.3502726124531038,
+    "p_over_sigma": 0.1248063387954574,
+    "continuum_pt_over_rho": 0.13477676144128284,
+    "lapse_jump": 1.0266015315479093,
+    "exponent_ln1q_over_lnj": 4.013143346891284,
+    "continuum_exponent": 3.709838362734596
+   },
+   {
+    "q": 0.98,
+    "x_min": 5.939868605915781,
+    "C": 0.33670778474933105,
+    "p_over_sigma": 0.12500893081519537,
+    "continuum_pt_over_rho": 0.12690778551580154,
+    "lapse_jump": 1.005063491945292,
+    "exponent_ln1q_over_lnj": 3.9999693104057803,
+    "continuum_exponent": 3.9398686059157813
+   },
+   {
+    "q": 0.995,
+    "x_min": 5.967143967549835,
+    "C": 0.33516871905157314,
+    "p_over_sigma": 0.12556221172681184,
+    "continuum_pt_over_rho": 0.12603525460378168,
+    "lapse_jump": 1.001259559301221,
+    "exponent_ln1q_over_lnj": 3.9821054500902338,
+    "continuum_exponent": 3.967143967549835
+   },
+   {
+    "q": 0.999,
+    "x_min": 5.713428357643405,
+    "C": 0.35005252097445255,
+    "p_over_sigma": 0.1345429238755613,
+    "continuum_pt_over_rho": 0.13464646462637214,
+    "lapse_jump": 1.000269256679673,
+    "exponent_ln1q_over_lnj": 3.716286721110275,
+    "continuum_exponent": 3.713428357643405
+   }
+  ],
+  "predicted_C_limits": {
+   "DEC": 0.8,
+   "null tangential (Einstein cluster v=c)": 0.6666666666666666,
+   "stable circular geodesics": 0.3333333333333333
+  }
+ },
+ "B_E52_vs_bound": {
+  "DEC|D=10": {
+   "C_used": 0.8003997995084163,
+   "M_bound_Msun": 0.0005716415635977051,
+   "M_E52_Msun": 0.0008568014451735583,
+   "ratio_E52_over_bound": 1.4988438555467525
+  },
+  "DEC|D=100": {
+   "C_used": 0.8003997995084163,
+   "M_bound_Msun": 0.001802499068961484,
+   "M_E52_Msun": 0.0027360048126585193,
+   "ratio_E52_over_bound": 1.5178952709445104
+  },
+  "DEC|D=1000": {
+   "C_used": 0.8003997995084163,
+   "M_bound_Msun": 0.005683636566170887,
+   "M_E52_Msun": 0.008616243271422507,
+   "ratio_E52_over_bound": 1.5159736501637966
+  },
+  "causal_stable|D=10": {
+   "C_used": 0.6673501106255498,
+   "M_bound_Msun": 0.0012959783978931337,
+   "M_E52_Msun": 0.002279418549184559,
+   "ratio_E52_over_bound": 1.7588399257967569
+  },
+  "causal_stable|D=100": {
+   "C_used": 0.6673501106255498,
+   "M_bound_Msun": 0.012868425552688604,
+   "M_E52_Msun": 0.022806122311579184,
+   "ratio_E52_over_bound": 1.772254283805084
+  },
+  "causal_stable|D=1000": {
+   "C_used": 0.6673501106255498,
+   "M_bound_Msun": 0.12777711146597684,
+   "M_E52_Msun": 0.22818065382365937,
+   "ratio_E52_over_bound": 1.7857709507263118
+  },
+  "collisionless|D=10": {
+   "C_used": 0.35005252097445255,
+   "M_bound_Msun": 0.2752443150537858,
+   "M_E52_Msun": 1.1234540767377066,
+   "ratio_E52_over_bound": 4.081661328838603
+  },
+  "collisionless|D=100": {
+   "C_used": 0.35005252097445255,
+   "M_bound_Msun": 1422.809366022419,
+   "M_E52_Msun": 11441.872846914206,
+   "ratio_E52_over_bound": 8.04174692699761
+  },
+  "collisionless|D=1000": {
+   "C_used": 0.35005252097445255,
+   "M_bound_Msun": 7354871.222846257,
+   "M_E52_Msun": 114658591.21261358,
+   "ratio_E52_over_bound": 15.589476380830762
+  }
+ },
+ "C_continuum": {
+  "C=0.8000|Rout/Rc=10": {
+   "D": 223.60679774997936,
+   "M_over_Rc": 4.0,
+   "bound_M_over_Rc": 4.000000000000002
+  },
+  "C=0.8000|Rout/Rc=1000": {
+   "D": 2236067.977499792,
+   "M_over_Rc": 400.0,
+   "bound_M_over_Rc": 399.99999999999955
+  },
+  "C=0.8000|Rout/Rc=1e+06": {
+   "D": 2236067977499.799,
+   "M_over_Rc": 400000.0,
+   "bound_M_over_Rc": 399999.99999999953
+  },
+  "C=0.6667|Rout/Rc=10": {
+   "D": 17.320508075688757,
+   "M_over_Rc": 3.333333333333333,
+   "bound_M_over_Rc": 3.3333333333333326
+  },
+  "C=0.6667|Rout/Rc=1000": {
+   "D": 1732.0508075688733,
+   "M_over_Rc": 333.3333333333333,
+   "bound_M_over_Rc": 333.3333333333331
+  },
+  "C=0.6667|Rout/Rc=1e+06": {
+   "D": 1732050.8075688714,
+   "M_over_Rc": 333333.3333333333,
+   "bound_M_over_Rc": 333333.33333333326
+  },
+  "C=0.3333|Rout/Rc=10": {
+   "D": 2.177938587346431,
+   "M_over_Rc": 1.6666666666666665,
+   "bound_M_over_Rc": 1.6666666666666672
+  },
+  "C=0.3333|Rout/Rc=1000": {
+   "D": 6.887246539984296,
+   "M_over_Rc": 166.66666666666666,
+   "bound_M_over_Rc": 166.66666666666663
+  },
+  "C=0.3333|Rout/Rc=1e+06": {
+   "D": 38.729833462074154,
+   "M_over_Rc": 166666.66666666666,
+   "bound_M_over_Rc": 166666.66666666692
+  },
+  "ramp profile (C_max = 2/3)": {
+   "D": 8660.254023750927,
+   "M_over_Rc": 3333.3333,
+   "bound_M_over_Rc": 1666.6666639543791
+  }
+ },
+ "D_isotropic_comparison": {
+  "w=0.333": {
+   "C": 0.42857142857142855,
+   "alpha_exponent": 0.5,
+   "mass_exponent": 2.0,
+   "anisotropic_same_C_exponent": 2.6666666666666665
+  },
+  "w=0.500": {
+   "C": 0.47058823529411764,
+   "alpha_exponent": 0.6666666666666666,
+   "mass_exponent": 1.5,
+   "anisotropic_same_C_exponent": 2.25
+  },
+  "w=1.000": {
+   "C": 0.5,
+   "alpha_exponent": 1.0,
+   "mass_exponent": 1.0,
+   "anisotropic_same_C_exponent": 2.0
+  }
+ },
+ "D_literature_flags": {
+  "Buchdahl 1959": "isotropic, rho non-increasing: 2M/R < 8/9 (established); central redshift diverges only as central pressure diverges",
+  "Andreasson 2008 (recalled)": "anisotropic with p_r + 2 p_t <= rho (and p_r >= 0): 2M/R <= 8/9; our p_r = 0 continuum at C = 2/3 saturates p_r + 2p_t = rho",
+  "Einstein clusters (Einstein 1939; Bohmer & Harko 2007, recalled)": "p_r = 0 configurations; timelike orbits need 2m/r < 2/3; stability r > 6m in the shell limit"
+ },
+ "D_note": "Isotropic singular stiff fluid (w = 1): C = 1/2, M \u221d D^1 \u2014 the same exponent as the p_r = 0 null limit (C = 2/3) with a different coefficient. The theorem above is proved only for p_r = 0; radial pressure adds 4 pi r^3 p_r to the lapse source and needs its own bound."
+}

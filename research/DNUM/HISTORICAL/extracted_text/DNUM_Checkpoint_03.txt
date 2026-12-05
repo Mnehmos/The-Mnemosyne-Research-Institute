@@ -1,0 +1,346 @@
+DNUM RESEARCH                                                                  CHECKPOINT 03 / DECEMBER 2026
+
+
+
+
+DNUM Checkpoint 03
+Gravitational ecology and technological identifiability
+December 4, 2026 · Computational research checkpoint
+
+
+Naturally infalling gas strongly reduced photon leakage from the certified aperture in a matched cold-flow
+experiment. It also proved a poor sink for the entropy of a 300 K computing load. These findings support an
+architecture that directs photons through infall while putting most engineering effort into collection,
+thermal transport, and aperture capacity. The strongest observational result is a separate one. On two days
+of real EHT visibility data, matched natural and engineered orbital features produced identical classification
+evidence.
+
+
+1. Baseline reproduction and numerical qualification
+Checkpoint 02 was replayed in an isolated directory. All 27 data files reproduced byte for byte, including its
+C++ Kerr transport, lifecycle grid, thermal controller, and blinded spectral recovery. The prior checkpoints
+and original archives remain intact. The CP03 bundle vendors the unchanged CP02 geodesic source as a
+dependency and builds a distinct transfer extension.
+
+The current qualification set includes 2,850,816 trajectories across normalizations, controls, and repeats.
+The final runs have zero unresolved or unphysical horizon exits. Maximum relative Killing-energy and
+angular-momentum ledger residuals are 1.10×10⁻¹³ and 3.36×10⁻¹³. The maximum scaled radial and polar
+potential errors are 2.79×10⁻⁹ and 4.81×10⁻¹⁰. The continuous flow check independently recovers the
+timelike norm, angular equilibrium and radial mass continuity to floating-point precision.
+
+An early version could interpolate a scattering event across a sharp opacity cutoff, leading to invalid
+near-horizon evaluations. Splitting integration steps at the material boundaries and renormalizing the step
+scale for low-energy scattered packets eliminated the failure. The final thin-flow estimate agrees across
+resolution and seed controls. Rare polar trajectories are checked separately with an importance-sampled
+run.
+
+
+
+
+Gravitational ecology and technological identifiability                                                       1
+DNUM RESEARCH                                                                           CHECKPOINT 03 / DECEMBER 2026
+
+
+
+2. Continuity-consistent inflow and photon leakage
+Use geometrized units and an exact pressureless Kerr congruence for radially infalling matter with specific
+energy E=1, Lz=0 and Q=0. Its Boyer-Lindquist radial velocity is Uʳ=−√[2r(r²+a²)]/Σ and Uθ=0. Since the
+metric determinant contributes Σ sin θ, a steady number current gives n∝g(cos θ)/√[2r(r²+a²)]. The angular
+profile g has mean one over solid angle. For fully ionized hydrogen the dimensionless scattering coefficient
+is nσT rg=ṁ₀g/√[2r(r²+a²)], with ṁ₀ defined as Ṁc²/LEdd. The rotating control is a conical plunging
+congruence with E=1.25, Lz=a√(E²−1) sin²θ, and Q=−a²(E²−1)cos⁴θ. Its density uses its own radial
+potential. The held stationary control keeps the rain density and removes motion by externally supporting
+the gas. Comparison to the Kerr rain solution.
+
+The predicted range of Ṁ for a promising subset of EHT Sgr A* models places ṁ₀ of order 10⁻⁶ at a
+4-million-solar-mass host. Every model in that study fails at least one observational constraint. This
+provides an order-of-magnitude normalization for the test. The spin a=0.998 and geometry remain
+checkpoint controls. EHT Collaboration, Paper I. EHT Collaboration, Paper V.
+
+  Flow or angular profile at ṁ₀=10⁻⁶                      Escaping / injected Killing   What changes
+                                                                              power
+
+  Vacuum aperture                                                                  0    Analytically certified initial
+                                                                                        directions
+
+  Stationary, rain density                                                6.96×10⁻⁷     Same rest density as radial flow
+
+  Radial rain, weighted estimate                               (1.505 ± 0.034)×10⁻¹⁰    Relativistic motion and comoving
+                                                                                        interaction rate
+
+  Rotating conical flow                                          (1.45 ± 0.17)×10⁻¹⁰    Different angular momentum,
+                                                                                        velocity and density
+
+  Radial rain, equatorial enhancement                            (6.67 ± 0.80)×10⁻¹⁰    Same total mass flow, narrower
+                                                                                        angular profile
+
+
+Quoted errors are Monte Carlo standard errors. The radial suppression is about 4,600-fold in this matrix. A
+phase-mixed first-event proposal with the correct aberration Jacobian gives 1,355 raw polar returns with
+effective sample size 136. Their assigned share is 1.21×10⁻¹³ of injected power, with large sensitivity to
+assumptions about geometry and optical depth. At ṁ₀=0.15 an analog run of 262,144 launches recorded
+zero escaping rain trajectories, while the weighted estimator found nonzero leakage with large error. The
+zero count does not establish complete capture.
+
+Interactions use cold elastic Thomson scattering, a prescribed exterior region ending at 20 GM/c², and a
+near-horizon numerical cutoff. This resolves density and velocity together for pressureless transport,
+leaving magnetic stresses, shocks, thermal Comptonization and flow response outside the model. For
+example, at 6 GM/c² in the reference Sgr-scale rain case, the assumed low density reaches magnetic
+energy comparable to rest energy at roughly 48 gauss. The tabulated magnetic gates warn against
+transferring the cold result to magnetically dominated regions.
+
+
+
+
+Gravitational ecology and technological identifiability                                                                    2
+DNUM RESEARCH                                                                CHECKPOINT 03 / DECEMBER 2026
+
+
+
+3. Inflow as an entropy sink
+Radiation routed into the hole and sensible heat deposited into hot gas use physically different entropy
+paths. In the cold Thomson calculation the gas can lose Killing energy to scattered photons even when the
+photons mostly fall in. Its angular momentum changes too. At the reference flow rate the gas supplies
+roughly 7.7×10⁻⁷ of injected aperture power to the photon ledger. This supports a redirection mechanism.
+Local irreversible heat disposal into the gas needs a separate calculation.
+
+For an accessible stream of mass rate Ṁa and constant specific heat cp, reversible contact through ideal
+heat pumps gives:
+
+Qhot ≤ Ṁa cp (Tf − Ti) Qcold ≤ Tc Ṁa cp ln(Tf/Ti) Wmin ≥ Qhot − Qcold when the hot stream takes
+up the entropy.
+
+The second inequality compares the cold-load entropy Qcold/Tc to the sensible entropy rise of the stream.
+At the favorable matched normalization used here, an accessible 20% of Sgr A*-scale flow, ions starting at
+10⁹ K, and an allowed 10% temperature gain can carry 2.31×10²⁶ W of hot-stream enthalpy. It can accept
+the entropy of only 6.60×10¹⁹ W of 300 K waste heat through this transfer. Lifting even that small cold
+load costs at least about 2.31×10²⁶ W in the reversible limit, before apparatus losses. This control uses an
+ideal constant-pressure ion contribution with no radiative entropy loss between contact and the sink.
+Temperatures and load powers are compared at a common local thermal boundary. The architecture table
+uses a deliberately favorable unit conversion when screening the cold power budget. Mixing into genuinely
+cool matter, work extraction, a much hotter load, direct horizon capture and entropy export in another form
+are different problems.
+
+The model reports the photon contribution to horizon entropy from the Killing-energy conjugate E−ΩH L.
+The expression is nonnegative in every final horizon control. The ledger keeps gas exchanges separate so
+that a horizon energy increase cannot be mistaken for energy removed from the civilization's hardware. It
+does not imply an available nozzle, heat exchanger, fuel supply chain or support network.
+
+
+
+
+Gravitational ecology and technological identifiability                                                     3
+DNUM RESEARCH                                                                       CHECKPOINT 03 / DECEMBER 2026
+
+
+
+4. Complete architectures at matched useful power
+Each row delivers 10²⁶ W. The slice uses a 600 K radiating surface, 2 kg/m² radiator stock, a 100-year
+replacement interval, 75% of reversible pump performance, and a station service cost of 0.01 W/kg. It
+includes manufacturing, support, optical spill, delivery, entropy routing, and secondary radiation. The jet
+row is a luminous rotating-inflow and reprocessing proxy for a jet-integrated site. It has no MHD jet solution
+or observed industrial emissivity. Performance numbers depend on the assigned host, opacity, covered
+area, and operating parameters.
+
+  Architecture                           Concealment          Power into escaping   Limiting feature
+                                             factor H      technological channels
+
+  Sgr A*-scale integrated inflow                    0.98             1.02×10²⁶ W    Aperture routes only 6.05×10²⁰
+                                                                                    W of cold load
+
+  Luminous jet-host proxy                           7.34             1.36×10²⁵ W    Lossy extraction and a brighter
+                                                                                    host
+
+  Quiet Kerr                                      13.98              7.15×10²⁴ W    Low optical leakage but a large
+                                                                                    supporting structure
+
+  Compact-object archipelago                        0.97             1.03×10²⁶ W    Placement and aperture
+                                                                                    throughput
+
+  Conventional stellar swarm                        0.98             1.02×10²⁶ W    Conventional radiative entropy
+                                                                                    disposal
+
+  Hybrid stellar and Kerr                           1.69             5.92×10²⁵ W    Coupled delivery and sink
+                                                                                    inefficiencies
+
+
+Here H is useful power divided by escaping technological bolometric power. The high assumed natural
+luminosity of a jet-host proxy gives much lower technology-to-host contrast than the quiet architecture for
+this slice, even though H is lower. Contrast remains distinct from the probability of recognizing a
+technological origin.
+
+A 2,160-point grid varied radiator temperature and areal loading, cycle efficiency, service cost, replacement
+interval and utilization of the cold-entropy stream. Energy ledgers close. Under the numerical supply and
+perturbation screens the best quiet value is H≈20.85, and the luminous proxy reaches H≈12.13. These
+are conditional thermal and lifecycle envelopes. Fabrication at the assigned high-temperature areal loading,
+stable support, material acquisition, autonomous repair and outflow feedback remain independent
+qualification gates. The Sgr-scale system is throughput-limited by aperture intensity and available area
+even when photon capture itself is nearly perfect. For computing, the irreversible erasure bound at 300 K is
+kBT ln 2≈2.87×10⁻²¹ J per bit. Reducing irreversible erasures can reduce heat for a fixed computational
+workload. The equal-power comparison does not quantify an actual reversible computer, workload or
+fabrication process.
+
+
+
+
+Gravitational ecology and technological identifiability                                                               4
+DNUM RESEARCH                                                                        CHECKPOINT 03 / DECEMBER 2026
+
+
+
+5. Real visibility data and attribution
+Four public EHT Stokes-I CSVs provide both calibrated frequency bands on April 6 and 7, 2017. The high-band
+inputs include 29,214 calibrated baseline records. Each training day was fit with a blurred ring. On the
+other day, observed closure phases were reconstructed from three simultaneous complex baselines with a
+signal-to-noise and model-null cut. The injected component was a rotating 24 μas template with a 32-minute
+period. The model-predicted closure difference was added to the observed closure feature. This preserves gain
+invariance and samples real baseline coverage and phase variability. It does not inject a signal upstream of
+station calibration. EHT public calibrated data and license.
+The paired-band detector evaluates one coherent phase grid across both bands. Opaque cases are shuffled
+and scored before joining to the separate label key. Six nonoverlapping time windows in each direction
+survived both band cuts. The following recovery fractions count injected phases within the same observed
+windows. The number of independent observing days is two. Blocks calibrate sensitivity on those days and
+cannot establish a general false-alarm rate.
+
+  At 0.15 Jy per band                                      Train Apr 6, test Apr 7          Train Apr 7, test Apr 6
+
+  Paired-band recovery for periodic injections                              62.5%                            88.9%
+
+  Window bootstrap interval                                             29.9-92.4%                      66.7-100%
+
+  Identical natural orbital shape                                           62.5%                            88.9%
+
+  Natural placebo with 90° inter-band phase offset                          52.1%                            93.1%
+
+  Flags on original unmodified windows                                         0/6                             2/6
+
+
+The band combination is sometimes useful for recovery. It does not robustly rule out even the tested
+chromatic alternative. At high amplitudes, fixed small-signal templates can also recover less often because
+closure phase responds nonlinearly. Cross-hand polarization was removed by the public release. Real images,
+broader multiwavelength covariates, raw pre-calibration insertion, and physically generated hot spots or
+turbulent GRMHD placebos remain future dependencies. An unexplained original-window residual is expected
+in this small model and carries no technological attribution.
+
+
+6. Identifiability and the Fermi paradox
+An observer needs an accessible signal, enough measurements to detect a feature, and enough independent
+information to distinguish its origin. Let PT and PN be technological and a candidate natural distribution over
+those measurements. Any decision rule whose false-positive rate under PN is at most α has power under PT
+bounded above by α + TV(PT,PN). For a composite natural family the minimum distance to that family controls
+the bound. If a natural model has exactly the same observable distribution, event detections cannot raise its
+technological odds above the prior by their likelihood. Multiple instruments help when their joint distribution
+places an engineered model outside the accessible natural family.
+For a common-covariance Gaussian illustration, the usable signal is the minimum whitened distance d after
+projecting out natural nuisance modes. The size-α simple test has power Φ(d−Φ⁻¹(1−α)). At d=0 it merely
+reproduces α. Actual visibility errors and source models are neither independent nor guaranteed Gaussian. In
+CP03 the identical-placebo result is verified at the score level, while the Gaussian treatment provides a
+separate formal control.
+The population grid uses host occupancy 1−exp(−rate×lifetime) with a declared observation selection
+function. Example compact-object concentration and dispersed expansion scenarios give about 0.93 and 0.92
+probabilities of a null in the illustrative survey. Rare emergence, short life and faint low-energy cases all yield
+null probabilities around 0.9992 under the chosen examples. Exact technological-natural matching gives
+selection weight zero for that instrument and signature. These are examples of degeneracy, independent of
+actual habitability or the frequency of extraterrestrial intelligence. The paired EHT windows do not provide a
+census or a survey upper limit on such populations.
+
+
+Gravitational ecology and technological identifiability                                                               5
+DNUM RESEARCH                                                                      CHECKPOINT 03 / DECEMBER 2026
+
+
+
+7. Human-scale thermal demonstrator
+CP03 extends the earlier orbital thermal loop to separate electronics, finite coolant, and two radiators with
+independently degraded pump branches. Tests vary projected solar loading, contact resistance, surface
+emittance, cooling circulation and biased sensor reads, comparing no response, delayed command and
+local feedback. At 0.5 AU the compound fault combines higher solar exposure, failing pump A, reduced
+contact conductance, and lower radiator-A emissivity. The 390 K cutoff is a design criterion for this
+synthetic test. NASA solar irradiance. Parker Solar Probe cooling precedent.
+
+  Redundant 0.5 AU case, 15-minute                        Peak electronics     Planned work    Time above 390 K
+  compound fault                                             temperature     served over two
+                                                                                       hours
+
+  No intervention reference                                       404.64 K           100.0%             2,554 s
+
+  Remote command after 480 s                                      397.49 K            98.0%             1,350 s
+
+  Standard local control after 30 s                               391.68 K            97.0%               304 s
+
+  Conservative local guard after 30 s                             386.16 K            95.3%                 0s
+
+
+The guarded controller reduces load earlier and increases the surviving loop speed. Halving the step moves
+peak temperature by under 0.002 K across the paired local-control checks. Heat ledgers balance. These
+results are simulated; no physical thermal or safety qualification occurred. A benchtop scale path uses
+electrically metered resistive loads, paired cooling loops, temperature sensors at the electronic contacts
+and coolant nodes, controllable radiative heating, and a data logger. Acceptance should use a calibrated
+safe hardware limit, measured contact resistance, energy closure, withheld faults and replicated recovery.
+
+For a conditional 1 MW normalization, the site comparison gives dry masses around 60.3 t in Earth orbit,
+74.3 t in the lunar case, 54.1 t at 1 AU and 41.2 t at 0.5 AU. The lunar battery is a one-hour placeholder, and
+the terrestrial cooling atmosphere is fixed. The assumed solar duty, shielding, launcher/transfer
+requirements, and cooling component assumptions dominate these provisional comparisons. The terrestrial
+energy reference uses a survey PUE of 1.54. The orbital facility input excludes launch and manufacturing
+energy. A lower modeled facility overhead does not establish lower lifecycle cost than terrestrial operation.
+Uptime Institute, 2025 survey.
+
+
+
+
+Gravitational ecology and technological identifiability                                                           6
+DNUM RESEARCH                                                                            CHECKPOINT 03 / DECEMBER 2026
+
+
+
+8. Scientific disposition
+  Question                                                    Checkpoint 03 status
+
+  Does infall suppress scattering leakage at fixed            Supported in cold radial and rotating pressureless flows,
+  normalized mass flow?                                       including seed, step and rare-event controls
+
+  Does hot inflow by itself solve cold waste-heat disposal?   Disfavored by the stated sensible-entropy bound and
+                                                              heat-pump work
+
+  Do lifecycle models reach near-perfect physical             Disfavored for the qualified numerical parameter grid;
+  concealment?                                                engineering inputs remain conditional
+
+  Do real data enable technology-specific identification?     Paired closure observables detect tested features, but
+                                                              identical natural and technological alternatives remain
+                                                              degenerate
+
+  Does an autonomous demonstrator survive a combined          Supported for the guarded simulated loop under the
+  fault?                                                      declared limit and service tradeoff
+
+  Is gravitational ecological integration an established      Speculative; the population calculation is illustrative
+  extraterrestrial strategy?
+
+
+The next dependencies are a thermodynamically normalized hot or magnetized inflow and validated
+electron emissivity, raw pre-calibration or likelihood-based visibility insertion with natural MHD placebos,
+and measured thermal hardware data. The reproducibility bundle includes the exact kernels, original public
+visibility data, synthetic injections and opaque key, atmosphere and component assumptions, and a
+continuation record.
+
+
+
+
+Gravitational ecology and technological identifiability                                                                   7
+DNUM RESEARCH                                                                CHECKPOINT 03 / DECEMBER 2026
+
+
+
+Results at a glance
+
+
+
+
+The four panels show escape in matched flows, the sensible-entropy bound, blind recovery on measured closure
+phases, and the simulated thermal-fault response.
+
+
+
+
+Gravitational ecology and technological identifiability                                                    8
+

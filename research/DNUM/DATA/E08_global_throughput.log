@@ -1,0 +1,24 @@
+E08-B {'J_P_substitution': 0.5, 'J_P_b_quadrature': 0.4999999999999356, 'classII_killing_power_bound_norm': 12.566370614359172, 'classI_killing_power_bound_norm': 108.0, 'J_S_substitution': 1.9754368453953497, 'J_S_b_quadrature': 1.975436845386754, 'classII_radiated_entropy_bound_norm': 21.07132635088373, 'classI_radiated_entropy_bound_norm': 144.0}
+E08-C {'rows': [{'x': 2.05, 'p_over_sigma_numeric': 10.00002049972505, 'p_over_sigma_analytic': 10.000000000000036, 'proper_accel_c2_per_rg': 1.5236464574498183}, {'x': 2.1, 'p_over_sigma_numeric': 5.000005249848255, 'p_over_sigma_analytic': 4.999999999999996, 'proper_accel_c2_per_rg': 1.0391328106475821}, {'x': 2.5, 'p_over_sigma_numeric': 1.0000002494946576, 'p_over_sigma_analytic': 1.0, 'proper_accel_c2_per_rg': 0.3577708763999664}, {'x': 3.0, 'p_over_sigma_numeric': 0.500000074995541, 'p_over_sigma_analytic': 0.5, 'proper_accel_c2_per_rg': 0.1924500897298752}, {'x': 6.0, 'p_over_sigma_numeric': 0.12500000611882972, 'p_over_sigma_analytic': 0.125, 'proper_accel_c2_per_rg': 0.034020690871988585}, {'x': 20.0, 'p_over_sigma_numeric': 0.02777778479944476, 'p_over_sigma_analytic': 0.027777777777777776, 'proper_accel_c2_per_rg': 0.0026352313834736496}, {'x': 1000.0, 'p_over_sigma_numeric': 0.0005013187344585647, 'p_over_sigma_analytic': 0.000501002004008016, 'proper_accel_c2_per_rg': 1.0010015025043829e-06}, {'x': 1000000.0, 'p_over_sigma_numeric': 0.0, 'p_over_sigma_analytic': 5.00001000002e-07, 'proper_accel_c2_per_rg': 1.0000010000015e-12}], 'dominant_energy_min_x': 2.5, 'material_stress_ratio_graphene': 6.574750331225928e-10, 'material_min_x': 760485153.2388456}
+E08-D [{'Tmax_over_Tinf': 1.0001, 'x_opt_numeric': 1000.0, 'P_opt_numeric': 107.6114658273362, 'x_opt_analytic': None, 'P_opt_analytic': 108.0, 'p_over_sigma_needed': 0.000501002004008016}, {'Tmax_over_Tinf': 2.0, 'x_opt_numeric': 2.6668333333333334, 'P_opt_numeric': 113.77066977702803, 'x_opt_analytic': 2.6666666666666665, 'P_opt_analytic': 113.77777777777777, 'p_over_sigma_needed': 0.7498125468632841}, {'Tmax_over_Tinf': 5.0, 'x_opt_numeric': 2.0832293073268318, 'P_opt_numeric': 433.464330629419, 'x_opt_analytic': 2.0833333333333335, 'P_opt_analytic': 434.0277777777778, 'p_over_sigma_needed': 6.007499233852307}, {'Tmax_over_Tinf': 10.0, 'x_opt_numeric': 2.0202450612653164, 'P_opt_numeric': 1629.1199319875732, 'x_opt_analytic': 2.0202020202020203, 'P_opt_analytic': 1632.4864809713295, 'p_over_sigma_needed': 24.69738142292476}]
+E08-A 2.02 0.1616000000000001 0.16160000000000013 2.9357855243001465 2.9357855243001465
+E08-A 2.05 0.40999999999999837 0.40999999999999853 2.6493127478236125 2.6493127478236125
+E08-A 2.1 0.8400000000000007 0.8400000000000007 2.225689244194379 2.225689244194379
+E08-A 2.2 1.760000000000001 1.7600000000000018 1.5483658629296382 1.5483658629296382
+E08-A 2.5 4.999999999999998 5.0 0.42725248037528735 0.42725248037528735
+E08-A 2.8 8.959999999999997 8.959999999999997 0.050375931116199674 0.050375931116199674
+E08-A 2.99 11.840399999999999 11.840400000000004 0.00010568317686676063 0.00010568317686676063
+E08-A 3.0 11.999999999999998 12.000000000000002 0.0 0.0
+E08-A 3.01 12.159997946774995 12.159998234015076 0.0 0.0
+E08-A 3.5 19.836719078399998 19.836734693877556 0.0 0.0
+E08-A 4.0 26.999992600799995 27.0 0.0 0.0
+E08-A 6.0 48.0002418216 48.00000000000001 0.0 0.0
+E08-A 10.0 69.118722048 69.12000000000002 0.0 0.0
+E08-A 20.0 87.47751960000001 87.48 0.0 0.0
+E08-A 100.0 103.8111795 103.72319999999999 0.0 0.0
+E08-E circular {'Pi_captured_sr': 3.031459472702708, 'Pi_classI_sr': 0.6934157108058208, 'Pi_classII_sr': 0.6605605123313333, 'Pi_negE_sr': 1.6774832495655538, 'Killing_captured': 0.051165920891171265, 'g_max_captured': 0.8365546575505912}
+E08-E zamo {'Pi_captured_sr': 3.1415931090497966, 'Pi_classI_sr': 0.1664450429796724, 'Pi_classII_sr': 0.22119585309398587, 'Pi_negE_sr': 2.753952212976139, 'Killing_captured': -1.0800443764963503, 'g_max_captured': 0.5137596111118539}
+E08-F {'a': 0.998, 'r': 1.2369706551751847, 'frame': 'circular', 'captured_sr': 5.177690268307874, 'captured_but_sky_from_infinity_sr': 4.691811548503676, 'classII_sky_from_infinity_sr': 1.4870728825767285, 'negE_sky_from_infinity_sr': 2.17410777999028, 'classI_sky_from_infinity_sr': 1.0306308859366675}
+E08-F {'a': 0.998, 'r': 1.2369706551751847, 'frame': 'zamo', 'captured_sr': 8.71612890589913, 'captured_but_sky_from_infinity_sr': 3.7313952583747407, 'classII_sky_from_infinity_sr': 0.11023848621446583, 'negE_sky_from_infinity_sr': 3.621156772160275, 'classI_sky_from_infinity_sr': 0.0}
+E08-F {'a': 0.0, 'r': 2.5, 'frame': 'static_r2.5', 'captured_sr': 8.600298384761274, 'captured_but_sky_from_infinity_sr': 0.0, 'classII_sky_from_infinity_sr': 0.0, 'negE_sky_from_infinity_sr': 0.0, 'classI_sky_from_infinity_sr': 0.0}
+done 74.46224617958069

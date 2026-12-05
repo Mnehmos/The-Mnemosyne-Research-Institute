@@ -1,0 +1,503 @@
+{
+ "experiment": "E36",
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "A_cycle_times_s": {
+  "tk=60|tjob=3600|trt=43200|D=2.0": {
+   "conventional": 46860.0,
+   "dilation": 23460.0,
+   "underclock": 23460.0,
+   "suspension_fine": 23460.0,
+   "partial_suspension_d=0.5": 23460.0,
+   "speedup_dilation_vs_conventional": 1.9974424552429668,
+   "external_time_per_cycle_dilation": 46920.0,
+   "external_time_per_cycle_conventional": 46860.0
+  },
+  "tk=60|tjob=3600|trt=43200|D=10.8": {
+   "conventional": 46860.0,
+   "dilation": 4393.333333333333,
+   "underclock": 4393.333333333333,
+   "suspension_fine": 4393.333333333333,
+   "partial_suspension_d=0.5": 23460.0,
+   "speedup_dilation_vs_conventional": 10.666160849772384,
+   "external_time_per_cycle_dilation": 47448.0,
+   "external_time_per_cycle_conventional": 46860.0
+  },
+  "tk=60|tjob=1e+06|trt=43200|D=2.0": {
+   "conventional": 1043260.0,
+   "dilation": 521660.0,
+   "underclock": 521660.0,
+   "suspension_fine": 521660.0,
+   "partial_suspension_d=0.5": 521660.0,
+   "speedup_dilation_vs_conventional": 1.9998849825556877,
+   "external_time_per_cycle_dilation": 1043320.0,
+   "external_time_per_cycle_conventional": 1043260.0
+  },
+  "tk=60|tjob=1e+06|trt=43200|D=10.8": {
+   "conventional": 1043260.0,
+   "dilation": 96652.59259259258,
+   "underclock": 96652.59259259258,
+   "suspension_fine": 96652.59259259258,
+   "partial_suspension_d=0.5": 521660.0,
+   "speedup_dilation_vs_conventional": 10.793916355637986,
+   "external_time_per_cycle_dilation": 1043848.0,
+   "external_time_per_cycle_conventional": 1043260.0
+  },
+  "tk=1|tjob=10|trt=0.1|D=2.0": {
+   "conventional": 11.1,
+   "dilation": 6.05,
+   "underclock": 6.05,
+   "suspension_fine": 6.05,
+   "partial_suspension_d=0.5": 6.05,
+   "speedup_dilation_vs_conventional": 1.8347107438016528,
+   "external_time_per_cycle_dilation": 12.1,
+   "external_time_per_cycle_conventional": 11.1
+  },
+  "tk=1|tjob=10|trt=0.1|D=10.8": {
+   "conventional": 11.1,
+   "dilation": 1.9351851851851851,
+   "underclock": 1.9351851851851851,
+   "suspension_fine": 1.9351851851851851,
+   "partial_suspension_d=0.5": 6.05,
+   "speedup_dilation_vs_conventional": 5.735885167464115,
+   "external_time_per_cycle_dilation": 20.900000000000002,
+   "external_time_per_cycle_conventional": 11.1
+  }
+ },
+ "A_note": "Dilation, uniform underclocking and fine-grained ideal suspension give identical experienced cycle times. In every case the client's external throughput falls: each cycle costs D*tk + tjob + trt of external time.",
+ "B_client_classes": {
+  "biological observer": {
+   "suspend": "no (no reversible whole-body suspension demonstrated)",
+   "uniform_underclock": "no (cooling slows reactions non-uniformly: Arrhenius)",
+   "replacement": "no (identity)",
+   "dilation_unique": true,
+   "cost_to_external_world": "output and response rate fall by D"
+  },
+  "continuous industrial system": {
+   "suspend": "costly restart",
+   "uniform_underclock": "partial (throughput falls)",
+   "replacement": "n/a",
+   "dilation_unique": false,
+   "cost_to_external_world": "production per external time falls by D: strictly inferior unless the product is time-sensitive only to the client"
+  },
+  "autonomous spacecraft": {
+   "suspend": "yes (hibernation)",
+   "uniform_underclock": "yes (electronics)",
+   "replacement": "possible",
+   "dilation_unique": false,
+   "cost_to_external_world": "reaction time falls by D (hazard response)"
+  },
+  "scientific instrument": {
+   "suspend": "gaps in coverage",
+   "uniform_underclock": "electronics yes; detector physics no",
+   "replacement": "yes (sequential instruments)",
+   "dilation_unique": "coverage without gaps",
+   "cost_to_external_world": "time resolution degrades by D; photon rate and energy rise by D"
+  },
+  "persistent digital intelligence": {
+   "suspend": "yes",
+   "uniform_underclock": "yes (exact)",
+   "replacement": "copy",
+   "dilation_unique": false,
+   "cost_to_external_world": "same as underclocking; underclocking also saves power"
+  }
+ },
+ "C_route_cost_J_per_kg": {
+  "D=2.0": {
+   "SR flight (one boost, energy at infinity)": 8.987551787368176e+16,
+   "SR flight, out and back (no recovery)": 1.7975103574736352e+17,
+   "transport to Galactic Centre at 0.01c, then Kerr circular orbit": 4493775893684.089
+  },
+  "D=10.8": {
+   "SR flight (one boost, energy at infinity)": 8.807800751620813e+17,
+   "SR flight, out and back (no recovery)": 1.7615601503241626e+18,
+   "transport to Galactic Centre at 0.01c, then Kerr circular orbit": 4493775893684.089
+  },
+  "D=100.0": {
+   "SR flight (one boost, energy at infinity)": 8.897676269494494e+18,
+   "SR flight, out and back (no recovery)": 1.7795352538988988e+19,
+   "transport to Galactic Centre at 0.01c, then Kerr circular orbit": 4493775893684.089
+  },
+  "D=10000.0": {
+   "SR flight (one boost, energy at infinity)": 8.98665303218944e+20,
+   "SR flight, out and back (no recovery)": 1.797330606437888e+21,
+   "transport to Galactic Centre at 0.01c, then Kerr circular orbit": 4493775893684.089
+  }
+ },
+ "C_flat_substitutes_J_per_kg": {
+  "cryogenic suspension (cool 1 kg water-like tissue to 77 K, COP 0.1; assumption)": 11460000.0,
+  "uniform underclocking (digital)": 0.0,
+  "sequential replacement per extra lifetime (manufacturing 1e8 J/kg; assumption)": 100000000.0
+ },
+ "C_transport_time_yr_8kpc_at_0.01c": 2609269.9788398044,
+ "D_instrument": {
+  "D=2.0": {
+   "external_coverage_yr": 20.0,
+   "time_resolution_factor": 2.0,
+   "photon_rate_factor": 2.0,
+   "photon_energy_factor": 2.0,
+   "replacements_for_same_coverage": 1.0,
+   "replacement_energy_J_per_kg": 100000000.0,
+   "sr_dilation_energy_J_per_kg": 8.987551787368176e+16,
+   "gc_transport_J_per_kg": 4493775893684.089,
+   "breakeven_D_for_gc_route": 44938.75893684089
+  },
+  "D=10.8": {
+   "external_coverage_yr": 108.0,
+   "time_resolution_factor": 10.8,
+   "photon_rate_factor": 10.8,
+   "photon_energy_factor": 10.8,
+   "replacements_for_same_coverage": 9.8,
+   "replacement_energy_J_per_kg": 980000000.0000001,
+   "sr_dilation_energy_J_per_kg": 8.807800751620813e+17,
+   "gc_transport_J_per_kg": 4493775893684.089,
+   "breakeven_D_for_gc_route": 44938.75893684089
+  },
+  "D=100.0": {
+   "external_coverage_yr": 1000.0,
+   "time_resolution_factor": 100.0,
+   "photon_rate_factor": 100.0,
+   "photon_energy_factor": 100.0,
+   "replacements_for_same_coverage": 99.0,
+   "replacement_energy_J_per_kg": 9900000000.0,
+   "sr_dilation_energy_J_per_kg": 8.897676269494494e+18,
+   "gc_transport_J_per_kg": 4493775893684.089,
+   "breakeven_D_for_gc_route": 44938.75893684089
+  }
+ },
+ "E_free_dilation_beyond_isco": {
+  "a=0.9": {
+   "r_mb": 1.7324555320336759,
+   "r_isco": 2.320883041761887,
+   "r_photon": 1.5578546274233829,
+   "D_isco": 2.6963775519113087,
+   "D_at_r_mb": 5.79011707365598,
+   "rows": [
+    {
+     "r": 1.7333217597996926,
+     "D": 5.79011707365598,
+     "E_minus_1": -0.0011955156416556534,
+     "lyap_proper": 0.6177928768238288,
+     "lyap_coord": 0.1066978212987572,
+     "efold_coord_s_SgrA": 198.55180242197827
+    },
+    {
+     "r": 1.7867364217962558,
+     "D": 5.039871497759484,
+     "E_minus_1": -0.05751491555713717,
+     "lyap_proper": 0.4956227052381824,
+     "lyap_coord": 0.0983403456732013,
+     "efold_coord_s_SgrA": 215.42577045404386
+    },
+    {
+     "r": 1.8401510837928188,
+     "D": 4.515290368388633,
+     "E_minus_1": -0.09172956842491653,
+     "lyap_proper": 0.407297197136088,
+     "lyap_coord": 0.09020398776290432,
+     "efold_coord_s_SgrA": 234.85707515559048
+    },
+    {
+     "r": 1.893565745789382,
+     "D": 4.122906172726426,
+     "E_minus_1": -0.11378854834561403,
+     "lyap_proper": 0.33910728966438297,
+     "lyap_coord": 0.08224957722967914,
+     "efold_coord_s_SgrA": 257.5702568562495
+    },
+    {
+     "r": 1.9469804077859452,
+     "D": 3.8158364005810412,
+     "E_minus_1": -0.12850068405467097,
+     "lyap_proper": 0.28400908820407417,
+     "lyap_coord": 0.07442905260844722,
+     "efold_coord_s_SgrA": 284.63407756666805
+    },
+    {
+     "r": 2.0003950697825084,
+     "D": 3.5676085371617727,
+     "E_minus_1": -0.13847877620011462,
+     "lyap_proper": 0.2378915509276824,
+     "lyap_coord": 0.06668095685098291,
+     "efold_coord_s_SgrA": 317.7075695045924
+    },
+    {
+     "r": 2.0538097317790713,
+     "D": 3.361981961690969,
+     "E_minus_1": -0.1452629893272518,
+     "lyap_proper": 0.19809480999769252,
+     "lyap_coord": 0.05892203237701406,
+     "efold_coord_s_SgrA": 359.54368643996116
+    },
+    {
+     "r": 2.1072243937756348,
+     "D": 3.188361024095722,
+     "E_minus_1": -0.14981742798725106,
+     "lyap_proper": 0.16270283416170403,
+     "lyap_coord": 0.05103024184905458,
+     "efold_coord_s_SgrA": 415.146861267695
+    },
+    {
+     "r": 2.1606390557721977,
+     "D": 3.039496593285907,
+     "E_minus_1": -0.15277406791574244,
+     "lyap_proper": 0.13010878578584276,
+     "lyap_coord": 0.042806031128064574,
+     "efold_coord_s_SgrA": 494.9079411260111
+    },
+    {
+     "r": 2.2140537177687607,
+     "D": 2.9102379394410978,
+     "E_minus_1": -0.1545625332290269,
+     "lyap_proper": 0.0985551176206177,
+     "lyap_coord": 0.03386496900646718,
+     "efold_coord_s_SgrA": 625.5740180751585
+    },
+    {
+     "r": 2.267468379765324,
+     "D": 2.7968107444650694,
+     "E_minus_1": -0.15548360136398442,
+     "lyap_proper": 0.06491366594199945,
+     "lyap_coord": 0.023209888645652755,
+     "efold_coord_s_SgrA": 912.7594301205048
+    },
+    {
+     "r": 2.320883041761887,
+     "D": 2.6963775519113087,
+     "E_minus_1": -0.15575299199446402,
+     "lyap_proper": 7.052998162692855e-05,
+     "lyap_coord": 2.615730930445325e-05,
+     "efold_coord_s_SgrA": 809909.1724912109
+    }
+   ]
+  },
+  "a=0.998": {
+   "r_mb": 1.0914427190999916,
+   "r_isco": 1.2369706551751847,
+   "r_photon": 1.0739092576799516,
+   "D_isco": 10.790942834217452,
+   "D_at_r_mb": 43.073697852373286,
+   "rows": [
+    {
+     "r": 1.0919884404595415,
+     "D": 43.073697852373286,
+     "E_minus_1": -0.010426518626541537,
+     "lyap_proper": 1.2180953025399202,
+     "lyap_coord": 0.02827932969012098,
+     "efold_coord_s_SgrA": 749.135321293245
+    },
+    {
+     "r": 1.1051686417973272,
+     "D": 31.60110012959859,
+     "E_minus_1": -0.1617644658758135,
+     "lyap_proper": 0.8667562464495453,
+     "lyap_coord": 0.027428040254766764,
+     "efold_coord_s_SgrA": 772.3863803825575
+    },
+    {
+     "r": 1.118348843135113,
+     "D": 25.640366608608968,
+     "E_minus_1": -0.22825099465107845,
+     "lyap_proper": 0.6781248168771081,
+     "lyap_coord": 0.026447547620064918,
+     "efold_coord_s_SgrA": 801.0211395666024
+    },
+    {
+     "r": 1.1315290444728987,
+     "D": 21.83755593652151,
+     "E_minus_1": -0.2642443117800609,
+     "lyap_proper": 0.5529888194546605,
+     "lyap_coord": 0.025322834710171587,
+     "efold_coord_s_SgrA": 836.5984683719807
+    },
+    {
+     "r": 1.1447092458106845,
+     "D": 19.146346889854666,
+     "E_minus_1": -0.2857805327816819,
+     "lyap_proper": 0.46018653066208376,
+     "lyap_coord": 0.024035213260756756,
+     "efold_coord_s_SgrA": 881.416965330449
+    },
+    {
+     "r": 1.1578894471484702,
+     "D": 17.11789036272108,
+     "E_minus_1": -0.2993664587681846,
+     "lyap_proper": 0.38617636817234935,
+     "lyap_coord": 0.022559810817187772,
+     "efold_coord_s_SgrA": 939.0612760469611
+    },
+    {
+     "r": 1.171069648486256,
+     "D": 15.522553714654915,
+     "E_minus_1": -0.3081512731141599,
+     "lyap_proper": 0.32381972439198936,
+     "lyap_coord": 0.02086124038251964,
+     "efold_coord_s_SgrA": 1015.5218167716465
+    },
+    {
+     "r": 1.1842498498240417,
+     "D": 14.228725070556884,
+     "E_minus_1": -0.3138432050133202,
+     "lyap_proper": 0.2687132309228661,
+     "lyap_coord": 0.018885264111182184,
+     "efold_coord_s_SgrA": 1121.7764606650364
+    },
+    {
+     "r": 1.1974300511618274,
+     "D": 13.154710046523736,
+     "E_minus_1": -0.31744647734289866,
+     "lyap_proper": 0.21758355874109186,
+     "lyap_coord": 0.016540353833081292,
+     "efold_coord_s_SgrA": 1280.8096457401984
+    },
+    {
+     "r": 1.2106102524996132,
+     "D": 12.2467064753537,
+     "E_minus_1": -0.3195879829786381,
+     "lyap_proper": 0.1671377027379259,
+     "lyap_coord": 0.01364756337340883,
+     "efold_coord_s_SgrA": 1552.2950253994588
+    },
+    {
+     "r": 1.223790453837399,
+     "D": 11.467623480075524,
+     "E_minus_1": -0.32067775116466835,
+     "lyap_proper": 0.11174994457936373,
+     "lyap_coord": 0.009744821564252104,
+     "efold_coord_s_SgrA": 2173.9797484934543
+    },
+    {
+     "r": 1.2369706551751847,
+     "D": 10.790942834217452,
+     "E_minus_1": -0.3209941656162,
+     "lyap_proper": 8.55053376955513e-05,
+     "lyap_coord": 7.923806011131746e-06,
+     "efold_coord_s_SgrA": 2673594.57104384
+    }
+   ]
+  },
+  "a=0.9999": {
+   "r_mb": 1.020099999999999,
+   "r_isco": 1.0785264346464465,
+   "r_photon": 1.0163742706304704,
+   "D_isco": 30.516002893161467,
+   "D_at_r_mb": 185.3750367146042,
+   "rows": [
+    {
+     "r": 1.0206100499999988,
+     "D": 185.3750367146042,
+     "E_minus_1": -0.04446330040671498,
+     "lyap_proper": 1.2770462459450187,
+     "lyap_coord": 0.006888987150471111,
+     "efold_coord_s_SgrA": 3075.2045650016375
+    },
+    {
+     "r": 1.0258751758769487,
+     "D": 115.89687945539046,
+     "E_minus_1": -0.24669418867381454,
+     "lyap_proper": 0.7870770670731231,
+     "lyap_coord": 0.006791184290480182,
+     "efold_coord_s_SgrA": 3119.491951214368
+    },
+    {
+     "r": 1.0311403017538985,
+     "D": 87.73576404822757,
+     "E_minus_1": -0.31119176744477417,
+     "lyap_proper": 0.5842759349788371,
+     "lyap_coord": 0.006659495603841392,
+     "efold_coord_s_SgrA": 3181.178574717616
+    },
+    {
+     "r": 1.036405427630848,
+     "D": 71.53317542349545,
+     "E_minus_1": -0.34133198415883537,
+     "lyap_proper": 0.4640202720798082,
+     "lyap_coord": 0.006486784199536574,
+     "efold_coord_s_SgrA": 3265.8778343327463
+    },
+    {
+     "r": 1.041670553507798,
+     "D": 60.75301385693484,
+     "E_minus_1": -0.35781666498966946,
+     "lyap_proper": 0.3806130484611473,
+     "lyap_coord": 0.006264924557610256,
+     "efold_coord_s_SgrA": 3381.532297564869
+    },
+    {
+     "r": 1.0469356793847477,
+     "D": 52.97235114388546,
+     "E_minus_1": -0.36759791230224015,
+     "lyap_proper": 0.31698684289571133,
+     "lyap_coord": 0.0059840055434711575,
+     "efold_coord_s_SgrA": 3540.2782600160363
+    },
+    {
+     "r": 1.0522008052616976,
+     "D": 47.053185579844154,
+     "E_minus_1": -0.3736497713132739,
+     "lyap_proper": 0.2649552478635252,
+     "lyap_coord": 0.005630973643940109,
+     "efold_coord_s_SgrA": 3762.234752450869
+    },
+    {
+     "r": 1.0574659311386474,
+     "D": 42.38006750285646,
+     "E_minus_1": -0.37744502444935024,
+     "lyap_proper": 0.21982813401701554,
+     "lyap_coord": 0.0051870642726607,
+     "efold_coord_s_SgrA": 4084.2071005415814
+    },
+    {
+     "r": 1.0627310570155972,
+     "D": 38.58714837729127,
+     "E_minus_1": -0.37978948373705,
+     "lyap_proper": 0.17835566959239119,
+     "lyap_coord": 0.004622152117811183,
+     "efold_coord_s_SgrA": 4583.372462306271
+    },
+    {
+     "r": 1.0679961828925468,
+     "D": 35.44162483272677,
+     "E_minus_1": -0.3811574164298076,
+     "lyap_proper": 0.1374985353097163,
+     "lyap_coord": 0.003879577642353188,
+     "efold_coord_s_SgrA": 5460.65749582896
+    },
+    {
+     "r": 1.0732613087694967,
+     "D": 32.787517465787076,
+     "E_minus_1": -0.38184404867641586,
+     "lyap_proper": 0.09237595651736667,
+     "lyap_coord": 0.0028174123464443012,
+     "efold_coord_s_SgrA": 7519.327002347685
+    },
+    {
+     "r": 1.0785264346464465,
+     "D": 30.516002893161467,
+     "E_minus_1": -0.38204153148508746,
+     "lyap_proper": 0.00017562438300681974,
+     "lyap_coord": 5.755156847431568e-06,
+     "efold_coord_s_SgrA": 3681054.2779248357
+    }
+   ]
+  }
+ },
+ "E_check_schwarzschild_rmb": {
+  "E_at_4": 0.9999999500000237,
+  "D_at_4": 1.9999997000000975
+ },
+ "E_check_lyapunov": {
+  "4.5": {
+   "numeric_proper": 0.10475656880976744,
+   "analytic_proper": 0.10475656017578482,
+   "numeric_coord": 0.0604812332017008,
+   "analytic_coord": 0.060481228216868604
+  },
+  "5.0": {
+   "numeric_proper": 0.06324555556678728,
+   "analytic_proper": 0.06324555320336758,
+   "numeric_coord": 0.04000000149475785,
+   "analytic_coord": 0.04
+  }
+ }
+}

@@ -83,3 +83,15 @@ Compiler converting structured English to Python. Tree-sitter grammar, VS Code e
 | mnehmos.index-foundry.mcp | RAG pipeline factory | Active |
 | mnehmos.rpg.mcp | D&D 5e engine | Active (published) |
 | mnehmos.screen.vision | Screen capture → Tauri desktop app | In development |
+
+---
+
+## DNUM — Gravitational Civilizational Architecture
+
+**Type:** Research program (NEON theory ↔ CLAUDE-DNUM computational verification)
+**Location:** `research/DNUM/`
+**Status:** CLAUDE-DNUM Checkpoint 01 published December 4, 2026
+
+The historical CP01–CP03 vacuum and cold-infall results were reproduced independently. Several NEON-CP01 claims were refuted
+(Theorem 1 critical mass, ballast arithmetic, hot-Compton leakage in infall), and a Liouville capture-throughput ceiling was derived.
+Next: multiple-scattering and MAD transport, the horizon-born étendue question, and EHT injection.

@@ -1,0 +1,117 @@
+{
+ "experiment": "E21",
+ "python": "3.13.18",
+ "E21-A": {
+  "Sigma_r=0.1|m_g=1e-05": {
+   "T_opt_K": 875.6221763838297
+  },
+  "Sigma_r=0.1|m_g=0.0001": {
+   "T_opt_K": 492.39853503374036
+  },
+  "Sigma_r=0.1|m_g=0.001": {
+   "T_opt_K": 276.89604471266006
+  },
+  "Sigma_r=0.1|m_g=0.01": {
+   "T_opt_K": 155.7100887236834
+  },
+  "Sigma_r=0.1|m_g=1": {
+   "T_opt_K": 49.239853503374036
+  },
+  "Sigma_r=0.1|m_g=65": {
+   "T_opt_K": 17.341569988383654
+  },
+  "Sigma_r=1.0|m_g=1e-05": {
+   "T_opt_K": 1557.100887236834
+  },
+  "Sigma_r=1.0|m_g=0.0001": {
+   "T_opt_K": 875.6221763838296
+  },
+  "Sigma_r=1.0|m_g=0.001": {
+   "T_opt_K": 492.39853503374036
+  },
+  "Sigma_r=1.0|m_g=0.01": {
+   "T_opt_K": 276.89604471266006
+  },
+  "Sigma_r=1.0|m_g=1": {
+   "T_opt_K": 87.56221763838296
+  },
+  "Sigma_r=1.0|m_g=65": {
+   "T_opt_K": 30.838156848091568
+  },
+  "Sigma_r=10.0|m_g=1e-05": {
+   "T_opt_K": 2768.9604471266007
+  },
+  "Sigma_r=10.0|m_g=0.0001": {
+   "T_opt_K": 1557.100887236834
+  },
+  "Sigma_r=10.0|m_g=0.001": {
+   "T_opt_K": 875.6221763838296
+  },
+  "Sigma_r=10.0|m_g=0.01": {
+   "T_opt_K": 492.3985350337403
+  },
+  "Sigma_r=10.0|m_g=1": {
+   "T_opt_K": 155.7100887236834
+  },
+  "Sigma_r=10.0|m_g=65": {
+   "T_opt_K": 54.83885936651205
+  },
+  "m_g_needed_for_T_opt_30K|Sigma_r=1": 72.57415530902986,
+  "radiator_area_per_op_ratio_30K_vs_300K": 1000.0
+ },
+ "E21-B": {
+  "time_dilation_gain": 10.790942834217452,
+  "retrieval_energy_J_per_kg": 2.8849516869186344e+16,
+  "arrhenius_gain|Ea=0.5eV|T=30.0K": 3.950688425633912e+75,
+  "arrhenius_gain|Ea=0.5eV|T=77.0K": 2.1193469706616507e+24,
+  "arrhenius_gain|Ea=0.5eV|T=150.0K": 250974910.99799103,
+  "arrhenius_gain|Ea=1.0eV|T=30.0K": 1.5607939036437758e+151,
+  "arrhenius_gain|Ea=1.0eV|T=77.0K": 4.491631582052715e+48,
+  "arrhenius_gain|Ea=1.0eV|T=150.0K": 6.298840595044951e+16,
+  "arrhenius_gain|Ea=1.5eV|T=30.0K": 6.166210409925611e+226,
+  "arrhenius_gain|Ea=1.5eV|T=77.0K": 9.519325786751348e+72,
+  "arrhenius_gain|Ea=1.5eV|T=150.0K": 1.5808509577319282e+25
+ },
+ "E21-C": {
+  "rows": {
+   "eta=0.1": {
+    "Tc_max_for_advantage_K": 30.0
+   },
+   "eta=0.3": {
+    "Tc_max_for_advantage_K": 90.0
+   },
+   "eta=0.5": {
+    "Tc_max_for_advantage_K": 150.0
+   },
+   "eta=0.9": {
+    "Tc_max_for_advantage_K": 270.0
+   }
+  },
+  "note": "beamed-power compute at T_c beats local compute at 300 K iff T_c < eta * 300 K"
+ },
+ "E21-D": {
+  "ISCO_to_10rg_SgrA_s": 177.3150657720892,
+  "SgrA_to_1pc_yr": 3.2615637771674333,
+  "SgrA_to_Sun_yr": 26744.822972772956
+ },
+ "E21-E": {
+  "rows": {
+   "N=1": {
+    "N_det_rel": 1.0
+   },
+   "N=10": {
+    "N_det_rel": 0.31622776601683794
+   },
+   "N=100": {
+    "N_det_rel": 0.1
+   },
+   "N=10000": {
+    "N_det_rel": 0.01
+   },
+   "N=1e+06": {
+    "N_det_rel": 0.001
+   }
+  },
+  "note": "Euclidean flux-limited counts at fixed total luminosity, normalised to N = 1. Holds while sources are within a homogeneous volume and unresolved; inside a galaxy-limited volume where all nodes are above threshold, N_det = N."
+ }
+}

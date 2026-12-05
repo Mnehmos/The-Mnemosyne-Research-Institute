@@ -1,0 +1,83 @@
+{
+ "experiment": "E44",
+ "python": "3.13.18",
+ "A_cartan_density": {
+  "neutron": {
+   "n_C_m3": 2.320763568241789e+85,
+   "rho_C_kg_m3": 3.8871107214462995e+58,
+   "rho_C_over_nuclear": 1.6900481397592606e+41,
+   "rho_C_over_planck": 7.540688570416159e-39
+  },
+  "electron": {
+   "n_C_m3": 1.262187516778821e+82,
+   "rho_C_kg_m3": 1.1497750391688468e+52,
+   "rho_C_over_nuclear": 4.999021909429769e+34,
+   "rho_C_over_planck": 2.2304729959388404e-45
+  },
+  "neutrino 0.1 eV": {
+   "n_C_m3": 2.4697670426301186e+75,
+   "rho_C_kg_m3": 4.402274274351693e+38,
+   "rho_C_over_nuclear": 1.914032293196388e+21,
+   "rho_C_over_planck": 8.540065278122413e-59
+  },
+  "closed_form_check_neutron": 2.320763568241789e+85
+ },
+ "B_inheritance": {
+  "chi0=0.100": {
+   "M_rest_over_M": 1.0030060818017141,
+   "a_m_over_Rs": 1005.0141969459702
+  },
+  "chi0=0.500": {
+   "M_rest_over_M": 1.0789629468683866,
+   "a_m_over_Rs": 9.074788364438417
+  },
+  "chi0=1.000": {
+   "M_rest_over_M": 1.3729355950619468,
+   "a_m_over_Rs": 1.678350118940594
+  },
+  "chi0=1.571": {
+   "M_rest_over_M": 2.356194490192345,
+   "a_m_over_Rs": 1.0
+  },
+  "parent_mass_for_1e80_baryons_kg": 1.6749275000000002e+53,
+  "parent_mass_Msun": 8.42129145465881e+22,
+  "largest_known_BH_Msun_order": 100000000000.0,
+  "shortfall_orders": 11.925378698224502,
+  "observable_universe_mass_kg (rho_c * 4/3 pi R_H^3)": 9.241026027345305e+52,
+  "schwarzschild_radius_of_that_mass_over_R_H": 1.0
+ },
+ "C_spin_inheritance": {
+  "neutron": {
+   "a_bounce": 6.711933768561911e-23,
+   "growth_of_omega_over_H_to_today": 7.515086124999019e+16,
+   "required_initial_omega_over_H": 6.254086675554385e-28,
+   "efolds_of_inflation_to_suppress_O1": 62.63914748567487
+  },
+  "electron": {
+   "a_bounce": 2.878068797653847e-21,
+   "growth_of_omega_over_H_to_today": 1752590500169782.5,
+   "required_initial_omega_over_H": 2.681744537326139e-26,
+   "efolds_of_inflation_to_suppress_O1": 58.880744888332885
+  }
+ },
+ "C_note": "omega/H \u221d a (radiation), \u221d a^(-1/2) (dust); Lambda era neglected (it lowers omega/H further by < a factor of a few). Any O(1e-27) or larger inherited omega/H at the bounce violates the bound unless inflation-like expansion or dissipation intervenes.",
+ "D_curvature": {
+  "a/a_m=0.0001": {
+   "Omega_k": -0.00010001000100010001
+  },
+  "a/a_m=0.001": {
+   "Omega_k": -0.001001001001001001
+  },
+  "a/a_m=0.01": {
+   "Omega_k": -0.010101010101010102
+  },
+  "a/a_m=0.1": {
+   "Omega_k": -0.1111111111111111
+  },
+  "planck_bao_lit": {
+   "Omega_K": 0.0007,
+   "sigma": 0.0019
+  },
+  "a/a_m_max_allowed_3sigma": 0.004975124378109453
+ }
+}

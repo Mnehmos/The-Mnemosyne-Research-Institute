@@ -1,0 +1,130 @@
+{
+ "experiment": "E15",
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "r_g_over_c_s": {
+  "SgrA*_4.0e6": 19.702559575844155,
+  "SgrA*_4.3e6": 21.180251544032465,
+  "M87*_6.5e9": 32016.659310746752
+ },
+ "E15-A": {
+  "H2_normal_20Kliq_to_300K_1bar_MJkg": 3.961942084542896,
+  "H2_para_20Kliq_to_300K_1bar_MJkg": 4.458460199257187,
+  "water_liquid_273.16_to_300_MJkg": 0.11265306790690605,
+  "water_vapour_pressure_300K_Pa": 3536.8067523441227,
+  "CoolProp": "8.1.0",
+  "ice_20_to_273_MJkg_approx": 0.2912384,
+  "ice_fusion_MJkg": 0.33355,
+  "water_total_20_to_300_MJkg_approx": 0.7374414679069061,
+  "neon_values_MJkg": {
+   "rock": 0.18,
+   "water": 0.78,
+   "H2": 4.0
+  }
+ },
+ "E15-B": {
+  "tau_rest_rg_c": 33.700869851892335,
+  "tau_parabolic_rg_c": 13.573786516665262,
+  "sqrt_r3_over_2_rg_c": 22.360679774997898,
+  "ratio_rest_to_neon": 1.5071487177940905,
+  "seconds": {
+   "SgrA*_4.0e6": {
+    "rest": 663.993396014679,
+    "parabolic": 267.43833751438746,
+    "neon_formula": 440.5626254232696
+   },
+   "SgrA*_4.3e6": {
+    "rest": 713.7929007157798,
+    "parabolic": 287.4962128279665,
+    "neon_formula": 473.60482233001477
+   },
+   "M87*_6.5e9": {
+    "rest": 1078989.2685238533,
+    "parabolic": 434587.2984608796,
+    "neon_formula": 715914.266312813
+   }
+  },
+  "neon_claim": {
+   "SgrA_s": 440.0,
+   "M87_days": 8.2
+  }
+ },
+ "E15-C": {
+  "SgrA*_4.0e6|neon_t": {
+   "t_s": 440.5626254232696,
+   "R_p_min_m": 6.070516750037236,
+   "tidal_stress_Pa_at_Rp": 11.866319507524105,
+   "tidal_stress_Pa_R100m": 3220.0655621737405
+  },
+  "SgrA*_4.0e6|exact_rest_t": {
+   "t_s": 663.993396014679,
+   "R_p_min_m": 9.14917153616617,
+   "tidal_stress_Pa_at_Rp": 26.954312218533744,
+   "tidal_stress_Pa_R100m": 3220.0655621737405
+  },
+  "M87*_6.5e9|neon_t": {
+   "t_s": 715914.266312813,
+   "R_p_min_m": 9864.589718810508,
+   "tidal_stress_Pa_at_Rp": 11.866319507524102,
+   "tidal_stress_Pa_R100m": 0.0012194331123024814
+  },
+  "M87*_6.5e9|exact_rest_t": {
+   "t_s": 1078989.2685238533,
+   "R_p_min_m": 14867.403746270027,
+   "tidal_stress_Pa_at_Rp": 26.95431221853374,
+   "tidal_stress_Pa_R100m": 0.0012194331123024814
+  }
+ },
+ "E15-D": {
+  "rows": {
+   "SgrA*_4.0e6": {
+    "n_m3": 10000000000000.0,
+    "F_electron_neon": 413908157.345242,
+    "depth_neon_t_m": 18.23524644841276,
+    "depth_exact_t_m": 27.483228303384532,
+    "F_ion_Ti=1e+11": 632988892.4367912,
+    "depth_ion_Ti=1e+11_m": 42.03004443286753,
+    "F_ion_Ti=1e+12": 20016866336.875904,
+    "depth_ion_Ti=1e+12_m": 1329.1067056594138,
+    "F_ram_vrel=0.1c": 225335645.27916363,
+    "depth_ram_vrel=0.1c_m": 14.962138035207092,
+    "F_ram_vrel=0.3c": 6084062422.5374155,
+    "depth_ram_vrel=0.3c_m": 403.9777269505913
+   },
+   "M87*_6.5e9": {
+    "n_m3": 100000000000.0,
+    "F_electron_neon": 4139081.5734524196,
+    "depth_neon_t_m": 296.32275478670726,
+    "depth_exact_t_m": 446.60245992999864,
+    "F_ion_Ti=1e+11": 6329888.924367911,
+    "depth_ion_Ti=1e+11_m": 682.9882220340972,
+    "F_ion_Ti=1e+12": 200168663.36875904,
+    "depth_ion_Ti=1e+12_m": 21597.983966965476,
+    "F_ram_vrel=0.1c": 2253356.4527916363,
+    "depth_ram_vrel=0.1c_m": 243.13474307211524,
+    "F_ram_vrel=0.3c": 60840624.225374155,
+    "depth_ram_vrel=0.3c_m": 6564.638062947109
+   }
+  },
+  "h_ablation_J_kg": 10000000.0,
+  "rho": 1000.0
+ },
+ "E15-E": {
+  "v_breakeven_kms|dh=1.80e+05": 0.6,
+  "v_breakeven_kms|dh=7.40e+05": 1.216552506059644,
+  "v_breakeven_kms|dh=1.00e+06": 1.4142135623730951,
+  "v_breakeven_kms|dh=3.96e+06": 2.8142494558940574,
+  "v_orb_1pc_pointmass_kms|SgrA*_4.0e6": 131.164741135944,
+  "half_v2_over_1MJkg|SgrA*_4.0e6": 8602.094658629601,
+  "max_tangential_v_for_capture_ms|SgrA*_4.0e6": 229.5479937291712,
+  "v_orb_1pc_pointmass_kms|SgrA*_4.3e6": 135.99449810949574,
+  "half_v2_over_1MJkg|SgrA*_4.3e6": 9247.25175802682,
+  "max_tangential_v_for_capture_ms|SgrA*_4.3e6": 246.76409325885902
+ },
+ "E15-F": {
+  "P_M87_6p5e9": 1.4357003919136276e+31,
+  "neon": 1.27e+31,
+  "ratio": 0.884585674805892,
+  "mass_implied_by_neon": 6113406968.340071
+ }
+}

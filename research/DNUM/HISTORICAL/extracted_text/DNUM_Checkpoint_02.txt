@@ -1,0 +1,354 @@
+DNUM RESEARCH                                                                   CHECKPOINT 02 / DECEMBER 2026
+
+
+
+
+DNUM Checkpoint 02
+Gravitational concealment and a solar engineering pathway
+December 4, 2026 · Computational research checkpoint
+
+
+A black hole can remove direct sight lines between an emitter and an observer. Gas inside the emitting
+orbit can restore some of those sight lines by redirecting rays that would otherwise fall through the horizon.
+In the matched-power lifecycle cases, quiet Kerr infrastructure released less technological radiation than
+the luminous Kerr design. The luminous design was about 600,000 times lower in bolometric contrast
+under the assumed host luminosities. The two objectives led to different choices even at the same delivered
+useful power.
+
+For humanity the parallel calculation favors an autonomous thermal and computing demonstrator near 1 AU
+before moving toward the Sun. At 0.5 AU the same 1 MW model needs one quarter of the collector area and
+still needs approximately the same radiator area. The smaller collector comes with a hotter operating
+environment, a more demanding transfer, and stricter thermal fault response.
+
+
+1. Independent Kerr verification
+The Checkpoint 01 archive and checksums were preserved. A separate C++ transport implementation
+propagated the radial and polar first integrals with event-aware Runge-Kutta integration. A cubic/quartic
+radial barrier classifier labeled vacuum-bound rays for comparison. At dimensionless spin 0.998 and the
+prograde ISCO, the two independently seeded isotropic runs found escape fractions of 59.19% and 58.39%,
+and distant power fractions of 5.879% and 5.811% per unit local emitted power. Both bracket the
+Checkpoint 01 and published Kerr benchmark of about 58.8% of isotropic photons escaping. Luminosities
+and ray counts have distinct denominators. Igata, Nakashi & Ogasawara, Physical Review D (2020).
+
+For an inward ray that escapes, an outer turn has R=0 and R′≥0. For a future-directed ray with positive E,
+the Carter local energy gives p=r²+a²−aL/E>0 at the turn. These conditions require p≤4rΔ/Δ′. Substituting
+into the polar potential recovers the following sufficient vacuum exclusions. They apply to rays with
+negative initial radial momentum and all permitted launch latitudes. Finite source height by itself does not
+invalidate the bound when maximum radius is fixed.
+
+ Spin 0.998 emission geometry                               Sufficient half-angle around       Excluded sky
+                                                                               each pole            fraction
+
+ Inward at r≤1.236970655 GM/c²                                                 40.8305°            24.3353%
+
+ Inward at r≤1.316970655 GM/c²                                                 37.3388°            20.4937%
+
+
+The outer-radius result is a conservative certificate for the whole shell segment. Vacuum samples with
+vertical half-thickness |cos θ|≤0.18 and this radial width found no rays in the original caps either. That
+larger, sampled exclusion is weaker evidence. Tilting a finite-radius emitter by up to 25° allows some
+outward spill. The independent 65,536-launch run found five vacuum arrivals within the original caps from
+that case.
+
+A 14° aperture centered 22° toward retrograde from radial inward has all directions inward. A second
+analytic check gives a maximum of −0.01247 for L−λmin E in units of launch energy times GM/c³, where
+λmin is the lower turn bound. The aperture's launch energies are positive, including its minimum. This is a
+sufficient all-capture certificate for its exact equatorial ISCO position in vacuum.
+
+
+
+Gravitational concealment and a solar engineering pathway                                                      1
+DNUM RESEARCH                                                                          CHECKPOINT 02 / DECEMBER 2026
+
+
+
+2. How the blind zones fill in
+The extension transports photons through prescribed ionized profiles in a local zero-angular-momentum
+frame. It adds elastic Thomson scattering, a bounded frequency-dependent absorption law, thermal
+re-emission, multiple interactions, finite-width and tilted sources, and a returning-equator absorption and
+reradiation proxy. The transfer integrates packet Killing energy and angular momentum exchanges with the
+medium. A medium that changes those quantities must absorb or supply the difference. The model holds
+the medium fixed, with no self-consistent hot plasma dynamics, dust chemistry, disk temperature solution,
+or polarization. The label warm denotes a larger assumed interaction density, used as a comparative case.
+It is not fitted to an active nucleus.
+
+ Case                                            Total power         Polar power /       Additional result
+                                           escaping / initially            initially
+                                             launched Killing     launched Killing
+                                                        power                power
+
+ Certified collimator, vacuum                                0                    0      Zero escape by sufficient
+                                                                                         analytic condition
+
+ Same cone, thin quiet environment                     1.846%            0.01059%        1,635 escapes in 262,144
+                                                                                         rays, all vacuum-bound at
+                                                                                         launch
+
+ Same cone, interactions strictly inside               1.853%            0.01017%        35 polar arrivals in 262,144
+ the ISCO                                                                                rays
+
+ Same strict-inner case, half                          1.854%            0.01062%        37 polar arrivals in 262,144
+ integration step                                                                        rays
+
+ Same cone, warm environment                     about 49-50%     about 0.96-1.24%       All escaping power originates
+                                                                                         on vacuum-bound launch
+                                                                                         directions
+
+
+The thin strict-inner polar value is 2.79×10⁻⁶ of proper emitted power per distant second. This is a separate
+denominator from the table. The small absolute polar term does not represent all escaping radiation. For
+the broader inward Lambert emitter, the warm returning-disk proxy raised polar power from ~2.24×10⁻⁴ to
+~4.56×10⁻⁴ of proper emission per distant second in the main run, while lowering total output. Reradiation
+can therefore increase visibility for some observers while reducing it overall.
+
+A separate fluid-frame control applies imposed inward radial speeds of 0.3c and 0.6c relative to the local
+zero-angular-momentum frame. With the same prescribed opacity law and geometry, total release falls
+from 1.85% of launched Killing power for the static inner medium to 0.875% and 0.329%, respectively.
+The 0.6c case repeats at 0.329% with half the step. Polar events here are rare, with 6 and 4 at the two
+resolutions. This is evidence that the fluid-frame motion changes transport in the controlled profile. The
+velocity prescription neither solves inflow dynamics nor fixes density or optical depth for a real host.
+
+The ten qualification runs propagated 4,227,072 trajectories including numerical repeats. The maximum
+scaled radial first-integral residual was 2.35×10⁻⁹. The Killing-energy and angular-momentum ledgers
+closed to 9.23×10⁻¹⁶ and 2.12×10⁻¹⁵ per launch respectively, with the medium term included. Geodesic
+integration and the radial classifier agreed for the unmodified pathways. These checks test the geometry,
+numerical integration and accounting under the chosen assumptions. They leave plasma energetics and
+opacity calibration open.
+
+
+
+
+Gravitational concealment and a solar engineering pathway                                                                2
+DNUM RESEARCH                                                                         CHECKPOINT 02 / DECEMBER 2026
+
+
+
+3. Complete architecture screening
+The architectures deliver the same 10²⁶ W of useful work on the distant clock. Dissipative work becomes
+heat. Power is charged for the minimum Carnot lift from a 300 K load, delivery losses, optics spill,
+fabrication, replacement, and housekeeping. The controls track retained unconverted energy, horizon
+deposition and environmental reradiation separately. The two Kerr references share a mass of 6.5×10⁹
+solar masses. Their assumed bolometric backgrounds are 10³² W and 10³⁸ W. These backgrounds,
+power-supply limits, exposed surface fractions, material weights, replacement rates and operations costs
+are screening inputs. The results do not establish that the support mega-structures, fuel flows or
+construction rates are available. In particular the two Kerr layouts originally differ in both transport and
+lifecycle assumptions, so a separate comparison holds their facilities fixed.
+
+ Architecture                Technological          H       Technology /   Conditional outcome
+                                luminosity                         host
+
+ Quiet Kerr                    1.10×10²⁷ W      0.091         1.10×10⁻⁵    Low direct waste leakage; heavy support
+                                                                           dominates at 300 K
+
+ Luminous Kerr                 1.84×10²⁷ W      0.054         1.84×10⁻¹¹   Lower contrast; larger leakage and more
+                                                                           reradiation
+
+ Distributed satellite         1.05×10²⁶ W      0.949         1.05×10⁻⁶    10,000 individually fed 10-solar-mass sinks
+ sinks                                                                     route only ~5.5×10¹⁶ W at 300 K under this
+                                                                           capacity bound
+
+ Stellar swarm                 1.04×10²⁶ W      0.965              0.271   Explicit single-star collection cap, all useful
+                                                                           work ultimately radiates
+
+ Hybrid stellar and            7.92×10²⁶ W      0.126         2.40×10⁻⁶    Part of the load is routed; both systems
+ Kerr                                                                      carry lifecycle costs
+
+
+Here H is useful distant-frame power divided by escaping technological bolometric power. Construction is
+separately staged and amortized in the lifecycle column of the data. Host contrast remains a bolometric
+proxy. Accretion-flow changes may also suppress or redistribute existing radiation, a signature that needs a
+time and wavelength-dependent natural-host model. A bright host can help disguise the work even when H
+is low. The quiet Kerr structure in this trial requires about 1.07×10²⁷ kg of hardware with the assumed
+radiant intensity and areal density, equivalent to about 180 Earth masses. At 300 K the provisional
+housekeeping cost of 1 W/kg dominates its leakage.
+
+Holding the facility, host, temperature and power routing fixed, and setting housekeeping and replacement
+to zero as an optimistic control, yields H=31.5 for the quiet kernel and H=0.93 for the warm kernel. Even
+routing otherwise perfect 300 K waste through the measured quiet kernel alone permits H of order 54 on
+that route. The proposed illustrative H=10⁶ therefore does not hold for this plasma and aperture. A
+lower-opacity or thermodynamically different route remains an open case. Within the original lifecycle
+assumptions, a higher-temperature quiet sink gives H≈3.67 at 1,200 K by reducing area and support
+burden, while charging at least 2.97×10²⁶ W in pump power for the routed 300 K load.
+
+The non-dominated screening records compare physical leakage, contrast, required infrastructure mass,
+supply power, and light-time for each matched useful-power stratum. Material consumption, construction
+rates and fuel amounts for an assumed operating life are recorded as requirements. The screen filters
+inadequate assumed supply. Orbital stability, accretion support, plant construction and lifetime remain
+qualification gates for a candidate architecture. The stellar comparison assumes one solar-luminosity star. It
+needs additional stars or more generation at 10²⁸ W.
+
+
+
+
+Gravitational concealment and a solar engineering pathway                                                                    3
+DNUM RESEARCH                                                                 CHECKPOINT 02 / DECEMBER 2026
+
+
+
+4. Engineering a cavity
+For a one-pass ionized flow at 50 gravitational radii, removing Thomson depth Δτ across sky fraction f
+requires displacing column mass 4πr²f mₚΔτ/σ_T. An example with f=0.10, Δτ=0.10, v=0.10c and annual
+replacement displaces 7.28×10²⁹ kg and takes 1.04×10³⁷ W of kinetic work. The independent full-plant
+sensitivity interpolates between warm and quiet transfer cases and saves at most ~9.55×10²⁵ W of other
+emission in this comparison before accounting for delivery losses on the clearing work. Less than about
+9.2×10⁻¹² of the clearing power could show up as additional technology-related luminosity if clearing is to
+improve the physical concealment objective. The modeled power delivery alone exceeds this threshold.
+Even a kinetic outflow that initially radiates little can change the environment farther away.
+
+The calculation isolates the cost of repeatedly replacing a large column. A pre-existing low-density region,
+passive magnetic partition, or a cavity replenished on a different timescale has different economics. The
+cavity model does not calibrate the inner Kerr optical-depth profile from this outer column or place a
+universal bound on cavity engineering.
+
+
+5. Human engineering branch
+The design uses measured solar flux near 1 AU, with assumed 30% photovoltaic conversion, 93% transfer
+to the load, one hour of battery reserve and shielded 350 K radiators. Mass-per-area and power-per-mass
+values are architecture assumptions. Ideal heliocentric transfers start in a circular 1 AU solar orbit. The
+transfer excludes Earth escape, low-thrust trajectory optimization, and launcher capability. Water-loop
+actively cooled panels such as Parker Solar Probe's are an existence example for the cooling architecture at
+spacecraft scale. NASA solar irradiance. NASA Parker Solar Probe thermal systems.
+
+ 1 MW useful power                                                              1 AU                 0.5 AU
+
+ Solar collection area                                                       2,771 m²                693 m²
+
+ Radiator area                                                               1,439 m²               1,447 m²
+
+ Simplified peak panel equilibrium                                             297 K                   421 K
+
+ Dry mass                                                                      42.3 t                 34.6 t
+
+ Ideal heliocentric Δv from 1 AU                                                   0               12.0 km/s
+
+ Rocket-equation mass equivalent at 30 km/s exhaust speed                      42.3 t                 51.5 t
+
+ Transfer coast                                                      Local deployment               119 days
+
+
+A 15-minute baffle fault exposes a modeled 40% solar projection to the radiator. The 1 AU case peaks at
+360.5 K with no response during the fault. At 0.5 AU it reaches 388.8 K and remains above the chosen 370 K
+test limit for about 15.5 minutes. A local controller responding in 30 seconds holds the peak to 353.1 K at
+0.5 AU and delivers 93.0% of planned computation across the two-hour test. The Earth-to-asset round trip
+at closest approach to 0.5 AU is about eight minutes. Local autonomy is a measurable prerequisite in this
+fault model. The simulated thermal transient assumes a lumped radiator, immediate electrical derating and
+fixed effective emissivity. It does not qualify a real flight controller or pressure-loop design.
+
+
+
+
+Gravitational concealment and a solar engineering pathway                                                      4
+DNUM RESEARCH                                                                         CHECKPOINT 02 / DECEMBER 2026
+
+
+
+Human engineering milestones
+ Stage                              Current checkpoint or experimental gate
+
+ Solar industry                     A 100 kW 1 AU model scales to about 277 m² collector, 144 m² radiator, and 4.23 t
+                                    dry mass. Verify thermal contact, radiator coating and modular deployment on
+                                    smaller hardware first.
+
+ Autonomous in-space                The 1 MW architecture provides budgets. Run autonomous recovery tests with
+ computation                        realistic sensor failures, redundant pumps, degraded coatings and communication
+                                    delays.
+
+ Directional entropy transport      Demonstrate baffles and accurately measure angular emission, heat-load rejection
+                                    and secondary warming before crediting any isolation.
+
+ Stellar infrastructure             The linear-size 100 MW model at 1 AU gives about 4,230 t dry. Assembly, resource
+                                    throughput, communications and maintenance can change the scaling.
+
+ Compact objects                    Treat power source, extraction and heat transport as separately qualified
+                                    technologies. No near-term flight or deployment date is inferred.
+
+
+
+
+6. Observational camouflage and the Fermi paradox
+Seven published Sgr A* fluxes from 22 to 221 GHz anchor the injection test. The real input is the published
+summary spectral energy distribution. Mock noise has correlated observatory blocks and variable natural
+spectral features. The held-out scorer sees shuffled intensities only. It fits a nuisance continuum subspace
+and searches positive broadband residual templates. The 213-229 GHz band is integrated before fitting.
+Raw calibrated interferometric visibilities, time series, sky imaging and an AGN population fit are outside
+this result. EHT Collaboration, Table 2 (2022). ALMA public EHT archive.
+
+Calibration on smooth controls gave 5.15% held-out smooth false positives and 8.20% against held-out
+structured placebos. Calibration with structured placebos reduced the latter to 4.25%. With that threshold
+the recovery was 20.35% at 1.6 Jy, 69.25% at 3.2 Jy, and 99.68% at 6.4 Jy for the chosen 221 GHz
+peak amplitude. Matched natural and technical injections have the same flux vectors and identical
+recovery. The test detects excess power and leaves origin unidentified. The published SED itself scores
+below both thresholds. This says only that no significant residual appeared under the chosen synthetic test.
+
+The derived toy population selection function uses excess recovery above the placebo uncertainty, an
+explicit emission-band fraction, polar orientation, duty cycle, coverage and an identifiable fraction. At 1% of
+escaping technological luminosity in the test band, the nominal architecture injections are below the range
+that statistically separates recovery from structured false alarms. The simulated null then gives no
+informative occupancy limit across 100,000 hypothetical targets. Much brighter, spectrally distinctive
+populations would yield limits under the stated survey assumptions. A shape identical to a natural
+alternative gives zero identification weight even when the residual is trivially detectable. The occupancy
+table is conditional and makes no claim about real extraterrestrial abundance.
+
+
+
+
+Gravitational concealment and a solar engineering pathway                                                               5
+DNUM RESEARCH                                                                        CHECKPOINT 02 / DECEMBER 2026
+
+
+
+7. Qualification and next experimental record
+ Finding                                                    Qualification
+
+ Equatorial and finite-radius vacuum exclusions             Analytical sufficient conditions, checked numerically
+
+ Radiation from vacuum-bound rays after interactions        Numerical result for a prescribed medium, replicated with
+                                                            smaller steps and an independent seed
+
+ Physical suppression and low host contrast can prefer      Matched-power lifecycle scenario and controlled transfer
+ different designs                                          experiment
+
+ Repeated clearance dominates the one-pass cavity           Calculated conditional engineering bound
+ example
+
+ Baffle fault survival depends on local response            Simulated for the stated radiator and power-control
+                                                            assumptions
+
+ Recognition fails for matched intensity morphology         Exact for this scoring experiment
+
+ Real compact-object ecosystems are technologically         Open
+ unrecognizable
+
+ Gravitational concealment explains the Fermi paradox or    Open; independent hypotheses
+ validates the original cosmology
+
+
+The next useful falsification is to transport the certified aperture through an inflow with hydrodynamically
+consistent density, electron temperature and velocity. Require packet closure across both the plasma and
+any structures absorbing returning rays, and report angle and spectrum jointly. Carry the measured
+signatures into the ALMA/EHT visibility and time-series archive with blinded natural and engineered
+morphology controls. For the human branch, implement the 1 AU thermal test as a ground analogue with
+measured radiator response and sensor failures, then scale using a flight-qualified mass and power ledger.
+Exact reproduction commands and input details are in the archive.
+
+
+
+
+Gravitational concealment and a solar engineering pathway                                                               6
+DNUM RESEARCH                                                                 CHECKPOINT 02 / DECEMBER 2026
+
+
+
+Results at a glance
+
+
+
+
+The four panels show the angular distribution of escaped radiation, the matched-power architecture comparison,
+the modeled radiator response, and the blinded spectral-recovery test.
+
+
+
+
+Gravitational concealment and a solar engineering pathway                                                   7
+

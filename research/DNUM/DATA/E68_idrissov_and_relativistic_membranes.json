@@ -1,0 +1,471 @@
+{
+ "experiment": "E68",
+ "python": "3.13.18",
+ "A_idrissov_eq33": {
+  "grid": [
+   {
+    "q": 0.0,
+    "R_over_M": 2.2,
+    "beta2_eq33": 1.8918132337561,
+    "eta_crit_E52": 1.8918132311366413,
+    "rel_diff": 1.384628568639176e-09
+   },
+   {
+    "q": 0.0,
+    "R_over_M": 2.5,
+    "beta2_eq33": 0.7360679774997901,
+    "eta_crit_E52": 0.7360679691845224,
+    "rel_diff": 1.1296874678434137e-08
+   },
+   {
+    "q": 0.0,
+    "R_over_M": 3.0,
+    "beta2_eq33": 0.36602540378443843,
+    "eta_crit_E52": 0.36602539464285616,
+    "rel_diff": 2.4975267220330087e-08
+   },
+   {
+    "q": 0.0,
+    "R_over_M": 4.0,
+    "beta2_eq33": 0.18364770084753385,
+    "eta_crit_E52": 0.18364770581391524,
+    "rel_diff": 2.7042981570424544e-08
+   },
+   {
+    "q": 0.0,
+    "R_over_M": 6.0,
+    "beta2_eq33": 0.09242346141747668,
+    "eta_crit_E52": 0.09242345087197534,
+    "rel_diff": 1.1409983105531094e-07
+   },
+   {
+    "q": 0.0,
+    "R_over_M": 10.0,
+    "beta2_eq33": 0.04647706143142278,
+    "eta_crit_E52": 0.04647706094101106,
+    "rel_diff": 1.0551693740423166e-08
+   },
+   {
+    "q": 0.1,
+    "R_over_M": 2.2,
+    "beta2_eq33": 1.9753751941743618,
+    "eta_crit_E52": 1.9753751759397205,
+    "rel_diff": 9.23097617414545e-09
+   },
+   {
+    "q": 0.1,
+    "R_over_M": 2.5,
+    "beta2_eq33": 0.7796030801258972,
+    "eta_crit_E52": 0.7796030893674073,
+    "rel_diff": 1.1854122114590165e-08
+   },
+   {
+    "q": 0.1,
+    "R_over_M": 3.0,
+    "beta2_eq33": 0.39192383900611566,
+    "eta_crit_E52": 0.39192383355274396,
+    "rel_diff": 1.3914365894378147e-08
+   },
+   {
+    "q": 0.1,
+    "R_over_M": 4.0,
+    "beta2_eq33": 0.19852416867200331,
+    "eta_crit_E52": 0.19852416003140363,
+    "rel_diff": 4.352417006956152e-08
+   },
+   {
+    "q": 0.1,
+    "R_over_M": 6.0,
+    "beta2_eq33": 0.10062482961362276,
+    "eta_crit_E52": 0.1006248240945054,
+    "rel_diff": 5.4848464129277866e-08
+   },
+   {
+    "q": 0.1,
+    "R_over_M": 10.0,
+    "beta2_eq33": 0.05083534695083887,
+    "eta_crit_E52": 0.05083534409009199,
+    "rel_diff": 5.627475868719326e-08
+   },
+   {
+    "q": 0.3,
+    "R_over_M": 2.2,
+    "beta2_eq33": 2.1865180647693747,
+    "eta_crit_E52": 2.186518048492486,
+    "rel_diff": 7.444205007040828e-09
+   },
+   {
+    "q": 0.3,
+    "R_over_M": 2.5,
+    "beta2_eq33": 0.8885353957154144,
+    "eta_crit_E52": 0.8885354080358172,
+    "rel_diff": 1.3865967375620495e-08
+   },
+   {
+    "q": 0.3,
+    "R_over_M": 3.0,
+    "beta2_eq33": 0.45478095605926183,
+    "eta_crit_E52": 0.4547809503744187,
+    "rel_diff": 1.2500178549771191e-08
+   },
+   {
+    "q": 0.3,
+    "R_over_M": 4.0,
+    "beta2_eq33": 0.23298907657473086,
+    "eta_crit_E52": 0.23298907814476918,
+    "rel_diff": 6.738677815527727e-09
+   },
+   {
+    "q": 0.3,
+    "R_over_M": 6.0,
+    "beta2_eq33": 0.11871354300771697,
+    "eta_crit_E52": 0.11871353900641744,
+    "rel_diff": 3.370550171822084e-08
+   },
+   {
+    "q": 0.3,
+    "R_over_M": 10.0,
+    "beta2_eq33": 0.06007543090151629,
+    "eta_crit_E52": 0.060075427211128574,
+    "rel_diff": 6.142923425195552e-08
+   },
+   {
+    "q": 0.5,
+    "R_over_M": 2.2,
+    "beta2_eq33": 2.4963423147769177,
+    "eta_crit_E52": 2.4963423033238143,
+    "rel_diff": 4.587953858251508e-09
+   },
+   {
+    "q": 0.5,
+    "R_over_M": 2.5,
+    "beta2_eq33": 1.0437990693813757,
+    "eta_crit_E52": 1.0437990659096712,
+    "rel_diff": 3.3260275672687163e-09
+   },
+   {
+    "q": 0.5,
+    "R_over_M": 3.0,
+    "beta2_eq33": 0.539213562373095,
+    "eta_crit_E52": 0.5392135525468733,
+    "rel_diff": 1.8223246614827027e-08
+   },
+   {
+    "q": 0.5,
+    "R_over_M": 4.0,
+    "beta2_eq33": 0.2757384388270045,
+    "eta_crit_E52": 0.2757384436990147,
+    "rel_diff": 1.7668955423485894e-08
+   },
+   {
+    "q": 0.5,
+    "R_over_M": 6.0,
+    "beta2_eq33": 0.13948817064058422,
+    "eta_crit_E52": 0.139488151173603,
+    "rel_diff": 1.3956008693827558e-07
+   },
+   {
+    "q": 0.5,
+    "R_over_M": 10.0,
+    "beta2_eq33": 0.0700898558060463,
+    "eta_crit_E52": 0.07008985223111909,
+    "rel_diff": 5.1004916107386816e-08
+   },
+   {
+    "q": 0.7,
+    "R_over_M": 2.2,
+    "beta2_eq33": 3.025735294117645,
+    "eta_crit_E52": 3.025735296719542,
+    "rel_diff": 8.59922189888389e-10
+   },
+   {
+    "q": 0.7,
+    "R_over_M": 2.5,
+    "beta2_eq33": 1.290221258347211,
+    "eta_crit_E52": 1.29022126383481,
+    "rel_diff": 4.253223240850994e-09
+   },
+   {
+    "q": 0.7,
+    "R_over_M": 3.0,
+    "beta2_eq33": 0.6602684401122526,
+    "eta_crit_E52": 0.6602684350855678,
+    "rel_diff": 7.613092707094612e-09
+   },
+   {
+    "q": 0.7,
+    "R_over_M": 4.0,
+    "beta2_eq33": 0.33043972646644315,
+    "eta_crit_E52": 0.3304397298632032,
+    "rel_diff": 1.0279514743072788e-08
+   },
+   {
+    "q": 0.7,
+    "R_over_M": 6.0,
+    "beta2_eq33": 0.1636327801149527,
+    "eta_crit_E52": 0.1636327660026387,
+    "rel_diff": 8.624380747034657e-08
+   },
+   {
+    "q": 0.7,
+    "R_over_M": 10.0,
+    "beta2_eq33": 0.08098508981705073,
+    "eta_crit_E52": 0.08098508583625533,
+    "rel_diff": 4.9154670454040186e-08
+   },
+   {
+    "q": 0.9,
+    "R_over_M": 2.2,
+    "beta2_eq33": 4.31056017837095,
+    "eta_crit_E52": 4.310560176577587,
+    "rel_diff": 4.16039381749218e-10
+   },
+   {
+    "q": 0.9,
+    "R_over_M": 2.5,
+    "beta2_eq33": 1.7672175589989323,
+    "eta_crit_E52": 1.7672175577151772,
+    "rel_diff": 7.264273126330665e-10
+   },
+   {
+    "q": 0.9,
+    "R_over_M": 3.0,
+    "beta2_eq33": 0.8522255750516606,
+    "eta_crit_E52": 0.8522255719598459,
+    "rel_diff": 3.6279299561849807e-09
+   },
+   {
+    "q": 0.9,
+    "R_over_M": 4.0,
+    "beta2_eq33": 0.40337637081855193,
+    "eta_crit_E52": 0.4033763808223105,
+    "rel_diff": 2.480006085498729e-08
+   },
+   {
+    "q": 0.9,
+    "R_over_M": 6.0,
+    "beta2_eq33": 0.1920901612368101,
+    "eta_crit_E52": 0.1920901573629295,
+    "rel_diff": 2.016699127245619e-08
+   },
+   {
+    "q": 0.9,
+    "R_over_M": 10.0,
+    "beta2_eq33": 0.09288835218547654,
+    "eta_crit_E52": 0.09288835427611403,
+    "rel_diff": 2.250699289403212e-08
+   }
+  ],
+  "max_rel_diff": 1.3956008693827558e-07,
+  "causal_roots": {
+   "q=0.0": {
+    "R_crit_eq33": 2.3703931468511725,
+    "R_crit_synthesis": 2.37039315,
+    "R_crit_E52_curvature": 2.370393146586768,
+    "lapse_jump": 2.52975649803108,
+    "jump_synthesis": 2.52976,
+    "agree_R_1em7": true,
+    "agree_j_1em5": true
+   },
+   "q=0.1": {
+    "R_crit_eq33": 2.3902397450377273,
+    "R_crit_synthesis": 2.39023975,
+    "R_crit_E52_curvature": 2.3902397465315626,
+    "lapse_jump": 2.3690819190264496,
+    "jump_synthesis": 2.36908,
+    "agree_R_1em7": true,
+    "agree_j_1em5": true
+   },
+   "q=0.5": {
+    "R_crit_eq33": 2.523102745893152,
+    "R_crit_synthesis": 2.52310275,
+    "R_crit_E52_curvature": 2.523102751968558,
+    "lapse_jump": 1.7063617237177033,
+    "jump_synthesis": 1.70636,
+    "agree_R_1em7": true,
+    "agree_j_1em5": true
+   },
+   "q=0.9": {
+    "R_crit_eq33": 2.8611668882443357,
+    "R_crit_synthesis": 2.86116689,
+    "R_crit_E52_curvature": 2.8611668866730633,
+    "lapse_jump": 1.1100644221555576,
+    "jump_synthesis": 1.11006,
+    "agree_R_1em7": true,
+    "agree_j_1em5": true
+   },
+   "q=0.99": {
+    "R_crit_eq33": 2.9851076713819906,
+    "R_crit_synthesis": 2.98510767,
+    "R_crit_E52_curvature": null,
+    "lapse_jump": 1.0101001679322952,
+    "jump_synthesis": 1.0101,
+    "agree_R_1em7": true,
+    "agree_j_1em5": true
+   },
+   "q=0.9999": {
+    "R_crit_eq33": 2.999850010714822,
+    "R_crit_synthesis": 2.99985001,
+    "R_crit_E52_curvature": null,
+    "lapse_jump": 1.0001000100001782,
+    "jump_synthesis": 1.0001,
+    "agree_R_1em7": true,
+    "agree_j_1em5": true
+   }
+  },
+  "limit_q_to_1": "R_crit -> 3M (photon sphere) and jump -> 1 as q -> 1: an inner mass approaching the total leaves no lapse jump."
+ },
+ "B_surface_stress": {
+  "C=0.0100": {
+   "p_over_sigma": 0.0012594538148101673,
+   "newtonian_C_over_8": 0.00125
+  },
+  "C=0.1000": {
+   "p_over_sigma": 0.01352313834736401,
+   "newtonian_C_over_8": 0.0125
+  },
+  "C=0.3000": {
+   "p_over_sigma": 0.04880715233359867,
+   "newtonian_C_over_8": 0.0375
+  },
+  "C=0.5000": {
+   "p_over_sigma": 0.10355339059327401,
+   "newtonian_C_over_8": 0.0625
+  },
+  "C=0.6667": {
+   "p_over_sigma": 0.1830127018922193,
+   "newtonian_C_over_8": 0.08333333333333333
+  },
+  "C=0.8000": {
+   "p_over_sigma": 0.3090169943749476,
+   "newtonian_C_over_8": 0.1
+  },
+  "C=0.8437": {
+   "p_over_sigma": 0.3824391232529989,
+   "newtonian_C_over_8": 0.10546773650117196
+  },
+  "C=0.9600": {
+   "p_over_sigma": 0.9999999999999993,
+   "newtonian_C_over_8": 0.12
+  }
+ },
+ "C_local_dispersion": "omega^2 = (kappa_b k^4 - p k^2)/sigma in proper units on the shell; fluid (kappa_b = 0) unstable for all k when p > 0; shear modulus does not enter transverse modes at linear order; flexural group speed 2k sqrt(kappa_b/sigma) exceeds c for k h > ~sqrt(3) c/c_L, where plate theory fails anyway.",
+ "D_elastic_requirements": {
+  "C=0.0100": {
+   "p_over_sigma": 0.0012594538148101673,
+   "rows": {
+    "cL=1c": {
+     "h_over_R_min": 0.0304252946392549,
+     "prestrain": 0.0011867930178018882,
+     "thin_shell_valid": true,
+     "linear_elastic_valid": true
+    },
+    "cL=0.3c": {
+     "h_over_R_min": 0.10141764879751634,
+     "prestrain": 0.013186589086687649,
+     "thin_shell_valid": false,
+     "linear_elastic_valid": false
+    },
+    "cL=0.1c": {
+     "h_over_R_min": 0.30425294639254896,
+     "prestrain": 0.1186793017801888,
+     "thin_shell_valid": false,
+     "linear_elastic_valid": false
+    }
+   }
+  },
+  "C=0.1000": {
+   "p_over_sigma": 0.01352313834736401,
+   "rows": {
+    "cL=1c": {
+     "h_over_R_min": 0.09969707460759591,
+     "prestrain": 0.012742957288862239,
+     "thin_shell_valid": true,
+     "linear_elastic_valid": false
+    },
+    "cL=0.3c": {
+     "h_over_R_min": 0.33232358202531975,
+     "prestrain": 0.14158841432069155,
+     "thin_shell_valid": false,
+     "linear_elastic_valid": false
+    },
+    "cL=0.1c": {
+     "h_over_R_min": 0.9969707460759591,
+     "prestrain": 1.2742957288862236,
+     "thin_shell_valid": false,
+     "linear_elastic_valid": false
+    }
+   }
+  },
+  "C=0.3333": {
+   "p_over_sigma": 0.056186217847897416,
+   "rows": {
+    "cL=1c": {
+     "h_over_R_min": 0.20321631361237857,
+     "prestrain": 0.05294470527974948,
+     "thin_shell_valid": false,
+     "linear_elastic_valid": false
+    },
+    "cL=0.3c": {
+     "h_over_R_min": 0.6773877120412619,
+     "prestrain": 0.5882745031083276,
+     "thin_shell_valid": false,
+     "linear_elastic_valid": false
+    },
+    "cL=0.1c": {
+     "h_over_R_min": 2.0321631361237853,
+     "prestrain": 5.294470527974948,
+     "thin_shell_valid": false,
+     "linear_elastic_valid": false
+    }
+   }
+  },
+  "C=0.6667": {
+   "p_over_sigma": 0.1830127018922193,
+   "rows": {
+    "cL=1c": {
+     "h_over_R_min": 0.36676196080125484,
+     "prestrain": 0.17245427678305278,
+     "thin_shell_valid": false,
+     "linear_elastic_valid": false
+    },
+    "cL=0.3c": {
+     "h_over_R_min": 1.2225398693375162,
+     "prestrain": 1.916158630922809,
+     "thin_shell_valid": false,
+     "linear_elastic_valid": false
+    },
+    "cL=0.1c": {
+     "h_over_R_min": 3.667619608012548,
+     "prestrain": 17.245427678305276,
+     "thin_shell_valid": false,
+     "linear_elastic_valid": false
+    }
+   }
+  },
+  "C=0.8437": {
+   "p_over_sigma": 0.3824391232529989,
+   "rows": {
+    "cL=1c": {
+     "h_over_R_min": 0.5301818137120079,
+     "prestrain": 0.36037532768071046,
+     "thin_shell_valid": false,
+     "linear_elastic_valid": false
+    },
+    "cL=0.3c": {
+     "h_over_R_min": 1.7672727123733596,
+     "prestrain": 4.0041703075634505,
+     "thin_shell_valid": false,
+     "linear_elastic_valid": false
+    },
+    "cL=0.1c": {
+     "h_over_R_min": 5.301818137120078,
+     "prestrain": 36.03753276807104,
+     "thin_shell_valid": false,
+     "linear_elastic_valid": false
+    }
+   }
+  }
+ },
+ "D_note": "Global relativistic l >= 2 perturbation with elasticity NOT computed; the 0.05 p R^2 anchor is Newtonian (E60). Conclusion is an estimate: at C >= 1/3 a stabilising elastic layer must be thick (h/R > 0.1) and strained beyond the linear regime even at c_L = c."
+}

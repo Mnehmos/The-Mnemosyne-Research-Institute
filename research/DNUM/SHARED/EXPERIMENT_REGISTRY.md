@@ -1,0 +1,126 @@
+# DNUM Experiment Registry
+
+Every CLAUDE-DNUM experiment has a unique ID, a script, a seed record, and an output file. IDs are permanent;
+superseded runs are kept and marked. Paths are relative to `research/DNUM/`.
+
+| ID | Title | Script | Seeds | Output | Status |
+|---|---|---|---|---|---|
+| E01-A | Exact Kerr geometry (ISCO, clocks, horizons, photon orbits, reservoir) | `CLAUDE/EXPERIMENTS/E01_vacuum_transport.py` | — | `DATA/E01_vacuum_transport.json` | complete |
+| E01-B | Schwarzschild analytic escape-cone controls (deterministic) | same | — | same | complete; |Δ| ≤ 2.4×10⁻⁶ (grid 5×10⁻⁶) |
+| E01-C | Kerr ISCO isotropic / inward-Lambert escape and power fractions, convergence 2¹⁶–2²² | same | 101, 202, 303 | same | complete |
+| E01-D | Root classifier vs direct Mino-time DOP853 integration | same | 404 | same | complete; 2000/2000 agree |
+| E01-E v1 | Polar cap via Nelder–Mead | same | 505 | same (`E01-E`) | **superseded (failed: local maximum), see F01** |
+| E01-E v2 | Polar cap: dense vectorized (r_t, λ) supremum + sampled bound | `CLAUDE/EXPERIMENTS/E01E_polar_cap_robust.py` | 9 | `DATA/E01E_polar_cap_robust.json` | complete |
+| E01-F | Asymptotic inclinations of escaping inward rays (direct integration to r = 10⁴) | `E01_vacuum_transport.py` | 606 | `DATA/E01_vacuum_transport.json` | complete; 2830/2830 resolved |
+| E01-G | Certified 14°/22° aperture: 2.1M launches + radial-potential margin + widening scan | same | 707, 140–400 | same | complete |
+| E01-H | Best inscribed capture cap ψ_max(r), best planar Π_cap, infinity-connected split | same | Fibonacci grid (deterministic) | same | complete (0.41° grid) |
+| E01-T | Optically thin single-scattering transport: static ZAMO / rain, cold / Maxwell–Jüttner | `CLAUDE/EXPERIMENTS/E01T_scattering_transport.py` | 11, 12 (×1000003 chunk offsets) | `DATA/E01T_scattering_transport.json` | complete |
+| E02-AB | Kerr shadow area (analytic and Monte Carlo) and capture étendue G_∞(a) | `CLAUDE/EXPERIMENTS/E02_etendue_thermo.py` | 0 | `DATA/E02_etendue_thermo.json` | complete (MC box bug fixed, F02-3) |
+| E02-C | Throughput ceilings and critical masses (NEON assumptions vs Liouville bound) | same | — | same | complete |
+| E02-D | Heat-pump optimality scan vs exact criterion | same | — | same | complete |
+| E02-E | Arithmetic audit (historical + NEON) | same | — | same | complete |
+| E02-F | Thermal synchrotron absorption vs Thomson for 300 K waste photons | `CLAUDE/EXPERIMENTS/E02F_synchrotron_absorption.py` | — | `DATA/E02F_synchrotron_absorption.json` | complete (order of magnitude) |
+| E03-A | Maxwell-ring linear stability, N = 6–200 | `CLAUDE/EXPERIMENTS/E03_ring_stability.py` | — | `DATA/E03_ring_stability.json` | complete |
+| E03-B | Nonlinear N-body ring integrations (40 orbits) | same | 0 | same | complete |
+| E06-A | NEON two-node 0.5 AU fault model: execution, steady state, guard scan | `CLAUDE/EXPERIMENTS/E06_thermal_audit.py` | — | `DATA/E06_thermal_audit.json` | complete |
+| E06-B | CP02 1 MW sizing arithmetic | same | — | same | complete |
+| V-NEON-01 | NEON-CP01 §8 suite executed verbatim | `CLAUDE/VALIDATION/neon_cp01_suite_verbatim.py` | — | `CLAUDE/VALIDATION/neon_cp01_suite_run.log` | complete |
+| T-01 | Regression tests (12) | `TESTS/test_core.py` | fixed | pytest | 12/12 pass |
+
+## Not yet executed (planned; see OPEN_QUESTIONS.md)
+| ID | Title | Blocker |
+|---|---|---|
+| E01-T2 | Multiple scattering / ṁ₀ ≳ 10⁻² regime; SSA + re-emission channel | Needs a full MC transport; single-scatter is exact only to O(τ) |
+| E01-T3 | Magnetized/MAD inflow with outflowing (v^r > 0) episodes | Needs a prescribed GRMHD-like velocity field (NEON spec requested) |
+| E03-C | 1PN / 3D cusp dynamics and Peters-driven ring evolution | Not started |
+| E04 | Matched-workload architecture comparison | Requires the CP02/CP03 lifecycle grid, which is not in the archive (only summary tables) |
+| E05 | EHT visibility injection | Public data access not attempted in this session; the CP03 bundle is not in the archive |
+
+## Environment
+Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 cores. Wall times are recorded in each JSON.
+
+## Checkpoint 02 experiments (2026-12-04)
+| ID | Title | Script | Seeds | Output | Status |
+|---|---|---|---|---|---|
+| U-01 | Dimensional / unit audit (pint) | `CLAUDE/IMPLEMENTATIONS/dnum/units_audit.py` | — | `DATA/E07_units_audit.json` | complete |
+| T-02 | Unit regression tests (10) | `TESTS/test_units.py` | — | pytest | 22/22 total pass |
+| E08 | Global throughput: Schwarzschild shells, Class II integrals, static support, Tolman optimum, Kerr ISCO class split, captured-direction sky | `CLAUDE/EXPERIMENTS/E08_global_throughput.py` | deterministic (Fibonacci sky, 4×10⁵) | `DATA/E08_global_throughput.json`, `.log` | complete |
+| E10 | Spatially resolved containment kernel, heterogeneous transport, escaping spectra | `CLAUDE/EXPERIMENTS/E10_containment_kernel.py` | 11, 12; spectra rng 2026 | `DATA/E10_containment_kernel.json`, `.log` | complete |
+| E11 | Event-aware thermal qualification with energy closure | `CLAUDE/EXPERIMENTS/E11_thermal_qualification.py` | deterministic | `DATA/E11_thermal_qualification.json`, `.log` | complete |
+
+## Checkpoint 03 experiments (2026-12-05)
+| ID | Title | Script | Seeds | Output | Status |
+|---|---|---|---|---|---|
+| E12 | Exact static Schwarzschild bounds; finite-structure realizations | `CLAUDE/EXPERIMENTS/E12_exact_static_bounds.py` | MC seed 5 | `DATA/E12_exact_static_bounds.json`, `.log` | complete |
+| E13 | Kerr constants, helical identity, coupled modes, H09 ledger, Class I ceiling | `CLAUDE/EXPERIMENTS/E13_kerr_coupled_modes.py` | deterministic | `DATA/E13_kerr_coupled_modes.json`, `.log` | complete |
+| E14 | Double-Doppler single-scattering Monte Carlo | `CLAUDE/EXPERIMENTS/E14_double_doppler.py` | 1 | `DATA/E14_double_doppler.json`, `.log` | complete |
+| E15 | Ballast lifecycle: enthalpy, plunge, leak, ablation, de-orbit | `CLAUDE/EXPERIMENTS/E15_ballast_lifecycle.py` | deterministic | `DATA/E15_ballast_lifecycle.json`, `.log` | complete |
+| E16 | Recovery-law robustness grid; benchtop similarity | `CLAUDE/EXPERIMENTS/E16_recovery_control.py` | 0–2 | `DATA/E16_recovery_control.json`, `.log` | complete |
+
+## Checkpoint 04 experiments (2026-12-05)
+| ID | Title | Script | Seeds | Output | Status |
+|---|---|---|---|---|---|
+| E17 | Kerr orbiting radiator radius sweep; stability; recoil vs drag vs GW | `CLAUDE/EXPERIMENTS/E17_kerr_orbit_sweep.py` | deterministic | `DATA/E17_kerr_orbit_sweep.json`, `.log` | complete |
+| E18 | Compton (Θₑ, γ) degeneracy; equal-mean shape test | `CLAUDE/EXPERIMENTS/E18_compton_degeneracy.py` | 3, 9 | `DATA/E18_compton_degeneracy.json`, `.log` | complete |
+| E18b | MC seed spread at the ISCO cell | `CLAUDE/EXPERIMENTS/E18b_mc_uncertainty.py` | 1–8 | `DATA/E18b_mc_uncertainty.json`, `.log` | complete |
+| E19 | Ballast entropy capacity, re-cooling exergy, supply | `CLAUDE/EXPERIMENTS/E19_ballast_exergy.py` | — | `DATA/E19_ballast_exergy.json`, `.log` | complete |
+| E20 | Controllers under compound faults; bench LN₂ budget | `CLAUDE/EXPERIMENTS/E20_robust_control.py` | 0–2 | `DATA/E20_robust_control.json`, `.log` | complete |
+| E21 | H12/H13 break-even closed forms | `CLAUDE/EXPERIMENTS/E21_comparative_advantage.py` | — | `DATA/E21_comparative_advantage.json`, `.log` | complete |
+| E22 | Kerr kinematic families K1 (prograde), K2 (retrograde equatorial), K3 (ZAMO-boosted): max g on captured rays; per-area rates on proper and distant clocks; spin dependence of the Class I ceiling | `CLAUDE/EXPERIMENTS/E22_kerr_kinematic_families.py` | 22 | `DATA/E22_kerr_kinematic_families.json`, `.log` | complete (inclined K2 not run) |
+| E23 | Tail-On escape: two-component law fit, electron-direction selection, linear polarization through exact boosts | `CLAUDE/EXPERIMENTS/E23_tail_on_polarization.py` | 23, 5, 100–103 | `DATA/E23_tail_on_polarization.json`, `.log` | complete (flat space, single scattering) |
+| E24 | OQ-03 accounting check; synthesis explorers; H17 break-even; H19 anchoring; H20 cascade bound; H21 leverage toy | `CLAUDE/EXPERIMENTS/E24_h17_h21_bounds.py` | — | `DATA/E24_h17_h21_bounds.json`, `.log` | complete (closed forms) |
+| E25 | Bench v2.0 (pump feedforward, 2/3 K margins) vs MPC with matched models at 22 and 45 kW/K; robust-gate conductance | `CLAUDE/EXPERIMENTS/E25_benchtop_v2.py` | 0–2 | `DATA/E25_benchtop_v2.json`, `.log` | complete |
+| E26 | P01 Theorem 2 independent check (50-digit algebra, brute-force (λ, q) capture scan), DEC Class II numbers, transition figure | `CLAUDE/EXPERIMENTS/E26_p01_review_checks.py` | — | `DATA/E26_p01_review_checks.json`, `FIGURES/CLAUDE-DNUM-CP06_P01_transition.png` | complete |
+| E26b | Strict captured g > 1 counterexample just below a* | `CLAUDE/EXPERIMENTS/E26b_counterexample_refine.py` | — | `DATA/E26b_counterexample_refine.json` | complete |
+| E26c | NEON CP06 closed forms: delay law, near-extremal scalings, ratios | `CLAUDE/EXPERIMENTS/E26c_neon_cp06_checks.py` | — | `DATA/E26c_neon_cp06_checks.json` | complete |
+| E27 | Research-audit kill screens: Landauer–Tolman invariance, clock dilation vs spin, Hawking feeding, ring inspiral, rotational stock | `CLAUDE/EXPERIMENTS/E27_audit_triage_bounds.py` | — | `DATA/E27_audit_triage_bounds.json` | complete (closed forms) |
+| E28 | Audit of the CLAUDE-CP06 synthesis; H31 sink-rate vs stock scaling; black-sky gain vs background; H33 beaming apertures | `CLAUDE/EXPERIMENTS/E28_synthesis_cp06_checks.py` | — | `DATA/E28_synthesis_cp06_checks.json` | complete (closed forms) |
+| E29 | Environmental radiative contrast: static GR sky (shadow + blueshift), spectral environment catalogue with selective radiators, H31 as rates, H36 transport asymmetry | `CLAUDE/EXPERIMENTS/E29_environmental_contrast.py` | — | `DATA/E29_environmental_contrast.json`, `FIGURES/CLAUDE-DNUM-CP07_environment.png` | complete (environment inputs are order-of-magnitude assumptions) |
+| E30 | Energy acquisition per unit mass: fusion, Novikov–Thorne accretion, Penrose, rotational stocks, NS spin, Eddington, Salpeter | `CLAUDE/EXPERIMENTS/E30_energy_acquisition.py` | — | `DATA/E30_energy_acquisition.json` | complete (closed forms + labelled literature inputs) |
+| E31 | RCE screens: route costs to clock ratio D, throughput vs suspension, channel scaling, feedback-control simulation, slow-clock preservation | `CLAUDE/EXPERIMENTS/E31_rce_clock_domains.py` | 14 | `DATA/E31_rce_clock_domains.json` | complete (Schwarzschild channel; Kerr only via E27 ISCO) |
+| E32 | Synthetic / micro black holes in three roles: clock domain, processor, energy converter; Schwinger-limited positioning | `CLAUDE/EXPERIMENTS/E32_synthetic_bh_feasibility.py` | — | `DATA/E32_synthetic_bh_feasibility.json`, `FIGURES/CLAUDE-DNUM-CP08_microBH.png` | complete (photon-only Hawking) |
+| E33 | Fermi population model with concealment ceiling; Monte-Carlo sensitivity; information content of silence | `CLAUDE/EXPERIMENTS/E33_fermi_concealment.py` | 1414 | `DATA/E33_fermi_concealment.json` | complete (population parameters are assumptions) |
+| E34 | Orbiting vs static radiators (aberration, Doppler); nested-network delivery and encounters | `CLAUDE/EXPERIMENTS/E34_orbiting_radiators_nested.py` | — | `DATA/E34_orbiting_radiators_nested.json` | complete (Schwarzschild; lit inputs labelled) |
+| E35 | Verification of NEON D14 CP01–CP02: Kerr ISCO γ asymptote, disk capture with Novikov–Thorne flux (escaping efficiency), structural bounds, compact-star lapse, entropy ratio, delay stabilisability, LISA station-keeping phase, disjointness | `CLAUDE/EXPERIMENTS/E35_neon_d14_checks.py` | — | `DATA/E35_neon_d14_checks.json` | complete (40k Lambertian rays per radius; flux integral matches 1 − E_ISCO to 1e-5) |
+| E36 | Active-client relativistic computing: time-scaling equivalence, client classes, matched costs, instruments, bound-unstable Kerr dilation | `CLAUDE/EXPERIMENTS/E36_active_client.py` | — | `DATA/E36_active_client.json` | complete (Schwarzschild r_mb and Lyapunov checks pass) |
+| E37 | Multilevel clock networks around Kerr a = 0.998: tier placement, latency, autonomy, reliability, allocation | `CLAUDE/EXPERIMENTS/E37_multitier_clocks.py` | — | `DATA/E37_multitier_clocks.json` | complete (radial light times, aligned azimuths) |
+| E38 | Passive vs hostile environments: capture vs camouflage ceilings, survival window, spectral identifiability | `CLAUDE/EXPERIMENTS/E38_concealment_environments.py` | — | `DATA/E38_concealment_environments.json` | complete (environment inputs assumed) |
+| E39 | Energy ledger: binding/escaping/collected/useful, spin-up, rotational reservoir, delivery, H24 break-even | `CLAUDE/EXPERIMENTS/E39_energy_ledger.py` | — | `DATA/E39_energy_ledger.json` | complete (Bardeen check passes) |
+| E40 | Kerr orbiting/ZAMO/static radiators with time-reversed sky; Schwarzschild returning radiation | `CLAUDE/EXPERIMENTS/E40_kerr_radiators_returning.py` | — | `DATA/E40_kerr_radiators_returning.json` | complete (E34 check 0.1466 vs 0.146) |
+| E41 | GW technosignature mechanisms, natural dephasing, detection and attribution thresholds | `CLAUDE/EXPERIMENTS/E41_gw_technosignatures.py` | — | `DATA/E41_gw_technosignatures.json` | complete (Newtonian; environment inputs assumed) |
+| E42 | Hardware boundaries: gravitational cavity, tidal/Hawking limits, causal TOV, photon-ring delay lines, SR rings | `CLAUDE/EXPERIMENTS/E42_hardware_boundaries.py` | — | `DATA/E42_hardware_boundaries.json` | complete (junction and Schwarzschild λT checks pass) |
+| E43 | Multidimensional Fermi model: posterior, KL, first-order sensitivity, 7 prior sets | `CLAUDE/EXPERIMENTS/E43_fermi_multidim.py` | 1 | `DATA/E43_fermi_multidim.json` | complete (model-dependent) |
+| E44 | Parent–child cosmology: EC bounce density, OS junction inheritance, spin and curvature constraints | `CLAUDE/EXPERIMENTS/E44_parent_child_cosmology.py` | — | `DATA/E44_parent_child_cosmology.json` | complete (analytic; lit bounds labelled) |
+| E45 | Multichannel identifiability (spectrum, polarisation, variability, core) across 5 hosts, injection–recovery | `CLAUDE/EXPERIMENTS/E45_multichannel_identifiability.py` | 11 | `DATA/E45_multichannel_identifiability.json` | complete (Asimov; model families assumed) |
+| E46 | Cavity dynamics and stability: linear EOS, collisionless shell, layered shells, construction, failure | `CLAUDE/EXPERIMENTS/E46_cavity_stability.py` | 3 | `DATA/E46_cavity_stability.json` | complete (V = V' = 0 checks; FD convergence) |
+| E47 | Closed-loop station keeping on bound-unstable Kerr orbits; Sgr A* lifecycle | `CLAUDE/EXPERIMENTS/E47_orbit_control.py` | 0 | `DATA/E47_orbit_control.json` | complete (Schwarzschild λ check to 1e-7) |
+| E48 | Photon ring wave optics: Leaver QNMs, eikonal link, plasma, capacity, baselines | `CLAUDE/EXPERIMENTS/E48_photon_ring_wave_optics.py` | — | `DATA/E48_photon_ring_wave_optics.json` | complete (l = 2 QNM reproduced to 1e-5) |
+| E49 | Radiative energy/angular-momentum/area ledger; integrated architectures at matched output | `CLAUDE/EXPERIMENTS/E49_ledger_and_architectures.py` | 5 | `DATA/E49_ledger_and_architectures.json` | complete (identity err ≤ 5e-3; first law per photon) |
+| E50 | Fermi model with selection functions, far-IR and cold waste heat; discrimination matrix | `CLAUDE/EXPERIMENTS/E50_fermi_selection_farIR.py` | 1, 2 | `DATA/E50_fermi_selection_farIR.json` | complete (model-dependent) |
+| E51 | Cosmology alternatives: curvature inheritance, rotation obstruction, production, predictions | `CLAUDE/EXPERIMENTS/E51_cosmology_alternatives.py` | — | `DATA/E51_cosmology_alternatives.json` | complete (analytic; identity checked) |
+| T-CP11 | Regression tests for CP10/CP11 central claims (21 new) | `TESTS/test_cp10_cp11_regressions.py` | — | — | 37/37 pass |
+| E52 | Layered thin-shell cavities: finite mass ratios, Birkhoff decoupling, collective radial stability, stack, mass cost | `CLAUDE/EXPERIMENTS/E52_layered_cavity_stability.py` | 1 | `DATA/E52_layered_cavity_stability.json` | complete (q = 0 reproduces CP11 to 6e-9) |
+| E53 | Integrated infrastructure coupled ledger (pint units audit) | `CLAUDE/EXPERIMENTS/E53_integrated_infrastructure.py` | 2 | `DATA/E53_integrated_infrastructure.json` | complete (E49-B erratum) |
+| E54 | Cold waste heat: radiation floors, area/mass, optimal T, real survey limits, β attribution | `CLAUDE/EXPERIMENTS/E54_cold_waste_heat.py` | 4 | `DATA/E54_cold_waste_heat.json` | complete (model-dependent) |
+| E55 | Nonlinear Kerr orbit control (8-D geodesic + thrust), recovery, outage, noise cost, lifecycle D_max | `CLAUDE/EXPERIMENTS/E55_nonlinear_orbit_control.py` | 5 | `DATA/E55_nonlinear_orbit_control.json` | complete (Schwarzschild ω_θ = Ω check to 1e-4) |
+| E56 | Gravitational information processing: comb filter, delay/loss vs fibre & cavity, lens gain | `CLAUDE/EXPERIMENTS/E56_gravitational_information_processing.py` | 6 | `DATA/E56_gravitational_information_processing.json` | complete |
+| E57 | Extraction cycle: Penrose with fate checks, reservoir, heat-sink identity, route table | `CLAUDE/EXPERIMENTS/E57_extraction_cycle.py` | 7 | `DATA/E57_extraction_cycle.json` | complete (→ 0.207) |
+| E58 | Anisotropic EC collapse: shear vs torsion, Raychaudhuri toy, physical thresholds | `CLAUDE/EXPERIMENTS/E58_anisotropic_ec_collapse.py` | 8 | `DATA/E58_anisotropic_ec_collapse.json` | complete (bounce threshold reproduced) |
+| T-CP12 | Regression tests for E52–E58 (16 new) | `TESTS/test_cp12_regressions.py` | 11 | — | 53/53 pass |
+| E59 | Cavity mass–redshift scaling theorem; q → 1 limits; E52 vs bound; continuum and isotropic comparison | `CLAUDE/EXPERIMENTS/E59_cavity_scaling_law.py` | — | `DATA/E59_cavity_scaling_law.json` | complete (bound saturated by constant C) |
+| E60 | Non-radial Newtonian membrane stability: fluid, shear, bending, solid shells; nested coupling | `CLAUDE/EXPERIMENTS/E60_nonradial_shell_stability.py` | — | `DATA/E60_nonradial_shell_stability.json` | complete (ℓ=0, ℓ=1 validations pass) |
+| E61 | Energy ledger reconciliation: binding vs escaping audit, heat penalty, étendue cap | `CLAUDE/EXPERIMENTS/E61_energy_ledger_reconciliation.py` | — | `DATA/E61_energy_ledger_reconciliation.json` | complete (errata CL-87, CL-79) |
+| E62 | Specialised gravitational networks: reservoir binding, sink capacity, hot sky, power links | `CLAUDE/EXPERIMENTS/E62_specialised_networks.py` | — | `DATA/E62_specialised_networks.json` | complete |
+| E63 | Thermal blind spots by survey set, plane factor, σ_β, area cost | `CLAUDE/EXPERIMENTS/E63_thermal_blind_spots.py` | — | `DATA/E63_thermal_blind_spots.json` | complete (synthetic sources) |
+| E64 | Lens communication: SGL gain, matched mass, corona, pointing, BH inter-node | `CLAUDE/EXPERIMENTS/E64_lens_communication.py` | — | `DATA/E64_lens_communication.json` | complete |
+| E65 | Orbit domains, placement cost, disturbances, matched budgets | `CLAUDE/EXPERIMENTS/E65_orbit_domains_placement.py` | — | `DATA/E65_orbit_domains_placement.json` | complete |
+| E66 | Spin → shear (Newtonian spheroid), damping requirements, particle production, mechanisms | `CLAUDE/EXPERIMENTS/E66_shear_suppression.py` | — | `DATA/E66_shear_suppression.json` | complete (Σ ∝ a*⁴) |
+| T-CP13 | Regression tests for E59–E66 (17 new) | `TESTS/test_cp13_regressions.py` | — | — | 70/70 pass |
+| E67 | Sharp mass–redshift bound (weak field, surface layers, finite density) and radial-pressure extension; DEC optimisation | `CLAUDE/EXPERIMENTS/E67_mass_redshift_generalised.py` | 67 | `DATA/E67_mass_redshift_generalised.json` | complete (coarse-grid optimisation discarded) |
+| E68 | Idrissov eq. 33 vs E52; relativistic p/σ; local membrane dispersion; elastic requirements | `CLAUDE/EXPERIMENTS/E68_idrissov_and_relativistic_membranes.py` | — | `DATA/E68_idrissov_and_relativistic_membranes.json` | complete |
+| E69 | Capture normalisation 27π/108π/112π; recomputed caps | `CLAUDE/EXPERIMENTS/E69_capture_normalisation.py` | 69 | `DATA/E69_capture_normalisation.json` | complete (erratum CL-100) |
+| E70 | Industrial networks: ledgers A–D, sink hubs, spin replenishment, redundancy | `CLAUDE/EXPERIMENTS/E70_industrial_networks.py` | — | `DATA/E70_industrial_networks.json` | complete |
+| E71 | Thermal economics: refrigeration theorem, stealth optimum, Pareto fronts | `CLAUDE/EXPERIMENTS/E71_thermal_economics.py` | — | `DATA/E71_thermal_economics.json` | complete (synthetic) |
+| E72 | Lens alignment audit, other lenses, multi-target crossover | `CLAUDE/EXPERIMENTS/E72_lens_alignment_audit.py` | — | `DATA/E72_lens_alignment_audit.json` | complete |
+| E73 | Bounce mechanisms vs Bianchi-I shear | `CLAUDE/EXPERIMENTS/E73_bounce_mechanisms.py` | — | `DATA/E73_bounce_mechanisms.json` | complete |
+| T-CP14 | Regression tests for E67–E73 (25 new) | `TESTS/test_cp14_regressions.py` | — | — | 95/95 pass |

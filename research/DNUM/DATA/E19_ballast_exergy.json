@@ -1,0 +1,57 @@
+{
+ "experiment": "E19",
+ "python": "3.13.18",
+ "E19-A": {
+  "rows": {
+   "Hydrogen": {
+    "dh_MJkg": 3.961942084542896,
+    "ds_kJkgK": 53.69309746091034,
+    "W_min_rej300_MJkg": 12.145987153730205,
+    "W_over_dh": 3.065664993215451,
+    "entropy_per_J_vs_300K_radiator": 3.049248744911588
+   },
+   "ParaHydrogen": {
+    "dh_MJkg": 4.458460199257187,
+    "ds_kJkgK": 56.97461428118317,
+    "W_min_rej300_MJkg": 12.633924085097764,
+    "W_over_dh": 2.8336967294678708,
+    "entropy_per_J_vs_300K_radiator": 2.8752725471009035
+   },
+   "Water_approx": {
+    "dh_MJkg": 0.737441467906906,
+    "ds_kJkgK": 3.5981206081496486,
+    "W_min_rej300_MJkg": 0.3419947145379884,
+    "W_over_dh": 0.4637584532758626,
+    "entropy_per_J_vs_300K_radiator": 1.097818839956897
+   }
+  },
+  "note": "W_over_dh > 0 means re-cooling the ballast with the 300 K system costs more work than the heat it absorbed; cold ballast is useful only if it arrives cold. entropy_per_J compares the ballast's entropy uptake per joule with the radiated entropy 4/(3T) of a 300 K radiator."
+ },
+ "E19-B": {
+  "T_cold=3.0": {
+   "flux_W_m2": 4.59300327939e-06,
+   "area_ratio_vs_300K": 100000000.0
+  },
+  "T_cold=20.0": {
+   "flux_W_m2": 0.0090725990704,
+   "area_ratio_vs_300K": 50625.0
+  },
+  "T_cold=50.0": {
+   "flux_W_m2": 0.3543984011875,
+   "area_ratio_vs_300K": 1296.0
+  },
+  "area_300K_radiator_m2_for_1e26W": 2.177224659270896e+23
+ },
+ "E19-C": {
+  "required_Msun_yr": 0.0015870292234733236,
+  "literature_order_of_magnitude": {
+   "SgrA_Bondi_Msun_yr": 1e-05,
+   "SgrA_near_horizon_Msun_yr": 1e-08,
+   "CMZ_molecular_mass_Msun": 50000000.0,
+   "note": "order-of-magnitude literature values, not audited here"
+  },
+  "ratio_to_Bondi": 158.70292234733236,
+  "ratio_to_horizon": 158702.92234733235,
+  "CMZ_supply_years": 31505405987.781075
+ }
+}

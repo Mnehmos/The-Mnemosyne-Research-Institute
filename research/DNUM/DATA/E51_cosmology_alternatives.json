@@ -1,0 +1,120 @@
+{
+ "experiment": "E51",
+ "python": "3.13.18",
+ "inputs": {
+  "R_H_m": 1.372506806603264e+26,
+  "M_obs_kg": 9.241026027345305e+52,
+  "M_obs_Msun": 4.646253256714852e+22,
+  "rho_C_neutron": 3.8871107214462995e+58,
+  "Omega_k_limit": 0.005
+ },
+ "A_curvature_inheritance": {
+  "identity_checks": [
+   {
+    "chi0": 0.05,
+    "two_M_over_R0": 0.002497917360987117,
+    "sin2": 0.002497917360987117
+   },
+   {
+    "chi0": 0.3,
+    "two_M_over_R0": 0.08733219254516084,
+    "sin2": 0.08733219254516084
+   },
+   {
+    "chi0": 1.0,
+    "two_M_over_R0": 0.7080734182735712,
+    "sin2": 0.7080734182735712
+   }
+  ],
+  "cases": [
+   {
+    "case": "10 Msun core from 3000 km",
+    "sin2chi0": 0.00984669245497033,
+    "M_rest_over_M": 1.0029696903233363,
+    "contains_observable_universe": false,
+    "Omega_k_no_production": NaN,
+    "production_amplification_needed": 1.2802524736805013e+22
+   },
+   {
+    "case": "1e6 Msun SMS from 1e12 m",
+    "sin2chi0": 0.002954007736491099,
+    "M_rest_over_M": 1.0008876074306041,
+    "contains_observable_universe": false,
+    "Omega_k_no_production": NaN,
+    "production_amplification_needed": 4.642132865089947e+16
+   },
+   {
+    "case": "parent = M_obs from 10 R_s",
+    "sin2chi0": 0.1,
+    "M_rest_over_M": 1.0317193839716805,
+    "contains_observable_universe": true,
+    "Omega_k_no_production": 0.09793973845113217,
+    "production_amplification_needed": 86.69287452531442
+   },
+   {
+    "case": "parent = M_obs from 1000 R_s",
+    "sin2chi0": 0.001,
+    "M_rest_over_M": 1.0003001608185271,
+    "contains_observable_universe": true,
+    "Omega_k_no_production": 0.0009997999428279182,
+    "production_amplification_needed": 0.9996999292509545
+   }
+  ],
+  "min_R0_over_Rs_for_M_equal_Mobs": 200.0
+ },
+ "B_rotation_obstruction": [
+  {
+   "parent": "10 Msun",
+   "R_b_m": 4.961739181292135e-10,
+   "r_g_m": 14770.038682455495,
+   "a_max_newtonian": 7.331386925321374e-08,
+   "a_max_kerr_inner_horizon": 2.592036705198568e-07
+  },
+  {
+   "parent": "1e6 Msun",
+   "R_b_m": 2.3030353179184584e-08,
+   "r_g_m": 1477003868.2455497,
+   "a_max_newtonian": 1.5794994317958558e-09,
+   "a_max_kerr_inner_horizon": 5.584373795515741e-09
+  },
+  {
+   "parent": "4e9 Msun",
+   "R_b_m": 3.6558406863836766e-07,
+   "r_g_m": 5908015472982.198,
+   "a_max_newtonian": 9.950222912082951e-11,
+   "a_max_kerr_inner_horizon": 3.517935047725805e-10
+  },
+  {
+   "parent": "M_obs",
+   "R_b_m": 0.00827945133120001,
+   "r_g_m": 6.86253403301632e+25,
+   "a_max_newtonian": 4.39357975612468e-15,
+   "a_max_kerr_inner_horizon": 1.5533650196198492e-14
+  }
+ ],
+ "B_note": "Observed stellar-mass and supermassive holes have a* ~ 0.1-0.99; both criteria require a* < 1e-6 for stellar and far smaller for heavier parents. The E44 59-63 e-fold vorticity-dilution requirement is therefore not the binding constraint: realistic parents reach inner-horizon physics first.",
+ "D_predictions": {
+  "LCDM+inflation": {
+   "Omega_k": "|Omega_k| ~ 1e-5 (either sign)",
+   "vorticity": "none (decaying)",
+   "constants": "no prediction",
+   "tensor": "r from inflaton potential"
+  },
+  "M2 EC bounce, no production (E44)": {
+   "Omega_k": "negative, = -(2GM/R0c^2)(M_obs/M)^(2/3); requires M >= M_obs ~ 9e22 Msun and R0 >= 200 R_s for |Omega_k| < 0.005",
+   "vorticity": "inherited; needs a* < sqrt(2R_b/r_g)",
+   "baryon_number": "inherited exactly",
+   "status": "requires an astrophysically implausible parent"
+  },
+  "M3 EC bounce with production": {
+   "Omega_k": "negative, suppressed by A^(-2/3)",
+   "vorticity": "as M2 (production does not remove the inner-horizon obstruction)",
+   "baryon_number": "not inherited; free",
+   "status": "viable only with A >= 1e22 for stellar parents; predictive content shifts to the production law (Poplawski-type models claim inflation-like expansion)"
+  },
+  "CNS (Smolin)": {
+   "test": "neutron-star maximum mass: a ~2 Msun or heavier neutron star was stated as falsifying (1997/2008 framing; original ~1.6 Msun); PSR J0740+6620 ~2.08 Msun (literature, abstract/encyclopedia level).",
+   "status": "in tension under its own stated criterion; whether this falsifies depends on which threshold is held (not settled by our search)"
+  }
+ }
+}
