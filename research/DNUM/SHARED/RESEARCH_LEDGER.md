@@ -64,3 +64,7 @@
 | 2026-12-05 | NEON | D14 Checkpoints 01–02 received via user paste; archived `NEON/THEORY/NEON-DNUM-D14_Checkpoints_01-02.md` |
 | 2026-12-05 | CLAUDE | E35: Thorne 0.30 reproduced (0.304); CL-41 erratum; Reilly & Lloyd and Reiss & Feng located; NEON Serial-Depth Theorem narrowed by suspension |
 | 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 09 published |
+| 2026-12-05 | USER | Directive 15 received; archived `NEON/DIRECTIVES/DNUM-Directive-15.md` |
+| 2026-12-05 | CLAUDE | E36–E44 executed; negative-results audit C10; errata CL-45 and C09-2 item 3; CL-52 narrowed |
+| 2026-12-05 | CLAUDE | Environment change for arXiv/Semantic Scholar/OpenAlex access proposed; the app could not show the approval, nothing changed |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 10 published |

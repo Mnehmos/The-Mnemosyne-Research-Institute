@@ -33,6 +33,17 @@ re-checked (do not cite until checked) · ❌ not found.
 | L23 | Crane & Westmoreland 2009, arXiv:0908.1803 | Hawking-powered starships; hole ~1e9 kg ('a million tonnes', secondary sources) | — | 🟡 mass not confirmed from the paper |
 | L24 | Sandberg, Armstrong & Ćirković, JBIS 69, 406–415 (2016); arXiv:1705.03394 | Aestivation hypothesis | — | ✅ |
 | L25 | Thorne 1974, ApJ 191, 507 | Spin-up limit 0.998; maximum efficiency 0.30 | — | ✅ (ADS abstract); reproduced by CLAUDE E35-B (0.304) |
+| L26 | Reiss & Feng, *Acta Astronautica* (2026), published version of L20 | Photon-radius ("unnatural") orbits around Sgr A* tolerable at well below Type II; a Type II network reaching dilation 10⁴; dark-forest motive. A third-party review (Pith) says it predicts downward-drifting narrowband signals from galactic centres (secondhand, unchecked) | finite, GR | ✅ (publisher and abstract, CP10). CLAUDE E36-E adds energy-free D ≤ 43–185 inside the ISCO, priced as control |
+| L27 | "Falling Forward: the Fermi paradox, supermassive black holes, and the likely flight of ETI toward extreme time dilation", OSF preprint doi:10.31219/osf.io/me6sf | ETI incentive to occupy extreme-dilation frames | finite | 🟡 author and year not confirmed; **possible earlier prior art for the SMBH-dilation motive** |
+| L28 | Opatrný, Richterek & Bakala 2017, *Am. J. Phys.* "Life under a black sun" (arXiv:1601.02897) | CMB as the energy source with the hole as the cold sink; ~250 W for 1 M☉ today (as quoted by L29) | — | ✅ (search); corrects the attribution "Opatrný 2017" to three authors |
+| L29 | Hsiao et al. 2021, *MNRAS*, "A Dyson sphere around a black hole" (arXiv:2106.15181) | Six energy sources (CMB, Hawking, disk, Bondi, corona, jets); waste-heat detectability of BH Dyson spheres | — | ✅ (search) |
+| L30 | Tchekhovskoy, Narayan & McKinney 2011, *MNRAS* 418, L79 | MAD jet efficiency ≈ 140 % at a = 0.99 (energy from spin) | — | ✅ (ADS/search) |
+| L31 | Teukolsky & Press 1974 (superradiance) | Peak amplification 0.3 % (scalar), 4.4 % (EM), 138 % (GW) | — | ✅ (secondary sources) |
+| L32 | Wald inequality / Penrose single decay | ≤ 20.7 % for extremal Kerr; collisional gains modest at infinity (Leiderschneider & Piran 2015) | — | 🟡 secondary sources |
+| L33 | Sellers et al. 2022 (arXiv:2212.02065); Jackson & Benford (arXiv:1806.02334); Abramowicz et al. (arXiv:1903.10698) | GW technosignatures: accelerating masses, GW transmitters, a Galactic-Centre GW beacon | — | ✅ (search). Closest prior art for E41 |
+| L34 | EMRI environmental effects (Kocsis et al. 2011; Yunes et al. 2011; Barausse et al. 2014; LISA Definition Study Report 2024) | Migration torques dominate thin-disk dephasing; detectable in realistic cases | — | 🟡 secondary sources |
+| L35 | Popławski 2010–2025 (e.g. arXiv:1105.6127, 2509.11468); Smoller & Temple (astro-ph/0210105) | Einstein–Cartan torsion bounce of a universe inside a black hole; shock-wave cosmology inside a black hole | — | ✅ (search); α = κ(ħc)²/32 from secondary text |
+| L36 | Saadeh et al. 2016, PRL 117, 131302; Planck 2018 VI | (σ_V/H)₀ < 4.7×10⁻¹¹ (95 %); Ω_K = 0.0007 ± 0.0019 (Planck+BAO) | — | ✅ (search) |
 | L19 | Analogue gravity, artificial gravity, synthetic horizons | Not searched in this checkpoint | — | open |
 
 ## 2. Matrix

@@ -163,3 +163,23 @@ See also `SHARED/OPEN_QUESTION_INVENTORY.md` (Q01–Q25, Directive 14 Addendum B
 control limits). Blocked here: arXiv not reachable.
 
 **OQ-44 · Escaping efficiency with returning radiation absorbed by the disk** (E35-B treats the disk as transparent).
+
+**OQ-44 · partly answered (E40-B):** 1.65 % of a Schwarzschild disk's Killing output returns to the disk; the Kerr case
+and reprocessing are open.
+
+**OQ-45 · Stability of gravitational cavities** (E42-A): radial and non-spherical stability of DEC and Einstein-cluster
+shells, and whether any thick-shell equation of state approaches D = 3–5.
+
+**OQ-46 · Control cost of bound-unstable dilation** (E36-E): station-keeping thrust and noise budget for e-fold times of
+12–50 min at Sgr A*; compare Reiss & Feng's orbits.
+
+**OQ-47 · Far-IR closure of the cold-waste-heat survival channel** (E43): add 60–500 µm surveys to the population model.
+
+**OQ-48 · Radiative Penrose radiators** (E40-A): net energy budget of a radiator at the near-extremal ISCO that dumps
+negative-energy photons; literature check.
+
+**OQ-49 · Spin inheritance with torsion** (E44-C): does the Einstein–Cartan bounce itself dilute vorticity, or is
+inflation required?
+
+**OQ-50 · Full texts** of Reiss & Feng, Biamonte, Aaronson, Reilly & Lloyd, the "Falling Forward" OSF preprint (L27)
+and Hsiao et al. Blocked: the network policy refuses arXiv, Semantic Scholar and OpenAlex.

@@ -32,3 +32,16 @@ value × tractability, ranked 1 (highest) to 3. "Result" cites the experiment th
 | Q23 | C | Information "present but inaccessible" — a precise definition? | MT | 2 | Not executed. Candidate: mutual information between region and observer's causal past = 0 while the global state is pure | Toy models with horizons |
 | Q24 | B | Analogue tests of clock-domain architectures | EA | 3 | Not executed. An asynchronous-clock testbed reproduces only the scheduling and latency, not gravity | Specify the testbed |
 | Q25 | C | Is there a hierarchy of control (materials → … → geometry)? | SP | 3 | Not executed. E31/E32 suggest geometry control is the costliest by many orders | — |
+
+## CP10 status updates (2026-12-05, Directive 15)
+| ID | Update |
+|---|---|
+| Q01 | Extended to active clients (E36): equivalence with underclocking; dilation unique only for non-underclockable clients, never selective |
+| Q03 | Revised (E36-E): bound-unstable Kerr orbits give D ≤ 43 (a = 0.998) with energy release; gravitational cavities D ≤ 5 (DEC) without a hole (E42-A) |
+| Q11 | Kerr (E40-A): orbiting radiators still capture less than static/ZAMO; ergoregion emitters capture negative-energy photons |
+| Q12 | Narrowed (E38): the ceiling bounds capture, not camouflage; camouflage ceilings are 10⁷–10¹³ times higher in hostile nuclei |
+| Q16 | Executed at screening level (E38): enshrouded, super-Eddington and jet environments |
+| Q17 | Ledger (E39) with literature efficiencies (superradiance, Penrose, MAD); full BZ recomputation still open |
+| Q18 | WORK H24 rule applied to H34 analytically (E39-E); WORK numerical surfaces still unavailable |
+| Q22 | Started (E44): explicit OS + Einstein–Cartan model with inheritance constraints and falsification criteria |
+| Q24 | Partly: E37 gives the latency/allocation structure an asynchronous testbed would need to reproduce |

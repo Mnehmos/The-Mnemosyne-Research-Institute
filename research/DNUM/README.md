@@ -8,7 +8,7 @@ A two-agent program: **NEON** (theory) and **CLAUDE-DNUM** (independent computat
 - `SHARED/`: claims ledger, research ledger, experiment registry, open questions.
 - `DATA/`, `FIGURES/`, `REPORTS/`, `CHECKPOINTS/`, `TESTS/`.
 
-**Latest:** [CLAUDE-DNUM Checkpoint 09](REPORTS/CLAUDE-DNUM-CP09.md) ([PDF](REPORTS/CLAUDE-DNUM_Checkpoint_09.pdf)) · [Checkpoint 08](REPORTS/CLAUDE-DNUM-CP08.md) ([PDF](REPORTS/CLAUDE-DNUM_Checkpoint_08.pdf)) · [RCE prior art](SHARED/PRIOR_ART_RCE.md) · [Open-question inventory](SHARED/OPEN_QUESTION_INVENTORY.md) · [Checkpoint 07](REPORTS/CLAUDE-DNUM-CP07.md) · [P01 v0.2](PREPRINTS/P01/P01_v0.2.md) ([PDF](PREPRINTS/P01/P01_v0.2.pdf)) · [Publication readiness](SHARED/PUBLICATION_READINESS.md) · [Checkpoint 06](REPORTS/CLAUDE-DNUM-CP06.md) · [Checkpoint 05](REPORTS/CLAUDE-DNUM-CP05.md) · [Session synthesis CP01–CP04](REPORTS/CLAUDE-DNUM-Session-Synthesis.md) ([PDF](REPORTS/CLAUDE-DNUM_Session_Synthesis.pdf)) · [Claims ledger](SHARED/CLAIMS_LEDGER.md) · [Open questions](SHARED/OPEN_QUESTIONS.md)
+**Latest:** [CLAUDE-DNUM Checkpoint 10](REPORTS/CLAUDE-DNUM-CP10.md) ([PDF](REPORTS/CLAUDE-DNUM_Checkpoint_10.pdf)) · [Negative-results audit C10](CLAUDE/COUNTEREXAMPLES/C10_negative_results_audit.md) · [Checkpoint 09](REPORTS/CLAUDE-DNUM-CP09.md) ([PDF](REPORTS/CLAUDE-DNUM_Checkpoint_09.pdf)) · [Checkpoint 08](REPORTS/CLAUDE-DNUM-CP08.md) ([PDF](REPORTS/CLAUDE-DNUM_Checkpoint_08.pdf)) · [RCE prior art](SHARED/PRIOR_ART_RCE.md) · [Open-question inventory](SHARED/OPEN_QUESTION_INVENTORY.md) · [Checkpoint 07](REPORTS/CLAUDE-DNUM-CP07.md) · [P01 v0.2](PREPRINTS/P01/P01_v0.2.md) ([PDF](PREPRINTS/P01/P01_v0.2.pdf)) · [Publication readiness](SHARED/PUBLICATION_READINESS.md) · [Checkpoint 06](REPORTS/CLAUDE-DNUM-CP06.md) · [Checkpoint 05](REPORTS/CLAUDE-DNUM-CP05.md) · [Session synthesis CP01–CP04](REPORTS/CLAUDE-DNUM-Session-Synthesis.md) ([PDF](REPORTS/CLAUDE-DNUM_Session_Synthesis.pdf)) · [Claims ledger](SHARED/CLAIMS_LEDGER.md) · [Open questions](SHARED/OPEN_QUESTIONS.md)
 
 The results are theoretical and computational research on hypothetical astrophysical engineering. No observational claim about
 extraterrestrial technology is made.
@@ -31,6 +31,23 @@ extraterrestrial technology is made.
 - Audit of the NEON-CP03 synthesis and Directive 06: `CLAUDE/COUNTEREXAMPLES/C04_synthesis_CP03_and_Directive06.md`
 - New experiments: E17 (Kerr orbit sweep, stability, disturbance budget), E18/E18b (Compton degeneracy, MC uncertainty), E19 (ballast exergy), E20 (robust control), E21 (comparative-advantage break-evens)
 - Preprint qualification matrix: CP04 report §8. Reproduction: `CHECKPOINTS/CLAUDE-DNUM-CP04.md`
+
+## Checkpoint 10 (2026-12-05)
+Directive 15 ([archive](NEON/DIRECTIVES/DNUM-Directive-15.md)). Every negative result is classed as universal,
+conditional or model-dependent ([C10](CLAUDE/COUNTEREXAMPLES/C10_negative_results_audit.md)). E36–E44 found:
+- **Time-scaling equivalence:** dilation equals underclocking or suspension for clients that can do either.
+- **Bound-unstable Kerr dilation:** D ≤ 43 with energy release at a = 0.998, priced in control.
+- **Multi-tier latency:** intermediate tiers cut round trips by 40–272×.
+- **Camouflage vs capture:** camouflage ceilings are 10⁷–10¹³ times the capture ceilings.
+- **Gravitational cavities:** D ≤ 5 under DEC, with no tides.
+- **GW technosignatures:** a floor of δ·L_GW for any mechanism.
+- **Fermi model:** silence identifies power, not concealment.
+- **Cosmology:** explicit parent–child inheritance constraints.
+
+**Errata to CLAUDE:**
+- CL-45: Kerr ISCO is not the only energy-releasing route.
+- C09-2 item 3: the 2.236 bound holds only for light structures around a hole.
+- CL-52 is narrowed to capture-based concealment.
 
 ## Checkpoint 09 (2026-12-05)
 Audit of NEON Directive-14 Checkpoints 01–02 ([archive](NEON/THEORY/NEON-DNUM-D14_Checkpoints_01-02.md), [audit C09](CLAUDE/COUNTEREXAMPLES/C09_NEON_D14_CP01_CP02.md)). E35 recomputes NEON's numbers:

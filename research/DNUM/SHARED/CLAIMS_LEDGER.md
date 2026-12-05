@@ -279,3 +279,22 @@ scenario model.
 | CL-58 | Uniform-density compact-star centres reach γ ≥ 2 (2.18 for 2 M☉, 10 km); surfaces ≤ 1.85 for causal compactness (lit) and ≤ 3 (Buchdahl) | AN | E35-D |
 | CL-59 | A 1 rad LISA phase signature from station keeping costs ≥ 1.8×10³³ W (photon rocket), ≥ 4.5 decades above the Sgr A* concealment ceiling | AN (Newtonian + Peters) | E35-G |
 | NEON-SDT | NEON "Serial-Depth Theorem": true vs parallel clusters, dominated by local suspension | NARROWED | C09-2 item 1 |
+
+## CLAUDE CP10 (2026-12-05) — Directive 15
+| ID | Claim | Status | Evidence |
+|---|---|---|---|
+| CL-60 | Time-scaling equivalence: dilation, uniform underclocking and fine-grained suspension give identical experienced cycle times; dilation is unique only for clients that can neither suspend nor underclock, and it is never selective | AN | E36-A, B |
+| CL-61 | Bound-unstable prograde Kerr orbits (r_mb < r < r_ISCO) release energy on placement and reach D = 5.8 / 43 / 185 at a = 0.9 / 0.998 / 0.9999; instability e-fold ≥ 12–51 min at Sgr A* | EXACT (geodesics) + CV (Lyapunov, analytic check) | E36-E |
+| CL-45-ERRATUM | "Kerr ISCO … the only energy-releasing route" is false (CL-61) | ERRATUM | E36-E |
+| CL-62 | Multi-tier clock networks reduce to two nodes + underclocking except for latency (40–272× shorter round trips) and non-scalable members; mid-tier supervisors cut far-node autonomy demand by only 1–4 % | AN + CV | E37 |
+| CL-63 | Camouflage ceilings exceed capture ceilings by 10⁷–10¹³ in hostile nuclei; spectral identifiability of single-T waste heat is 0.1–46 % of band flux with a constrained natural SED and nil with a flexible one | CV (environment inputs assumed) | E38 |
+| CL-52-NARROWED | CL-52 applies to capture-based concealment only | NARROWED | E38 |
+| CL-64 | Kerr radiators: orbiting < static/ZAMO capture at every a; higher capture always with higher background heating; at the a = 0.998 ISCO 17 % of photons have negative Killing energy | CV | E40-A |
+| CL-65 | Schwarzschild thin disk: 1.65 % of Killing output returns to the disk | CV | E40-B |
+| CL-66 | Thin-disk spin-up reproduces Bardeen (M/M₀ = 2.202 at a = 0.998); delivery energy ≤ 10⁻⁵ of yield; natural supply sets the H24 overhead budget (5×10²⁴–3×10³⁷ W) | EXACT / AN | E39 |
+| CL-67 | Any GW-phase technosignature mechanism must exchange ≥ δ·L_GW with the orbit (≥ 5.8×10³² W for 1 rad); AGN migration raises the attribution cost to 10³⁸–10⁴⁰ W | AN (Newtonian + quadrupole; migration torque order-of-magnitude) | E41 |
+| CL-68 | Gravitational cavity: interior D = 1/√(1−2M/R) with p/σ = (1−s)/(4s); D ≤ 5 (DEC), < 3 (collisionless), 1 + 4σ_y/(ρc²) for real materials | EXACT (derived; matches 25/12 bound) | E42-A |
+| C09-ERRATUM | C09-2 item 3 / CP09 "no static self-supported structure obeying DEC exceeds γ = 2.236" holds only for light structures around a hole | ERRATUM | E42-A |
+| CL-69 | Photon-ring delay lines: loss e^{λT} per orbit, λT = 2π, 0.39, 0.088 at a = 0, 0.998, 0.9999 | EXACT (numerical) | E42-D |
+| CL-70 | Under silence, only local power (and, near threshold, waste-heat temperature) is identifiable; capture, camouflage, attribution and clock ratio are not; surviving high-power corners rely on cold waste heat | M (prior-dependent; 7 prior sets) | E43 |
+| CL-71 | Parent–child inheritance: EC bounce density 3.9×10⁵⁸ kg m⁻³ (neutrons); baryon inheritance needs 8×10²² M☉ without particle production; inherited spin must be suppressed by ~60 e-folds | AN (model-dependent) | E44 |

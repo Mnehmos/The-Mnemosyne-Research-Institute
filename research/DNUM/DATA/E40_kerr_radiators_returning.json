@@ -1,0 +1,864 @@
+{
+ "experiment": "E40",
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "A_radiators": {
+  "a=0.0|r=6.0|prograde": {
+   "beta": 0.5,
+   "killing_captured": 0.10186399593750001,
+   "Einf_per_local": 0.9428090415820634,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.8467707452005099,
+   "shadow_fraction": 0.122125,
+   "background_absorbed_rel_far": 2.795915611850973,
+   "anomalous": 0
+  },
+  "a=0.0|r=6.0|retrograde": {
+   "beta": -0.5,
+   "killing_captured": 0.1014940478125,
+   "Einf_per_local": 0.9428090415820636,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.8471195356376762,
+   "shadow_fraction": 0.122175,
+   "background_absorbed_rel_far": 2.795368933522867,
+   "anomalous": 0
+  },
+  "a=0.0|r=6.0|zamo": {
+   "beta": 0.0,
+   "killing_captured": 0.14662499999999998,
+   "Einf_per_local": 0.816496580927726,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.6967777697491983,
+   "shadow_fraction": 0.14635,
+   "background_absorbed_rel_far": 1.9207124999999996,
+   "anomalous": 0
+  },
+  "a=0.0|r=6.0|static": {
+   "beta": 0.0,
+   "killing_captured": 0.14662499999999998,
+   "Einf_per_local": 0.816496580927726,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.6967777697491983,
+   "shadow_fraction": 0.14635,
+   "background_absorbed_rel_far": 1.9207124999999996,
+   "anomalous": 0
+  },
+  "a=0.0|r=9.0|prograde": {
+   "beta": 0.3779644730092272,
+   "killing_captured": 0.05418715797278721,
+   "Einf_per_local": 0.9525793444156803,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9009617769982138,
+   "shadow_fraction": 0.0615,
+   "background_absorbed_rel_far": 1.8846973634440358,
+   "anomalous": 0
+  },
+  "a=0.0|r=9.0|retrograde": {
+   "beta": -0.3779644730092272,
+   "killing_captured": 0.0542428191842979,
+   "Einf_per_local": 0.9525793444156803,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9009087552778434,
+   "shadow_fraction": 0.06125,
+   "background_absorbed_rel_far": 1.8852565400808514,
+   "anomalous": 0
+  },
+  "a=0.0|r=9.0|zamo": {
+   "beta": 0.0,
+   "killing_captured": 0.06947499999999998,
+   "Einf_per_local": 0.881917103688197,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.8206459129094593,
+   "shadow_fraction": 0.069775,
+   "background_absorbed_rel_far": 1.5377188775510204,
+   "anomalous": 0
+  },
+  "a=0.0|r=9.0|static": {
+   "beta": 0.0,
+   "killing_captured": 0.06947499999999998,
+   "Einf_per_local": 0.881917103688197,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.8206459129094593,
+   "shadow_fraction": 0.069775,
+   "background_absorbed_rel_far": 1.5377188775510204,
+   "anomalous": 0
+  },
+  "a=0.0|r=12.0|prograde": {
+   "beta": 0.3162277660168379,
+   "killing_captured": 0.03388153230749471,
+   "Einf_per_local": 0.9622504486493763,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9296479289855611,
+   "shadow_fraction": 0.036975,
+   "background_absorbed_rel_far": 1.588119570779769,
+   "anomalous": 0
+  },
+  "a=0.0|r=12.0|retrograde": {
+   "beta": -0.3162277660168379,
+   "killing_captured": 0.03373846599654934,
+   "Einf_per_local": 0.9622504486493765,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9297855946074551,
+   "shadow_fraction": 0.03715,
+   "background_absorbed_rel_far": 1.5877734054096007,
+   "anomalous": 0
+  },
+  "a=0.0|r=12.0|zamo": {
+   "beta": 0.0,
+   "killing_captured": 0.040799999999999996,
+   "Einf_per_local": 0.9128709291752768,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.8756257952649256,
+   "shadow_fraction": 0.04065,
+   "background_absorbed_rel_far": 1.3814639999999996,
+   "anomalous": 0
+  },
+  "a=0.0|r=12.0|static": {
+   "beta": 0.0,
+   "killing_captured": 0.040799999999999996,
+   "Einf_per_local": 0.9128709291752768,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.8756257952649256,
+   "shadow_fraction": 0.04065,
+   "background_absorbed_rel_far": 1.3814639999999996,
+   "anomalous": 0
+  },
+  "a=0.0|r=20.0|prograde": {
+   "beta": 0.23570226039551584,
+   "killing_captured": 0.013917322654713267,
+   "Einf_per_local": 0.9761870601839527,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9626011498960168,
+   "shadow_fraction": 0.01465,
+   "background_absorbed_rel_far": 1.3111487849441303,
+   "anomalous": 0
+  },
+  "a=0.0|r=20.0|retrograde": {
+   "beta": -0.23570226039551584,
+   "killing_captured": 0.013943638315268013,
+   "Einf_per_local": 0.9761870601839527,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9625754608887029,
+   "shadow_fraction": 0.014575,
+   "background_absorbed_rel_far": 1.3112713960357067,
+   "anomalous": 0
+  },
+  "a=0.0|r=20.0|zamo": {
+   "beta": 0.0,
+   "killing_captured": 0.015324999999999997,
+   "Einf_per_local": 0.948683298050514,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9341447265078899,
+   "shadow_fraction": 0.015425,
+   "background_absorbed_rel_far": 1.215524691358025,
+   "anomalous": 0
+  },
+  "a=0.0|r=20.0|static": {
+   "beta": 0.0,
+   "killing_captured": 0.015324999999999997,
+   "Einf_per_local": 0.948683298050514,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9341447265078899,
+   "shadow_fraction": 0.015425,
+   "background_absorbed_rel_far": 1.215524691358025,
+   "anomalous": 0
+  },
+  "a=0.9|r=2.321|prograde": {
+   "beta": 0.6245346702090169,
+   "killing_captured": 0.15116970010339445,
+   "Einf_per_local": 0.8442470091811911,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.7166224419900828,
+   "shadow_fraction": 0.2924,
+   "background_absorbed_rel_far": 18.241906540261077,
+   "anomalous": 0
+  },
+  "a=0.9|r=2.321|zamo": {
+   "beta": 0.0,
+   "killing_captured": 0.43290949324682926,
+   "Einf_per_local": 0.4749012170207488,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.26931197181799393,
+   "shadow_fraction": 0.538525,
+   "background_absorbed_rel_far": 8.544200032126504,
+   "anomalous": 0
+  },
+  "a=0.9|r=2.321|static": {
+   "beta": -0.6219084283945293,
+   "killing_captured": 0.7680250000000001,
+   "Einf_per_local": 0.3718903814808887,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.08626927124402917,
+   "shadow_fraction": 0.7681,
+   "background_absorbed_rel_far": 12.123861452237435,
+   "anomalous": 0
+  },
+  "a=0.9|r=3.0|prograde": {
+   "beta": 0.5624159785352636,
+   "killing_captured": 0.12850943704129134,
+   "Einf_per_local": 0.8606311772539786,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.750031949164886,
+   "shadow_fraction": 0.2232,
+   "background_absorbed_rel_far": 8.060656062012741,
+   "anomalous": 0
+  },
+  "a=0.9|r=3.0|zamo": {
+   "beta": 0.0,
+   "killing_captured": 0.3552725884292645,
+   "Einf_per_local": 0.60672559038579,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.39117261942315673,
+   "shadow_fraction": 0.398525,
+   "background_absorbed_rel_far": 4.418239767511726,
+   "anomalous": 0
+  },
+  "a=0.9|r=3.0|static": {
+   "beta": -0.307389311747136,
+   "killing_captured": 0.4870000000000001,
+   "Einf_per_local": 0.5773502691896256,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.29618068809427794,
+   "shadow_fraction": 0.486625,
+   "background_absorbed_rel_far": 4.620375000000003,
+   "anomalous": 0
+  },
+  "a=0.9|r=4.0|prograde": {
+   "beta": 0.5000631551792613,
+   "killing_captured": 0.1045620016055784,
+   "Einf_per_local": 0.8887084063847643,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.7957832765694697,
+   "shadow_fraction": 0.160425,
+   "background_absorbed_rel_far": 4.43158931075907,
+   "anomalous": 0
+  },
+  "a=0.9|r=4.0|zamo": {
+   "beta": 0.0,
+   "killing_captured": 0.2505887067346366,
+   "Einf_per_local": 0.7153761230192134,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.5361109455229903,
+   "shadow_fraction": 0.264125,
+   "background_absorbed_rel_far": 2.8242798972220173,
+   "anomalous": 0
+  },
+  "a=0.9|r=4.0|static": {
+   "beta": -0.15160885211907205,
+   "killing_captured": 0.29077499999999995,
+   "Einf_per_local": 0.7071067811865478,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.5014978068870293,
+   "shadow_fraction": 0.29085,
+   "background_absorbed_rel_far": 2.836599999999999,
+   "anomalous": 0
+  },
+  "a=0.9|r=6.0|prograde": {
+   "beta": 0.4170658020079963,
+   "killing_captured": 0.07097615227140246,
+   "Einf_per_local": 0.9225996262796218,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.8571170547192604,
+   "shadow_fraction": 0.094425,
+   "background_absorbed_rel_far": 2.579053529869377,
+   "anomalous": 0
+  },
+  "a=0.9|r=6.0|zamo": {
+   "beta": 0.0,
+   "killing_captured": 0.13306851590630261,
+   "Einf_per_local": 0.8179815713894085,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.7091339776459147,
+   "shadow_fraction": 0.134975,
+   "background_absorbed_rel_far": 1.93758002799723,
+   "anomalous": 0
+  },
+  "a=0.9|r=6.0|static": {
+   "beta": -0.06022930788591184,
+   "killing_captured": 0.13952499999999995,
+   "Einf_per_local": 0.816496580927726,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.7025748954737852,
+   "shadow_fraction": 0.139325,
+   "background_absorbed_rel_far": 1.93651875,
+   "anomalous": 0
+  },
+  "a=0.9|r=8.717|prograde": {
+   "beta": 0.3483067405962598,
+   "killing_captured": 0.044784255695515605,
+   "Einf_per_local": 0.9455391901289564,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9031939212680905,
+   "shadow_fraction": 0.0541,
+   "background_absorbed_rel_far": 1.887492764440037,
+   "anomalous": 0
+  },
+  "a=0.9|r=8.717|zamo": {
+   "beta": 0.0,
+   "killing_captured": 0.06885462347146329,
+   "Einf_per_local": 0.8781327663697673,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.8176692653834227,
+   "shadow_fraction": 0.06905,
+   "background_absorbed_rel_far": 1.5670804658404889,
+   "anomalous": 0
+  },
+  "a=0.9|r=8.717|static": {
+   "beta": -0.02680099213275764,
+   "killing_captured": 0.06985,
+   "Einf_per_local": 0.8778173313275806,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.8165017907343491,
+   "shadow_fraction": 0.069875,
+   "background_absorbed_rel_far": 1.5664794896593475,
+   "anomalous": 0
+  },
+  "a=0.9|r=9.0|prograde": {
+   "beta": 0.34284800295386514,
+   "killing_captured": 0.04292016494343377,
+   "Einf_per_local": 0.9471737153965194,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9065208633016159,
+   "shadow_fraction": 0.05145,
+   "background_absorbed_rel_far": 1.8483728443100513,
+   "anomalous": 0
+  },
+  "a=0.9|r=9.0|retrograde": {
+   "beta": -0.4182937801361095,
+   "killing_captured": 0.06183078497695557,
+   "Einf_per_local": 0.9610736451699884,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.901649707268464,
+   "shadow_fraction": 0.06615,
+   "background_absorbed_rel_far": 1.953229509010904,
+   "anomalous": 0
+  },
+  "a=0.9|r=9.0|zamo": {
+   "beta": 0.0,
+   "killing_captured": 0.06485754985656832,
+   "Einf_per_local": 0.8821936534296095,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.8249767345691503,
+   "shadow_fraction": 0.0652,
+   "background_absorbed_rel_far": 1.5446406488846602,
+   "anomalous": 0
+  },
+  "a=0.9|r=9.0|static": {
+   "beta": -0.02503719220628932,
+   "killing_captured": 0.065825,
+   "Einf_per_local": 0.881917103688197,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.8238649103379213,
+   "shadow_fraction": 0.065825,
+   "background_absorbed_rel_far": 1.5442484693877558,
+   "anomalous": 0
+  },
+  "a=0.9|r=12.0|prograde": {
+   "beta": 0.2968642951361995,
+   "killing_captured": 0.02833889304098954,
+   "Einf_per_local": 0.9599285236406008,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9327252118821547,
+   "shadow_fraction": 0.03215,
+   "background_absorbed_rel_far": 1.5765394065301095,
+   "anomalous": 0
+  },
+  "a=0.9|r=12.0|retrograde": {
+   "beta": -0.3379015436776459,
+   "killing_captured": 0.03612661675238561,
+   "Einf_per_local": 0.965537472292231,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9306558700706624,
+   "shadow_fraction": 0.037975,
+   "background_absorbed_rel_far": 1.6115011365905823,
+   "anomalous": 0
+  },
+  "a=0.9|r=12.0|zamo": {
+   "beta": 0.0,
+   "killing_captured": 0.03824617444296569,
+   "Einf_per_local": 0.9129559488978439,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.8780388764175535,
+   "shadow_fraction": 0.038125,
+   "background_absorbed_rel_far": 1.38502337951461,
+   "anomalous": 0
+  },
+  "a=0.9|r=12.0|static": {
+   "beta": -0.013647082497381639,
+   "killing_captured": 0.03827499999999999,
+   "Einf_per_local": 0.912870929175277,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.8779307943610933,
+   "shadow_fraction": 0.0384,
+   "background_absorbed_rel_far": 1.3847040000000002,
+   "anomalous": 0
+  },
+  "a=0.9|r=20.0|prograde": {
+   "beta": 0.2288732215020275,
+   "killing_captured": 0.012283497318284604,
+   "Einf_per_local": 0.9756193382084646,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9636353206839143,
+   "shadow_fraction": 0.013075,
+   "background_absorbed_rel_far": 1.3098142776272217,
+   "anomalous": 0
+  },
+  "a=0.9|r=20.0|retrograde": {
+   "beta": -0.24309852384917674,
+   "killing_captured": 0.01383050932715681,
+   "Einf_per_local": 0.9769068608594266,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9633957414085468,
+   "shadow_fraction": 0.014275,
+   "background_absorbed_rel_far": 1.3157894585812213,
+   "anomalous": 0
+  },
+  "a=0.9|r=20.0|zamo": {
+   "beta": 0.0,
+   "killing_captured": 0.014443679951742092,
+   "Einf_per_local": 0.9486939469572772,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9349913152152715,
+   "shadow_fraction": 0.01445,
+   "background_absorbed_rel_far": 1.2167349216032048,
+   "anomalous": 0
+  },
+  "a=0.9|r=20.0|static": {
+   "beta": -0.004738089134929429,
+   "killing_captured": 0.014574999999999996,
+   "Einf_per_local": 0.948683298050514,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9348562389814277,
+   "shadow_fraction": 0.014475,
+   "background_absorbed_rel_far": 1.2166975308641976,
+   "anomalous": 0
+  },
+  "a=0.998|r=1.237|prograde": {
+   "beta": 0.5647487911733007,
+   "killing_captured": 0.07031578641338258,
+   "Einf_per_local": 0.6790058358062229,
+   "negative_energy_photon_fraction": 0.173,
+   "captured_negative_killing_per_local": -0.03106861678782241,
+   "escaping_killing_per_local": 0.6312610064822322,
+   "shadow_fraction": 0.4119,
+   "background_absorbed_rel_far": 554.8678118911349,
+   "anomalous": 0
+  },
+  "a=0.998|r=1.237|zamo": {
+   "beta": 0.0,
+   "killing_captured": -0.6872657485412836,
+   "Einf_per_local": 0.11230651967416536,
+   "negative_energy_photon_fraction": 0.429225,
+   "captured_negative_killing_per_local": -0.14616237811618807,
+   "escaping_killing_per_local": 0.18949094398409705,
+   "shadow_fraction": 0.693775,
+   "background_absorbed_rel_far": 370.87652966345576,
+   "anomalous": 0
+  },
+  "a=0.998|r=2.0|prograde": {
+   "beta": 0.5690919587191613,
+   "killing_captured": 0.10625627624999999,
+   "Einf_per_local": 0.7779940007391714,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.6953272552757872,
+   "shadow_fraction": 0.285475,
+   "background_absorbed_rel_far": 26.053028375683812,
+   "anomalous": 0
+  },
+  "a=0.998|r=2.0|zamo": {
+   "beta": 0.0,
+   "killing_captured": 0.33866278250000004,
+   "Einf_per_local": 0.40770341483713435,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.26962944193363864,
+   "shadow_fraction": 0.544525,
+   "background_absorbed_rel_far": 14.009279164319459,
+   "anomalous": 0
+  },
+  "a=0.998|r=3.0|prograde": {
+   "beta": 0.5280867128154589,
+   "killing_captured": 0.10549881884883366,
+   "Einf_per_local": 0.8477143209755932,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.758281461391427,
+   "shadow_fraction": 0.199075,
+   "background_absorbed_rel_far": 7.620826428476192,
+   "anomalous": 0
+  },
+  "a=0.998|r=3.0|zamo": {
+   "beta": 0.0,
+   "killing_captured": 0.3187761951726568,
+   "Einf_per_local": 0.612257648261961,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.41708448468365433,
+   "shadow_fraction": 0.3702,
+   "background_absorbed_rel_far": 4.447765555688241,
+   "anomalous": 0
+  },
+  "a=0.998|r=3.0|static": {
+   "beta": -0.3328329582710288,
+   "killing_captured": 0.4775,
+   "Einf_per_local": 0.5773502691896258,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.30166551565157945,
+   "shadow_fraction": 0.47785,
+   "background_absorbed_rel_far": 4.699349999999997,
+   "anomalous": 0
+  },
+  "a=0.998|r=4.0|prograde": {
+   "beta": 0.4818438116091662,
+   "killing_captured": 0.09149696728896509,
+   "Einf_per_local": 0.8839720196542034,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.8030912606875423,
+   "shadow_fraction": 0.14665,
+   "background_absorbed_rel_far": 4.347900085451033,
+   "anomalous": 0
+  },
+  "a=0.998|r=4.0|zamo": {
+   "beta": 0.0,
+   "killing_captured": 0.2342183505780404,
+   "Einf_per_local": 0.7171007626197302,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.5491426048006821,
+   "shadow_fraction": 0.25095,
+   "background_absorbed_rel_far": 2.847600462210381,
+   "anomalous": 0
+  },
+  "a=0.998|r=4.0|static": {
+   "beta": -0.16637027163424273,
+   "killing_captured": 0.28327499999999994,
+   "Einf_per_local": 0.7071067811865478,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.5068011077459283,
+   "shadow_fraction": 0.2835,
+   "background_absorbed_rel_far": 2.8659999999999988,
+   "anomalous": 0
+  },
+  "a=0.998|r=6.0|prograde": {
+   "beta": 0.4091687118989872,
+   "killing_captured": 0.06488779328122748,
+   "Einf_per_local": 0.9212350826689452,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.8614581710613082,
+   "shadow_fraction": 0.08805,
+   "background_absorbed_rel_far": 2.5704197660483517,
+   "anomalous": 0
+  },
+  "a=0.998|r=6.0|zamo": {
+   "beta": 0.0,
+   "killing_captured": 0.12703112582572562,
+   "Einf_per_local": 0.8183100802224762,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.7143592294572751,
+   "shadow_fraction": 0.1299,
+   "background_absorbed_rel_far": 1.9466870443174507,
+   "anomalous": 0
+  },
+  "a=0.998|r=6.0|static": {
+   "beta": -0.06653865131486145,
+   "killing_captured": 0.13499999999999998,
+   "Einf_per_local": 0.816496580927726,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.7062695425024831,
+   "shadow_fraction": 0.13495,
+   "background_absorbed_rel_far": 1.9463625,
+   "anomalous": 0
+  },
+  "a=0.998|r=8.994|prograde": {
+   "beta": 0.33946484029213164,
+   "killing_captured": 0.04004989977178574,
+   "Einf_per_local": 0.9467034412462257,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9087880633107097,
+   "shadow_fraction": 0.0488,
+   "background_absorbed_rel_far": 1.8487641389979936,
+   "anomalous": 0
+  },
+  "a=0.998|r=8.994|zamo": {
+   "beta": 0.0,
+   "killing_captured": 0.06245295266512526,
+   "Einf_per_local": 0.8821730850353681,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.8270787711132068,
+   "shadow_fraction": 0.062925,
+   "background_absorbed_rel_far": 1.5487843893081514,
+   "anomalous": 0
+  },
+  "a=0.998|r=8.994|static": {
+   "beta": -0.02776240520848305,
+   "killing_captured": 0.06367500000000001,
+   "Einf_per_local": 0.8818330515456483,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.8256823319884791,
+   "shadow_fraction": 0.0637,
+   "background_absorbed_rel_far": 1.5483514098893862,
+   "anomalous": 0
+  },
+  "a=0.998|r=9.0|prograde": {
+   "beta": 0.3393562798503373,
+   "killing_captured": 0.03999823846288158,
+   "Einf_per_local": 0.946737874631301,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9088700273599565,
+   "shadow_fraction": 0.048725,
+   "background_absorbed_rel_far": 1.8480628925236375,
+   "anomalous": 0
+  },
+  "a=0.998|r=9.0|retrograde": {
+   "beta": -0.4229806884050109,
+   "killing_captured": 0.06160762505633388,
+   "Einf_per_local": 0.9622264029103317,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9029459194605272,
+   "shadow_fraction": 0.06535,
+   "background_absorbed_rel_far": 1.9663135814609733,
+   "anomalous": 0
+  },
+  "a=0.998|r=9.0|zamo": {
+   "beta": 0.0,
+   "killing_captured": 0.06235514009631663,
+   "Einf_per_local": 0.8822562065033064,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.8272429971459478,
+   "shadow_fraction": 0.06285,
+   "background_absorbed_rel_far": 1.548322803623789,
+   "anomalous": 0
+  },
+  "a=0.998|r=9.0|static": {
+   "beta": -0.027723087715876876,
+   "killing_captured": 0.063625,
+   "Einf_per_local": 0.881917103688197,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.8258051279660354,
+   "shadow_fraction": 0.063625,
+   "background_absorbed_rel_far": 1.5478852040816333,
+   "anomalous": 0
+  },
+  "a=0.998|r=12.0|prograde": {
+   "beta": 0.2949002869036903,
+   "killing_captured": 0.026692970898385213,
+   "Einf_per_local": 0.9597275391714797,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9341095598979964,
+   "shadow_fraction": 0.03055,
+   "background_absorbed_rel_far": 1.5772750802902156,
+   "anomalous": 0
+  },
+  "a=0.998|r=12.0|retrograde": {
+   "beta": -0.3403954859116851,
+   "killing_captured": 0.035680076821813254,
+   "Einf_per_local": 0.9659608838626702,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9314953253195836,
+   "shadow_fraction": 0.037225,
+   "background_absorbed_rel_far": 1.6161345446623805,
+   "anomalous": 0
+  },
+  "a=0.998|r=12.0|zamo": {
+   "beta": 0.0,
+   "killing_captured": 0.03675190089630956,
+   "Einf_per_local": 0.9129753149748605,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.8794217366781275,
+   "shadow_fraction": 0.036825,
+   "background_absorbed_rel_far": 1.3868660473339969,
+   "anomalous": 0
+  },
+  "a=0.998|r=12.0|static": {
+   "beta": -0.015121461814849739,
+   "killing_captured": 0.037075000000000004,
+   "Einf_per_local": 0.912870929175277,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.8790262394761037,
+   "shadow_fraction": 0.036875,
+   "background_absorbed_rel_far": 1.3868999999999996,
+   "anomalous": 0
+  },
+  "a=0.998|r=20.0|prograde": {
+   "beta": 0.2281644551912689,
+   "killing_captured": 0.011657671667232083,
+   "Einf_per_local": 0.9755662647057901,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9641934335022219,
+   "shadow_fraction": 0.01275,
+   "background_absorbed_rel_far": 1.309820970884254,
+   "anomalous": 0
+  },
+  "a=0.998|r=20.0|retrograde": {
+   "beta": -0.24393748006992,
+   "killing_captured": 0.01344150534869149,
+   "Einf_per_local": 0.9769948787158607,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9638625968279572,
+   "shadow_fraction": 0.014025,
+   "background_absorbed_rel_far": 1.3166899123419207,
+   "anomalous": 0
+  },
+  "a=0.998|r=20.0|zamo": {
+   "beta": 0.0,
+   "killing_captured": 0.013991954296140967,
+   "Einf_per_local": 0.9486963856179947,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9354222691495137,
+   "shadow_fraction": 0.013875,
+   "background_absorbed_rel_far": 1.2174452914874776,
+   "anomalous": 0
+  },
+  "a=0.998|r=20.0|static": {
+   "beta": -0.005252660650540228,
+   "killing_captured": 0.013949999999999999,
+   "Einf_per_local": 0.948683298050514,
+   "negative_energy_photon_fraction": 0.0,
+   "captured_negative_killing_per_local": 0.0,
+   "escaping_killing_per_local": 0.9354491660427093,
+   "shadow_fraction": 0.013925,
+   "background_absorbed_rel_far": 1.2173765432098758,
+   "anomalous": 0
+  }
+ },
+ "A_check_r6_static_a0_vs_E34": {
+  "this": 0.14662499999999998,
+  "E34": 0.146
+ },
+ "B_returning_schwarzschild": {
+  "per_radius": {
+   "6.000": {
+    "escaped": 0.8368219604669643,
+    "captured": 0.04453143720089757,
+    "returned_to_disk": 0.0792011669361026,
+    "crosses_inside_isco": 0.039445435396035365,
+    "undetermined": 0.0
+   },
+   "11.561": {
+    "escaped": 0.9421538158971847,
+    "captured": 0.008708821867202579,
+    "returned_to_disk": 0.038956751501974925,
+    "crosses_inside_isco": 0.01018061073363792,
+    "undetermined": 0.0
+   },
+   "22.277": {
+    "escaped": 0.979113019680847,
+    "captured": 0.00137687826577948,
+    "returned_to_disk": 0.017281587320741327,
+    "crosses_inside_isco": 0.002228514732632158,
+    "undetermined": 0.0
+   },
+   "42.925": {
+    "escaped": 0.9929349373017945,
+    "captured": 0.00024557801712558284,
+    "returned_to_disk": 0.0064417404215459315,
+    "crosses_inside_isco": 0.0003777442595338598,
+    "undetermined": 0.0
+   },
+   "82.711": {
+    "escaped": 0.9976023403614136,
+    "captured": 4.054999010330179e-05,
+    "returned_to_disk": 0.0022966268821826867,
+    "crosses_inside_isco": 6.0482766300493934e-05,
+    "undetermined": 0.0
+   },
+   "159.372": {
+    "escaped": 0.9991543616291061,
+    "captured": 1.0417345798684333e-05,
+    "returned_to_disk": 0.0008255927464386351,
+    "crosses_inside_isco": 9.628278656639008e-06,
+    "undetermined": 0.0
+   },
+   "307.090": {
+    "escaped": 0.9997986191205802,
+    "captured": 0.0,
+    "returned_to_disk": 0.0002013808794198638,
+    "crosses_inside_isco": 0.0,
+    "undetermined": 0.0
+   },
+   "591.722": {
+    "escaped": 0.9999280455403081,
+    "captured": 0.0,
+    "returned_to_disk": 7.195445969193839e-05,
+    "crosses_inside_isco": 0.0,
+    "undetermined": 0.0
+   }
+  },
+  "luminosity_weighted": {
+   "escaped": 0.9768676993478925,
+   "captured": 0.0030501452943694626,
+   "returned_to_disk": 0.016460717711148855,
+   "crosses_inside_isco": 0.003621437646589095,
+   "undetermined": 0.0
+  },
+  "weights_cover_fraction": 0.9802140574744074
+ },
+ "B_check_captured_vs_E35": {
+  "this": 0.0030501452943694626,
+  "E35_a0_captured_share": null
+ }
+}
