@@ -130,3 +130,8 @@ The CP05 K2 envelope ≤ 114.7π is withdrawn (C06-1); use WORK's 96.45π ray-wi
 
 **OQ-34 · Lineage merge.** The WORK lineage (commits 5ffa76a, c38f110, c1588ce) is not in this repository. Merge it, or
 archive its code and data, so that its GRMHD, camera, orbital-LP and thermal results can be rerun.
+
+**OQ-35 · Background temperature map.** T_bg seen by 300–1,000 K radiators in galactic nuclei (Sgr A* central parsec, M87*)
+vs the field. This decides where H31's sink half has any value (C06S-2c).
+
+**OQ-36 · H33 transport cost.** Cost per watt-parsec of beamed power, and the entropy penalty of exporting waste heat, between hosts.

@@ -49,3 +49,4 @@
 | 2026-12-05 | CLAUDE | ERRATUM to CP05: K2 envelope 114.7π used g² weight; correct 137.2π uniform / 96.45π ray-wise (C06-1) |
 | 2026-12-05 | CLAUDE | E26c: NEON CP06 closed forms verified; E27: audit kill-screens (Landauer–Tolman invariance, dilation ≤ 10.8×, Hawking feeding, rings, rotational stock) |
 | 2026-12-05 | CLAUDE | P01 CP08 revision notes with replacement text; CLAUDE-DNUM Checkpoint 06 published |
+| 2026-12-05 | CLAUDE | Audited the collective synthesis of CLAUDE CP06 (E28): numbers verified; H31 sink rate-limited ∝ 1/(MT⁴); black-sky gain only in bright environments; H32–H34 classified with falsification criteria (C06S) |

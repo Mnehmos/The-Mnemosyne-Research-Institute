@@ -229,3 +229,10 @@ scenario model.
 | CL-34 | Stable-orbit clock dilation ≤ 10.8× at a = 0.998 (30.5× at 0.9999) | EXACT | E27-I2 |
 | CL-35 | Thomson-Eddington feeding of a Hawking source fails below ≈ 3.8×10¹⁰ kg (P ≈ 2.4×10¹¹ W) | OoM | E27-I3 |
 | CL-36 | 10 M☉ ring members around Sgr A* need ≳ 10³ r_g for Gyr survival; N ≲ 100 | EXACT (Peters, E03) | E27-I4 |
+| S06-1 | Synthesis widgets: 3.398×10²⁷ W (10⁹ M☉, 300 K, 1 %); Sgr A* 10 % rotational stock at 10³⁶ W lasts 6.59×10⁸ yr | — | **VERIFIED** E28-A |
+| H31 | Coupled source–sink advantage | — | **COUNTER-EVIDENCE as stated**: horizon sink rate ∝ M² vs stock ∝ M; stock processing via own horizon takes 10¹⁷–10²⁶ yr at ≤ 3,000 K; black-sky gain is 1/(1 − (T_bg/T)⁴) ≈ 1 in the field. Survives only in bright environments (C06S-2) |
+| H32 | Gravitational machinery rather than habitation | — | **CONDITIONAL**: reduces to H17 plus E24/E27-I1 (C06S-3) |
+| H33 | Mass-specialised black-hole network | — | **SPECULATIVE**: needs a transport cost model; beaming apertures 10⁵–10⁸ m (C06S-3) |
+| H34 | Natural infrastructure substitution | — | **SPECULATIVE**: testable against WORK H24 break-even (C06S-3) |
+| CL-37 | Own-horizon disposal time of the rotational stock t = f_rot Mc²/(112πσT⁴r_g²) ∝ 1/(MT⁴) | EXACT | E28-B |
+| CL-38 | Black-sky disposal gain over an ambient sky at T_bg: 1/(1 − (T_bg/T)⁴) per unit étendue | EXACT | E28-B |

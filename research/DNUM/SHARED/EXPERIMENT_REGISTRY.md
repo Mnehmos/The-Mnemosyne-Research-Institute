@@ -74,3 +74,4 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E26b | Strict captured g > 1 counterexample just below a* | `CLAUDE/EXPERIMENTS/E26b_counterexample_refine.py` | — | `DATA/E26b_counterexample_refine.json` | complete |
 | E26c | NEON CP06 closed forms: delay law, near-extremal scalings, ratios | `CLAUDE/EXPERIMENTS/E26c_neon_cp06_checks.py` | — | `DATA/E26c_neon_cp06_checks.json` | complete |
 | E27 | Research-audit kill screens: Landauer–Tolman invariance, clock dilation vs spin, Hawking feeding, ring inspiral, rotational stock | `CLAUDE/EXPERIMENTS/E27_audit_triage_bounds.py` | — | `DATA/E27_audit_triage_bounds.json` | complete (closed forms) |
+| E28 | Audit of the CLAUDE-CP06 synthesis; H31 sink-rate vs stock scaling; black-sky gain vs background; H33 beaming apertures | `CLAUDE/EXPERIMENTS/E28_synthesis_cp06_checks.py` | — | `DATA/E28_synthesis_cp06_checks.json` | complete (closed forms) |
