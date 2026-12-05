@@ -372,5 +372,5 @@
   "heat_pipe_1e8_max_length_m": 241.91387132493807,
   "copper_100K_max_length_m": 0.09858881152844506
  },
- "verdict": "Heat CAN be transported, but per watt every mode's mass grows with distance; break-even with a 300 K, 1 kg/m^2 radiator is a ~37 min round trip for 1 MJ/kg carriers, ~240 m for high-flux heat pipes and ~3 m for copper. Radiative beams cannot beat the radiator (\u00e9tendue). Over AU scales only WORK transport (power beams) competes; heat is generated where the work is used."
+ "verdict": "Heat CAN be transported, but per watt every mode's mass grows with distance; break-even with a 300 K, 1 kg/m^2 radiator is a ~37 min round trip for 1 MJ/kg carriers, ~240 m for high-flux heat pipes and ~0.1 m for copper. Radiative beams cannot beat the radiator (\u00e9tendue). Over AU scales only WORK transport (power beams) competes; heat is generated where the work is used."
 }

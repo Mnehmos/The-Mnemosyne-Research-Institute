@@ -260,3 +260,10 @@ recoil repayment, is not modelled.
 **OQ-81 · Kerr capture beyond isotropic Class I**: angular-momentum flux of captured isotropic radiation, ± Killing-energy channels, plasma.
 
 **OQ-82 · Moving-node lens links**: retarded positions, Doppler, SNR budgets and pointing for co-orbiting nodes in the strong field (CL-120 is static).
+
+### CP16 updates (2026-12-05) — principal lineage PR01
+**OQ-83 · Proper-resource redshift bound**: prove (or refute) ln D ≤ ∫√(x/(1−x)) d ln m − ½ ln(1−x_max) for static spherical DEC matter (CL-124); identify equality cases.
+
+**OQ-84 · Accessibility cost**: combine signal delay and proper resources into a single access-cost functional for the resource vector 𝓡 (PR01 §6); is there a trade-off bound between ln D, M_proper and round-trip time?
+
+**OQ-85 · Formation cost**: proper mass is rest energy; what binding energy and assembly work does a deep-redshift envelope require (E_assembly vs M_ADM vs M_proper)?

@@ -88,3 +88,6 @@
 | 2026-12-05 | CLAUDE | arXiv/ADS still HTTP 000; literature checked via web-search snippets only (Li–Paczyński, GSM, Andréasson, 2411.14018, AWE) |
 | 2026-12-05 | CLAUDE | E74–E80 executed; 18 tests (113/113); C15 audit; erratum CL-110-ERR (E70 spin cycle); OQ-70 split: full DEC refuted (CL-114), p_r ≥ 0 α ≥ ⅓ proved, ½ numerical (CL-115) |
 | 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 15 published (no submission) |
+| 2026-12-05 | USER | DNUM Principal Research Checkpoint 01 (new principal lineage) received; archived `PRINCIPAL/DNUM-Principal-Research-Checkpoint-01.md` |
+| 2026-12-05 | CLAUDE | E81 verification of PR01; 6 tests (119/119); C16 audit; CL-114 reclassified as related prior art (Lemos & Zaslavskii 2020); PR01 widget label and accretion fuel row corrected |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 16 published (no submission) |

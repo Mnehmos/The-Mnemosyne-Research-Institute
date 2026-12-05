@@ -91,3 +91,4 @@ re-checked (do not cite until checked) · ❌ not found.
 | L66 | Andréasson 2008 (gr-qc/0702137): sup 2m/r ≤ ((1+2Ω)²−1)/(1+2Ω)² for p ≥ 0, p+2p_T ≤ Ωρ; Karageorgis & Stalker (0707.3632): 48/49 for p_r, p_T ≥ 0 | CL-114/115 class boundary | E74 | ⚠️ snippet (confirms p ≥ 0 assumption) |
 | L67 | arXiv:2411.14018 (Buchdahl limit: bilayered stars, thin shells); arXiv:2608.10991 (ultracompact anisotropic stars, gravastars) | CL-114, OQ-79 | E74 | ⚠️ snippet; tension to resolve |
 | L68 | Ashtekar & Wilson-Ewing 2009 (0903.3397); Agullo, Olmedo & Sreenath 2020 (2006.01883): bounce in all effective solutions, post-bounce isotropisation | CL-121 | E80 | ⚠️ snippet |
+| L69 | Lemos & Zaslavskii 2020, arXiv:2004.06117, PRD 102, 044060 — pits with zero ADM mass and maximal mass defects; Zel'dovich–Letelier string-fluid stars in the quasiblack-hole limit | CL-114, PR01 | E81 | ⚠️ search snippet; unread |

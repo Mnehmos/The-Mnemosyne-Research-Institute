@@ -1,0 +1,11 @@
+# CLAUDE-DNUM Checkpoint 16 · 2026-12-05
+- Input: DNUM Principal Research Checkpoint 01 (gravitational resource accounting and causal accessibility), archived in `PRINCIPAL/DNUM-Principal-Research-Checkpoint-01.md`
+- Report: `REPORTS/CLAUDE-DNUM-CP16.md` (sha256 26e750006b7830d238bb57808b1315d5932827621dfa2b1732af8d6cb349719b) · PDF `REPORTS/CLAUDE-DNUM_Checkpoint_16.pdf` (sha256 ecd398482bf58c6e6e8e501ea73537b546218b6be5edf1caca8a1bae9b6b5233), built by `REPORTS/build_cp16_pdf.py`
+- Experiment: E81 (`CLAUDE/EXPERIMENTS/E81_principal_PR01_verification.py`), data `DATA/E81_principal_PR01_verification.json`, figure `FIGURES/CLAUDE-DNUM-CP16_overview.png` (`CLAUDE/EXPERIMENTS/make_figures_cp16.py`)
+- Tests: `TESTS/test_cp16_regressions.py` (6 new; 119/119 pass)
+- Audit: `CLAUDE/COUNTEREXAMPLES/C16_principal_PR01_audit.md`. PR01 constant-C identities confirmed; widget "clock ratio 10×" label corresponds to k = 4 (envelope ratio 10⁴); accretion fuel row 2.19e17 kg/yr, not 2.31e17; restricted bound does not transfer verbatim to non-constant C (CL-123); candidate extent-free inequality ln D ≤ ∫√(x/(1−x)) d ln m − ½ln(1−x_max) (CL-124, OQ-83, unproved, 0 violations in 200 profiles + E74)
+- CL-114 reclassified as related prior art (Lemos & Zaslavskii 2020, arXiv:2004.06117)
+- Claims CL-122–CL-125; open questions OQ-83–OQ-85; prior art L69; missing source item 34
+- Minor correction: E78 verdict string now states the copper break-even as ~0.1 m (data value 0.099 m; ledger already correct)
+- Source caveat: arXiv/ADS HTTP 000; literature from web-search snippets only. Addendum D still not received.
+- No submission made or authorised.

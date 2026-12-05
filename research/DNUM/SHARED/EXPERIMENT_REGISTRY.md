@@ -132,3 +132,5 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E79 | Exact finite-distance Schwarzschild lensing, wave optics, delays, plasma | `CLAUDE/EXPERIMENTS/E79_lens_link_propagation.py` | — | `DATA/E79_lens_link_propagation.json` | complete (static) |
 | E80 | Homogeneous shear inheritance through a bounce | `CLAUDE/EXPERIMENTS/E80_shear_inheritance.py` | — | `DATA/E80_shear_inheritance.json` | complete |
 | T-CP15 | Regression tests for E74–E80 (18 new) | `TESTS/test_cp15_regressions.py` | — | — | 113/113 pass |
+| E81 | Verification of Principal Research Checkpoint 01: envelope identities, signal time, E74 proper mass, extent-free inequality, industry numbers | `CLAUDE/EXPERIMENTS/E81_principal_PR01_verification.py` | — | `DATA/E81_principal_PR01_verification.json` | complete |
+| T-CP16 | Regression tests for E81 (6 new) | `TESTS/test_cp16_regressions.py` | — | — | 119/119 pass |

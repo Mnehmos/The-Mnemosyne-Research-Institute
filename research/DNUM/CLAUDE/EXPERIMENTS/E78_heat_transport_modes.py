@@ -56,7 +56,7 @@ out["break_even"] = dict(
     heat_pipe_1e8_max_length_m=r300 / (3000 * 0.3 / 1e8),
     copper_100K_max_length_m=np.sqrt(r300 * 400 * 100 / 8960))
 out["verdict"] = ("Heat CAN be transported, but per watt every mode's mass grows with distance; break-even with a 300 K, "
-                  "1 kg/m^2 radiator is a ~37 min round trip for 1 MJ/kg carriers, ~240 m for high-flux heat pipes and ~3 m "
+                  "1 kg/m^2 radiator is a ~37 min round trip for 1 MJ/kg carriers, ~240 m for high-flux heat pipes and ~0.1 m "
                   "for copper. Radiative beams cannot beat the radiator (étendue). Over AU scales only WORK transport "
                   "(power beams) competes; heat is generated where the work is used.")
 json.dump(out, open(os.path.join(ROOT, "DATA", "E78_heat_transport_modes.json"), "w"), indent=1, default=float)

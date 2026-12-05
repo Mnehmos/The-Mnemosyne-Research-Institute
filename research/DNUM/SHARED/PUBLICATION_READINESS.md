@@ -82,3 +82,7 @@ user's authorisation (Directive 12, item 3).
 - P01: consistent after audit (CL-117); unchanged.
 - P02-type energy note: renewable spin extraction is prior art (Li & Paczyński 2000); E75 cycles are a reproduction/extension, not a novelty claim.
 - **No submission without explicit authorisation.**
+
+### CP16 (2026-12-05)
+- Mass–redshift paper: CL-114 is prior art (Lemos & Zaslavskii pits); any manuscript must centre on the matter-class map plus a proved proper-resource bound (OQ-83), not on the ADM-mass bound alone.
+- **No submission without explicit authorisation.**

@@ -58,3 +58,9 @@ not be shown in the mobile app. This needs the user's action in the environment 
 | 31 | Li & Paczyński 2000; Gammie, Shapiro & McKinney 2004; Thorne 1974 full texts | Compare E75 cycles (CL-116) | Blocked (HTTP 000); snippets only |
 | 32 | arXiv:2411.14018, 2608.10991, gr-qc/0702137, 0707.3632 full texts | Resolve OQ-79 (DEC compactness with radial tension) | Blocked |
 | 33 | 2MASS/WISE/Gaia limits (verified), CMB shear limit (Saadeh et al. 2016) | E76, E80 use recalled values | Not verified |
+
+## CP16 additions (2026-12-05)
+| # | Item | Why | Status |
+|---|---|---|---|
+| 34 | Lemos & Zaslavskii 2020 (2004.06117) full text; quasiblack-hole papers (Lemos & Zaslavskii 2007–2011, recalled) | Prior art for CL-114 and PR01; check whether CL-124-type bounds exist | Blocked (HTTP 000) |
+| 30 (repeat) | Directive 14 Addendum D content | still not received | Open |
