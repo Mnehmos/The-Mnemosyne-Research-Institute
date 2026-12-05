@@ -1,0 +1,101 @@
+/home/user/The-Mnemosyne-Research-Institute/research/DNUM/CLAUDE/EXPERIMENTS/E12_exact_static_bounds.py:45: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  JS_double = quad(lambda u: 2 * np.sqrt(u * u + 2) * (1 - u * u), 0, 1, epsabs=1e-15, epsrel=1e-15)[0]  # x = 2+u^2
+E12-A {
+ "integral": "1.0",
+ "integrand_simplified": "2(3-x)",
+ "classII_power_bound_pi_units": 4.0,
+ "abs_err_vs_1": 0.0
+}
+E12-B {
+ "J_S_quadrature": "1.97543684538722506293756952096195266604",
+ "J_S_direct_x_quadrature": "1.975436845387225062937429264739574903046",
+ "J_S_closed_3asinh": "1.97543684538722506293756952096195266604",
+ "J_S_neon": "1.975436845387225062937569520961952666041",
+ "rel_err_40digit": 1.1622175668692362e-41,
+ "J_S_double_precision": 1.9754368453872249,
+ "rel_err_double": 1.1240278596783291e-16,
+ "S_classII_pi_units": "21.07132635079706733800074155692749510443",
+ "neon_32ln": "21.07132635079706733800074155692749510443",
+ "S_classI_pi_units": 144.0,
+ "S_reservoir_classII_pi_units": 15.8034947630978
+}
+E12-C {
+ "rows": {
+  "0.01": {
+   "P_loc": 15.44078074395245,
+   "over_ln": 3.3529229366882682,
+   "minus_4ln": -2.979899999999915
+  },
+  "0.0001": {
+   "P_loc": 33.84156149789629,
+   "over_ln": 3.674300854381476,
+   "minus_4ln": -2.999799990008441
+  },
+  "1e-06": {
+   "P_loc": 52.26204423129899,
+   "over_ln": 3.782852903772804,
+   "minus_4ln": -2.9999980005581115
+  },
+  "1e-08": {
+   "P_loc": 70.68272302011934,
+   "over_ln": 3.837139571691723,
+   "minus_4ln": -2.9999999556901162
+  }
+ },
+ "note": "int f |db^2/dx| = int 2x(3-x)/(x-2): coefficient of ln(1/eps) -> 4; finite part converges"
+}
+E12-D {
+ "fraction_x_ge_2p5": 0.25,
+ "pi_units_x_ge_2p5": 1.0,
+ "fraction_x_ge_2p5_entropy": 0.12771497788454308,
+ "excess_over_108_pct": 0.9259259259259259,
+ "x_min_graphene": 757575759.5757576,
+ "classII_available_at_graphene_radius": 0.0
+}
+E12-E {
+ "single_opaque": {
+  "x_opt": 2.2823050807847243,
+  "classII_pi_units": 0.9248307448607301,
+  "fraction_of_4pi": 0.23120768621518253,
+  "at_x2p5": 0.68,
+  "total_captured_at_xopt": 2.577225280825273,
+  "mc_check_at_xopt": 0.9245280249904502
+ },
+ "nested_opaque_stack": "Class II and total capture equal those of the innermost shell's inner face; outer shells only replace escaping Class I channels -> sup over any opaque isotropic stack = single shell",
+ "angle_selective_shells_uniform": {
+  "1": {
+   "classII_pi_units": 0.0,
+   "fraction_of_4pi": 0.0
+  },
+  "2": {
+   "classII_pi_units": 0.68,
+   "fraction_of_4pi": 0.17
+  },
+  "4": {
+   "classII_pi_units": 1.487065605550454,
+   "fraction_of_4pi": 0.3717664013876135
+  },
+  "8": {
+   "classII_pi_units": 2.236604405353724,
+   "fraction_of_4pi": 0.559151101338431
+  },
+  "16": {
+   "classII_pi_units": 2.8338796166520694,
+   "fraction_of_4pi": 0.7084699041630174
+  },
+  "64": {
+   "classII_pi_units": 3.5513113681600856,
+   "fraction_of_4pi": 0.8878278420400214
+  },
+  "256": {
+   "classII_pi_units": 3.8459774098579786,
+   "fraction_of_4pi": 0.9614943524644947
+  },
+  "1024": {
+   "classII_pi_units": 3.9507865977336025,
+   "fraction_of_4pi": 0.9876966494334006
+  }
+ }
+}

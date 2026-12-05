@@ -47,3 +47,12 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E08 | Global throughput: Schwarzschild shells, Class II integrals, static support, Tolman optimum, Kerr ISCO class split, captured-direction sky | `CLAUDE/EXPERIMENTS/E08_global_throughput.py` | deterministic (Fibonacci sky, 4×10⁵) | `DATA/E08_global_throughput.json`, `.log` | complete |
 | E10 | Spatially resolved containment kernel, heterogeneous transport, escaping spectra | `CLAUDE/EXPERIMENTS/E10_containment_kernel.py` | 11, 12; spectra rng 2026 | `DATA/E10_containment_kernel.json`, `.log` | complete |
 | E11 | Event-aware thermal qualification with energy closure | `CLAUDE/EXPERIMENTS/E11_thermal_qualification.py` | deterministic | `DATA/E11_thermal_qualification.json`, `.log` | complete |
+
+## Checkpoint 03 experiments (2026-12-05)
+| ID | Title | Script | Seeds | Output | Status |
+|---|---|---|---|---|---|
+| E12 | Exact static Schwarzschild bounds; finite-structure realizations | `CLAUDE/EXPERIMENTS/E12_exact_static_bounds.py` | MC seed 5 | `DATA/E12_exact_static_bounds.json`, `.log` | complete |
+| E13 | Kerr constants, helical identity, coupled modes, H09 ledger, Class I ceiling | `CLAUDE/EXPERIMENTS/E13_kerr_coupled_modes.py` | deterministic | `DATA/E13_kerr_coupled_modes.json`, `.log` | complete |
+| E14 | Double-Doppler single-scattering Monte Carlo | `CLAUDE/EXPERIMENTS/E14_double_doppler.py` | 1 | `DATA/E14_double_doppler.json`, `.log` | complete |
+| E15 | Ballast lifecycle: enthalpy, plunge, leak, ablation, de-orbit | `CLAUDE/EXPERIMENTS/E15_ballast_lifecycle.py` | deterministic | `DATA/E15_ballast_lifecycle.json`, `.log` | complete |
+| E16 | Recovery-law robustness grid; benchtop similarity | `CLAUDE/EXPERIMENTS/E16_recovery_control.py` | 0–2 | `DATA/E16_recovery_control.json`, `.log` | complete |

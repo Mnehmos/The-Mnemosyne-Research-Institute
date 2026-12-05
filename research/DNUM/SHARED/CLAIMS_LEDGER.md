@@ -124,3 +124,34 @@ scenario model.
 | "Holding 390 K requires keeping ≤ 60% of the load" | Exact limit 62.9% (30 s delay), 63.2% (instant) |
 | "Measure the electronics thermal capacitance and the response latency first" | **Wrong for this model.** The guarded peak is insensitive to C_e (−0.33 K per +10%) and delay (+0.08 K per +10 s). Measure fault-state ε_r, A_r and baffle leakage first (C02-8) |
 | "Only 0.69 sr ... the rest are horizon-born or E ≤ 0 rays" | Now split: 0.66 sr horizon-born with E > 0, 1.68 sr E ≤ 0 |
+
+## NEON CP03 (received 2026-12-05) — CLAUDE-DNUM CP03 verdicts
+| ID | Claim | CLAUDE-DNUM verdict | Evidence |
+|---|---|---|---|
+| N03-1 | Class II radiated-entropy supremum = 32π ln((1+√3)/√2) σT³r_g² | **VERIFIED** (10⁻⁴¹; double 1.1×10⁻¹⁶) | E12-B |
+| N03-2 | Rest-frame Class II power ~ 4 ln(1/ε) | **VERIFIED; exact form 4 ln(1/ε) − 3** | E12-C |
+| N03-3 | 75 % of the 4π Class II bound is DEC-forbidden; ≤ 1π remains | **VERIFIED**; entropy share in DEC zone 12.8 % | E12-D |
+| N03-4 | 112π unattainable (occlusion, DEC, materials) | **TRUE for finite structures; supremum approached by angle-selective shells; opaque stacks ≤ 0.925π** | E12-E, C03-4 |
+| N03-5 | H09: reversible cycle zero net work; δ_loss < 3.4×10⁻¹⁰ | **VERIFIED; helical accounting 1.20×10⁻¹⁰; hot-fluid bypass closed for 300 K heat** | E13-D |
+| N03-6 | Helical identity on CP02 channels | **VERIFIED** (≤ 6×10⁻¹⁵) | E13-B |
+| N03-7 | Coupled modes: torque-balanced removes recoil; Penrose = station-keeping | **ARITHMETIC VERIFIED; ORBITAL READING QUALIFIED** (self-powered station gains l in every mode) | E13-C, C03-3 |
+| N03-8 | Escaping gain A/(4γ²) exact | **COEFFICIENT REFUTED** (MC 8.15 vs 3.59); γ⁻² scaling confirmed | E14, C03-1 |
+| N03-9 | Isotropic seeds escape the filter | **REFUTED** (single scattering: 4.22) | E14, C03-2 |
+| N03-10 | MAD eruption hardening diagnostic | **UNTESTED** (OQ-17) | — |
+| N03-11 | Ballast Δh rock 0.18 / water 0.78 / H₂ 4.0 MJ/kg | **H₂ VERIFIED (3.96); water consistent (≈0.74); rock unverified** | E15-A |
+| N03-12 | Plunge 440 s / 8.2 d from 10 r_g | **UNDERSTATED ×1.51** (664 s / 12.5 d) | E15-B, C03-5 |
+| N03-13 | Ablation 18 m / 290 m | **LOWER BOUND ONLY** (ions, ram: up to 1.3 km / 22 km) | E15-D, C03-6 |
+| N03-14 | De-orbit barrier 1.41 km/s | **VERIFIED** (conditional on dissipation) | E15-E |
+| N03-15 | N5 Liouville ceiling 1.27×10³¹ W at M87* | **INCONSISTENT with 6.5×10⁹ M☉ (1.436×10³¹ W)** | E15-F |
+| N03-16 | Recovery law eliminates overshoot | **VERIFIED; = CP02 thermostat as k_p→∞; needs ≥ 2 K margin** | E16 |
+| N03-17 | 1:1000 benchtop dynamically similar | **VERIFIED** | E16 benchtop |
+| N03-18 | Acceptance ≥ 75 % fault work at 22 W/K | **INFEASIBLE** (max 66.6 %; needs ≥ 41 W/K) | E16, C03-7 |
+
+### New CLAUDE-DNUM results (CP03)
+| ID | Result | Class | Evidence |
+|---|---|---|---|
+| CL-16 | One opaque static shell captures 4(x−2)(x−3)²(x+6)/x² of Class II (max 0.925π at x = 2.2823); no opaque stack does better | EXACT + MC | E12-E |
+| CL-17 | Kerr Class I ceiling for g ≤ 1 emitters = 4σT⁴⟨A_shadow⟩: 95.83π at a* = 0.998 | NUM (Bardeen) | E13-E |
+| CL-18 | Self-powered ISCO radiator: μ dl = −L̇ + lΠ > 0 for every emission mix | EXACT | E13-C |
+| CL-19 | Single-scattering escaping gain in rain ≈ A/(1.75γ²) (beam); escaping power suppressed 3×10⁶ at γ = 8.9 | MC | E14 |
+| CL-20 | Steady-state thermostat bound during the 0.5 AU fault: 62.3 % at 22 kW/K; 75 % needs 41 kW/K | EXACT (model) | E16 |

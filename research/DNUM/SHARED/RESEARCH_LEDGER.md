@@ -20,3 +20,10 @@
 | 2026-12-04 | CLAUDE | E10: containment kernel. Linear mixing exact at O(τ) but location-dependent; infall escaping spectra stay IR |
 | 2026-12-04 | CLAUDE | E11: NEON 0.58 shed confirmed; 0.95/4.2e4 refuted; recovery overshoot found; CP01 ground-test priority self-corrected |
 | 2026-12-04 | CLAUDE | CLAUDE-DNUM Checkpoint 02 published (`REPORTS/CLAUDE-DNUM-CP02.md`) |
+| 2026-12-05 | NEON | NEON-DNUM CP03 received (analytical, no code executed). Archived in `NEON/THEORY/` with text extraction |
+| 2026-12-05 | CLAUDE | E12: Class II entropy closed form verified to 10⁻⁴¹; opaque stacks ≤ 0.925π; selective shells → 4π |
+| 2026-12-05 | CLAUDE | E13: helical identity verified; every ISCO mode raises a self-powered station's l; Kerr Class I ceiling 95.83π |
+| 2026-12-05 | CLAUDE | E14: double-Doppler coefficient refuted (8.15 vs 3.59); isotropic-seed exemption refuted |
+| 2026-12-05 | CLAUDE | E15: plunge time ×1.51; ablation flux a lower bound; H₂ enthalpy verified; M87* ceiling inconsistency |
+| 2026-12-05 | CLAUDE | E16: recovery law = thermostat limit; ≥ 2 K margin needed; ≥ 75 % benchtop criterion infeasible at 22 W/K |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 03 published (`REPORTS/CLAUDE-DNUM-CP03.md`, PDF) |

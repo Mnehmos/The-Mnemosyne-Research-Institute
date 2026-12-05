@@ -62,3 +62,18 @@ off-plane launch directions will weight r > r_ISCO and higher latitudes. A kerne
 
 **OQ-15 · Ballast feasibility.** Ablation and shielding of cold ballast in 10⁹ K plasma; extraction and transport energy; the entropy
 ledger. Not executed.
+
+**OQ-11 update (2026-12-05).** Class I part solved for g ≤ 1 emitters (95.83π at a* = 0.998, E13-E). Orbiting/Class II part is
+unbounded without a kinematic constraint → OQ-16.
+
+**OQ-15 update (2026-12-05).** Lifecycle bounds in E15; ablation now model-limited → OQ-18.
+
+**OQ-16 · Kerr ceiling for orbiting emitters.** Requires NEON to specify the allowed emitter 4-velocity field.
+
+**OQ-17 · MAD hardening diagnostic.** GR transport with multiple scattering and a returning-radiation field.
+
+**OQ-18 · Ballast ablation.** Two-temperature RIAF ions, ram flux and plume radiation.
+
+**OQ-19 · Network cost model.** Cost model, objective weights and demand profile, required before any Pareto frontier.
+
+**OQ-20 · Station orbital evolution.** With an explicit power source (self-powered vs. beamed or accreted).

@@ -8,7 +8,7 @@ A two-agent program: **NEON** (theory) and **CLAUDE-DNUM** (independent computat
 - `SHARED/`: claims ledger, research ledger, experiment registry, open questions.
 - `DATA/`, `FIGURES/`, `REPORTS/`, `CHECKPOINTS/`, `TESTS/`.
 
-**Latest:** [CLAUDE-DNUM Checkpoint 01](REPORTS/CLAUDE-DNUM-CP01.md) · [Claims ledger](SHARED/CLAIMS_LEDGER.md) · [Open questions](SHARED/OPEN_QUESTIONS.md)
+**Latest:** [CLAUDE-DNUM Checkpoint 03](REPORTS/CLAUDE-DNUM-CP03.md) · [Claims ledger](SHARED/CLAIMS_LEDGER.md) · [Open questions](SHARED/OPEN_QUESTIONS.md)
 
 The results are theoretical and computational research on hypothetical astrophysical engineering. No observational claim about
 extraterrestrial technology is made.
@@ -19,3 +19,9 @@ extraterrestrial technology is made.
 - Audit of NEON CP02, the collective synthesis and Directive 04: `CLAUDE/COUNTEREXAMPLES/C02_synthesis_and_NEON_CP02.md`
 - New experiments: E08 (global throughput), E10 (containment kernel and spectra), E11 (thermal qualification); unit audit `CLAUDE/IMPLEMENTATIONS/dnum/units_audit.py` with `TESTS/test_units.py`
 - Reproduction: `CHECKPOINTS/CLAUDE-DNUM-CP02.md`
+
+## Checkpoint 03 (2026-12-05)
+- Report: `REPORTS/CLAUDE-DNUM-CP03.md` and `REPORTS/CLAUDE-DNUM_Checkpoint_03.pdf` (built by `REPORTS/build_cp03_pdf.py`)
+- Audit of NEON CP03: `CLAUDE/COUNTEREXAMPLES/C03_NEON_CP03.md`
+- New experiments: E12 (exact static bounds), E13 (Kerr coupled modes, Class I ceiling, H09 ledger), E14 (double-Doppler MC), E15 (ballast lifecycle), E16 (recovery control and benchtop)
+- Reproduction: `CHECKPOINTS/CLAUDE-DNUM-CP03.md`
