@@ -63,3 +63,10 @@ user's authorisation (Directive 12, item 3).
 - P01: E57 closes the ledger-level energy cycle; heat-sink identity is a candidate short note after a prior-art search.
 - P04: E54 uses real survey limits but synthetic sources; real-catalogue work blocked (network).
 - **No submission without explicit authorisation.**
+
+### CP13 (2026-12-05)
+- P07 (cavities): single-shell threshold reclassified as reproduced (Idrissov 2026, relayed). New core: the mass–redshift theorem (CL-97) and Newtonian non-radial thresholds (CL-98). Blocked on Idrissov eqs. 27–33 and relativistic non-radial work.
+- P01 / P03: penalty function and étendue cap (CL-99, CL-100) are candidate short-note material after a prior-art search; errata CL-87-ERR and CL-79-ERR2 applied.
+- P04: blind spot depends on survey coverage (CL-102); model-dependent.
+- P06+P09: novelty frozen (Reiss & Feng relayed precedence).
+- **No submission without explicit authorisation.**

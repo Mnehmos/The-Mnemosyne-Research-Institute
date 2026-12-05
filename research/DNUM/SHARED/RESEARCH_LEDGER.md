@@ -76,3 +76,7 @@
 | 2026-12-05 | CLAUDE | Full-text fetch path refused by the session permission system; not worked around. Astronomical archives still blocked (HTTP 000) |
 | 2026-12-05 | CLAUDE | E52–E58 executed; 16 regression tests added (53/53 pass); C12 audit; errata CL-79-ERR (radiator ×2.08) and E46 5^K superseded |
 | 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 12 published |
+| 2026-12-05 | USER | Collective synthesis of CP12 and Directive 18 received; archived `NEON/DIRECTIVES/DNUM-Collective-Synthesis-CP12_and_Directive-18.md` |
+| 2026-12-05 | CLAUDE | arXiv/archives still blocked (HTTP 000); delegated fetch refused by the auto-mode classifier — not worked around. Relayed Idrissov/Reiss–Feng content unverified |
+| 2026-12-05 | CLAUDE | E59–E66 executed; 17 regression tests (70/70 pass); C13 audit; errata CL-87-ERR, CL-79-ERR2, CL-96-ERR; CL-72 reclassified as reproduced |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 13 published (no submission) |

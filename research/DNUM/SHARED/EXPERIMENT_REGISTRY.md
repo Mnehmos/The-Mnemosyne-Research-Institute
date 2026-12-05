@@ -107,3 +107,12 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E57 | Extraction cycle: Penrose with fate checks, reservoir, heat-sink identity, route table | `CLAUDE/EXPERIMENTS/E57_extraction_cycle.py` | 7 | `DATA/E57_extraction_cycle.json` | complete (→ 0.207) |
 | E58 | Anisotropic EC collapse: shear vs torsion, Raychaudhuri toy, physical thresholds | `CLAUDE/EXPERIMENTS/E58_anisotropic_ec_collapse.py` | 8 | `DATA/E58_anisotropic_ec_collapse.json` | complete (bounce threshold reproduced) |
 | T-CP12 | Regression tests for E52–E58 (16 new) | `TESTS/test_cp12_regressions.py` | 11 | — | 53/53 pass |
+| E59 | Cavity mass–redshift scaling theorem; q → 1 limits; E52 vs bound; continuum and isotropic comparison | `CLAUDE/EXPERIMENTS/E59_cavity_scaling_law.py` | — | `DATA/E59_cavity_scaling_law.json` | complete (bound saturated by constant C) |
+| E60 | Non-radial Newtonian membrane stability: fluid, shear, bending, solid shells; nested coupling | `CLAUDE/EXPERIMENTS/E60_nonradial_shell_stability.py` | — | `DATA/E60_nonradial_shell_stability.json` | complete (ℓ=0, ℓ=1 validations pass) |
+| E61 | Energy ledger reconciliation: binding vs escaping audit, heat penalty, étendue cap | `CLAUDE/EXPERIMENTS/E61_energy_ledger_reconciliation.py` | — | `DATA/E61_energy_ledger_reconciliation.json` | complete (errata CL-87, CL-79) |
+| E62 | Specialised gravitational networks: reservoir binding, sink capacity, hot sky, power links | `CLAUDE/EXPERIMENTS/E62_specialised_networks.py` | — | `DATA/E62_specialised_networks.json` | complete |
+| E63 | Thermal blind spots by survey set, plane factor, σ_β, area cost | `CLAUDE/EXPERIMENTS/E63_thermal_blind_spots.py` | — | `DATA/E63_thermal_blind_spots.json` | complete (synthetic sources) |
+| E64 | Lens communication: SGL gain, matched mass, corona, pointing, BH inter-node | `CLAUDE/EXPERIMENTS/E64_lens_communication.py` | — | `DATA/E64_lens_communication.json` | complete |
+| E65 | Orbit domains, placement cost, disturbances, matched budgets | `CLAUDE/EXPERIMENTS/E65_orbit_domains_placement.py` | — | `DATA/E65_orbit_domains_placement.json` | complete |
+| E66 | Spin → shear (Newtonian spheroid), damping requirements, particle production, mechanisms | `CLAUDE/EXPERIMENTS/E66_shear_suppression.py` | — | `DATA/E66_shear_suppression.json` | complete (Σ ∝ a*⁴) |
+| T-CP13 | Regression tests for E59–E66 (17 new) | `TESTS/test_cp13_regressions.py` | — | — | 70/70 pass |

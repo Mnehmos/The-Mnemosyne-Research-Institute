@@ -209,3 +209,21 @@ recoil repayment, is not modelled.
 **OQ-60 · Does any economical communication architecture exploit lens gain** (SGL or compact-object) beyond equal-cost arrays?
 
 **OQ-61 · Shear damping in EC collapse** (viscosity, particle production) — the only route around CL-96 fine-tuning; plus inner-horizon/mass-inflation modelling (OQ-54).
+
+## Added at CLAUDE-DNUM CP13 (2026-12-05, Directive 18)
+
+**OQ-62 · Idrissov eqs. 27–33**: does the general interior-mass criterion already contain E52's finite-q jump maps and E59's bound? Needs the full text.
+
+**OQ-63 · Relativistic non-radial stability** of thin and layered shells: E60 is Newtonian; the strain estimate ε ≥ (C/8)(c/c_L)² is not computed.
+
+**OQ-64 · Scaling theorem with radial pressure**: extend CL-97 beyond p_r = 0 (isotropic and general anisotropic matter).
+
+**OQ-65 · Heat geometry in practice**: what angular-momentum distribution does real waste-heat deposition have (CL-99), and can collimation approach l = 1/Ω_H economically?
+
+**OQ-66 · Real-catalogue test of the 28.6 K blind spot** (needs VizieR/IRSA; beams currently recalled).
+
+**OQ-67 · Multi-target lens networks**: cost of SGL links when targets are many or moving, against equal-cost arrays.
+
+**OQ-68 · Relativistic spin → shear** (beyond Newtonian spheroids) and kinetic (Knudsen ≳ 1) isotropisation in collapse.
+
+**OQ-69 · Reiss & Feng reconciliation**: which of our specific computed results (E31, E47, E55, E65) are not anticipated? Needs the full text.

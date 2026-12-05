@@ -72,3 +72,11 @@ re-checked (do not cite until checked) · ❌ not found.
 | L47 | IRAS PSC Explanatory Supplement; AllWISE Explanatory Supplement §2.3a; AKARI FIS BSC v1 release note; Planck PCCS2 (Planck Legacy Archive) | Survey limits in E54-C | E54 | ✅ search (documentation pages) |
 | L48 | Solar gravitational lens gain 4π²r_s/λ; focal 548 AU (Turyshev & Toth, recalled) | E56-C | E56 | ⚠️ form recalled; recomputed numerically |
 | L49 | Ellis 1967 (shear-free rotating dust); Wald 1974 / Chandrasekhar (Penrose limit) | E57/E58 | E57, E58 | ⚠️ recalled; Penrose limit reproduced numerically |
+| L50 | Idrissov 2026, arXiv:2610.17629 — exact R_crit = 2.3703931 GM/c²; general interior-mass criterion (eqs. 27–33) | Single-shell threshold (CL-72) | E59 | ⚠️ relayed by synthesis; text not read; value reproduced to 8 s.f. |
+| L51 | Pitre, Schneider & Poisson 2026, arXiv:2604.05980 — non-radial instability of fluid thin shells | E60 | E60 | ⚠️ relayed |
+| L52 | Yang, Bonga & Pan 2023, arXiv:2207.13754 | E60 | E60 | ⚠️ relayed |
+| L53 | Rippentrop, Bera & Ishak 2025, arXiv:2507.00315 | E60 | E60 | ⚠️ relayed |
+| L54 | Brady, Louko & Poisson, PRD 44, 1891 | E60 | E60 | ⚠️ relayed |
+| L55 | Reiss & Feng, arXiv:2510.00377 — time-dilated civilisations (precedence) | P06+P09 novelty | — | ⚠️ relayed; novelty frozen |
+| L56 | Zoelly (1915) spherical-shell buckling h/R ≈ √(3(1−ν²)) ε | E60-B | E60 | ⚪ recalled |
+| L57 | Buchdahl 1959; Andréasson 2008; Einstein 1939 / Böhmer & Harko 2007; Ashtekar & Wilson-Ewing 2009 | E59, E66 | E59, E66 | ⚪ recalled |

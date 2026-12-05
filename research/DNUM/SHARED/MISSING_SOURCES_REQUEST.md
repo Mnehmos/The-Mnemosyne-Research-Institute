@@ -30,3 +30,13 @@ not be shown in the mobile app. This needs the user's action in the environment 
 | 15 | SEDs for nearby quiet nuclei, AGN, dusty, super-Eddington and MAD hosts (NED photometry for a short named list) | E45 misspecification/real-data test | Blocked |
 | 16 | Turyshev & Toth SGL papers (gain/PSF, coronal noise) | E56 lens-gain comparison | Not retrieved |
 | 17 | Ellis 1967 J. Math. Phys. 8, 1171 (shear-free dust) | E58 rotation ⇒ shear | Recalled only |
+
+## CP13 additions (2026-12-05)
+| # | Item | Why | Status |
+|---|---|---|---|
+| 18 | Reiss & Feng, arXiv:2510.00377 — full text | OQ-69; P06+P09 novelty frozen | Blocked (arXiv HTTP 000; fetch refused) |
+| 19 | Idrissov 2026, arXiv:2610.17629 — eqs. 27–33 (general interior-mass criterion) | OQ-62; status of E52/E59 originality | Blocked |
+| 20 | Pitre, Schneider & Poisson 2026 (arXiv:2604.05980); Yang, Bonga & Pan 2023 (arXiv:2207.13754); Rippentrop, Bera & Ishak 2025 (arXiv:2507.00315); Brady, Louko & Poisson, PRD 44, 1891 | Compare E60 with relativistic non-radial results (OQ-63) | Blocked |
+| 21 | Ashtekar & Wilson-Ewing 2009 (LQC Bianchi I) | E66 mechanism comparison | Recalled only |
+| 22 | WORK datasets referenced by the synthesis, and NEON Addendum D | Directive 18 item 11 | Not in repository |
+| 23 | Survey beam/PSF documentation (IRAS, AKARI, Planck PCCS2) | E63 beams recalled | Blocked |

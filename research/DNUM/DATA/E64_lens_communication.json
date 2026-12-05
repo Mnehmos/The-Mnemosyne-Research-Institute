@@ -1,0 +1,269 @@
+{
+ "experiment": "E64",
+ "python": "3.13.18",
+ "A_sgl_gain": {
+  "lambda=1e-06|z=650AU|rho_a=0.5": {
+   "G_peak": 116613132266.73167,
+   "rho0_m": 0.0491076133283109,
+   "G_avg": 6063471239.54202,
+   "equivalent_area_m2": 4762239175.349551
+  },
+  "lambda=1e-06|z=650AU|rho_a=5.0": {
+   "G_peak": 116613132266.73167,
+   "rho0_m": 0.0491076133283109,
+   "G_avg": 606347123.9542019,
+   "equivalent_area_m2": 47622391753.495514
+  },
+  "lambda=1e-06|z=1000AU|rho_a=0.5": {
+   "G_peak": 116613132266.73167,
+   "rho0_m": 0.060910497854865187,
+   "G_avg": 7520810458.8589325,
+   "equivalent_area_m2": 5906830721.648126
+  },
+  "lambda=1e-06|z=1000AU|rho_a=5.0": {
+   "G_peak": 116613132266.73167,
+   "rho0_m": 0.060910497854865187,
+   "G_avg": 752081045.8858932,
+   "equivalent_area_m2": 59068307216.481255
+  },
+  "lambda=0.001|z=650AU|rho_a=0.5": {
+   "G_peak": 116613132.26673166,
+   "rho0_m": 49.10761332831091,
+   "G_avg": 116613132.26673166,
+   "equivalent_area_m2": 91587739.91031477
+  },
+  "lambda=0.001|z=650AU|rho_a=5.0": {
+   "G_peak": 116613132.26673166,
+   "rho0_m": 49.10761332831091,
+   "G_avg": 116613132.26673166,
+   "equivalent_area_m2": 9158773991.031477
+  },
+  "lambda=0.001|z=1000AU|rho_a=0.5": {
+   "G_peak": 116613132.26673166,
+   "rho0_m": 60.91049785486519,
+   "G_avg": 116613132.26673166,
+   "equivalent_area_m2": 91587739.91031477
+  },
+  "lambda=0.001|z=1000AU|rho_a=5.0": {
+   "G_peak": 116613132.26673166,
+   "rho0_m": 60.91049785486519,
+   "G_avg": 116613132.26673166,
+   "equivalent_area_m2": 9158773991.031477
+  },
+  "lambda=0.01|z=650AU|rho_a=0.5": {
+   "G_peak": 11661313.226673167,
+   "rho0_m": 491.076133283109,
+   "G_avg": 11661313.226673167,
+   "equivalent_area_m2": 9158773.991031477
+  },
+  "lambda=0.01|z=650AU|rho_a=5.0": {
+   "G_peak": 11661313.226673167,
+   "rho0_m": 491.076133283109,
+   "G_avg": 11661313.226673167,
+   "equivalent_area_m2": 915877399.1031477
+  },
+  "lambda=0.01|z=1000AU|rho_a=0.5": {
+   "G_peak": 11661313.226673167,
+   "rho0_m": 609.1049785486518,
+   "G_avg": 11661313.226673167,
+   "equivalent_area_m2": 9158773.991031477
+  },
+  "lambda=0.01|z=1000AU|rho_a=5.0": {
+   "G_peak": 11661313.226673167,
+   "rho0_m": 609.1049785486518,
+   "G_avg": 11661313.226673167,
+   "equivalent_area_m2": 915877399.1031477
+  }
+ },
+ "A_zmin_AU": 547.6394094215983,
+ "B_matched_mass": {
+  "lambda=1e-06|z=650AU|rho_a=0.5|mu=0.1|t=25yr": {
+   "array_mass_kg": 476223917.53495514,
+   "sgl_spacecraft_kg": 1000.0,
+   "cruise_v_km_s": 123.24461343472751,
+   "sgl_kinetic_J": 7594617370337.708,
+   "mass_advantage": 476223.91753495514
+  },
+  "lambda=1e-06|z=650AU|rho_a=0.5|mu=0.1|t=50yr": {
+   "array_mass_kg": 476223917.53495514,
+   "sgl_spacecraft_kg": 1000.0,
+   "cruise_v_km_s": 61.622306717363756,
+   "sgl_kinetic_J": 1898654342584.427,
+   "mass_advantage": 476223.91753495514
+  },
+  "lambda=1e-06|z=650AU|rho_a=0.5|mu=1.0|t=25yr": {
+   "array_mass_kg": 4762239175.349551,
+   "sgl_spacecraft_kg": 1000.0,
+   "cruise_v_km_s": 123.24461343472751,
+   "sgl_kinetic_J": 7594617370337.708,
+   "mass_advantage": 4762239.175349551
+  },
+  "lambda=1e-06|z=650AU|rho_a=0.5|mu=1.0|t=50yr": {
+   "array_mass_kg": 4762239175.349551,
+   "sgl_spacecraft_kg": 1000.0,
+   "cruise_v_km_s": 61.622306717363756,
+   "sgl_kinetic_J": 1898654342584.427,
+   "mass_advantage": 4762239.175349551
+  },
+  "lambda=1e-06|z=650AU|rho_a=0.5|mu=10.0|t=25yr": {
+   "array_mass_kg": 47622391753.495514,
+   "sgl_spacecraft_kg": 1000.0,
+   "cruise_v_km_s": 123.24461343472751,
+   "sgl_kinetic_J": 7594617370337.708,
+   "mass_advantage": 47622391.753495514
+  },
+  "lambda=1e-06|z=650AU|rho_a=0.5|mu=10.0|t=50yr": {
+   "array_mass_kg": 47622391753.495514,
+   "sgl_spacecraft_kg": 1000.0,
+   "cruise_v_km_s": 61.622306717363756,
+   "sgl_kinetic_J": 1898654342584.427,
+   "mass_advantage": 47622391.753495514
+  },
+  "lambda=1e-06|z=650AU|rho_a=5.0|mu=0.1|t=25yr": {
+   "array_mass_kg": 4762239175.349551,
+   "sgl_spacecraft_kg": 100000.0,
+   "cruise_v_km_s": 123.24461343472751,
+   "sgl_kinetic_J": 759461737033770.9,
+   "mass_advantage": 47622.39175349551
+  },
+  "lambda=1e-06|z=650AU|rho_a=5.0|mu=0.1|t=50yr": {
+   "array_mass_kg": 4762239175.349551,
+   "sgl_spacecraft_kg": 100000.0,
+   "cruise_v_km_s": 61.622306717363756,
+   "sgl_kinetic_J": 189865434258442.72,
+   "mass_advantage": 47622.39175349551
+  },
+  "lambda=1e-06|z=650AU|rho_a=5.0|mu=1.0|t=25yr": {
+   "array_mass_kg": 47622391753.495514,
+   "sgl_spacecraft_kg": 100000.0,
+   "cruise_v_km_s": 123.24461343472751,
+   "sgl_kinetic_J": 759461737033770.9,
+   "mass_advantage": 476223.91753495514
+  },
+  "lambda=1e-06|z=650AU|rho_a=5.0|mu=1.0|t=50yr": {
+   "array_mass_kg": 47622391753.495514,
+   "sgl_spacecraft_kg": 100000.0,
+   "cruise_v_km_s": 61.622306717363756,
+   "sgl_kinetic_J": 189865434258442.72,
+   "mass_advantage": 476223.91753495514
+  },
+  "lambda=1e-06|z=650AU|rho_a=5.0|mu=10.0|t=25yr": {
+   "array_mass_kg": 476223917534.95514,
+   "sgl_spacecraft_kg": 100000.0,
+   "cruise_v_km_s": 123.24461343472751,
+   "sgl_kinetic_J": 759461737033770.9,
+   "mass_advantage": 4762239.175349551
+  },
+  "lambda=1e-06|z=650AU|rho_a=5.0|mu=10.0|t=50yr": {
+   "array_mass_kg": 476223917534.95514,
+   "sgl_spacecraft_kg": 100000.0,
+   "cruise_v_km_s": 61.622306717363756,
+   "sgl_kinetic_J": 189865434258442.72,
+   "mass_advantage": 4762239.175349551
+  }
+ },
+ "C_plasma": {
+  "lambda=1e-06|b=1.0Rsun": {
+   "theta_grav": 8.491720992888994e-06,
+   "theta_plasma": 1.3282856463199802e-12,
+   "ratio": 1.5642125399931212e-07
+  },
+  "lambda=1e-06|b=2.0Rsun": {
+   "theta_grav": 4.245860496444497e-06,
+   "theta_plasma": 2.0535114207153655e-16,
+   "ratio": 4.8365023354747184e-11
+  },
+  "lambda=0.001|b=1.0Rsun": {
+   "theta_grav": 8.491720992888994e-06,
+   "theta_plasma": 1.3282856463199801e-06,
+   "ratio": 0.15642125399931212
+  },
+  "lambda=0.001|b=2.0Rsun": {
+   "theta_grav": 4.245860496444497e-06,
+   "theta_plasma": 2.0535114207153654e-10,
+   "ratio": 4.836502335474718e-05
+  },
+  "lambda=0.01|b=1.0Rsun": {
+   "theta_grav": 8.491720992888994e-06,
+   "theta_plasma": 0.000132828564631998,
+   "ratio": 15.642125399931212
+  },
+  "lambda=0.01|b=2.0Rsun": {
+   "theta_grav": 4.245860496444497e-06,
+   "theta_plasma": 2.0535114207153655e-08,
+   "ratio": 0.004836502335474718
+  },
+  "lambda=0.03|b=1.0Rsun": {
+   "theta_grav": 8.491720992888994e-06,
+   "theta_plasma": 0.0011954570816879821,
+   "ratio": 140.7791285993809
+  },
+  "lambda=0.03|b=2.0Rsun": {
+   "theta_grav": 4.245860496444497e-06,
+   "theta_plasma": 1.8481602786438288e-07,
+   "ratio": 0.04352852101927246
+  },
+  "lambda=0.1|b=1.0Rsun": {
+   "theta_grav": 8.491720992888994e-06,
+   "theta_plasma": 0.013282856463199804,
+   "ratio": 1564.2125399931215
+  },
+  "lambda=0.1|b=2.0Rsun": {
+   "theta_grav": 4.245860496444497e-06,
+   "theta_plasma": 2.0535114207153657e-06,
+   "ratio": 0.4836502335474719
+  },
+  "lambda=1|b=1.0Rsun": {
+   "theta_grav": 8.491720992888994e-06,
+   "theta_plasma": 1.3282856463199804,
+   "ratio": 156421.25399931215
+  },
+  "lambda=1|b=2.0Rsun": {
+   "theta_grav": 4.245860496444497e-06,
+   "theta_plasma": 0.00020535114207153655,
+   "ratio": 48.36502335474718
+  }
+ },
+ "D_pointing": {
+  "vt=20km/s|d=4.2ly": {
+   "focal_line_drift_m_s": 48.9427776183933
+  },
+  "vt=50km/s|d=100ly": {
+   "focal_line_drift_m_s": 5.138991649931297
+  },
+  "solar_reflex": {
+   "amplitude_m": 740000000.0,
+   "velocity_m_s": 12.5,
+   "accel_m_s2": 2.0852017911972287e-07,
+   "dv_per_year_m_s": 6.580896853018454,
+   "note": "Jupiter-dominated barycentric motion (recalled amplitude)"
+  }
+ },
+ "E_bh_internode": {
+  "M=10|z=10rs": {
+   "spot_m": 8.558944584591554e-07,
+   "duty_fraction_per_orbit": 4.61161052906663e-13,
+   "orbital_period_s": 0.02768541014610161,
+   "alignment_s": 1.276743289312903e-14
+  },
+  "M=10|z=100rs": {
+   "spot_m": 2.7065759254473e-06,
+   "duty_fraction_per_orbit": 1.4583192953464685e-13,
+   "orbital_period_s": 0.875489540176161,
+   "alignment_s": 1.276743289312903e-13
+  },
+  "M=4e+06|z=10rs": {
+   "spot_m": 8.558944584591554e-07,
+   "duty_fraction_per_orbit": 1.1529026322666576e-18,
+   "orbital_period_s": 11074.164058440641,
+   "alignment_s": 1.2767432893129028e-14
+  },
+  "M=4e+06|z=100rs": {
+   "spot_m": 2.7065759254473e-06,
+   "duty_fraction_per_orbit": 3.645798238366173e-19,
+   "orbital_period_s": 350195.81607046427,
+   "alignment_s": 1.276743289312903e-13
+  }
+ },
+ "verdict": "SGL: aperture-averaged gain ~6e9 for a 1 m aperture at 650 AU (\u03bb-independent once the aperture exceeds the spot) \u2014 equivalent to ~5e9 m\u00b2 of conventional collecting area; mass advantage ~1e6\u20131e7 at 1 kg/m\u00b2 for ONE fixed target direction; 5 cm optical spot (station keeping to cm, focal-line drift 5\u201350 m/s from target proper motion plus ~6.6 m/s/yr solar reflex); coronal refraction exceeds half the gravitational bending at the limb for \u03bb \u2273 2 mm (at 2 R\u2299 for \u03bb \u2273 10 cm). Orbiting nodes around holes: an optical alignment lasts ~1e-14\u20131e-13 s per orbit \u2014 not a link architecture."
+}

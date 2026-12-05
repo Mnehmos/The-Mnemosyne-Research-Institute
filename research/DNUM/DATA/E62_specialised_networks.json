@@ -1,0 +1,189 @@
+{
+ "experiment": "E62",
+ "python": "3.13.18",
+ "Q1_reservoir_fraction_used_1Gyr": {
+  "10 Msun|Pu=1e+26": {
+   "space": 9.310093962032613e-06,
+   "same_hole": 0.0001073832772101237,
+   "separate_sink": 9.310093962032613e-06,
+   "lifetime_gain_from_separation": 11.534070187480621
+  },
+  "10 Msun|Pu=1e+28": {
+   "space": 0.0009310093962032614,
+   "same_hole": 0.01073832772101237,
+   "separate_sink": 0.0009310093962032614,
+   "lifetime_gain_from_separation": 11.534070187480621
+  },
+  "10 Msun|Pu=1e+30": {
+   "space": 0.09310093962032613,
+   "same_hole": 1.073832772101237,
+   "separate_sink": 0.09310093962032613,
+   "lifetime_gain_from_separation": 11.534070187480621
+  },
+  "10 Msun|Pu=1e+32": {
+   "space": 9.310093962032614,
+   "same_hole": 107.3832772101237,
+   "separate_sink": 9.310093962032614,
+   "lifetime_gain_from_separation": 11.534070187480621
+  },
+  "4e6 Msun|Pu=1e+26": {
+   "space": 2.327523490508153e-11,
+   "same_hole": 2.684581930253092e-10,
+   "separate_sink": 2.327523490508153e-11,
+   "lifetime_gain_from_separation": 11.534070187480621
+  },
+  "4e6 Msun|Pu=1e+28": {
+   "space": 2.327523490508153e-09,
+   "same_hole": 2.6845819302530922e-08,
+   "separate_sink": 2.327523490508153e-09,
+   "lifetime_gain_from_separation": 11.534070187480621
+  },
+  "4e6 Msun|Pu=1e+30": {
+   "space": 2.327523490508153e-07,
+   "same_hole": 2.684581930253092e-06,
+   "separate_sink": 2.327523490508153e-07,
+   "lifetime_gain_from_separation": 11.534070187480621
+  },
+  "4e6 Msun|Pu=1e+32": {
+   "space": 2.3275234905081528e-05,
+   "same_hole": 0.0002684581930253092,
+   "separate_sink": 2.3275234905081528e-05,
+   "lifetime_gain_from_separation": 11.534070187480621
+  }
+ },
+ "Q1_note": "Values > 1 mean the reservoir is exhausted within 1 Gyr. Separation matters only where the reservoir binds.",
+ "Q2_sink_capacity": {
+  "10 Msun|Q=1e+26": {
+   "T_min_K": 555635.2633978504,
+   "pump_work_over_Q_from_300K": 1851.1175446595014,
+   "space_radiator_area_at_Tmin": 18502443797.827766,
+   "hole_capture_area": 18502443797.827766
+  },
+  "10 Msun|Q=1e+30": {
+   "T_min_K": 5556352.633978505,
+   "pump_work_over_Q_from_300K": 18520.175446595014,
+   "space_radiator_area_at_Tmin": 18502443797.82776,
+   "hole_capture_area": 18502443797.827766
+  },
+  "4e6 Msun|Q=1e+26": {
+   "T_min_K": 878.5364903223979,
+   "pump_work_over_Q_from_300K": 1.928454967741326,
+   "space_radiator_area_at_Tmin": 2.960391007926659e+21,
+   "hole_capture_area": 2.9603910076524423e+21
+  },
+  "4e6 Msun|Q=1e+30": {
+   "T_min_K": 8785.364903223977,
+   "pump_work_over_Q_from_300K": 28.284549677413256,
+   "space_radiator_area_at_Tmin": 2.960391007652471e+21,
+   "hole_capture_area": 2.9603910076524423e+21
+  },
+  "1e10 Msun|Q=1e+26": {
+   "T_min_K": 17.570729806447957,
+   "pump_work_over_Q_from_300K": 0,
+   "space_radiator_area_at_Tmin": 1.8513161609855478e+28,
+   "hole_capture_area": 1.8502443797827766e+28
+  },
+  "1e10 Msun|Q=1e+30": {
+   "T_min_K": 175.70729806447957,
+   "pump_work_over_Q_from_300K": 0,
+   "space_radiator_area_at_Tmin": 1.850244486898854e+28,
+   "hole_capture_area": 1.8502443797827766e+28
+  }
+ },
+ "Q2_note": "A radiator at T_min \u226b 3 K rejects the same Q into empty space with the same area Q/\u03c3T_min\u2074: in a cold environment the hole adds nothing as a sink beyond being a 0 K patch of sky.",
+ "Q3_hot_sky": {
+  "local ISRF|Tr=30": {
+   "space_area_per_W": 21.7794110633453,
+   "hole_sky_area_per_W": 21.772248201521943,
+   "advantage": 1.0003289904541348
+  },
+  "local ISRF|Tr=100": {
+   "space_area_per_W": 0.17635568023438353,
+   "hole_sky_area_per_W": 0.17635521043232774,
+   "advantage": 1.0000026639533621
+  },
+  "local ISRF|Tr=300": {
+   "space_area_per_W": 0.0021772248917572576,
+   "hole_sky_area_per_W": 0.002177224820152194,
+   "advantage": 1.0000000328882266
+  },
+  "CMZ|Tr=30": {
+   "space_area_per_W": 22.149822443461442,
+   "hole_sky_area_per_W": 21.772248201521943,
+   "advantage": 1.0173419960329637
+  },
+  "CMZ|Tr=100": {
+   "space_area_per_W": 0.1763795641571146,
+   "hole_sky_area_per_W": 0.17635521043232774,
+   "advantage": 1.0001380947278344
+  },
+  "CMZ|Tr=300": {
+   "space_area_per_W": 0.0021772285315382086,
+   "hole_sky_area_per_W": 0.002177224820152194,
+   "advantage": 1.0000017046406875
+  },
+  "central parsec|Tr=30": {
+   "space_area_per_W": null,
+   "hole_sky_area_per_W": 21.772248201521943,
+   "note": "space impossible"
+  },
+  "central parsec|Tr=100": {
+   "space_area_per_W": 0.2012399417766056,
+   "hole_sky_area_per_W": 0.17635521043232774,
+   "advantage": 1.1411057336115782
+  },
+  "central parsec|Tr=300": {
+   "space_area_per_W": 0.002180553718584884,
+   "hole_sky_area_per_W": 0.002177224820152194,
+   "advantage": 1.0015289640288305
+  },
+  "bright AGN sky (assumed 300 K)|Tr=30": {
+   "space_area_per_W": null,
+   "hole_sky_area_per_W": 21.772248201521943,
+   "note": "space impossible"
+  },
+  "bright AGN sky (assumed 300 K)|Tr=100": {
+   "space_area_per_W": null,
+   "hole_sky_area_per_W": 0.17635521043232774,
+   "note": "space impossible"
+  },
+  "bright AGN sky (assumed 300 K)|Tr=300": {
+   "space_area_per_W": null,
+   "hole_sky_area_per_W": 0.002177224820152194,
+   "note": "space impossible"
+  }
+ },
+ "Q4_power_links": {
+  "lambda=1e-06|d=1 AU": {
+   "D_for_90pct_m": 537.6192098661603
+  },
+  "lambda=1e-06|d=1000 AU": {
+   "D_for_90pct_m": 17001.01217037134
+  },
+  "lambda=1e-06|d=1 pc": {
+   "D_for_90pct_m": 244166.3616317461
+  },
+  "lambda=0.001|d=1 AU": {
+   "D_for_90pct_m": 17001.01217037134
+  },
+  "lambda=0.001|d=1000 AU": {
+   "D_for_90pct_m": 537619.2098661602
+  },
+  "lambda=0.001|d=1 pc": {
+   "D_for_90pct_m": 7721218.307526645
+  }
+ },
+ "Q5_hole_evolution": {
+  "10 Msun": {
+   "accreted_fraction_of_M_per_1e26W_Gyr": 8.412818953699843e-06
+  },
+  "4e6 Msun": {
+   "accreted_fraction_of_M_per_1e26W_Gyr": 2.103204738424961e-11
+  }
+ },
+ "verdict": {
+  "separation of extraction and entropy disposal": "a fixed factor 1 + 10.5 = 11.5 in reservoir lifetime at a = 0.998 (isotropic heat), but it matters only where the reservoir binds: for 10 Msun over 1 Gyr at P_u ~ 1e30 W (same-hole drawdown 107 %, separated 9 %); never for SMBH producers (< 3e-4 even at 1e32 W)",
+  "hole as entropy sink": "capped by etendue (\u03c3T\u2074\u00b727\u03c0M\u00b2); in cold space equivalent to radiators at the same temperature; real advantage only under a hot sky (Galactic centre, AGN)",
+  "geometry vs total cost": "specialisation reorganises where costs fall (reservoir, radiator area, pumping work) but in cold environments does not reduce radiator area or entropy production"
+ }
+}

@@ -330,3 +330,21 @@ scenario model.
 | CL-94 | Penrose split with photon-fate checks: η ≤ 0.2021 at a = 0.99999 (→ 0.207), 0.1655 at a = 0.998; captured photons satisfy E − Ω_H L ≥ 0; spin-to-infinity fraction 0.57–0.98 | N (reproduces Wald limit) | E57-A |
 | CL-95 | A hole is a destructive waste-heat sink for a spin economy: dumping isotropic (L = 0) heat into an a = 0.998 hole lowers the extractable reservoir by 10.5 J per J (0.12 at a = 0.5); only co-rotating dumping at L = E/Ω_H is reversible | AN (identity) | E57-C |
 | CL-96 | EC torsion and Bianchi-I shear both scale as a⁻⁶: bounce iff Σ₀ < n₀/n_C; at horizon formation Σ₀ < 5e-42 (10 M⊙) to 5e-58 (1e9 M⊙); rotation implies shear (Ellis, recalled) — the bounce is fine-tuned against anisotropy | AN (toy-validated; not a rotating model) | E58 |
+
+### CP13 (2026-12-05, Directive 18)
+| ID | Claim | Status | Source |
+|---|---|---|---|
+| CL-97 | Mass–redshift bound for static p_r = 0 matter with 2m/r ≤ C: M ≥ (C R_c/2)[D√(1−C)]^{2(1−C)/C}, saturated by constant compactness; C = 4/5 (DEC), 2/3 (null tangential), 1/3 (stable circular geodesics) give M ∝ D^0.5, D^1, D^4; E52 stacks lie 1.5–16× above | verified original (theorem, p_r = 0 only) | E59 |
+| CL-98 | Newtonian membrane model: fluid thin shells are unstable for every ℓ ≥ 2; shear modulus alone cannot stabilise; bending rigidity κ_b ≥ 0.05 P R² (large κ) or a solid shell h/R ≈ 1.5–2.0 ε (Zoelly 1.65 ε) can; shells couple tidally for ℓ ≥ 1 | reproduced (fluid instability, relayed literature) + verified (Newtonian thresholds) | E60 |
+| CL-99 | Heat-deposition penalty d(M − M_irr)/dE = 1 − (1 − Ω_H l)/(4κ M_irr): at a = 0.998, −10.5 (l = 0), −22.8 (equatorial-beam mean), −48.4 (retrograde grazing), +0.89 (prograde grazing); reversible at l = 1/Ω_H = 2.13 | verified original (in stated model) | E61 |
+| CL-100 | Étendue cap on a hole as a radiative sink: P ≤ σT⁴·27πM²; 1e26 W needs T ≥ 5.6e5 K (10 M⊙), 879 K (4e6 M⊙), 17.6 K (1e10 M⊙) | verified original (radiance invariance) | E61 |
+| CL-101 | Specialisation (separate producer and sink holes) gains a fixed factor 11.5 in reservoir lifetime at a = 0.998 but matters only where the reservoir binds (10 M⊙ at ~1e30 W over 1 Gyr); in cold space a hole sink is equivalent to radiators at the same temperature; real gain only under a hot sky | conditional | E62 |
+| CL-102 | With MIR+FIR+sub-mm coverage, a thermal blind spot sits at 28.6 K (d_max 507/293/160 pc at 1e26 W for plane factor 1/3/10); with MIR or MIR+FIR only, the coldest radiators are least visible; no census claim | model-dependent | E63 |
+| CL-103 | SGL link economics: aperture-averaged gain ≈ 6e9 for a 1 m aperture at 650 AU (≈ 4.8e9 m² equivalent area, ~5e6× mass advantage for one fixed target); coronal refraction limits λ ≳ 2 mm; orbiting-node alignments around holes last 1e-14–1e-13 s | conditional | E64 |
+| CL-104 | Orbit domains: D_isco/D_mb = 1.41/2 (a = 0), 2.70/5.81 (0.9), 10.79/43.81 (0.998); placement costs mass ratio 1.12–1.32; disposal energy 1 − E; drag and GW decay negligible; thermal load near Sgr A* (2300–5060 K) severe | conditional | E65 |
+| CL-105 | Newtonian rotating dust: Σ(2M) = 1.03 a*⁴ (vorticity ≈ 0.52 a*²); EC bounce needs a* < 4.6e-11 (10 M⊙) to 4.6e-15 (1e9 M⊙); viscous damping needs Knudsen ≈ 0.5–0.8 over 32–44 e-folds; particle production 5e-37 | verified original (Newtonian) | E66 |
+| CL-72-RECLASS | CL-72 single-shell threshold 2.3704 M reproduces Idrissov 2026 R_crit = 2.3703931 (8 s.f., relayed; text unread) → reproduced prior work | RECLASSIFICATION | E59 |
+| CL-87-ERR | Erratum: E53 used binding efficiency 0.321 as escaping (CL-41 repeated); fuel 38.16 → 40.27 M⊕, advantage 45.2× → 42.8× | ERRATUM | E61 |
+| CL-79-ERR2 | Erratum: E49-B fuel used binding efficiencies (CL-41 repeated); a = 0.998 fuel 18 → 19 M⊕ | ERRATUM | E61 |
+| CL-96-ERR | Erratum: E58 heuristic Σ ~ a*² was the vorticity; derived Σ = 1.03 a*⁴ moves the spin bound from 1e-21–1e-29 to 4.6e-11–4.6e-15; fine-tuning stands | ERRATUM | E66 |
+| CL-92-NOTE | 18 of 36 E55 D_max entries exceed D_mb (unbound-unstable domain, E > 1); disturbances there mean escape; bound-domain caps recorded in E65 | NARROWING | E65 |

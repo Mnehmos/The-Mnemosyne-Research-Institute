@@ -60,3 +60,13 @@ value × tractability, ranked 1 (highest) to 3. "Result" cites the experiment th
 | OQ-55 | E57: cycle closed at ledger level (reservoir, first law, heat-sink identity); conversion hardware still not modelled |
 | OQ-54 | E58: anisotropy fine-tuning quantified; rotating model + inner horizon still open |
 | Q17 | E57: Penrose with photon-fate checks reproduces the 0.207 limit |
+
+## CP13 status updates (2026-12-05, Directive 18)
+| Q | Update |
+|---|---|
+| OQ-51 | Numerically matches relayed Idrissov value to 8 s.f.; CL-72 reclassified; text unread → OQ-62 |
+| OQ-57 | E60: Newtonian non-radial answered (fluid unstable; rigidity thresholds); relativistic → OQ-63 |
+| OQ-59 | E65: drag, GW and thermal terms estimated; thermal load dominates |
+| OQ-60 | E64: SGL economics for one target; many targets → OQ-67 |
+| OQ-61 | E66: shear damping routes quantified; none available within their own validity → OQ-68 |
+| OQ-58 | Still blocked (network) → OQ-66 |
