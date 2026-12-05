@@ -1,0 +1,49 @@
+{
+ "experiment": "E80",
+ "python": "3.13.18",
+ "A_no_inflation": {
+  "Tb=1.2e+19 GeV": {
+   "Omega_s_today": 1.1236777944444448e-67,
+   "sigma_over_H_today": 5.806060095566816e-34,
+   "detectable": false
+  },
+  "Tb=1e+16 GeV": {
+   "Omega_s_today": 1.6180960240000006e-61,
+   "sigma_over_H_today": 6.967272114680179e-31,
+   "detectable": false
+  },
+  "Tb=1e+10 GeV": {
+   "Omega_s_today": 1.6180960240000007e-49,
+   "sigma_over_H_today": 6.96727211468018e-25,
+   "detectable": false
+  },
+  "Tb=1000 GeV": {
+   "Omega_s_today": 1.6180960240000004e-35,
+   "sigma_over_H_today": 6.96727211468018e-18,
+   "detectable": false
+  },
+  "Tb=1 GeV": {
+   "Omega_s_today": 1.6180960240000006e-29,
+   "sigma_over_H_today": 6.96727211468018e-15,
+   "detectable": false
+  },
+  "Tb=0.001 GeV": {
+   "Omega_s_today": 1.618096024e-23,
+   "sigma_over_H_today": 6.967272114680179e-12,
+   "detectable": false
+  }
+ },
+ "A_T_bounce_detectable_below_GeV": 0.00013934544229360357,
+ "B_inflation": {
+  "N=0": {
+   "sigma_over_H_today_Tb_planck": 5.806060095566816e-34
+  },
+  "N=5": {
+   "sigma_over_H_today_Tb_planck": 1.7760872562069413e-40
+  },
+  "N=60": {
+   "sigma_over_H_today_Tb_planck": 3.8982957470067017e-112
+  }
+ },
+ "verdict": "Homogeneous shear inherited at O(1) is erased far below CMB limits unless the bounce occurs below ~0.00014 GeV (i.e. a very low-energy bounce) \u2014 even without inflation. Geometric inheritance, if observable at all, must ride on perturbation-level imprints (quadrupolar power, non-Gaussianity), which requires the unread anisotropic-LQC perturbation literature."
+}

@@ -85,3 +85,9 @@ re-checked (do not cite until checked) · ❌ not found.
 | L60 | Karlovini & Samuelsson 2003; Carter & Quintana 1972 (relativistic elasticity) | E68 | E68 | ⚪ recalled |
 | L61 | Braneworld/LQC anisotropic bounces (Maartens et al.; Ashtekar & Wilson-Ewing 2009) | CL-113 | E73 | ⚪ recalled |
 | L62 | Tchekhovskoy, Narayan & McKinney 2011 (MAD jet efficiency > 100 %) | CL-110 spin cycle | E70 | ⚪ recalled |
+| L63 | Li & Paczyński 2000, astro-ph/0003187 — accretion spin-up + magnetic spin-down, up to ~43 % | CL-116 | E75 | ⚠️ search snippet; unread |
+| L64 | Gammie, Shapiro & McKinney 2004, astro-ph/0310886 — MHD spin equilibrium j ~ 0.9 | CL-116, OQ-80 | E75 | ⚠️ search snippet; unread |
+| L65 | Thorne 1974 — a_eq = 0.998 with photon capture; efficiency 30.8 % vs 32.4 % bare (as quoted in L63 snippet) | CL-116 | E75 | ⚠️ snippet |
+| L66 | Andréasson 2008 (gr-qc/0702137): sup 2m/r ≤ ((1+2Ω)²−1)/(1+2Ω)² for p ≥ 0, p+2p_T ≤ Ωρ; Karageorgis & Stalker (0707.3632): 48/49 for p_r, p_T ≥ 0 | CL-114/115 class boundary | E74 | ⚠️ snippet (confirms p ≥ 0 assumption) |
+| L67 | arXiv:2411.14018 (Buchdahl limit: bilayered stars, thin shells); arXiv:2608.10991 (ultracompact anisotropic stars, gravastars) | CL-114, OQ-79 | E74 | ⚠️ snippet; tension to resolve |
+| L68 | Ashtekar & Wilson-Ewing 2009 (0903.3397); Agullo, Olmedo & Sreenath 2020 (2006.01883): bounce in all effective solutions, post-bounce isotropisation | CL-121 | E80 | ⚠️ snippet |

@@ -50,3 +50,11 @@ not be shown in the mobile app. This needs the user's action in the environment 
 | 27 | Subluminal/physical warp-shell papers (e.g. Bobrick & Martire 2021; Fell & Heisenberg 2021; Fuchs et al. 2024 — recalled) | Directive 19 item 11 | Not retrieved |
 | 28 | Near-IR/optical point-source limits (2MASS PSC, Gaia DR3, WISE W1/W2) | OQ-72 | Blocked |
 | 29 | MAD/BZ efficiency and spin-equilibrium literature (e.g. Tchekhovskoy et al. 2011, recalled) | OQ-73 | Not retrieved |
+
+## CP15 additions (2026-12-05)
+| # | Item | Why | Status |
+|---|---|---|---|
+| 30 | **Directive 14 Addendum D export** named in the CP14 synthesis | Directive 20 item 12 | **Not received** — the paste contained only the link text; please paste the Markdown content or commit the file |
+| 31 | Li & Paczyński 2000; Gammie, Shapiro & McKinney 2004; Thorne 1974 full texts | Compare E75 cycles (CL-116) | Blocked (HTTP 000); snippets only |
+| 32 | arXiv:2411.14018, 2608.10991, gr-qc/0702137, 0707.3632 full texts | Resolve OQ-79 (DEC compactness with radial tension) | Blocked |
+| 33 | 2MASS/WISE/Gaia limits (verified), CMB shear limit (Saadeh et al. 2016) | E76, E80 use recalled values | Not verified |

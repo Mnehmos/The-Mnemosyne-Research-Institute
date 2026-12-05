@@ -84,3 +84,7 @@
 | 2026-12-05 | CLAUDE | arXiv still HTTP 000 for the three cited URLs; Idrissov eq. 33 used as relayed |
 | 2026-12-05 | CLAUDE | E67–E73 executed; 25 tests (95/95); C14 audit; errata CL-97-ERR, CL-100-ERR; narrowings CL-97-NOTE, CL-102, CL-103; CL-84 reclassified |
 | 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 14 published (no submission) |
+| 2026-12-05 | USER | Collective synthesis of CP14 and Directive 20 received; archived `NEON/DIRECTIVES/DNUM-Collective-Synthesis-CP14_and_Directive-20.md`. Addendum D export referenced but not included |
+| 2026-12-05 | CLAUDE | arXiv/ADS still HTTP 000; literature checked via web-search snippets only (Li–Paczyński, GSM, Andréasson, 2411.14018, AWE) |
+| 2026-12-05 | CLAUDE | E74–E80 executed; 18 tests (113/113); C15 audit; erratum CL-110-ERR (E70 spin cycle); OQ-70 split: full DEC refuted (CL-114), p_r ≥ 0 α ≥ ⅓ proved, ½ numerical (CL-115) |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 15 published (no submission) |

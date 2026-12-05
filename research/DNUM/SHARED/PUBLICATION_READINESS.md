@@ -76,3 +76,9 @@ user's authorisation (Directive 12, item 3).
 - P01: normalisation reconciled (CL-109); E61 erratum CL-100-ERR applied. Candidate after a prior-art search.
 - P03/P04: thermal economics (CL-111) model-dependent; NIR/optical gap (OQ-72).
 - **No submission without explicit authorisation.**
+
+### CP15 (2026-12-05)
+- **Mass–redshift manuscript (proposed P10, mathematical):** premature. The DEC statement is false with radial tension (CL-114); the p_r ≥ 0 exponent ½ is proved only as ≥ ⅓ (CL-115). A paper needs (i) a sharp p_r ≥ 0 proof or (ii) a stability-restricted class (OQ-77), and (iii) reading Andréasson / Karageorgis–Stalker / 2411.14018 / gravastar literature (MSR 32). Current value: a careful note on matter-class dependence.
+- P01: consistent after audit (CL-117); unchanged.
+- P02-type energy note: renewable spin extraction is prior art (Li & Paczyński 2000); E75 cycles are a reproduction/extension, not a novelty claim.
+- **No submission without explicit authorisation.**

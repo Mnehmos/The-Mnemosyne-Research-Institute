@@ -1,0 +1,376 @@
+{
+ "experiment": "E78",
+ "python": "3.13.18",
+ "A_local_radiator_kg_per_W": {
+  "local_radiator|T=300.0|Tenv=3.0": 0.0021772248419244427,
+  "local_radiator|T=300.0|Tenv=59.3": 0.002180553718584884,
+  "local_radiator|T=1000.0|Tenv=300.0": 1.7779535278992616e-05
+ },
+ "C_carriers": {
+  "water \u0394T=70K|L=1e+03|v=10": {
+   "kg_per_W": 0.0006825472663981981,
+   "propulsion_J_per_J": 0.000682547266398198,
+   "beats_300K_radiator": true
+  },
+  "water \u0394T=70K|L=1e+03|v=1000": {
+   "kg_per_W": 6.825472663981981e-06,
+   "propulsion_J_per_J": 6.825472663981981,
+   "beats_300K_radiator": false
+  },
+  "water \u0394T=70K|L=1e+03|v=10000": {
+   "kg_per_W": 6.825472663981982e-07,
+   "propulsion_J_per_J": 682.5472663981981,
+   "beats_300K_radiator": false
+  },
+  "water \u0394T=70K|L=1e+03|v=100000": {
+   "kg_per_W": 6.82547266398198e-08,
+   "propulsion_J_per_J": 68254.72663981981,
+   "beats_300K_radiator": false
+  },
+  "water \u0394T=70K|L=1e+06|v=10": {
+   "kg_per_W": 0.6825472663981981,
+   "propulsion_J_per_J": 0.000682547266398198,
+   "beats_300K_radiator": false
+  },
+  "water \u0394T=70K|L=1e+06|v=1000": {
+   "kg_per_W": 0.006825472663981981,
+   "propulsion_J_per_J": 6.825472663981981,
+   "beats_300K_radiator": false
+  },
+  "water \u0394T=70K|L=1e+06|v=10000": {
+   "kg_per_W": 0.0006825472663981981,
+   "propulsion_J_per_J": 682.5472663981981,
+   "beats_300K_radiator": false
+  },
+  "water \u0394T=70K|L=1e+06|v=100000": {
+   "kg_per_W": 6.825472663981981e-05,
+   "propulsion_J_per_J": 68254.72663981981,
+   "beats_300K_radiator": false
+  },
+  "water \u0394T=70K|L=1e+09|v=10": {
+   "kg_per_W": 682.5472663981981,
+   "propulsion_J_per_J": 0.000682547266398198,
+   "beats_300K_radiator": false
+  },
+  "water \u0394T=70K|L=1e+09|v=1000": {
+   "kg_per_W": 6.825472663981981,
+   "propulsion_J_per_J": 6.825472663981981,
+   "beats_300K_radiator": false
+  },
+  "water \u0394T=70K|L=1e+09|v=10000": {
+   "kg_per_W": 0.6825472663981981,
+   "propulsion_J_per_J": 682.5472663981981,
+   "beats_300K_radiator": false
+  },
+  "water \u0394T=70K|L=1e+09|v=100000": {
+   "kg_per_W": 0.06825472663981981,
+   "propulsion_J_per_J": 68254.72663981981,
+   "beats_300K_radiator": false
+  },
+  "water \u0394T=70K|L=1.5e+11|v=10": {
+   "kg_per_W": 102107.61770527609,
+   "propulsion_J_per_J": 0.000682547266398198,
+   "beats_300K_radiator": false
+  },
+  "water \u0394T=70K|L=1.5e+11|v=1000": {
+   "kg_per_W": 1021.0761770527608,
+   "propulsion_J_per_J": 6.825472663981981,
+   "beats_300K_radiator": false
+  },
+  "water \u0394T=70K|L=1.5e+11|v=10000": {
+   "kg_per_W": 102.1076177052761,
+   "propulsion_J_per_J": 682.5472663981981,
+   "beats_300K_radiator": false
+  },
+  "water \u0394T=70K|L=1.5e+11|v=100000": {
+   "kg_per_W": 10.21076177052761,
+   "propulsion_J_per_J": 68254.72663981981,
+   "beats_300K_radiator": false
+  },
+  "molten salt \u0394T=300K|L=1e+03|v=10": {
+   "kg_per_W": 0.0004444444444444444,
+   "propulsion_J_per_J": 0.00044444444444444447,
+   "beats_300K_radiator": true
+  },
+  "molten salt \u0394T=300K|L=1e+03|v=1000": {
+   "kg_per_W": 4.444444444444444e-06,
+   "propulsion_J_per_J": 4.444444444444445,
+   "beats_300K_radiator": false
+  },
+  "molten salt \u0394T=300K|L=1e+03|v=10000": {
+   "kg_per_W": 4.4444444444444444e-07,
+   "propulsion_J_per_J": 444.44444444444446,
+   "beats_300K_radiator": false
+  },
+  "molten salt \u0394T=300K|L=1e+03|v=100000": {
+   "kg_per_W": 4.444444444444444e-08,
+   "propulsion_J_per_J": 44444.444444444445,
+   "beats_300K_radiator": false
+  },
+  "molten salt \u0394T=300K|L=1e+06|v=10": {
+   "kg_per_W": 0.4444444444444444,
+   "propulsion_J_per_J": 0.00044444444444444447,
+   "beats_300K_radiator": false
+  },
+  "molten salt \u0394T=300K|L=1e+06|v=1000": {
+   "kg_per_W": 0.0044444444444444444,
+   "propulsion_J_per_J": 4.444444444444445,
+   "beats_300K_radiator": false
+  },
+  "molten salt \u0394T=300K|L=1e+06|v=10000": {
+   "kg_per_W": 0.0004444444444444444,
+   "propulsion_J_per_J": 444.44444444444446,
+   "beats_300K_radiator": false
+  },
+  "molten salt \u0394T=300K|L=1e+06|v=100000": {
+   "kg_per_W": 4.444444444444444e-05,
+   "propulsion_J_per_J": 44444.444444444445,
+   "beats_300K_radiator": false
+  },
+  "molten salt \u0394T=300K|L=1e+09|v=10": {
+   "kg_per_W": 444.4444444444444,
+   "propulsion_J_per_J": 0.00044444444444444447,
+   "beats_300K_radiator": false
+  },
+  "molten salt \u0394T=300K|L=1e+09|v=1000": {
+   "kg_per_W": 4.444444444444444,
+   "propulsion_J_per_J": 4.444444444444445,
+   "beats_300K_radiator": false
+  },
+  "molten salt \u0394T=300K|L=1e+09|v=10000": {
+   "kg_per_W": 0.4444444444444444,
+   "propulsion_J_per_J": 444.44444444444446,
+   "beats_300K_radiator": false
+  },
+  "molten salt \u0394T=300K|L=1e+09|v=100000": {
+   "kg_per_W": 0.04444444444444444,
+   "propulsion_J_per_J": 44444.444444444445,
+   "beats_300K_radiator": false
+  },
+  "molten salt \u0394T=300K|L=1.5e+11|v=10": {
+   "kg_per_W": 66487.94253333333,
+   "propulsion_J_per_J": 0.00044444444444444447,
+   "beats_300K_radiator": false
+  },
+  "molten salt \u0394T=300K|L=1.5e+11|v=1000": {
+   "kg_per_W": 664.8794253333332,
+   "propulsion_J_per_J": 4.444444444444445,
+   "beats_300K_radiator": false
+  },
+  "molten salt \u0394T=300K|L=1.5e+11|v=10000": {
+   "kg_per_W": 66.48794253333332,
+   "propulsion_J_per_J": 444.44444444444446,
+   "beats_300K_radiator": false
+  },
+  "molten salt \u0394T=300K|L=1.5e+11|v=100000": {
+   "kg_per_W": 6.648794253333333,
+   "propulsion_J_per_J": 44444.444444444445,
+   "beats_300K_radiator": false
+  },
+  "phase-change 1 MJ/kg|L=1e+03|v=10": {
+   "kg_per_W": 0.00019999999999999998,
+   "propulsion_J_per_J": 0.0002,
+   "beats_300K_radiator": true
+  },
+  "phase-change 1 MJ/kg|L=1e+03|v=1000": {
+   "kg_per_W": 2e-06,
+   "propulsion_J_per_J": 2.0,
+   "beats_300K_radiator": false
+  },
+  "phase-change 1 MJ/kg|L=1e+03|v=10000": {
+   "kg_per_W": 2e-07,
+   "propulsion_J_per_J": 200.0,
+   "beats_300K_radiator": false
+  },
+  "phase-change 1 MJ/kg|L=1e+03|v=100000": {
+   "kg_per_W": 2e-08,
+   "propulsion_J_per_J": 20000.0,
+   "beats_300K_radiator": false
+  },
+  "phase-change 1 MJ/kg|L=1e+06|v=10": {
+   "kg_per_W": 0.19999999999999998,
+   "propulsion_J_per_J": 0.0002,
+   "beats_300K_radiator": false
+  },
+  "phase-change 1 MJ/kg|L=1e+06|v=1000": {
+   "kg_per_W": 0.002,
+   "propulsion_J_per_J": 2.0,
+   "beats_300K_radiator": false
+  },
+  "phase-change 1 MJ/kg|L=1e+06|v=10000": {
+   "kg_per_W": 0.00019999999999999998,
+   "propulsion_J_per_J": 200.0,
+   "beats_300K_radiator": false
+  },
+  "phase-change 1 MJ/kg|L=1e+06|v=100000": {
+   "kg_per_W": 1.9999999999999998e-05,
+   "propulsion_J_per_J": 20000.0,
+   "beats_300K_radiator": false
+  },
+  "phase-change 1 MJ/kg|L=1e+09|v=10": {
+   "kg_per_W": 200.0,
+   "propulsion_J_per_J": 0.0002,
+   "beats_300K_radiator": false
+  },
+  "phase-change 1 MJ/kg|L=1e+09|v=1000": {
+   "kg_per_W": 2.0,
+   "propulsion_J_per_J": 2.0,
+   "beats_300K_radiator": false
+  },
+  "phase-change 1 MJ/kg|L=1e+09|v=10000": {
+   "kg_per_W": 0.19999999999999998,
+   "propulsion_J_per_J": 200.0,
+   "beats_300K_radiator": false
+  },
+  "phase-change 1 MJ/kg|L=1e+09|v=100000": {
+   "kg_per_W": 0.02,
+   "propulsion_J_per_J": 20000.0,
+   "beats_300K_radiator": false
+  },
+  "phase-change 1 MJ/kg|L=1.5e+11|v=10": {
+   "kg_per_W": 29919.574139999997,
+   "propulsion_J_per_J": 0.0002,
+   "beats_300K_radiator": false
+  },
+  "phase-change 1 MJ/kg|L=1.5e+11|v=1000": {
+   "kg_per_W": 299.1957414,
+   "propulsion_J_per_J": 2.0,
+   "beats_300K_radiator": false
+  },
+  "phase-change 1 MJ/kg|L=1.5e+11|v=10000": {
+   "kg_per_W": 29.919574139999998,
+   "propulsion_J_per_J": 200.0,
+   "beats_300K_radiator": false
+  },
+  "phase-change 1 MJ/kg|L=1.5e+11|v=100000": {
+   "kg_per_W": 2.991957414,
+   "propulsion_J_per_J": 20000.0,
+   "beats_300K_radiator": false
+  },
+  "chemical-like 10 MJ/kg|L=1e+03|v=10": {
+   "kg_per_W": 1.9999999999999998e-05,
+   "propulsion_J_per_J": 2e-05,
+   "beats_300K_radiator": true
+  },
+  "chemical-like 10 MJ/kg|L=1e+03|v=1000": {
+   "kg_per_W": 2e-07,
+   "propulsion_J_per_J": 0.2,
+   "beats_300K_radiator": true
+  },
+  "chemical-like 10 MJ/kg|L=1e+03|v=10000": {
+   "kg_per_W": 2e-08,
+   "propulsion_J_per_J": 20.0,
+   "beats_300K_radiator": false
+  },
+  "chemical-like 10 MJ/kg|L=1e+03|v=100000": {
+   "kg_per_W": 2e-09,
+   "propulsion_J_per_J": 2000.0,
+   "beats_300K_radiator": false
+  },
+  "chemical-like 10 MJ/kg|L=1e+06|v=10": {
+   "kg_per_W": 0.02,
+   "propulsion_J_per_J": 2e-05,
+   "beats_300K_radiator": false
+  },
+  "chemical-like 10 MJ/kg|L=1e+06|v=1000": {
+   "kg_per_W": 0.00019999999999999998,
+   "propulsion_J_per_J": 0.2,
+   "beats_300K_radiator": true
+  },
+  "chemical-like 10 MJ/kg|L=1e+06|v=10000": {
+   "kg_per_W": 1.9999999999999998e-05,
+   "propulsion_J_per_J": 20.0,
+   "beats_300K_radiator": false
+  },
+  "chemical-like 10 MJ/kg|L=1e+06|v=100000": {
+   "kg_per_W": 2e-06,
+   "propulsion_J_per_J": 2000.0,
+   "beats_300K_radiator": false
+  },
+  "chemical-like 10 MJ/kg|L=1e+09|v=10": {
+   "kg_per_W": 20.0,
+   "propulsion_J_per_J": 2e-05,
+   "beats_300K_radiator": false
+  },
+  "chemical-like 10 MJ/kg|L=1e+09|v=1000": {
+   "kg_per_W": 0.19999999999999998,
+   "propulsion_J_per_J": 0.2,
+   "beats_300K_radiator": false
+  },
+  "chemical-like 10 MJ/kg|L=1e+09|v=10000": {
+   "kg_per_W": 0.02,
+   "propulsion_J_per_J": 20.0,
+   "beats_300K_radiator": false
+  },
+  "chemical-like 10 MJ/kg|L=1e+09|v=100000": {
+   "kg_per_W": 0.002,
+   "propulsion_J_per_J": 2000.0,
+   "beats_300K_radiator": false
+  },
+  "chemical-like 10 MJ/kg|L=1.5e+11|v=10": {
+   "kg_per_W": 2991.957414,
+   "propulsion_J_per_J": 2e-05,
+   "beats_300K_radiator": false
+  },
+  "chemical-like 10 MJ/kg|L=1.5e+11|v=1000": {
+   "kg_per_W": 29.919574139999995,
+   "propulsion_J_per_J": 0.2,
+   "beats_300K_radiator": false
+  },
+  "chemical-like 10 MJ/kg|L=1.5e+11|v=10000": {
+   "kg_per_W": 2.991957414,
+   "propulsion_J_per_J": 20.0,
+   "beats_300K_radiator": false
+  },
+  "chemical-like 10 MJ/kg|L=1.5e+11|v=100000": {
+   "kg_per_W": 0.2991957414,
+   "propulsion_J_per_J": 2000.0,
+   "beats_300K_radiator": false
+  }
+ },
+ "H_conduction": {
+  "heat pipe 1 MW/m^2 (ammonia order)|L=10": {
+   "kg_per_W": 0.009,
+   "beats_300K_radiator": false
+  },
+  "heat pipe 1 MW/m^2 (ammonia order)|L=1000": {
+   "kg_per_W": 0.8999999999999999,
+   "beats_300K_radiator": false
+  },
+  "heat pipe 1 MW/m^2 (ammonia order)|L=1e+06": {
+   "kg_per_W": 900.0,
+   "beats_300K_radiator": false
+  },
+  "heat pipe 100 MW/m^2 (alkali metal order)|L=10": {
+   "kg_per_W": 9e-05,
+   "beats_300K_radiator": true
+  },
+  "heat pipe 100 MW/m^2 (alkali metal order)|L=1000": {
+   "kg_per_W": 0.009000000000000001,
+   "beats_300K_radiator": false
+  },
+  "heat pipe 100 MW/m^2 (alkali metal order)|L=1e+06": {
+   "kg_per_W": 9.0,
+   "beats_300K_radiator": false
+  },
+  "copper \u0394T=100K|L=1": {
+   "kg_per_W": 0.224,
+   "beats_300K_radiator": false
+  },
+  "copper \u0394T=100K|L=10": {
+   "kg_per_W": 22.4,
+   "beats_300K_radiator": false
+  },
+  "copper \u0394T=100K|L=100": {
+   "kg_per_W": 2240.0,
+   "beats_300K_radiator": false
+  }
+ },
+ "break_even": {
+  "radiator_300K_kg_per_W": 0.0021772248419244427,
+  "carrier_1MJkg_max_round_trip_s": 2177.2248419244424,
+  "heat_pipe_1e8_max_length_m": 241.91387132493807,
+  "copper_100K_max_length_m": 0.09858881152844506
+ },
+ "verdict": "Heat CAN be transported, but per watt every mode's mass grows with distance; break-even with a 300 K, 1 kg/m^2 radiator is a ~37 min round trip for 1 MJ/kg carriers, ~240 m for high-flux heat pipes and ~3 m for copper. Radiative beams cannot beat the radiator (\u00e9tendue). Over AU scales only WORK transport (power beams) competes; heat is generated where the work is used."
+}

@@ -1,0 +1,237 @@
+{
+ "experiment": "E77",
+ "python": "3.13.18",
+ "A_wall_cost": {
+  "Tr=300|f=0.1|L1_barrier": {
+   "T_opt": 300.0,
+   "W_opt": 1.9074370836342819e-19,
+   "W_at_Tr": 1.9074370836342819e-19,
+   "gain": 1.0,
+   "cooling_pays": false
+  },
+  "Tr=300|f=0.1|L2_cmos": {
+   "T_opt": 3.006359719237049,
+   "W_opt": 1.981966285735033e-18,
+   "W_at_Tr": 1.0001000000000001e-17,
+   "gain": 5.045999052547469,
+   "cooling_pays": true
+  },
+  "Tr=300|f=0.1|L3_superconducting_4K": {
+   "T_opt": 9.038198761451069,
+   "W_opt": 3.253968427358244e-18,
+   "W_at_Tr": 1.0001000000000001e-17,
+   "gain": 3.0734778850080544,
+   "cooling_pays": true
+  },
+  "Tr=300|f=0.1|L4_wires": {
+   "T_opt": 300.0,
+   "W_opt": 1e-17,
+   "W_at_Tr": 1e-17,
+   "gain": 1.0,
+   "cooling_pays": false
+  },
+  "Tr=300|f=0.3|L1_barrier": {
+   "T_opt": 300.0,
+   "W_opt": 1.9074370836342819e-19,
+   "W_at_Tr": 1.9074370836342819e-19,
+   "gain": 1.0,
+   "cooling_pays": false
+  },
+  "Tr=300|f=0.3|L2_cmos": {
+   "T_opt": 3.006359719237049,
+   "W_opt": 6.61991591449563e-19,
+   "W_at_Tr": 1.0001000000000001e-17,
+   "gain": 15.107442646062635,
+   "cooling_pays": true
+  },
+  "Tr=300|f=0.3|L3_superconducting_4K": {
+   "T_opt": 9.038198761451069,
+   "W_opt": 1.0913738488861923e-18,
+   "W_at_Tr": 1.0001000000000001e-17,
+   "gain": 9.163679348013128,
+   "cooling_pays": true
+  },
+  "Tr=300|f=0.3|L4_wires": {
+   "T_opt": 300.0,
+   "W_opt": 1e-17,
+   "W_at_Tr": 1e-17,
+   "gain": 1.0,
+   "cooling_pays": false
+  },
+  "Tr=300|f=1.0|L1_barrier": {
+   "T_opt": 2.7200862572924303,
+   "W_opt": 1.9074370836342814e-19,
+   "W_at_Tr": 1.9074370836342819e-19,
+   "gain": 1.0000000000000002,
+   "cooling_pays": false
+  },
+  "Tr=300|f=1.0|L2_cmos": {
+   "T_opt": 3.006359719237049,
+   "W_opt": 2.0000044844964842e-19,
+   "W_at_Tr": 1.0001000000000001e-17,
+   "gain": 50.00488787662807,
+   "cooling_pays": true
+  },
+  "Tr=300|f=1.0|L3_superconducting_4K": {
+   "T_opt": 9.038198761451069,
+   "W_opt": 3.34465746420974e-19,
+   "W_at_Tr": 1.0001000000000001e-17,
+   "gain": 29.90141772967173,
+   "cooling_pays": true
+  },
+  "Tr=300|f=1.0|L4_wires": {
+   "T_opt": 300.0,
+   "W_opt": 1e-17,
+   "W_at_Tr": 1e-17,
+   "gain": 1.0,
+   "cooling_pays": false
+  },
+  "Tr=30|f=0.1|L1_barrier": {
+   "T_opt": 29.605525576220746,
+   "W_opt": 2.133167626972828e-20,
+   "W_at_Tr": 1.9074370836342817e-20,
+   "gain": 0.8941805883024393,
+   "cooling_pays": false
+  },
+  "Tr=30|f=0.1|L2_cmos": {
+   "T_opt": 29.605525576220746,
+   "W_opt": 1.1149695140962698e-19,
+   "W_at_Tr": 1.0100000000000002e-19,
+   "gain": 0.9058543639362625,
+   "cooling_pays": false
+  },
+  "Tr=30|f=0.1|L3_superconducting_4K": {
+   "T_opt": 29.605525576220746,
+   "W_opt": 1.1149695140962698e-19,
+   "W_at_Tr": 1.0100000000000002e-19,
+   "gain": 0.9058543639362625,
+   "cooling_pays": false
+  },
+  "Tr=30|f=0.1|L4_wires": {
+   "T_opt": 29.605525576220746,
+   "W_opt": 6.2253887295473756e-18,
+   "W_at_Tr": 5.500000000000001e-18,
+   "gain": 0.8834789663648659,
+   "cooling_pays": false
+  },
+  "Tr=30|f=0.3|L1_barrier": {
+   "T_opt": 29.605525576220746,
+   "W_opt": 1.9659598170924236e-20,
+   "W_at_Tr": 1.9074370836342817e-20,
+   "gain": 0.9702319788281865,
+   "cooling_pays": false
+  },
+  "Tr=30|f=0.3|L2_cmos": {
+   "T_opt": 3.275600189552329,
+   "W_opt": 6.180924375508117e-20,
+   "W_at_Tr": 1.0100000000000002e-19,
+   "gain": 1.6340597920953706,
+   "cooling_pays": true
+  },
+  "Tr=30|f=0.3|L3_superconducting_4K": {
+   "T_opt": 9.038198761451069,
+   "W_opt": 8.797660962327025e-20,
+   "W_at_Tr": 1.0100000000000002e-19,
+   "gain": 1.1480324194407807,
+   "cooling_pays": true
+  },
+  "Tr=30|f=0.3|L4_wires": {
+   "T_opt": 29.605525576220746,
+   "W_opt": 5.737413194029357e-18,
+   "W_at_Tr": 5.500000000000001e-18,
+   "gain": 0.9586201680094402,
+   "cooling_pays": false
+  },
+  "Tr=30|f=1.0|L1_barrier": {
+   "T_opt": 2.1951177274531783,
+   "W_opt": 1.9074370836342814e-20,
+   "W_at_Tr": 1.9074370836342817e-20,
+   "gain": 1.0000000000000002,
+   "cooling_pays": false
+  },
+  "Tr=30|f=1.0|L2_cmos": {
+   "T_opt": 3.006359719237049,
+   "W_opt": 2.0000044844964842e-20,
+   "W_at_Tr": 1.0100000000000002e-19,
+   "gain": 5.049988676671768,
+   "cooling_pays": true
+  },
+  "Tr=30|f=1.0|L3_superconducting_4K": {
+   "T_opt": 9.038198761451069,
+   "W_opt": 3.34465746420974e-20,
+   "W_at_Tr": 1.0100000000000002e-19,
+   "gain": 3.0197412165751873,
+   "cooling_pays": true
+  },
+  "Tr=30|f=1.0|L4_wires": {
+   "T_opt": 29.605525576220746,
+   "W_opt": 5.566621756598049e-18,
+   "W_at_Tr": 5.500000000000001e-18,
+   "gain": 0.988031923218228,
+   "cooling_pays": false
+  }
+ },
+ "B_throughput_per_m2": {
+  "Tr=300|L1_barrier": {
+   "ops_per_s_m2": 2.40794466009272e+21,
+   "landauer_ceiling_bits_per_s_m2": 1.5998038034592014e+23
+  },
+  "Tr=300|L2_cmos": {
+   "ops_per_s_m2": 6.938159033021403e+20,
+   "landauer_ceiling_bits_per_s_m2": 1.5998038034592014e+23
+  },
+  "Tr=300|L3_superconducting_4K": {
+   "ops_per_s_m2": 4.208459772686889e+20,
+   "landauer_ceiling_bits_per_s_m2": 1.5998038034592014e+23
+  },
+  "Tr=300|L4_wires": {
+   "ops_per_s_m2": 4.5930029399999996e+19,
+   "landauer_ceiling_bits_per_s_m2": 1.5998038034592014e+23
+  },
+  "Tr=30|L1_barrier": {
+   "ops_per_s_m2": 2.336264912470525e+18,
+   "landauer_ceiling_bits_per_s_m2": 1.5998038034592016e+20
+  },
+  "Tr=30|L2_cmos": {
+   "ops_per_s_m2": 7.430932108148342e+17,
+   "landauer_ceiling_bits_per_s_m2": 1.5998038034592016e+20
+  },
+  "Tr=30|L3_superconducting_4K": {
+   "ops_per_s_m2": 5.2207091858483354e+17,
+   "landauer_ceiling_bits_per_s_m2": 1.5998038034592016e+20
+  },
+  "Tr=30|L4_wires": {
+   "ops_per_s_m2": 8005355000019368.0,
+   "landauer_ceiling_bits_per_s_m2": 1.5998038034592016e+20
+  }
+ },
+ "C_redshift": {
+  "D=1": {
+   "energy_per_bit_at_inf": 2.870978885078724e-21,
+   "landauer_at_inf": 2.870978885078724e-21,
+   "rate_factor_seen_from_inf": 1.0,
+   "consistent": true
+  },
+  "D=10": {
+   "energy_per_bit_at_inf": 2.870978885078724e-22,
+   "landauer_at_inf": 2.870978885078724e-22,
+   "rate_factor_seen_from_inf": 0.1,
+   "consistent": true
+  },
+  "D=1000": {
+   "energy_per_bit_at_inf": 2.870978885078724e-24,
+   "landauer_at_inf": 2.8709788850787235e-24,
+   "rate_factor_seen_from_inf": 0.001,
+   "consistent": true
+  }
+ },
+ "D_functional": {
+  "reduced_error_rates": "barrier-limited (L1): energy per reliable bit \u221d T -> refrigeration gives no net energy gain; it can still raise density/reliability per device",
+  "superconductivity": "step change (L3): pays whenever E_sc (T_r/T_c)/f < E_op(T_r); large gain for 4 K logic even at f = 0.1",
+  "resistance": "L4: at most 2x before refrigeration (half the energy assumed non-resistive); after refrigeration at f <= 1 it does not pay at T_r = 300 or 30 K",
+  "quantum_coherence": "enabling, not an energy-per-op effect: some algorithms are unavailable without it; not costed",
+  "degradation": "Arrhenius wear-out \u221d exp(-Ea/kT): lifetime gain is large but is a capital, not an energy, term; not costed",
+  "reversible_computation": "avoids the Landauer term altogether; cooling then only matters through L2-L4 losses"
+ },
+ "verdict": "Landauer\u2013Carnot fixes the FLOOR at k T_r ln2 per erased bit. Cooling pays only when hardware energy per op falls faster than T_c (CMOS-like \u221d T\u00b2, superconducting steps). A cold environment (low T_r) lowers every curve; a gravitational potential only relabels T_r."
+}

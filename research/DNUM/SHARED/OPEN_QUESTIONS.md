@@ -243,3 +243,20 @@ recoil repayment, is not modelled.
 **OQ-75 · Compact-object lenses for communication**: white-dwarf/neutron-star plasma, magnetospheres, occultation geometry, prior art.
 
 **OQ-76 · Unifying cost relations** (mass–time, energy–entropy, capture, concealment, computation): a common invariance-based framework.
+
+### CP15 updates (2026-12-05)
+- **OQ-70 → split.** (a) p_r ≥ 0: is α = ½ optimal? Proved α ≥ ⅓; numerical optimum ½ (CL-115). (b) Full DEC: **answered — no bound** with radial tension (CL-114).
+- **OQ-72 → partly answered.** NIR/optical added with recalled limits (CL-117); real catalogues still blocked.
+- **OQ-73 → answered for ISCO thin disks** (CL-116); MAD/jet torques and photon capture remain.
+
+**OQ-77 · Stability-restricted mass–redshift law**: do 0 ≤ dp_r/dρ ≤ 1 or full relativistic elastic stability exclude the CL-114 tension configurations and restore a power law?
+
+**OQ-78 · Sharp p_r ≥ 0 exponent**: close the gap between the proved ⅓ and the numerical ½ (handle the P′ boundary term and oscillating profiles analytically).
+
+**OQ-79 · Literature tension**: arXiv:2411.14018 (snippet) reports DEC violation beyond some compactness for anisotropic stars; E74 reaches 2m/r = 0.99999 under the DEC with an empty cavity and radial tension. Resolve by reading.
+
+**OQ-80 · Spin cycles with realistic torques**: photon capture (Thorne a_eq = 0.998), MAD spin-down (GSM j ~ 0.9), jet efficiencies; optimal cycles under these.
+
+**OQ-81 · Kerr capture beyond isotropic Class I**: angular-momentum flux of captured isotropic radiation, ± Killing-energy channels, plasma.
+
+**OQ-82 · Moving-node lens links**: retarded positions, Doppler, SNR budgets and pointing for co-orbiting nodes in the strong field (CL-120 is static).

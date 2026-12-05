@@ -124,3 +124,11 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E72 | Lens alignment audit, other lenses, multi-target crossover | `CLAUDE/EXPERIMENTS/E72_lens_alignment_audit.py` | — | `DATA/E72_lens_alignment_audit.json` | complete |
 | E73 | Bounce mechanisms vs Bianchi-I shear | `CLAUDE/EXPERIMENTS/E73_bounce_mechanisms.py` | — | `DATA/E73_bounce_mechanisms.json` | complete |
 | T-CP14 | Regression tests for E67–E73 (25 new) | `TESTS/test_cp14_regressions.py` | — | — | 95/95 pass |
+| E74 | DEC mass–redshift: radial-tension counterexample (Einstein-tensor verified), stationary classification, p_r ≥ 0 bound tests, periodic optimisation | `CLAUDE/EXPERIMENTS/E74_dec_mass_redshift.py` | 74 | `DATA/E74_dec_mass_redshift.json` | complete (OQ-70 split) |
+| E75 | Spin-equilibrium audit: synthesis formula, E70 diagnosis, η(a), closed finite cycles, first law/area | `CLAUDE/EXPERIMENTS/E75_spin_equilibrium_audit.py` | — | `DATA/E75_spin_equilibrium_audit.json` | complete (erratum CL-110-ERR) |
+| E76 | Thermal-capture historical audit; full-band (NIR/optical) observability | `CLAUDE/EXPERIMENTS/E76_thermal_audit_and_full_band.py` | — | `DATA/E76_thermal_audit_and_full_band.json` | complete (recalled limits) |
+| E77 | Computation thermodynamics: hardware laws, refrigeration, redshift consistency | `CLAUDE/EXPERIMENTS/E77_computation_thermodynamics.py` | — | `DATA/E77_computation_thermodynamics.json` | complete (illustrative) |
+| E78 | Heat transport modes vs local radiators | `CLAUDE/EXPERIMENTS/E78_heat_transport_modes.py` | — | `DATA/E78_heat_transport_modes.json` | complete |
+| E79 | Exact finite-distance Schwarzschild lensing, wave optics, delays, plasma | `CLAUDE/EXPERIMENTS/E79_lens_link_propagation.py` | — | `DATA/E79_lens_link_propagation.json` | complete (static) |
+| E80 | Homogeneous shear inheritance through a bounce | `CLAUDE/EXPERIMENTS/E80_shear_inheritance.py` | — | `DATA/E80_shear_inheritance.json` | complete |
+| T-CP15 | Regression tests for E74–E80 (18 new) | `TESTS/test_cp15_regressions.py` | — | — | 113/113 pass |
