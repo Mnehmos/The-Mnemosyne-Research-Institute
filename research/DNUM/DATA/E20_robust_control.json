@@ -1,0 +1,155 @@
+{
+ "experiment": "E20",
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "results": {
+  "nominal|shed": {
+   "peak_max": 384.24178800050765,
+   "fault_work": 0.594,
+   "recovery_work": 1.0
+  },
+  "nominal|shedcap": {
+   "peak_max": 384.24178800050765,
+   "fault_work": 0.594,
+   "recovery_work": 1.0
+  },
+  "nominal|neon": {
+   "peak_max": 388.001758800953,
+   "fault_work": 0.6473121730055832,
+   "recovery_work": 0.9999641652526583
+  },
+  "nominal|mpc": {
+   "peak_max": 387.9964003118454,
+   "fault_work": 0.6403339301215277,
+   "recovery_work": 0.9999720594618056
+  },
+  "noise1K|shed": {
+   "peak_max": 384.24178800050765,
+   "fault_work": 0.594,
+   "recovery_work": 1.0
+  },
+  "noise1K|shedcap": {
+   "peak_max": 384.24178800050765,
+   "fault_work": 0.594,
+   "recovery_work": 1.0
+  },
+  "noise1K|neon": {
+   "peak_max": 388.79966364918243,
+   "fault_work": 0.6476689842739777,
+   "recovery_work": 0.9996254091869785
+  },
+  "noise1K|mpc": {
+   "peak_max": 387.1767819716975,
+   "fault_work": 0.6307249168113426,
+   "recovery_work": 0.9997487762827931
+  },
+  "bias1K+noise1K|shed": {
+   "peak_max": 384.24178800050765,
+   "fault_work": 0.594,
+   "recovery_work": 1.0
+  },
+  "bias1K+noise1K|shedcap": {
+   "peak_max": 384.24178800050765,
+   "fault_work": 0.594,
+   "recovery_work": 1.0
+  },
+  "bias1K+noise1K|neon": {
+   "peak_max": 389.6978307204988,
+   "fault_work": 0.6562985978382992,
+   "recovery_work": 0.9996492744760973
+  },
+  "bias1K+noise1K|mpc": {
+   "peak_max": 387.9657985995528,
+   "fault_work": 0.6380487738715278,
+   "recovery_work": 0.9998133680555555
+  },
+  "Ghat+10%+noise|shed": {
+   "peak_max": 384.24178800050765,
+   "fault_work": 0.594,
+   "recovery_work": 1.0
+  },
+  "Ghat+10%+noise|shedcap": {
+   "peak_max": 384.24178800050765,
+   "fault_work": 0.594,
+   "recovery_work": 1.0
+  },
+  "Ghat+10%+noise|neon": {
+   "peak_max": 389.0669819090418,
+   "fault_work": 0.6502981090642402,
+   "recovery_work": 0.9997083613699508
+  },
+  "Ghat+10%+noise|mpc": {
+   "peak_max": 387.60033646549226,
+   "fault_work": 0.6346342411747685,
+   "recovery_work": 0.9996835515528549
+  },
+  "eps_fault-10%|shed": {
+   "peak_max": 393.0510606564048,
+   "fault_work": 0.594,
+   "recovery_work": 1.0
+  },
+  "eps_fault-10%|shedcap": {
+   "peak_max": 392.8649307085759,
+   "fault_work": 0.594,
+   "recovery_work": 0.996112217752369
+  },
+  "eps_fault-10%|neon": {
+   "peak_max": 388.00231549670355,
+   "fault_work": 0.5793351439688245,
+   "recovery_work": 0.9995735660147433
+  },
+  "eps_fault-10%|mpc": {
+   "peak_max": 388.0000738872091,
+   "fault_work": 0.5758482530381944,
+   "recovery_work": 0.9995826099537037
+  },
+  "compound|shed": {
+   "peak_max": 393.0510606564048,
+   "fault_work": 0.594,
+   "recovery_work": 1.0
+  },
+  "compound|shedcap": {
+   "peak_max": 392.8649307085759,
+   "fault_work": 0.594,
+   "recovery_work": 0.9967953892115026
+  },
+  "compound|neon": {
+   "peak_max": 389.953697457658,
+   "fault_work": 0.590380007931467,
+   "recovery_work": 0.9993232594247226
+  },
+  "compound|mpc": {
+   "peak_max": 388.93840034267396,
+   "fault_work": 0.5788765010127315,
+   "recovery_work": 0.99918212890625
+  },
+  "compound+pump2%|shed": {
+   "peak_max": 394.7765017948762,
+   "fault_work": 0.594,
+   "recovery_work": 1.0
+  },
+  "compound+pump2%|shedcap": {
+   "peak_max": 394.5905719239108,
+   "fault_work": 0.594,
+   "recovery_work": 0.9953390988659372
+  },
+  "compound+pump2%|neon": {
+   "peak_max": 390.0144908939318,
+   "fault_work": 0.5737224850022219,
+   "recovery_work": 0.9991810261790849
+  },
+  "compound+pump2%|mpc": {
+   "peak_max": 388.9994588740444,
+   "fault_work": 0.5621340603298611,
+   "recovery_work": 0.9990362172067901
+  }
+ },
+ "benchtop": {
+  "heat_to_shroud_nominal_W": 1023.632,
+  "heat_to_shroud_fault_W": 1132.65,
+  "LN2_kg_per_h_nominal": 18.51796582914573,
+  "LN2_kg_per_h_fault": 20.490150753768848,
+  "plate_side_m": 1.202913130695646,
+  "note": "radiator plate ~1.2 m square: fits standard thermal-vacuum chambers >= 2 m"
+ }
+}

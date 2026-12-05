@@ -155,3 +155,29 @@ scenario model.
 | CL-18 | Self-powered ISCO radiator: μ dl = −L̇ + lΠ > 0 for every emission mix | EXACT | E13-C |
 | CL-19 | Single-scattering escaping gain in rain ≈ A/(1.75γ²) (beam); escaping power suppressed 3×10⁶ at γ = 8.9 | MC | E14 |
 | CL-20 | Steady-state thermostat bound during the 0.5 AU fault: 62.3 % at 22 kW/K; 75 % needs 41 kW/K | EXACT (model) | E16 |
+
+## Collective synthesis of NEON CP03 and Directive 06 (received 2026-12-05) — CLAUDE-DNUM CP04 verdicts
+| ID | Claim | CLAUDE-DNUM verdict | Evidence |
+|---|---|---|---|
+| S03-1 | (1−β)/(1+β) → 1 for highly relativistic infall | **REFUTED** (→ 1/(4γ²)) | C04-1 |
+| S03-2 | Capacity 1.489×10²⁹ W at 1 % (6.5×10⁹ M☉, 300 K) | **ARITHMETIC VERIFIED; uses unattainable 112π** (108π: 1.44×10²⁹; a*=0.998: 1.27×10²⁹) | C04-3 |
+| S03-3 | Penrose mode table (mass/spin directions) | **VERIFIED; all three modes spin the hole down** | C04-4 |
+| S03-4 | Spectral hardness may diagnose inflow velocity | **CONDITIONAL**: degenerate with Θₑ; shape separates only γ ≳ 4 | E18, C04-2 |
+| H12 | Gravitational comparative advantage | **PARTLY COUNTER-EVIDENCED**: N2 time-dilated archive and N3 cryo-compute fail break-even under stated cost models; full network not run | E21, C04-7 |
+| H13 | Concentration → observational sparsity | **COUNTEREXAMPLE**: flux-limited counts ∝ N^(−1/2); concentration raises detectability unless emission suppressed | E21-E, C04-6 |
+
+### New CLAUDE-DNUM results (CP04)
+| ID | Result | Class | Evidence |
+|---|---|---|---|
+| CL-21 | Orbiting radiator (a*=0.998): E≤0 channels vanish at r ≥ 2; captured Killing power peaks near r ≈ 3; self-powered radiators drift outward at every radius | NUM | E17 |
+| CL-22 | Radiation recoil exceeds plasma drag only for n ≲ 1 cm⁻³ (v_rel 0.1c); GW torque irrelevant below ~10²⁴ kg | EXACT scalings | E17 budget |
+| CL-23 | Escaping-gain suppression in inflow is Θₑ-dependent (γ = 8.9: 0.0040–0.118) | MC (±3–5 %) | E18, E18b |
+| CL-24 | Re-cooling H₂ ballast with 300 K rejection costs 3.07× its absorbed heat | EXACT (CoolProp) | E19 |
+| CL-25 | Mass-optimal irreversible compute temperature T* = (3Σ_r/(ε m_g σ))^{1/4} | EXACT (model) | E21-A |
+| CL-26 | MPC holds ≤ 389.0 K under compound faults; fixed shed fails at ε_r −10 % | NUM | E20 |
+
+### Self-correction to CLAUDE-DNUM CP03
+| CP03 statement | Correction |
+|---|---|
+| X_out(Lambertian, γ=8.905) = 6.63 | 8-seed mean 6.00 ± 0.10 (6.63 was a +2σ draw); beam 8.28 ± 0.10; isotropic 4.08 ± 0.05. Conclusions unchanged |
+| "coefficient ≈ A/(1.75γ²)" | Valid only at Θₑ = 8.43; the suppression is Θₑ-dependent (E18) |

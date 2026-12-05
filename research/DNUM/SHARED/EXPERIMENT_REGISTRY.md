@@ -56,3 +56,13 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E14 | Double-Doppler single-scattering Monte Carlo | `CLAUDE/EXPERIMENTS/E14_double_doppler.py` | 1 | `DATA/E14_double_doppler.json`, `.log` | complete |
 | E15 | Ballast lifecycle: enthalpy, plunge, leak, ablation, de-orbit | `CLAUDE/EXPERIMENTS/E15_ballast_lifecycle.py` | deterministic | `DATA/E15_ballast_lifecycle.json`, `.log` | complete |
 | E16 | Recovery-law robustness grid; benchtop similarity | `CLAUDE/EXPERIMENTS/E16_recovery_control.py` | 0–2 | `DATA/E16_recovery_control.json`, `.log` | complete |
+
+## Checkpoint 04 experiments (2026-12-05)
+| ID | Title | Script | Seeds | Output | Status |
+|---|---|---|---|---|---|
+| E17 | Kerr orbiting radiator radius sweep; stability; recoil vs drag vs GW | `CLAUDE/EXPERIMENTS/E17_kerr_orbit_sweep.py` | deterministic | `DATA/E17_kerr_orbit_sweep.json`, `.log` | complete |
+| E18 | Compton (Θₑ, γ) degeneracy; equal-mean shape test | `CLAUDE/EXPERIMENTS/E18_compton_degeneracy.py` | 3, 9 | `DATA/E18_compton_degeneracy.json`, `.log` | complete |
+| E18b | MC seed spread at the ISCO cell | `CLAUDE/EXPERIMENTS/E18b_mc_uncertainty.py` | 1–8 | `DATA/E18b_mc_uncertainty.json`, `.log` | complete |
+| E19 | Ballast entropy capacity, re-cooling exergy, supply | `CLAUDE/EXPERIMENTS/E19_ballast_exergy.py` | — | `DATA/E19_ballast_exergy.json`, `.log` | complete |
+| E20 | Controllers under compound faults; bench LN₂ budget | `CLAUDE/EXPERIMENTS/E20_robust_control.py` | 0–2 | `DATA/E20_robust_control.json`, `.log` | complete |
+| E21 | H12/H13 break-even closed forms | `CLAUDE/EXPERIMENTS/E21_comparative_advantage.py` | — | `DATA/E21_comparative_advantage.json`, `.log` | complete |

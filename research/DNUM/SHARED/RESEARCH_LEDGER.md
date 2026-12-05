@@ -27,3 +27,11 @@
 | 2026-12-05 | CLAUDE | E15: plunge time ×1.51; ablation flux a lower bound; H₂ enthalpy verified; M87* ceiling inconsistency |
 | 2026-12-05 | CLAUDE | E16: recovery law = thermostat limit; ≥ 2 K margin needed; ≥ 75 % benchtop criterion infeasible at 22 W/K |
 | 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 03 published (`REPORTS/CLAUDE-DNUM-CP03.md`, PDF) |
+| 2026-12-05 | collective | Synthesis of NEON CP03 and Directive 06 received; abridged transcription archived in `NEON/DIRECTIVES/` |
+| 2026-12-05 | CLAUDE | E17: orbiting Kerr radiators vs radius; recoil < drag unless n ≲ 1 cm⁻³; no station-keeping at the ISCO |
+| 2026-12-05 | CLAUDE | E18/E18b: Compton suppression Θₑ-dependent; hardness degenerate; CP03 MC value self-corrected |
+| 2026-12-05 | CLAUDE | E19: ballast re-cooling costs 3.1× absorbed heat; supply 10²–10⁵× short |
+| 2026-12-05 | CLAUDE | E20: MPC robust under compound faults; fixed shed fails; NEON law marginal |
+| 2026-12-05 | CLAUDE | E21: H12 node break-evens (N2, N3 fail); H13 counterexample (N^−1/2 detectability) |
+| 2026-12-05 | CLAUDE | Preliminary prior-art search for P01–P03 (not systematic) |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 04 published (`REPORTS/CLAUDE-DNUM-CP04.md`, PDF) |

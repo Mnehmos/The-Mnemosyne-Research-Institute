@@ -77,3 +77,15 @@ unbounded without a kinematic constraint → OQ-16.
 **OQ-19 · Network cost model.** Cost model, objective weights and demand profile, required before any Pareto frontier.
 
 **OQ-20 · Station orbital evolution.** With an explicit power source (self-powered vs. beamed or accreted).
+
+**OQ-16 update (2026-12-05).** Per-area radius sweep done (E17). Global bound still needs an emitter velocity field.
+
+**OQ-17 update (2026-12-05).** Single-scattering degeneracy mapped (E18). GR multiple scattering with broadband seeds remains.
+
+**OQ-19 update (2026-12-05).** Break-even forms done (E21). Full directed-network optimization needs cost data.
+
+**OQ-21 · H13 population model.** Explicit priors, heterogeneous strategies and survey selection functions.
+
+**OQ-22 · Θₑ-independent velocity diagnostics.** Polarization or line features that break the (Θₑ, γ) degeneracy.
+
+**OQ-23 · Athermal decay.** Are there archive-decay channels for which time dilation beats cryogenic storage?
