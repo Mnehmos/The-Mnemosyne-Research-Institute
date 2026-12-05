@@ -1,0 +1,150 @@
+{
+ "experiment": "E50",
+ "python": "3.13.18",
+ "band_fraction_check": {
+  "MIR": {
+   "T300": 0.8339941294712674,
+   "T30": 5.873936128475696e-06,
+   "T5": 3.431031581303422e-45
+  },
+  "FIR": {
+   "T300": 0.019079882813790246,
+   "T30": 0.9292231496676007,
+   "T5": 0.16069845122024096
+  },
+  "SUBMM": {
+   "T300": 3.784512367673101e-05,
+   "T30": 0.026179712745862418,
+   "T5": 0.47112456749006204
+  }
+ },
+ "runs": {
+  "MIR only, Tw 3-3000 K": {
+   "fraction_prior_excluded": 0.1861443209586613,
+   "KL_logN": 0.01755127586673016,
+   "KL_logP": 0.02759847190435307,
+   "KL_logTw": 0.010903708169678145,
+   "KL_f_ad": 4.607903412715171e-05,
+   "KL_c_cap": 1.3653152345896274e-05,
+   "KL_f_camo": 6.766881512151369e-06,
+   "hiNP_prior": 0.10553,
+   "hiNP_post": 0.036288972850454106,
+   "hiNP_survival": 0.2806311001610916,
+   "hiNP_survivor_median_logTw": 0.906790881229995,
+   "hiNP_dominant_channel_share": {
+    "MIR": 1.0
+   }
+  },
+  "MIR+FIR+SUBMM, Tw 3-3000 K": {
+   "fraction_prior_excluded": 0.26936622651535214,
+   "KL_logN": 0.04414752268871866,
+   "KL_logP": 0.07753969062781084,
+   "KL_logTw": 0.00045552989232632344,
+   "KL_f_ad": 0.00013289269348578433,
+   "KL_c_cap": 2.3942240721779443e-05,
+   "KL_f_camo": 1.7222313735533923e-05,
+   "hiNP_prior": 0.10553,
+   "hiNP_post": 2.899567700323632e-06,
+   "hiNP_survival": 0.0,
+   "hiNP_survivor_median_logTw": null,
+   "hiNP_dominant_channel_share": {
+    "MIR": 0.6171230929593481,
+    "FIR": 0.28802236330901165,
+    "SUBMM": 0.09485454373164029
+   }
+  },
+  "MIR only, Tw 30-3000 K (E43-like)": {
+   "fraction_prior_excluded": 0.26856500779704495,
+   "KL_logN": 0.044519182395240456,
+   "KL_logP": 0.07246747496121345,
+   "KL_logTw": 0.0013748518306608858,
+   "KL_f_ad": 0.00012657215596566435,
+   "KL_c_cap": 2.0780526259594077e-05,
+   "KL_f_camo": 1.5093310889880665e-05,
+   "hiNP_prior": 0.10553,
+   "hiNP_post": 0.00021448749852426388,
+   "hiNP_survival": 0.001563536435136928,
+   "hiNP_survivor_median_logTw": 1.499389546601554,
+   "hiNP_dominant_channel_share": {
+    "MIR": 1.0
+   }
+  },
+  "MIR only, cold Tw 3-30 K": {
+   "fraction_prior_excluded": 0.021751554304362486,
+   "KL_logN": 0.00033163115967418163,
+   "KL_logP": 0.0007361504827239906,
+   "KL_logTw": 0.0008488166536056519,
+   "KL_f_ad": 2.6212943210230256e-06,
+   "KL_c_cap": 6.887134517860301e-07,
+   "KL_f_camo": 1.6007017604720102e-06,
+   "hiNP_prior": 0.10553,
+   "hiNP_post": 0.09000325304241669,
+   "hiNP_survival": 0.8361129536624656,
+   "hiNP_survivor_median_logTw": 0.8928344988302843,
+   "hiNP_dominant_channel_share": {
+    "MIR": 1.0
+   }
+  },
+  "MIR+FIR+SUBMM, cold Tw 3-30 K": {
+   "fraction_prior_excluded": 0.25231576643987874,
+   "KL_logN": 0.039514259550468674,
+   "KL_logP": 0.07187127199969534,
+   "KL_logTw": 0.00013973051882562614,
+   "KL_f_ad": 0.00011898148186323398,
+   "KL_c_cap": 1.6823616370958706e-05,
+   "KL_f_camo": 1.4218199953688188e-05,
+   "hiNP_prior": 0.10553,
+   "hiNP_post": 1.2639911806585834e-05,
+   "hiNP_survival": 0.0,
+   "hiNP_survivor_median_logTw": null,
+   "hiNP_dominant_channel_share": {
+    "MIR": 0.02549038188192931,
+    "FIR": 0.6932151994693452,
+    "SUBMM": 0.2812944186487255
+   }
+  }
+ },
+ "discrimination_matrix_expected_attributed_detections": {
+  "none (reference, 1e30 W, 300 K)": {
+   "MIR": 50.0,
+   "FIR": 1.31125,
+   "SUBMM": 0.03755
+  },
+  "capture (f_ad=1, c_cap=0.99)": {
+   "MIR": 49.15925,
+   "FIR": 0.006275,
+   "SUBMM": 0.0001
+  },
+  "camouflage (f_camo=0.9)": {
+   "MIR": 4.999999999999999,
+   "FIR": 0.13112499999999996,
+   "SUBMM": 0.0037549999999999992
+  },
+  "spectral transformation (Tw=10 K)": {
+   "MIR": 0.0,
+   "FIR": 9.996125000000001,
+   "SUBMM": 10.0
+  },
+  "spectral transformation (Tw=30 K)": {
+   "MIR": 0.029625000000000002,
+   "FIR": 9.999475,
+   "SUBMM": 9.993675
+  },
+  "low power (1e25 W)": {
+   "MIR": 0.0465,
+   "FIR": 0.0,
+   "SUBMM": 0.0
+  },
+  "temporal differentiation (D=43, f_ad=1)": {
+   "MIR": 4.490125,
+   "FIR": 0.000125,
+   "SUBMM": 0.0
+  }
+ },
+ "named_observations": {
+  "capture": "Same nucleus: missing waste heat relative to an energy budget inferred independently (e.g. accretion rate from X-ray/radio, Bondi rate) \u2014 needs physical models of the host; event-horizon-scale imaging (EHT/ngEHT) of ring brightness asymmetries; LISA/PTA for mass flows (E41).",
+  "camouflage": "Polarisation and variability decomposition of nuclear IR (VLT/GRAVITY+, JWST/MIRI time series, ALMA polarimetry), reverberation lags of AGN tori (non-responding IR fraction), silicate/PAH feature-to-continuum ratios (JWST/MIRI MRS) \u2014 E45 shows which hosts permit this.",
+  "spectral transformation (cold)": "Far-IR/sub-mm excess without matching gas/dust tracers (CO, [CII] with ALMA; dust mass from submm slope); Planck/Herschel all-sky and pointed catalogues; future far-IR missions. Below ~10 K the signal merges with the CMB and needs CMB-foreground techniques.",
+  "low power": "No signature beyond survey limits: only targeted deep observations of nearby candidates constrain it."
+ }
+}

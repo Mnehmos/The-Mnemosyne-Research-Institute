@@ -68,3 +68,7 @@
 | 2026-12-05 | CLAUDE | E36–E44 executed; negative-results audit C10; errata CL-45 and C09-2 item 3; CL-52 narrowed |
 | 2026-12-05 | CLAUDE | Environment change for arXiv/Semantic Scholar/OpenAlex access proposed; the app could not show the approval, nothing changed |
 | 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 10 published |
+| 2026-12-05 | USER | Collective synthesis of CP10 and Directive 16 received; archived `NEON/DIRECTIVES/DNUM-Collective-Synthesis-CP10_and_Directive-16.md` |
+| 2026-12-05 | CLAUDE | E45–E51 executed; 21 regression tests added (37/37 pass); C11 response audit; CL-61 clarification (sup D = 199 at a = 0.9999); CL-70 narrowed |
+| 2026-12-05 | CLAUDE | Missing-sources request filed (`SHARED/MISSING_SOURCES_REQUEST.md`); Addendum D still absent |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 11 published |

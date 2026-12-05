@@ -45,3 +45,10 @@ value × tractability, ranked 1 (highest) to 3. "Result" cites the experiment th
 | Q18 | WORK H24 rule applied to H34 analytically (E39-E); WORK numerical surfaces still unavailable |
 | Q22 | Started (E44): explicit OS + Einstein–Cartan model with inheritance constraints and falsification criteria |
 | Q24 | Partly: E37 gives the latency/allocation structure an asynchronous testbed would need to reproduce |
+
+### CP11 updates
+| Q | Update |
+|---|---|
+| Q12 | E45: spectral degeneracy is host-dependent; spatial/temporal channels break it in dusty and AGN hosts (if resolved / reverberating) |
+| Q17 | E49-A: radiative Penrose ledger closed (first law per photon); extraction ≤ 0.34 per local joule, delivered as orbital energy |
+| Q22 | E51: curvature inheritance identity; rotation obstruction; production required for stellar parents |

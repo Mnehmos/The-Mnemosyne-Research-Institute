@@ -183,3 +183,18 @@ inflation required?
 
 **OQ-50 · Full texts** of Reiss & Feng, Biamonte, Aaronson, Reilly & Lloyd, the "Falling Forward" OSF preprint (L27)
 and Hsiao et al. Blocked: the network policy refuses arXiv, Semantic Scholar and OpenAlex.
+
+**OQ-51 · Idrissov 2026 comparison** (E46-A): does arXiv:2610.17629's exact causal stability radius equal 2.370 M?
+Full text needed.
+
+**OQ-52 · Layered cavities** (E46-C): radial stability of nested shells; construction sequence; whether D_core = 5^K is
+already known (multi-shell Einstein–Vlasov steady states).
+
+**OQ-53 · E45 against real data** with misspecified natural models (JWST/MIRI, VLT/GRAVITY, ALMA polarimetry).
+
+**OQ-54 · Consistent rotating collapse** with torsion; what happens at the inner horizon with an EC spin fluid.
+
+**OQ-55 · Using Penrose-extracted energy**: E49 leaves it as emitter orbital energy; conversion to work at infinity, with
+recoil repayment, is not modelled.
+
+**OQ-56 · Addendum D** and the WORK data archive remain missing (request filed).

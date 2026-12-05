@@ -49,3 +49,10 @@ user's authorisation (Directive 12, item 3).
 | P07 | Physical limits of synthetic gravitational computing hardware | 🟡 E32 negative-results map; Hawking species factors and feeding open |
 | P08 | Resource allocation in curved spacetime | ❌ no results |
 | P10 | Comparative economics | ❌ no results; no costs invented |
+
+### CP11 (2026-12-05)
+- P04: E50 adds selection functions and far-IR; CL-70 narrowed. Still model-dependent; no real catalogue used.
+- P06+P09: E47 gives the control cost (CL-75). Novelty is still frozen pending Reiss & Feng in full.
+- P07: E46 cavity stability (CL-72–74). Idrissov 2026 is closest prior art for the single-shell threshold; publishable
+  only after comparison (OQ-51).
+- **No submission without explicit authorisation.**

@@ -55,3 +55,16 @@ re-checked (do not cite until checked) · ❌ not found.
 | **Unresolved questions** | Whether any MH design survives QFT and QG (L13 says no for acceleration schemes); the energy accounting of finite time-dilation speed-ups for *reusable, bidirectional, continuously communicating* systems; communication-limited regimes. |
 | **Potentially original DNUM contributions (narrow; novelty unconfirmed)** | (i) Suspension equivalence for one-way acceleration with explicit latency (E31-B). (ii) Cost table across routes to a clock ratio D (E31-A) — **narrowed in CP09**: the Kerr-ISCO / SMBH route to high dilation without high acceleration is in Reiss & Feng 2025 (L20); only the explicit cost comparison may be new. (iii) Uplink starvation and the autonomy ratio ≥ D (E31-C, D). (iv) The external-dose counterexample to slow-clock preservation (E31-E). (v) A three-role mass-feasibility map for synthetic holes, including the Schwinger positioning bound (E32). (vi) The concealment ceiling P ≤ 4σT⁴⟨A_sh⟩ in a Fermi population model (E33). Each could be folklore or implicit in L10–L13; a citation-graph review is needed before any claim. |
 | **Claims abandoned or narrowed** | **Abandon:** "a gravitational coprocessor raises intrinsic computational performance" (observer-relative only; E31-B). **Abandon:** "fast-clock regions" (no static clock runs faster than the asymptotic one under the strong energy condition). **Abandon:** synthetic micro black holes as clock domains (> 18 decades short; E32). **Narrow:** slow-clock preservation, to processes that cooling and shielding cannot suspend. **Narrow:** gravitational concealment as an explanation of Fermi silence (E33). |
+
+### CP11 additions (Directive 16; web-search level unless stated)
+| # | Source | Content relevant to DNUM | Used in | Status |
+|---|---|---|---|---|
+| L37 | Brady, Louko & Poisson 1991, PRD 44, 1891 | Static shell around a hole is radially stable only beyond a critical radius outside the photon sphere; stable shells satisfy σ > 2p | E46 | ✅ (search, abstract) |
+| L38 | Idrissov 2026, arXiv:2610.17629 | Exact causal radial-stability radius for a Minkowski–Schwarzschild thin shell — **closest prior art for E46-A** | E46 | 🟡 abstract only; OQ-51 |
+| L39 | Karageorgis & Stalker 2008; Andréasson 2008 | Sharp bounds 2m/r ≤ 8/9 (p + 2p_T ≤ ρ) and 0.963 (assignment to DEC unconfirmed) | E46-C context | 🟡 snippets disagree |
+| L40 | Leaver 1985, Proc. R. Soc. A 402, 285 | Continued-fraction QNMs | E48 | ✅ reproduced (0.37367 − 0.08896i) |
+| L41 | Ma et al. 2021, Nat. Commun., doi:10.1038/s41467-021-22706-y | One-hour coherent optical storage (¹⁵¹Eu:YSO AFC) | E48 baseline | ✅ (search, abstract) |
+| L42 | Poisson & Israel 1989, PRL 63, 1663; Barrabès, Israel & Poisson (rotating) | Mass inflation at the inner horizon | E51-B | ✅ (search) |
+| L43 | Popławski 2014 (arXiv:1410.3881); Desai & Popławski 2015 (arXiv:1510.08834); 2020 (arXiv:2008.02136) | Particle production at the torsion bounce; inflation-like expansion | E51 | 🟡 abstract level |
+| L44 | Smolin, astro-ph/9712189 and arXiv:0802.2997; PSR J0740+6620 (~2.08 M⊙) | CNS neutron-star mass test | E51-D | 🟡 secondary/encyclopedic |
+| L45 | Giovannetti et al. 2004 | Classical capacity of the pure-loss bosonic channel g(ηN) | E48 | ⚠️ recalled, not checked |
