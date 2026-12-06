@@ -99,3 +99,7 @@ re-checked (do not cite until checked) · ❌ not found.
 | L74 | Brady–Louko–Poisson 1991 thin-shell stability (β² criteria) | CL-147 | E95 | ⚠️ from memory; unread |
 | L75 | Frolov–Markov–Mukhanov 1989/90 limiting-curvature interiors; Hayward 2006; Borde 1997; Carballo-Rubio et al. (mass inflation in regular BHs) | CL-153 | E101 | ⚠️ from memory; unread |
 | L76 | Black holes as cold reservoirs / Landauer at T_H | E91-SCOPE | E99 | ⚠️ likely prior art; unread |
+| L77 | Inner-extremal regular black holes (Carballo-Rubio, Di Filippo, Liberati, Pacilio, Visser 2022) | CL-163 | E110 | ⚠️ from memory; unread — likely prior art for κ₋ = 0 construction |
+| L78 | Kerr capture cross-sections and photon capture angular momentum (Chandrasekhar; Bardeen 1973) | CL-154 | E102 C | ⚠️ standard; unread |
+| L79 | Collisionless (Einstein) shell stability | CL-158 | E105 | ⚠️ likely prior art; unread |
+| L80 | Radiator-mass optimisation for space power (T ∝ fourth root scaling) | CL-156 | E103 D | ⚠️ engineering standard; unread |

@@ -299,3 +299,17 @@ recoil repayment, is not modelled.
 **OQ-95 · Starved supermassive sinks**: can a supermassive host be enclosed and starved while its energy source is maintained, and what is the residual "dark nucleus" signature against natural RIAF populations?
 
 **OQ-96 · Inner-extremal interiors**: do κ₋ = 0 regular interiors permit a finite perturbation transfer operator from parent to child core?
+
+### CP21 additions (2026-12-06, Verification Order 06)
+
+- **OQ-89 (update)**: single-shell minimum 4/(5 ln 5) proved (E104 A); hybrid shell–envelope–shell search: see E104 verdict; collectively stable collisionless shells κ ≥ 0.773 (E105). Global value still open.
+- **OQ-95 (update)**: BZ powering needs only ~2e-15 Eddington inflow (E106); whether a magnetically arrested flow can be sustained at that rate is unknown. EHT rings exclude complete mm-opaque enclosures of M87* and Sgr A* (E108, memory-level).
+- **OQ-96 (update)**: power-law blueshift for n = 3 gives a bounded linear transfer (E110), but the minimal family violates ρ ≥ 0; open in richer families.
+
+**OQ-97 · Horizon-computing technology threshold**: is there any credible radiator technology with areal mass × (1 + lifetime/replacement) ≲ 1e-4 kg m⁻²? Only then can a sub-CMB reservoir beat conventional cold computing (CL-156).
+
+**OQ-98 · Inner-extremal NEC**: does any inner-extremal regular interior (beyond the minimal quartic family) satisfy ρ ≥ 0 and the NEC everywhere?
+
+**OQ-99 · Starved-flow physics**: can magnetically arrested inflow be sustained at Ṁ ~ 1e-15 Eddington, and what is its radiative signature?
+
+**OQ-100 · Calibrated attribution**: with a real black-hole mass function and Eddington-ratio distribution, what fraction of quiescent nuclei are naturally indistinguishable from enclosed sinks?

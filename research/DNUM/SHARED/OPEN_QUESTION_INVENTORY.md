@@ -86,3 +86,14 @@ value × tractability, ranked 1 (highest) to 3. "Result" cites the experiment th
 | OQ-88 | Family proof (E96 D) |
 | OQ-89 | 0.354–0.497 (E94) |
 | OQ-91 | Stiff modes resolved; shells; clusters (E95) |
+
+## CP21 status updates (2026-12-06, Verification Order 06)
+| Q | Update |
+|---|---|
+| OQ-89 | Single-shell 4/(5 ln 5) proved; hybrid search E104; collective-stability restriction κ ≥ 0.773 (E105) |
+| OQ-95 | Inflow requirement ~2e-15 Eddington (E106); EHT occultation constraint (E108); → OQ-99, OQ-100 |
+| OQ-96 | Partially advanced (E110); → OQ-98 |
+| OQ-97 | New (E103) |
+| OQ-98 | New (E110) |
+| OQ-99 | New (E106) |
+| OQ-100 | New (E108) |

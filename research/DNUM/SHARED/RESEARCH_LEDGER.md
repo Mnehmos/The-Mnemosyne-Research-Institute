@@ -103,3 +103,5 @@
 | 2026-12-06 | USER | DNUM Principal Research Checkpoint 05 + Verification Order 05 received; archived `PRINCIPAL/DNUM-Principal-Research-Checkpoint-05.md` |
 | 2026-12-06 | CLAUDE | E93–E101; CL-145–153; errata E88-LBL, E91-SCOPE; κ_DEC ≤ 0.497; enclosure sink bound; P02 draft v0.1; C20 audit; OQ-94–96 opened |
 | 2026-12-06 | CLAUDE | CLAUDE-DNUM Checkpoint 20 published (no submission) |
+| 2026-12-06 | USER | DNUM Principal Research Checkpoint 06 + Verification Order 06 received; archived `PRINCIPAL/DNUM-Principal-Research-Checkpoint-06.md` |
+| 2026-12-06 | CLAUDE | E102–E111; CL-154–163; errata CL-152-SCOPE, CL-153-NARROW, E100-CAV, CL127-MIN; P02 manuscript v0.2; C21 audit; OQ-97–100 opened |

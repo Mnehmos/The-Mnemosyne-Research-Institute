@@ -60,7 +60,7 @@ Along any solution of (2.1), Ġ := dΦ/ds − L = Φ_x (u − x) + Φ_z ż − L
 
   A = k/(2σ³) > 0,  C = x β(x),  β := −b′ = (−8σ³ + 11√2 σ² − 8σ + √2)/(8σ³).
 
-- **β > 0 on (0, 1]:** the cubic −8σ³ + 11√2σ² − 8σ + √2 has no root in (0, 1] (exact root isolation; minimum 0.1768 at σ = 1; interval arithmetic lower bound 0.174). Hence C ≥ 0 and in vacuum (u = z = v = 0) Ġ = xβ ≥ 0.
+- **β > 0 on (0, 1]:** the cubic −8σ³ + 11√2σ² − 8σ + √2 has no root in (0, 1] (exact root isolation; minimum √2/8 ≈ 0.1768 at σ = √2/4 — *erratum 2026-12-06: earlier text said 'at σ = 1', where h = 12√2 − 16 ≈ 0.971*; interval arithmetic lower bound 0.174). Hence C ≥ 0 and in vacuum (u = z = v = 0) Ġ = xβ ≥ 0.
 - **z = +t:** 4AC − B₊² = σ²(1 − σ²)(√2σ − 1)²/(2σ⁶) ≥ 0. So the quadratic is non-negative for all t.
 - **z = −t:** σ³B₋ = σ³ + (√2/4)σ² + σ − √2/4, which is ≥ 0 for σ ≥ σ₁ = 0.29644 (single root). For σ < σ₁ the linear coefficient is negative but 4AC − B₋² = σ²(1 − 7σ² − 2σ⁴)/(2σ⁶) ≥ 0 for σ ≤ σ₂ = 0.37075. Since σ₁ < σ₂ the two cases cover (0, 1]; a quadratic with A > 0, C ≥ 0 and either B ≥ 0 or non-negative discriminant condition is ≥ 0 on t ≥ 0.
 
@@ -89,3 +89,10 @@ The integrand Ġ vanishes only at x = ½, z = u = v = ½, the self-similar stiff
 - The proof uses the tangential DEC (Step 1) and the boundary conditions (§5) essentially. PR03's pointwise obstruction shows that the radial DEC alone is insufficient.
 - **Failed approach (methodological warning).** A Hamilton–Jacobi–Bellman value-function computation (E83 G) produced a spurious positive value from grid cutoff and interpolation. A coarse direct-collocation optimisation for OQ-89 (E87 C) likewise produced inadmissible "optima". Numerical optimal control near x → 1 must be validated by accurate re-integration.
 - **Prior art.** Snippet-level only: Buchdahl (1959), Ivanov (2002, anisotropic surface-redshift bounds), Andréasson (2006/2008, shells and anisotropic Buchdahl bounds), Karageorgis & Stalker (2008), Visser 2003 (gr-qc/0306038, central redshift). Full texts were not reachable (arxiv.org blocked by network policy). **No novelty claim is made.**
+
+
+## 9 Errata and supersession (2026-12-06, CP21)
+
+- §4 location of the minimum of the β cubic corrected (value unchanged). The analytic version (h′ roots √2/4 and 2√2/3) is in `PREPRINTS/P02/P02_manuscript_v0.2_PRIVATE.md` §6.
+- §6 smoothing argument superseded by the exact Israel-junction lemma (E93; P02 v0.2 Lemma 3).
+- §7 sharpness now has an exact analytic construction (E111; P02 v0.2 Proposition 4). κ upper bound is 4/(5 ln 5) (CL-146), not 0.570.

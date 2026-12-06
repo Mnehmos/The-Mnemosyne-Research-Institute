@@ -158,3 +158,14 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E100 | Transfer operators (det T = 1) and identifiability across five bounce models | `CLAUDE/EXPERIMENTS/E100_transfer_operators_identifiability.py` | — | `DATA/E100_transfer_operators_identifiability.json` | complete |
 | E101 | Parent–child geometry: NEC criterion, FMM matching, Hayward inner horizon, inheritance count | `CLAUDE/EXPERIMENTS/E101_parent_child_geometry.py` | — | `DATA/E101_parent_child_geometry.json` | complete |
 | T-CP20 | Regression tests for E93–E101 (10 new) | `TESTS/test_cp20_regressions.py` | — | — | see CP20 |
+| E102 | Entropy-sink reconciliation: PR06 widgets, Class I/II, Tolman vs local T, static DEC enclosures, Kerr, étendue, environment, attainable fraction | `CLAUDE/EXPERIMENTS/E102_entropy_sink_reconciliation.py` | — | `DATA/E102_entropy_sink_reconciliation.json` | complete |
+| E103 | Horizon computing: erasure bound, area efficiency, optimal T*, matched lifecycle Monte Carlo | `CLAUDE/EXPERIMENTS/E103_horizon_computing_lifecycle.py` | — | `DATA/E103_horizon_computing_lifecycle.json` | complete |
+| E104 | κ_DEC = 4/(5 ln 5) conjecture: single-shell proof + hybrid shell–envelope–shell counterexample search | `CLAUDE/EXPERIMENTS/E104_kappa_conjecture_hybrid.py` | — | `DATA/E104_kappa_conjecture_hybrid.json` | complete |
+| E105 | Collisionless thin shells: test-particle vs collective radial stability | `CLAUDE/EXPERIMENTS/E105_collective_vs_test_particle.py` | — | `DATA/E105_collective_vs_test_particle.json` | complete |
+| E106 | Specialised industrial networks with separate ledgers | `CLAUDE/EXPERIMENTS/E106_specialized_networks.py` | — | `DATA/E106_specialized_networks.json` | complete |
+| E107 | Host evolution and closure (M, J, area, entropy) | `CLAUDE/EXPERIMENTS/E107_host_evolution_closure.py` | — | `DATA/E107_host_evolution_closure.json` | complete |
+| E108 | Dark infrastructure attribution | `CLAUDE/EXPERIMENTS/E108_dark_infrastructure_attribution.py` | — | `DATA/E108_dark_infrastructure_attribution.json` | complete |
+| E109 | Inheritance inverse problem: exact asymptotic matching, Fisher identifiability | `CLAUDE/EXPERIMENTS/E109_inheritance_inverse_problem.py` | — | `DATA/E109_inheritance_inverse_problem.json` | complete |
+| E110 | Correction of inheritance statement; degenerate inner horizons | `CLAUDE/EXPERIMENTS/E110_degenerate_inner_horizons.py` | — | `DATA/E110_degenerate_inner_horizons.json` | complete |
+| E111 | P02 calibration coefficients and analytic sharpness construction | `CLAUDE/EXPERIMENTS/E111_P02_calibration_and_sharpness.py` | — | `DATA/E111_P02_calibration_and_sharpness.json` | complete |
+| T-CP21 | Regression tests for E102–E111 (9 new) | `TESTS/test_cp21_regressions.py` | — | — | see CP21 |

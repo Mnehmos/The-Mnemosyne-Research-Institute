@@ -90,3 +90,8 @@ not be shown in the mobile app. This needs the user's action in the environment 
 | 41 | Frolov, Markov & Mukhanov 1989/1990; Hayward 2006; Borde 1997; Carballo-Rubio et al. 2018/2022 | E101 | Blocked (arXiv) |
 | 42 | Black-hole-as-cold-reservoir computing literature (e.g. Bekenstein; Opatrný et al.) | E99 novelty | Blocked |
 | 43 | Friedman, Ipser & Sorkin 1988 (turning-point theorem) | E95 A | Blocked |
+| 44 | EHT Collaboration 2019 (M87*), 2022 (Sgr A*) ring images | E108 occultation argument | Blocked (arXiv) |
+| 45 | Black-hole mass function and Eddington-ratio distribution (e.g. Kelly & Shen; Aird et al.) | E108 attribution baseline | Blocked |
+| 46 | Inner-extremal regular black holes (Carballo-Rubio et al. 2022) | E110 / CL-163 novelty | Blocked (arXiv) |
+| 47 | Price 1972 late-time tails; Poisson & Israel 1990 mass inflation | E110 exponents | Blocked (arXiv) |
+| 48 | Radiation-energy densities in galactic nuclei (observational) | E102 E environment | Blocked |
