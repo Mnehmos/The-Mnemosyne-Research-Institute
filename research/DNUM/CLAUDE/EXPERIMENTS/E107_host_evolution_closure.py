@@ -15,6 +15,9 @@ Closure checks: (i) M(t) - M0 = Int (P_w - P_ext + E_isco Mdot c^2) dt / c^2; (i
 area from (M, J) equals the integrated area; (iv) no double counting: extracted energy is a HOST-RESOURCE ledger entry;
 the sink capacity is not energy.
 Operational: capacity ∝ M^2 <A>(a)/<A>(a0) (E102 Kerr table); prograde/retrograde ISCO for swarm placement.
+ERRATUM (2026-12-06, post-CP21, raised in Principal Research Synthesis 07): v1 integrated the absolute state (M, J). For a
+1e9 Msun host the 1-Gyr change is dM/M ~ 2e-14 (~80 ulp), so LSODA round-off inflated the sink-only deposit to 5.945 Mearth
+instead of P t/c^2 = 5.879 Mearth (+1.1%). v2 integrates the offsets (M - M0, J - J0) with per-component atol (1e-22 of the scale). v1 output kept as DATA/E107_..._v1_roundoff.json.
 Output: DATA/E107_host_evolution_closure.json
 """
 import json, os, platform
@@ -41,8 +44,10 @@ def run(name, Msol, a0, P_ext, P_w, eps, lam_edd, years):
     M0 = G * Msol * Msun / c**2
     Pg = lambda P: P * G / c**5              # W -> dimensionless dM/dt in metres per metre (geometrized)
     LEdd = 1.26e31 * Msol
-    def rhs(t, y):                           # t in metres (ct), y = [M, J, A_integrated]
-        M, J, Aint = y
+    J0 = a0 * M0**2
+
+    def rhs(t, y):                           # t in metres (ct), y = [M - M0, J - J0, A_integrated] (offsets: see ERRATUM)
+        M, J, Aint = M0 + y[0], J0 + y[1], y[2]
         a = min(max(J / M**2, 0.0), 0.999)
         k = kerr(M, a)
         dM_ext = -Pg(P_ext)
@@ -60,10 +65,11 @@ def run(name, Msol, a0, P_ext, P_w, eps, lam_edd, years):
         dA = 8 * np.pi * (dM - k["Om"] * dJ) / k["kap"]
         return [dM, dJ, dA]
     T = years * yr * c
-    y0 = [M0, a0 * M0**2, kerr(M0, a0)["A"]]
+    y0 = [0.0, 0.0, kerr(M0, a0)["A"]]
     ts = np.linspace(0, T, 401)
-    sol = solve_ivp(rhs, (0, T), y0, t_eval=ts, rtol=1e-12, atol=1e-30 * M0 + 1e-300, method="LSODA")
-    M, J, Aint = sol.y
+    sol = solve_ivp(rhs, (0, T), y0, t_eval=ts, rtol=1e-12, atol=[1e-22 * M0, 1e-22 * M0**2, 1e-22 * y0[2]], method="LSODA")
+    dMs, dJs, Aint = sol.y
+    M, J = M0 + dMs, J0 + dJs
     a = J / M**2
     Afrom = np.array([kerr(m, aa)["A"] for m, aa in zip(M, a)])
     dA_steps = np.diff(Afrom)
@@ -71,8 +77,8 @@ def run(name, Msol, a0, P_ext, P_w, eps, lam_edd, years):
     E0, _ = isco_EL(a0)
     expect_dM = (P_w - P_ext) * years * yr / c**2 + Mdot * E0 * years * yr       # kg (E at a0: first-order)
     return dict(name=name, M0_Msun=Msol, a0=a0, P_ext_W=P_ext, P_w_W=P_w, eps=eps, eddington_ratio=lam_edd, years=years,
-                a_final=float(a[-1]), dM_kg=float((M[-1] - M0) * c**2 / G), expected_dM_kg_first_order=float(expect_dM),
-                dM_Mearth=float((M[-1] - M0) * c**2 / G / Mearth), frac_dM=float((M[-1] - M0) / M0),
+                a_final=float(a[-1]), dM_kg=float(dMs[-1] * c**2 / G), expected_dM_kg_first_order=float(expect_dM),
+                dM_Mearth=float(dMs[-1] * c**2 / G / Mearth), frac_dM=float(dMs[-1] / M0),
                 area_consistency=float(np.max(np.abs(Afrom - Aint) / Afrom)), min_dA_step=float(dA_steps.min()),
                 area_monotone=bool(dA_steps.min() >= -1e-12 * Afrom[0]),
                 capacity_change=float((M[-1] / M0)**2 * cap_of(a[-1]) / cap_of(a0) - 1),

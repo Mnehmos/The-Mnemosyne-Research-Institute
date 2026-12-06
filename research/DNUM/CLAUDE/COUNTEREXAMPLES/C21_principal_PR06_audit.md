@@ -159,7 +159,7 @@ Reversible conventional computing beats irreversible horizon computing in 100 % 
 - Spin reservoirs:
   - Sgr A*-like (a = 0.9): 1.2×10⁵³ J, lasting 3×10¹⁹ yr at 10²⁶ W;
   - 10 M☉ (a = 0.9): 2.7×10⁴⁷ J, lasting 8×10¹³ yr.
-- A sink only (10⁹ M☉) gains 5.95 M⊕ per Gyr, with a capacity change of 4×10⁻¹⁴.
+- A sink only (10⁹ M☉) gains ~~5.95~~ **5.879** M⊕ per Gyr (erratum CL-160-ERR, C22-2: the v1 value carried a 1.1 % floating-point round-off), with a capacity change of 4×10⁻¹⁴.
 - A full-sphere swarm must lie outside the retrograde ISCO (8.7 r_g at a = 0.9).
 - At 10³⁶ W the spin changes by 0.0014 per Gyr.
 
@@ -171,7 +171,7 @@ Reversible conventional computing beats irreversible horizon computing in 100 % 
 - **Occultation.** The EHT has imaged 1.3 mm rings around M87* and Sgr A* (recalled from memory; not recovered). Neither host can carry a complete mm-opaque enclosure, at any radius. Enclosures transparent at mm but opaque in the infrared are not excluded by this argument.
 - **Secular mass gain.** Deposited mass is 10⁻⁷–10⁻⁵ of natural inflow, so it is not an attribution channel.
 - **Lensing.** The swarm masses are negligible.
-- **Contrast.** A 10²⁶ W industry is 10⁻¹⁰–10⁻¹² of its host galaxy's luminosity. Galaxy-integrated searches cannot detect it whether hidden or not, so concealment is not needed to explain extragalactic non-detection.
+- **Contrast.** A 10²⁶ W industry is 10⁻¹⁰–10⁻¹² of its host galaxy's luminosity. Galaxy-integrated searches cannot detect it whether hidden or not, so concealment is not needed to explain extragalactic non-detection. *[Superseded, CL-161-ERR / C22-1: true only for bolometric galaxy-integrated photometry; spectral-contrast, spatially resolved and time-domain detection were not modelled and are not excluded.]*
 - **Attribution needs a calibrated natural baseline**, an Eddington-ratio distribution at fixed mass and environment, which was not recovered. The population fractions in E108 G use placeholder distributions and are illustrative only.
 
 ## C21-8 Geometric information inheritance (item 8, E109)

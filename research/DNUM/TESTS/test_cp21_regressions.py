@@ -59,7 +59,7 @@ def test_E107_closure():
     for r in d["rows"]:
         assert r["area_monotone"] and r["area_consistency"] < 1e-9
     r = [x for x in d["rows"] if x["name"].startswith("1e9 Msun, sink only (energy")][0]
-    assert r["dM_Mearth"] == pytest.approx(5.88, rel=0.02)
+    assert r["dM_Mearth"] == pytest.approx(1e26 * 1e9 * 3.15576e7 / 2.99792458e8**2 / 5.9722e24, rel=1e-9)   # CL-160-ERR: v1 gave 5.945
 
 
 def test_E109_asymptotic_matching():

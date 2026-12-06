@@ -103,3 +103,4 @@ re-checked (do not cite until checked) · ❌ not found.
 | L78 | Kerr capture cross-sections and photon capture angular momentum (Chandrasekhar; Bardeen 1973) | CL-154 | E102 C | ⚠️ standard; unread |
 | L79 | Collisionless (Einstein) shell stability | CL-158 | E105 | ⚠️ likely prior art; unread |
 | L80 | Radiator-mass optimisation for space power (T ∝ fourth root scaling) | CL-156 | E103 D | ⚠️ engineering standard; unread |
+| L81 | Semiclassical instabilities of inner-extremal configurations (principal-supplied, PRS07; 2026 dynamical-geometry paper) | CL-163 | E110, E120 | ⚠️ principal-reported; unread. Strengthens: no mass inflation is necessary, not sufficient |
