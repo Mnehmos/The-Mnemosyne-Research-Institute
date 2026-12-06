@@ -111,3 +111,5 @@
 | 2026-12-06 | CLAUDE | E104 run 3: free-family seeds 2, 3 find κ = 0.494202 < 4/(5 ln 5); confirmed by E112b and E112c (Einstein tensor) and a strict-interior certificate κ = 0.494524 — conjecture refuted numerically (CL-166) |
 | 2026-12-06 | USER | DNUM Principal Research Synthesis 08 + Supplemental VO07A received; archived `PRINCIPAL/DNUM-Principal-Research-Checkpoint-08.md` |
 | 2026-12-06 | CLAUDE | PRS08 intake (C23): E112d closed form verified (CL-167); E112e/f constant-compactness optimum and 3-layer improvement to 0.4941679 (CL-168); E113b barotropic acausality flag (CL-169); "unresolved, not inadmissible" wording erratum; Bondi prior art L82/MS 51; OQ-102 opened |
+| 2026-12-06 | USER | DNUM Principal Research Synthesis 09 received (three limits; Gravitational Materials Science tract E122–E126 proposed); archived `PRINCIPAL/DNUM-Principal-Research-Checkpoint-09.md` |
+| 2026-12-06 | CLAUDE | PRS09 intake (C24): arithmetic confirmed; three-limit tagging adopted (CL-168-QUAL); E119 part 1 (CL-170, CL-171) and E120 part 1 (CL-172, rejected mechanism); OQ-103, OQ-104; L83, L84; MS 52–53 |

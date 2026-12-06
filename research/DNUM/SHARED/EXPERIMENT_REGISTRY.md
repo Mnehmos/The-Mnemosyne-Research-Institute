@@ -182,3 +182,6 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E112f-ext | Seeds 4–11 for n = 3, 4 layers (convergence check) | `CLAUDE/EXPERIMENTS/E112f_extended_seeds.py` | — | `DATA/E112f_extended_seeds.json` | complete: multimodal, not converged |
 | E113b | Profile-gradient sound-speed (barotropic causality) diagnostic of counterexamples | `CLAUDE/EXPERIMENTS/E113b_profile_causality.py` | — | `DATA/E113b_profile_causality.json` | first pass: flagged |
 | T-CP23 | Regression tests E112d/e/f, E113b | `TESTS/test_cp23_regressions.py` | — | — | 5 pass; suite 177 |
+| E119 p1 | Backreaction (sub-Hubble energy ratio) and anisotropy growth of the E109 bounce transfer; amplification-vs-isotropy map | `CLAUDE/EXPERIMENTS/E119_bounce_backreaction.py` | — | `DATA/E119_bounce_backreaction.json` | complete (part 1) |
+| E120 p1 | Effective (EC/LQC-type) bounce of an OS dust star: roots + quadrature, ODE cross-check, conversion test, criteria C1–C4 | `CLAUDE/EXPERIMENTS/E120_effective_bounce_collapse.py` | — | `DATA/E120_effective_bounce_collapse.json` | complete (part 1): rejected |
+| T-CP24 | Regression tests E119, E120 | `TESTS/test_cp24_regressions.py` | — | — | 4 pass; suite 181 |

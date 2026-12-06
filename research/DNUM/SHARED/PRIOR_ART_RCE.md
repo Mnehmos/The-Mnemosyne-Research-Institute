@@ -105,3 +105,5 @@ re-checked (do not cite until checked) · ❌ not found.
 | L80 | Radiator-mass optimisation for space power (T ∝ fourth root scaling) | CL-156 | E103 D | ⚠️ engineering standard; unread |
 | L81 | Semiclassical instabilities of inner-extremal configurations (principal-supplied, PRS07; 2026 dynamical-geometry paper) | CL-163 | E110, E120 | ⚠️ principal-reported; unread. Strengthens: no mass inflation is necessary, not sufficient |
 | L82 | Bondi 1964 massive spheres; anisotropic-sphere maximum-redshift bounds (Ivanov 2002 and successors) | CL-166–168 | E112d/e/f | ⚠️ principal-flagged; from memory; unread. Different objective (proper mass per ln-redshift from a flat cavity, with shells), but overlap likely. Blocks any novelty claim |
+| L83 | EC spin-fluid and LQC-type effective bounces of collapsing matter; black-to-white-hole transitions; white-hole instability | CL-172 | E120 | ⚠️ recalled; unread |
+| L84 | Matter bounce (scale-invariant from matter contraction; Wands duality) and its anisotropy instability; ekpyrotic w > 1 isotropisation | CL-170, CL-171 | E119 | ⚠️ recalled; unread — CL-171 likely known |
