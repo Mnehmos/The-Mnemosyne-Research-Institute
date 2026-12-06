@@ -165,7 +165,31 @@ Reversible conventional computing beats irreversible horizon computing in 100 % 
 
 ## C21-8 Geometric information inheritance (item 8, E109)
 
-(E109_RESULT)
+**Exact asymptotic matching (Hankel solutions in the asymptotic power-law phases)** for the five E100 bounce models.
+
+| Model | max abs(abs(α)² − abs(β)² − 1) | max relative dependence on matching time | abs(β)² at k = 0.032 | E100 value |
+|---|---|---|---|---|
+| S | 2.5×10⁻¹¹ | 1.1×10⁻⁶ | 5.300 | 5.300 |
+| W | 7.4×10⁻¹¹ | 1.3×10⁻⁵ | 2.501 | 2.501 |
+| R | 1.9×10⁻¹¹ | 2.9×10⁻⁷ | 427.9 | 427.9 |
+| M | 3.7×10⁻⁹ | 1.2×10⁻⁶ | 3.0663×10⁷ | 3.0656×10⁷ |
+| X | 8.1×10⁻⁹ | 1.3×10⁻⁴ | 58.41 | 58.41 |
+
+Model M's low-k values are genuine (erratum E100-CAV). PR06's figure should be redrawn with model M included.
+
+**Identifiability** (Fisher information, 1 % noise on the output spectrum; a phase noise of 0.05 rad where abs(β)² > 10⁻²; 21 k-values plus the bounce parameters w and p):
+
+| Information used | Model S rank | Model M rank | σ(w), σ(p) in S | σ(w), σ(p) in M |
+|---|---|---|---|---|
+| Parametric pre-bounce spectrum (A, n_s) + output spectrum | 4 of 4 | 4 of 4 | 0.0056, 0.0009 | 0.0013, 0.0001 |
+| Free pre-bounce spectrum + output spectrum | 21 of 23 | 21 of 23 | unidentifiable | unidentifiable |
+| Free pre-bounce spectrum + output spectrum + phase arg(αβ) | 23 of 23 | 23 of 23 | 0.058, 0.0055 | 0.0098, 0.0006 |
+
+- With a free pre-bounce spectrum, the output power spectrum alone cannot identify the bounce parameters. The rank deficit is exactly 2, so (w, p) are fully absorbed.
+- A parametric prior on the initial spectrum, or phase-coherent observables, restores identifiability in these models. The phases are not directly observable for a random-phase classical ensemble; they matter only for squeezed-state (quantum-coherent) observables.
+- Gaussianity is preserved by linear symplectic transfer, so non-Gaussianity probes interactions rather than the transfer operator T_θ.
+- Scalar–tensor cross-correlations vanish for decoupled linear sectors. Anisotropic coupling was not computed.
+- **Reversibility does not imply observational recoverability.** What can be recovered depends on priors about the pre-bounce state.
 
 ## C21-9 Parent–child cosmology (item 9, E110)
 
