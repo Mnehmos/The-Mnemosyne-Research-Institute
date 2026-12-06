@@ -1,0 +1,307 @@
+{
+ "experiment": "E99",
+ "python": "3.13.18",
+ "A_matter_terminated": {
+  "floor": "T_hw >= T_cold,inf/N; refrigeration >= k T_cold,inf ln2 per bit",
+  "examples": {
+   "open sky (CMB + stars)": 2.7255,
+   "inside a matter shell (cavity)": "wall temperature at infinity",
+   "near a 600 K hub": 600.0
+  },
+  "verdict": "E91 holds for matter- or CMB-terminated channels, directional or not"
+ },
+ "B_horizon_channel": {
+  "rows": [
+   {
+    "M_Msun": 10,
+    "T_H_K": 6.168677824358304e-09,
+    "T_inf_K": 2.7255,
+    "P_sink_max_W": 231597.2379793904,
+    "bits_per_s_max": 8.879294195865154e+27,
+    "energy_per_bit_over_kTCMBln2": 1.0
+   },
+   {
+    "M_Msun": 10,
+    "T_H_K": 6.168677824358304e-09,
+    "T_inf_K": 1.0,
+    "P_sink_max_W": 4197.093364833132,
+    "bits_per_s_max": 4.385709752147528e+26,
+    "energy_per_bit_over_kTCMBln2": 0.36690515501742804
+   },
+   {
+    "M_Msun": 10,
+    "T_H_K": 6.168677824358304e-09,
+    "T_inf_K": 0.1,
+    "P_sink_max_W": 0.4197093364833133,
+    "bits_per_s_max": 4.385709752147529e+23,
+    "energy_per_bit_over_kTCMBln2": 0.03669051550174281
+   },
+   {
+    "M_Msun": 10,
+    "T_H_K": 6.168677824358304e-09,
+    "T_inf_K": 0.01,
+    "P_sink_max_W": 4.197093364833132e-05,
+    "bits_per_s_max": 4.385709752147528e+20,
+    "energy_per_bit_over_kTCMBln2": 0.0036690515501742803
+   },
+   {
+    "M_Msun": 4000000.0,
+    "T_H_K": 1.5421694560895758e-14,
+    "T_inf_K": 2.7255,
+    "P_sink_max_W": 3.7055558076702456e+16,
+    "bits_per_s_max": 1.4206870713384243e+39,
+    "energy_per_bit_over_kTCMBln2": 1.0
+   },
+   {
+    "M_Msun": 4000000.0,
+    "T_H_K": 1.5421694560895758e-14,
+    "T_inf_K": 1.0,
+    "P_sink_max_W": 671534938373301.1,
+    "bits_per_s_max": 7.017135603436045e+37,
+    "energy_per_bit_over_kTCMBln2": 0.36690515501742804
+   },
+   {
+    "M_Msun": 4000000.0,
+    "T_H_K": 1.5421694560895758e-14,
+    "T_inf_K": 0.1,
+    "P_sink_max_W": 67153493837.33012,
+    "bits_per_s_max": 7.017135603436044e+34,
+    "energy_per_bit_over_kTCMBln2": 0.03669051550174281
+   },
+   {
+    "M_Msun": 4000000.0,
+    "T_H_K": 1.5421694560895758e-14,
+    "T_inf_K": 0.01,
+    "P_sink_max_W": 6715349.383733011,
+    "bits_per_s_max": 7.017135603436044e+31,
+    "energy_per_bit_over_kTCMBln2": 0.0036690515501742803
+   },
+   {
+    "M_Msun": 1000000000.0,
+    "T_H_K": 6.168677824358302e-17,
+    "T_inf_K": 2.7255,
+    "P_sink_max_W": 2.3159723797939038e+21,
+    "bits_per_s_max": 8.879294195865153e+43,
+    "energy_per_bit_over_kTCMBln2": 1.0
+   },
+   {
+    "M_Msun": 1000000000.0,
+    "T_H_K": 6.168677824358302e-17,
+    "T_inf_K": 1.0,
+    "P_sink_max_W": 4.1970933648331325e+19,
+    "bits_per_s_max": 4.3857097521475286e+42,
+    "energy_per_bit_over_kTCMBln2": 0.36690515501742804
+   },
+   {
+    "M_Msun": 1000000000.0,
+    "T_H_K": 6.168677824358302e-17,
+    "T_inf_K": 0.1,
+    "P_sink_max_W": 4197093364833133.0,
+    "bits_per_s_max": 4.385709752147528e+39,
+    "energy_per_bit_over_kTCMBln2": 0.03669051550174281
+   },
+   {
+    "M_Msun": 1000000000.0,
+    "T_H_K": 6.168677824358302e-17,
+    "T_inf_K": 0.01,
+    "P_sink_max_W": 419709336483.31323,
+    "bits_per_s_max": 4.3857097521475284e+36,
+    "energy_per_bit_over_kTCMBln2": 0.0036690515501742803
+   },
+   {
+    "M_Msun": 100000000000.0,
+    "T_H_K": 6.168677824358303e-19,
+    "T_inf_K": 2.7255,
+    "P_sink_max_W": 2.3159723797939032e+25,
+    "bits_per_s_max": 8.87929419586515e+47,
+    "energy_per_bit_over_kTCMBln2": 1.0
+   },
+   {
+    "M_Msun": 100000000000.0,
+    "T_H_K": 6.168677824358303e-19,
+    "T_inf_K": 1.0,
+    "P_sink_max_W": 4.197093364833131e+23,
+    "bits_per_s_max": 4.385709752147527e+46,
+    "energy_per_bit_over_kTCMBln2": 0.36690515501742804
+   },
+   {
+    "M_Msun": 100000000000.0,
+    "T_H_K": 6.168677824358303e-19,
+    "T_inf_K": 0.1,
+    "P_sink_max_W": 4.197093364833132e+19,
+    "bits_per_s_max": 4.385709752147527e+43,
+    "energy_per_bit_over_kTCMBln2": 0.03669051550174281
+   },
+   {
+    "M_Msun": 100000000000.0,
+    "T_H_K": 6.168677824358303e-19,
+    "T_inf_K": 0.01,
+    "P_sink_max_W": 4197093364833131.0,
+    "bits_per_s_max": 4.385709752147527e+40,
+    "energy_per_bit_over_kTCMBln2": 0.0036690515501742803
+   }
+  ],
+  "floor": "T_inf >= T_H",
+  "note": "reservoir effect; available at N ~ 1"
+ },
+ "C_leak_floor": [
+  {
+   "M_Msun": 4000000.0,
+   "e_eff": 0.001,
+   "R_over_rg": 10,
+   "T_inf_min_K": 0.6723652278812411
+  },
+  {
+   "M_Msun": 4000000.0,
+   "e_eff": 0.001,
+   "R_over_rg": 100,
+   "T_inf_min_K": 2.12620553960287
+  },
+  {
+   "M_Msun": 4000000.0,
+   "e_eff": 1e-06,
+   "R_over_rg": 10,
+   "T_inf_min_K": 0.11956532407673393
+  },
+  {
+   "M_Msun": 4000000.0,
+   "e_eff": 1e-06,
+   "R_over_rg": 100,
+   "T_inf_min_K": 0.3780987532586482
+  },
+  {
+   "M_Msun": 4000000.0,
+   "e_eff": 1e-09,
+   "R_over_rg": 10,
+   "T_inf_min_K": 0.0212620553960287
+  },
+  {
+   "M_Msun": 4000000.0,
+   "e_eff": 1e-09,
+   "R_over_rg": 100,
+   "T_inf_min_K": 0.06723652278812411
+  },
+  {
+   "M_Msun": 1000000000.0,
+   "e_eff": 0.001,
+   "R_over_rg": 10,
+   "T_inf_min_K": 0.6723652278812411
+  },
+  {
+   "M_Msun": 1000000000.0,
+   "e_eff": 0.001,
+   "R_over_rg": 100,
+   "T_inf_min_K": 2.12620553960287
+  },
+  {
+   "M_Msun": 1000000000.0,
+   "e_eff": 1e-06,
+   "R_over_rg": 10,
+   "T_inf_min_K": 0.11956532407673393
+  },
+  {
+   "M_Msun": 1000000000.0,
+   "e_eff": 1e-06,
+   "R_over_rg": 100,
+   "T_inf_min_K": 0.3780987532586482
+  },
+  {
+   "M_Msun": 1000000000.0,
+   "e_eff": 1e-09,
+   "R_over_rg": 10,
+   "T_inf_min_K": 0.0212620553960287
+  },
+  {
+   "M_Msun": 1000000000.0,
+   "e_eff": 1e-09,
+   "R_over_rg": 100,
+   "T_inf_min_K": 0.06723652278812411
+  },
+  {
+   "M_Msun": 100000000000.0,
+   "e_eff": 0.001,
+   "R_over_rg": 10,
+   "T_inf_min_K": 0.6723652278812411
+  },
+  {
+   "M_Msun": 100000000000.0,
+   "e_eff": 0.001,
+   "R_over_rg": 100,
+   "T_inf_min_K": 2.12620553960287
+  },
+  {
+   "M_Msun": 100000000000.0,
+   "e_eff": 1e-06,
+   "R_over_rg": 10,
+   "T_inf_min_K": 0.11956532407673393
+  },
+  {
+   "M_Msun": 100000000000.0,
+   "e_eff": 1e-06,
+   "R_over_rg": 100,
+   "T_inf_min_K": 0.3780987532586482
+  },
+  {
+   "M_Msun": 100000000000.0,
+   "e_eff": 1e-09,
+   "R_over_rg": 10,
+   "T_inf_min_K": 0.0212620553960287
+  },
+  {
+   "M_Msun": 100000000000.0,
+   "e_eff": 1e-09,
+   "R_over_rg": 100,
+   "T_inf_min_K": 0.06723652278812411
+  }
+ ],
+ "D_depth_limits": {
+  "static_shell": [
+   {
+    "eps": 1e-09,
+    "D_static_max": 1.000000002
+   },
+   {
+    "eps": 0.001,
+    "D_static_max": 1.0019980039900278
+   },
+   {
+    "eps": 0.1,
+    "D_static_max": 1.1832159566199232
+   },
+   {
+    "eps": 1.0,
+    "D_static_max": 2.23606797749979
+   }
+  ],
+  "ISCO_D": 1.4142135623730951,
+  "hovering_photon_rocket": {
+   "10": {
+    "kappa_m_s2": 1521247164715.2808,
+    "W_per_kg_at_inf": 4.5605842673552484e+20
+   },
+   "4e+06": {
+    "kappa_m_s2": 3803117.911788202,
+    "W_per_kg_at_inf": 1140146066838812.2
+   },
+   "1e+09": {
+    "kappa_m_s2": 15212.471647152806,
+    "W_per_kg_at_inf": 4560584267355.248
+   },
+   "1e+11": {
+    "kappa_m_s2": 152.12471647152807,
+    "W_per_kg_at_inf": 45605842673.55248
+   }
+  },
+  "verdict": "D >> 1 near a horizon needs active support at ~1e10-1e17 W per kg; static DEC support gives D <= sqrt5"
+ },
+ "E_preservation": {
+  "Ea_eV": 1.0,
+  "log10_rate_ratio_vs_300K": {
+   "30 K": -151.17667705745836,
+   "3 K": -1662.9434476320419,
+   "1 K": -5022.425160020004
+  },
+  "note": "cryogenic storage against a horizon sink suppresses Arrhenius degradation; this is a reservoir effect, not time dilation (E91: dilation raises external-time degradation)"
+ },
+ "verdict": "E91's floor is correct for every channel that terminates on matter or radiation in equilibrium, directional or selective. It does not extend to channels terminating on a horizon: there the floor is the Hawking temperature, and computing below k T_CMB ln 2 per bit is possible in principle with an enclosure around a black hole, at a capacity <= 108 pi sigma T^4 (GM/c^2)^2 and a leakage floor set by insulation. The gain comes from the cold reservoir, not from gravitational time dilation, which remains without intrinsic advantage."
+}

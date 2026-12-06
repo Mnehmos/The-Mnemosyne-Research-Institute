@@ -1,0 +1,306 @@
+{
+ "experiment": "E95",
+ "python": "3.13.18",
+ "A_stiff_zero_mode": {
+  "rows": [
+   {
+    "rho_c": 2.0,
+    "nodes": 0,
+    "outermost_node_a_over_A": null,
+    "dM": 0.011269745797681805,
+    "dA": 0.019291644381969064,
+    "M": 0.0813988848151896
+   },
+   {
+    "rho_c": 2.9,
+    "nodes": 0,
+    "outermost_node_a_over_A": null,
+    "dM": 0.00044650630439182186,
+    "dA": 0.0008220458353775786,
+    "M": 0.08510037500103304
+   },
+   {
+    "rho_c": 3.0,
+    "nodes": 0,
+    "outermost_node_a_over_A": null,
+    "dM": 9.125619542434588e-05,
+    "dA": 0.00016871090080528003,
+    "M": 0.08512669557187919
+   },
+   {
+    "rho_c": 3.05,
+    "nodes": 0,
+    "outermost_node_a_over_A": null,
+    "dM": -6.252197188933521e-05,
+    "dA": -0.0001158104318272792,
+    "M": 0.08512735328175633
+   },
+   {
+    "rho_c": 3.1,
+    "nodes": 0,
+    "outermost_node_a_over_A": null,
+    "dM": -0.00020246000127295771,
+    "dA": -0.0003757028617424132,
+    "M": 0.08512067395106455
+   },
+   {
+    "rho_c": 3.7,
+    "nodes": 0,
+    "outermost_node_a_over_A": null,
+    "dM": -0.0011695844686887256,
+    "dA": -0.0022049165503922837,
+    "M": 0.08465654668919953
+   },
+   {
+    "rho_c": 5.0,
+    "nodes": 0,
+    "outermost_node_a_over_A": null,
+    "dM": -0.001537712044225037,
+    "dA": -0.002938715152472904,
+    "M": 0.08277819867099714
+   },
+   {
+    "rho_c": 20.0,
+    "nodes": 1,
+    "outermost_node_a_over_A": 0.774875,
+    "dM": -0.000374679899883823,
+    "dA": -0.0006904489849995921,
+    "M": 0.07071055769820181
+   }
+  ],
+  "note": "dM and dA change sign together at rho_c/rho_s = 3.02 (= p_c/rho_s 2.02 in E88; E88/C19 labelled p_c as rho_c). xi(a) = dr/drho_c at fixed a has 0 nodes at the turning point (fundamental mode) and is not itself a node counter away from it."
+ },
+ "A2_sturm_count": {
+  "rows": [
+   {
+    "rho_c": 2.0,
+    "interior_nodes": 0,
+    "near_surface_node": 0,
+    "unstable_modes": 0
+   },
+   {
+    "rho_c": 2.9,
+    "interior_nodes": 0,
+    "near_surface_node": 0,
+    "unstable_modes": 0
+   },
+   {
+    "rho_c": 3.0,
+    "interior_nodes": 0,
+    "near_surface_node": 0,
+    "unstable_modes": 0
+   },
+   {
+    "rho_c": 3.05,
+    "interior_nodes": 0,
+    "near_surface_node": 1,
+    "unstable_modes": 1
+   },
+   {
+    "rho_c": 3.1,
+    "interior_nodes": 0,
+    "near_surface_node": 1,
+    "unstable_modes": 1
+   },
+   {
+    "rho_c": 3.7,
+    "interior_nodes": 0,
+    "near_surface_node": 1,
+    "unstable_modes": 1
+   },
+   {
+    "rho_c": 5.0,
+    "interior_nodes": 0,
+    "near_surface_node": 1,
+    "unstable_modes": 1
+   },
+   {
+    "rho_c": 20.0,
+    "interior_nodes": 1,
+    "near_surface_node": 0,
+    "unstable_modes": 1
+   },
+   {
+    "rho_c": 65.5,
+    "interior_nodes": 1,
+    "near_surface_node": 0,
+    "unstable_modes": 1
+   },
+   {
+    "rho_c": 137.6,
+    "interior_nodes": 1,
+    "near_surface_node": 1,
+    "unstable_modes": 2
+   },
+   {
+    "rho_c": 1000.0,
+    "interior_nodes": 2,
+    "near_surface_node": 0,
+    "unstable_modes": 2
+   },
+   {
+    "rho_c": 1000001.0,
+    "interior_nodes": 4,
+    "near_surface_node": 0,
+    "unstable_modes": 4
+   }
+  ],
+  "method": "Chandrasekhar zero-frequency equation (Pi u')' + Q u = 0; near the surface Pi \u221d (R - r), so u \u2248 A + B ln(R - r) and the flux Pi u' -> -cB: a final zero exists iff sign(u) != sign(Pi u') near R (it can lie exponentially close to R)."
+ },
+ "B_thin_shell": {
+  "rows": [
+   {
+    "x": 0.05,
+    "D": 1.0259783520851542,
+    "lnD": 0.02564664719377537,
+    "P_over_sigma": 0.006494588021287879,
+    "V1_check": 2.6298407895808336e-15,
+    "beta2_crit": 0.009847739473785058,
+    "stable_if": "beta2 > crit",
+    "causal_stable_exists": true,
+    "kappa": 0.9872856021994624,
+    "weighted_ratio": 0.35810649907750297
+   },
+   {
+    "x": 0.2,
+    "D": 1.118033988749895,
+    "lnD": 0.11157177565710492,
+    "P_over_sigma": 0.029508497187473517,
+    "V1_check": 7.494005416219805e-16,
+    "beta2_crit": 0.04647706143142269,
+    "stable_if": "beta2 > crit",
+    "causal_stable_exists": true,
+    "kappa": 0.9462322202753366,
+    "weighted_ratio": 0.3736433647232981
+   },
+   {
+    "x": 0.4,
+    "D": 1.2909944487358056,
+    "lnD": 0.2554128118829953,
+    "P_over_sigma": 0.07274861218395166,
+    "V1_check": -8.881784197001252e-16,
+    "beta2_crit": 0.12289217308260499,
+    "stable_if": "beta2 > crit",
+    "causal_stable_exists": true,
+    "kappa": 0.8825059678751508,
+    "weighted_ratio": 0.40062436228566256
+   },
+   {
+    "x": 0.6,
+    "D": 1.5811388300841895,
+    "lnD": 0.45814536593707744,
+    "P_over_sigma": 0.1452847075210474,
+    "V1_check": -0.0,
+    "beta2_crit": 0.2747125819586956,
+    "stable_if": "beta2 > crit",
+    "causal_stable_exists": true,
+    "kappa": 0.8022442117570242,
+    "weighted_ratio": 0.44070544282138674
+   },
+   {
+    "x": 0.7,
+    "D": 1.8257418583505536,
+    "lnD": 0.601986402162968,
+    "P_over_sigma": 0.20643546458763826,
+    "V1_check": 2.220446049250313e-16,
+    "beta2_crit": 0.42713025417628936,
+    "stable_if": "beta2 > crit",
+    "causal_stable_exists": true,
+    "kappa": 0.7513084030964451,
+    "weighted_ratio": 0.4705835701239831
+   },
+   {
+    "x": 0.8,
+    "D": 2.2360679774997902,
+    "lnD": 0.8047189562170505,
+    "P_over_sigma": 0.3090169943749476,
+    "V1_check": -0.0,
+    "beta2_crit": 0.7360679774997904,
+    "stable_if": "beta2 > crit",
+    "causal_stable_exists": true,
+    "kappa": 0.6869310089309533,
+    "weighted_ratio": 0.5146854429289726
+   },
+   {
+    "x": 0.85,
+    "D": 2.581988897471611,
+    "lnD": 0.9485599924429406,
+    "P_over_sigma": 0.39549722436790263,
+    "V1_check": 2.220446049250313e-16,
+    "beta2_crit": 1.0507865257150042,
+    "stable_if": "beta2 > crit",
+    "causal_stable_exists": false,
+    "kappa": 0.6459282177833517,
+    "weighted_ratio": 0.5473570914838988
+   },
+   {
+    "x": 0.9,
+    "D": 3.16227766016838,
+    "lnD": 1.151292546497023,
+    "P_over_sigma": 0.5405694150420949,
+    "V1_check": 1.1102230246251565e-16,
+    "beta2_crit": 1.6951952089055347,
+    "stable_if": "beta2 > crit",
+    "causal_stable_exists": false,
+    "kappa": 0.5939170161950929,
+    "weighted_ratio": 0.5952908924184397
+   },
+   {
+    "x": 0.92,
+    "D": 3.535533905932738,
+    "lnD": 1.2628643221541278,
+    "P_over_sigma": 0.6338834764831847,
+    "V1_check": 3.3306690738754696e-16,
+    "beta2_crit": 2.1891749225775117,
+    "stable_if": "beta2 > crit",
+    "causal_stable_exists": false,
+    "kappa": 0.5678815015552041,
+    "weighted_ratio": 0.6225830382307401
+   },
+   {
+    "x": 0.94,
+    "D": 4.082482904638629,
+    "lnD": 1.4067053583800178,
+    "P_over_sigma": 0.770620726159657,
+    "V1_check": -4.440892098500626e-16,
+    "beta2_crit": 3.0282646802823328,
+    "stable_if": "beta2 > crit",
+    "causal_stable_exists": false,
+    "kappa": 0.5367513681693867,
+    "weighted_ratio": 0.6586911772560219
+   },
+   {
+    "x": 0.96,
+    "D": 4.999999999999997,
+    "lnD": 1.6094379124340998,
+    "P_over_sigma": 0.9999999999999993,
+    "V1_check": 3.3306690738754696e-16,
+    "beta2_crit": 4.75,
+    "stable_if": "beta2 > crit",
+    "causal_stable_exists": false,
+    "kappa": 0.4970679476476896,
+    "weighted_ratio": 0.7112777886130456
+   }
+  ],
+  "best_causal_stable_DEC": {
+   "x": 0.8,
+   "kappa": 0.6869310089309533,
+   "weighted_ratio": 0.5146854429289726
+  },
+  "note": "V'(R0) = 0 confirms the junction pressure; V'' affine in beta^2",
+  "causal_stable_DEC_limit": {
+   "x": 0.8437418926294156,
+   "D": 2.529756498031095,
+   "kappa": 0.6515354144369597,
+   "weighted_ratio": 0.5426464667293727
+  }
+ },
+ "C_einstein_cluster": {
+  "alpha": "C/(2 - 2*C)",
+  "V2_at_circular": "2*L2*(3*C - 2)/(r**4*(C - 1))",
+  "stable_iff": "alpha < 1  <=>  C < 2/3",
+  "pt_over_rho": "C/(4(1-C)) = 1/2 at C = 2/3",
+  "lnD_per_efold": "C/(2(1-C)) < 1",
+  "note": "test-particle orbit stability in the self-consistent envelope; collective modes of the cluster not computed"
+ }
+}

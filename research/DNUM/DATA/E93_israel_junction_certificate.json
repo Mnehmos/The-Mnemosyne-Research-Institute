@@ -1,0 +1,69 @@
+{
+ "experiment": "E93",
+ "python": "3.13.18",
+ "A_symbolic": {
+  "J_minus_claim": "0",
+  "F_prime": "1",
+  "statement": "J = Delta x + (sqrt2/2)(s_hat - P_hat) exactly; surface DEC P <= sigma gives J >= Delta x",
+  "newtonian_check": "light shell around mass M: P/sigma = x/(4(1-x)) -> M/(2R) (hoop balance P = sigma G M/(2R))",
+  "light_shell_P_over_sigma": "-x/(4*x - 4)"
+ },
+ "B_numerical": {
+  "samples": 200000,
+  "violations": 0,
+  "min_J_minus_Delta_x": 2.1019897648567832e-07,
+  "note": "J - Delta x = (sqrt2/2)(s_hat - P_hat) >= 0; min ~ 0 at P = sigma"
+ },
+ "B_single_shell": {
+  "q_min": [
+   "1/5",
+   "1"
+  ],
+  "x_max": "24/25",
+  "D_max": 5,
+  "kappa_at_Dmax": 0.49706794764768947,
+  "weighted_ratio_at_Dmax": 0.7112777886130458
+ },
+ "C_classification": [
+  {
+   "item": "structure equations, integral identities",
+   "kind": "exact (symbolic, E86 A)"
+  },
+  {
+   "item": "v- and u-linearity, u-slope 1",
+   "kind": "exact (symbolic, E86 B)"
+  },
+  {
+   "item": "beta(sigma) > 0 on (0,1]",
+   "kind": "exact root isolation + interval certificate (E86 B)"
+  },
+  {
+   "item": "disc+ >= 0",
+   "kind": "exact factorisation"
+  },
+  {
+   "item": "disc- >= 0 on sigma <= 0.37075, B- >= 0 on sigma >= 0.29644",
+   "kind": "exact roots (algebraic) + interval certificate"
+  },
+  {
+   "item": "closed form b(x)",
+   "kind": "exact"
+  },
+  {
+   "item": "surface layers (OQ-90)",
+   "kind": "exact, Israel junction (E93 A); smoothing argument E86 D now redundant"
+  },
+  {
+   "item": "asymptotic sharpness of 2 sqrt2",
+   "kind": "analytic (equality state x = z = u = v = 1/2) + numerical family (E86 E)"
+  },
+  {
+   "item": "kappa bounds",
+   "kind": "lower bound exact; upper bounds from explicit admissible configurations (E94)"
+  },
+  {
+   "item": "stability of near-sharp stars",
+   "kind": "turning-point theorem + numerical zero mode (E95)"
+  }
+ ]
+}
