@@ -20,6 +20,12 @@ FAILED METHOD (run 1, 2026-12-06, aborted after 56 min): the Nelder-Mead polish 
 bounds; out-of-bounds parameters encode DEC-violating inner shells (zf > 1: kappa 0.33-0.42) or an "outer" shell inside the
 cavity (S < 0: kappa 0.29), i.e. spurious counterexamples, some below the proved bound 0.354. Fixed: evaluate() rejects
 out-of-bounds input and the polish is bounded. Regression test: test_E104_evaluator_rejects_out_of_bounds.
+FAILED METHOD (run 2, 2026-12-06, stopped after 3 h 02 min): the free, pressure and stiff jobs finished, but both tension jobs
+were still evaluating their INITIAL population after 160-183 min. Cause: the hard clamp v <= 0 for z > 0 makes the envelope
+ODE chatter across z = 0 (a sliding mode); RK45 crawls. pool.map held all results in memory, so the 7 finished jobs were lost.
+Run 3 fixes: (i) tension uses the Filippov sliding value v = min(u tanh V, (u+z)(x+z)/(4(1-x))) for z >= 0 (continuous
+limit of the clamp, DEC preserved since the min lies in [-u, u]); (ii) per-evaluation RHS budget (2e5 calls) -> rejected and
+tallied as unresolved, never a candidate; (iii) results written per job to DATA/E104_partial_run3.jsonl.
 Output: DATA/E104_kappa_conjecture_hybrid.json
 """
 import json, os, sys, platform, time
@@ -31,6 +37,14 @@ from scipy.optimize import differential_evolution, minimize
 from multiprocessing import Pool
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 K = 6
+RHS_BUDGET = 200000
+UNRESOLVED = [0]
+
+
+class _Budget(Exception):
+    pass
+
+
 KAPPA_SHELL = 4 / (5 * np.log(5))
 
 
@@ -82,19 +96,30 @@ def evaluate(p, family="free", rtol=1e-8, detail=False):
     if S > 1e-6:
         ss = np.linspace(0, S, K)
         Wf = CubicSpline(ss, lw); Vf = CubicSpline(ss, th)
+        cnt = [0]
+
         def rhs(s, y):
             x, z, lnN, M = y
             w = 1e-9 if family == "stiff" else np.exp(np.clip(Wf(s), -30, 5))
             u = abs(z) + w
             v = u * np.tanh(Vf(s))
-            if family == "tension" and z > 0:
-                v = min(v, 0.0)
+            one = 1 - x
+            if family == "tension" and z >= 0:
+                # Filippov sliding value on z = 0 (run 3 fix): the run-2 hard clamp v <= 0 for z > 0 chattered across z = 0.
+                # v_s makes dz/ds = 0; min(u tanh V, v_s) lies in [-u, u] and equals the convex combination of the two sides.
+                v = min(v, (u + z) * (x + z) / (4 * one))
             if family == "pressure" and z < 0:
                 v = max(v, 0.0)
-            one = 1 - x
+            cnt[0] += 1
+            if cnt[0] > RHS_BUDGET:
+                raise _Budget()
             return [u - x, 2 * v - (u + z) * (x + z) / (2 * one), (x + z) / (2 * one), 0.5 * u * np.exp(s) / np.sqrt(one)]
         hit = lambda s, y: 0.9995 - y[0]; hit.terminal = True
-        sol = solve_ivp(rhs, (0, S), [x1, z1, 0.0, 0.0], rtol=rtol, atol=1e-12, events=hit, max_step=S / 200)
+        try:
+            sol = solve_ivp(rhs, (0, S), [x1, z1, 0.0, 0.0], rtol=rtol, atol=1e-12, events=hit, max_step=S / 200)
+        except _Budget:
+            UNRESOLVED[0] += 1
+            return 10.0, None      # unresolved evaluation: rejected (never counted as a candidate), tallied per job
         if sol.status != 0:
             return 10.0, None
         xe, ze, lnNenv, Menv = sol.y[:, -1]
@@ -124,14 +149,14 @@ def bounds():
 def run(args):
     family, seed = args
     f = lambda p: evaluate(p, family)[0]
-    t0 = time.time()
+    t0 = time.time(); UNRESOLVED[0] = 0
     r = differential_evolution(f, bounds(), seed=seed, popsize=12, maxiter=150, tol=1e-10, polish=False, workers=1,
                                init="sobol", mutation=(0.5, 1.0), recombination=0.8)
     r2 = minimize(f, r.x, method="Nelder-Mead", bounds=bounds(), options=dict(maxiter=1500, xatol=1e-9, fatol=1e-12))
     best = r2.x if r2.fun < r.fun else r.x
     kap_fine, det = evaluate(best, family, rtol=1e-12, detail=True)
     return dict(family=family, seed=seed, kappa_search=float(min(r.fun, r2.fun)), kappa_fine=float(kap_fine), detail=det,
-                params=[float(v) for v in best], seconds=time.time() - t0)
+                params=[float(v) for v in best], seconds=time.time() - t0, unresolved_evaluations=UNRESOLVED[0])
 
 
 if __name__ == "__main__":
@@ -155,8 +180,13 @@ if __name__ == "__main__":
     out["B_sanity_single_shell"] = dict(kappa=evaluate(p0)[0], expected=KAPPA_SHELL)
     print(out["A_single_shell"], out["B_sanity_single_shell"], flush=True)
     jobs = [("free", 1), ("free", 2), ("free", 3), ("tension", 1), ("tension", 2), ("pressure", 1), ("pressure", 2), ("stiff", 1), ("stiff", 2)]
-    with Pool(4) as pool:
-        res = pool.map(run, jobs)
+    part = os.path.join(ROOT, "DATA", "E104_partial_run3.jsonl")
+    res = []
+    with Pool(4) as pool, open(part, "w") as fp:          # run 3: results saved as each job finishes
+        for r in pool.imap_unordered(run, jobs):
+            res.append(r); fp.write(json.dumps(r, default=float) + "\n"); fp.flush()
+            print("done", r["family"], r["seed"], r["kappa_fine"], round(r["seconds"]), r["unresolved_evaluations"], flush=True)
+    res.sort(key=lambda r: jobs.index((r["family"], r["seed"])))
     for r in res:
         print(r["family"], r["seed"], r["kappa_fine"], flush=True)
     best = min(res, key=lambda r: r["kappa_fine"])

@@ -39,3 +39,13 @@ def test_E117_rejection_tests():
     w = 0.9 / (2 * (1 + np.sqrt(1 - 0.81)))
     r = [x for x in d["rows"] if x["a"] == 0.9 and x["k"] == 0.044 and x["phi_MAD"] == 40.0][0]
     assert r["eta_MAD"] == pytest.approx(0.044 / (4 * np.pi) * 1600 * w**2 * (1 + 1.38 * w**2 - 9.2 * w**4), rel=1e-12)
+
+
+def test_E104_run3_tension_family_no_chatter():
+    """Run 2 stalled: the hard clamp v <= 0 for z > 0 chattered across z = 0. Run 3 uses the Filippov sliding value."""
+    import time
+    import E104_kappa_conjecture_hybrid as E
+    rng = np.random.default_rng(5); t = time.time(); E.UNRESOLVED[0] = 0
+    for _ in range(40):
+        E.evaluate([rng.uniform(a, b) for a, b in E.bounds()], "tension")
+    assert time.time() - t < 30 and E.UNRESOLVED[0] == 0

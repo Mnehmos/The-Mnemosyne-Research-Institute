@@ -45,10 +45,10 @@ def check(p, family, k_e104):
     if S > 1e-6:
         ss = np.linspace(0, S, K); Wf = CubicSpline(ss, lw); Vf = CubicSpline(ss, th)
 
-        def mats(s, x, z):
+        def mats(s, x, z):        # NOTE: dz/ds at the sliding value is 0; |v| <= u is re-checked on the grid below
             w = 1e-9 if family == "stiff" else np.exp(np.clip(Wf(s), -30, 5))
             u = abs(z) + w; v = u * np.tanh(Vf(s))
-            if family == "tension" and z > 0: v = min(v, 0.0)
+            if family == "tension" and z >= 0: v = min(v, (u + z) * (x + z) / (4 * (1 - x)))   # E104 run-3 Filippov rule
             if family == "pressure" and z < 0: v = max(v, 0.0)
             return u, v
 

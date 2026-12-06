@@ -67,7 +67,7 @@ PRS07's E112 is the same number as the shell-tower experiment run after CP21. Th
 
 | VO07 | Assignment | Status at intake |
 |---|---|---|
-| E112 | Global cavity constant and counterexamples | **Part 1 done:** theorem for all finite towers of vacuum-separated DEC shells (`MATH/kappa_DEC_shell_towers_proof.md`, CL-164; unrefereed). **Part 2:** E104 run 2 (hybrid shell–envelope–shell) result E104_STATUS. **Part 3 (queued):** higher spline resolution and an independent energy-condition re-check of every candidate, then the variational argument. |
+| E112 | Global cavity constant and counterexamples | **Part 1 done:** theorem for all finite towers of vacuum-separated DEC shells (`MATH/kappa_DEC_shell_towers_proof.md`, CL-164; unrefereed). **Part 2:** E104 hybrid shell–envelope–shell search. Run 2 was **stopped at 3 h 02 min** (failed method, C22-5); run 3 started 20:15 UTC; result E104_STATUS. **Part 3 (queued):** higher spline resolution and an independent energy-condition re-check of every candidate, then the variational argument. |
 | E113 | Collective and nonradial stability | queued |
 | E114 | Physically attainable entropy sinks | queued |
 | E115 | Multi-objective civilization architecture | queued |
@@ -94,3 +94,27 @@ For E112 parts 2 and 3:
 PRS07 §III separates gravitational engineering (A), gravitational thermodynamics (B), cosmological information inheritance (C) and nested-universe cosmology (D). This layer adopts that split for ledger tagging.
 
 The shell-tower theorem and E104 belong to A. None of them is evidence for D.
+
+## C22-5 Failed method: E104 run 2 stalled on the tension family
+
+Run 2 (after the run-1 bounds fix) was stopped after 3 h 02 min.
+
+What happened:
+- The free, pressure and stiff jobs had finished.
+- Both tension-family jobs were still evaluating their **initial** population (192 points) after 160 and 183 min. py-spy showed them inside `DifferentialEvolutionSolver._calculate_population_energies`.
+
+Cause:
+- The tension family imposed v ≤ 0 by a hard clamp whenever z > 0.
+- Where the free dynamics push z upward through 0, the clamp pushes it back. The ODE then chatters across z = 0 (a sliding mode), and RK45 can only follow it with tiny steps.
+- My independent checker (E112b) hit the same chattering in its random self-test before E104 was diagnosed.
+
+Loss and fix:
+- `pool.map` returned nothing until all jobs finished, so the seven completed results were lost. I did not recover them and do not report them.
+- Run 3 replaces the clamp on z ≥ 0 with its Filippov sliding value v = min(u tanh V, (u+z)(x+z)/(4(1−x))):
+  - It is the continuous limit of the clamped dynamics.
+  - It lies in [−u, u], so the DEC is preserved, and the checker re-verifies this pointwise.
+- Each evaluation has a budget of 2×10⁵ right-hand-side calls. Over budget means rejected and tallied as unresolved; it can never become a candidate.
+- Each job's result is written to `DATA/E104_partial_run3.jsonl` as soon as it finishes.
+- The pressure family keeps its original clamp. It completed in run 2, and changing it would alter the family. The per-evaluation budget protects it.
+
+Lesson: a sign constraint imposed as a discontinuous clamp in an ODE right-hand side needs the sliding-mode (Filippov) treatment, or the constraint should be built into the parametrisation.
