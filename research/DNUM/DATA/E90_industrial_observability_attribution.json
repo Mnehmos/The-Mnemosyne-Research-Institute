@@ -1,0 +1,2097 @@
+{
+ "experiment": "E90",
+ "python": "3.13.18",
+ "A_physical_capture": {
+  "M_bh_Msun": 12,
+  "P_W": 3e+26,
+  "rows": [
+   {
+    "r_over_rg": 3.0,
+    "r_m": 53172.13925683978,
+    "captured_fraction": 0.49999999999999994,
+    "radiator_T_K": 621202.0021104454,
+    "T_at_infinity_K": 358651.1431396002,
+    "escaping_power_at_infinity_W": 5e+25,
+    "peak_wavelength_um": 0.008080275374647257
+   },
+   {
+    "r_over_rg": 4.0,
+    "r_m": 70896.18567578637,
+    "captured_fraction": 0.3023576462394765,
+    "radiator_T_K": 537976.7147094002,
+    "T_at_infinity_K": 380406.9830914776,
+    "escaping_power_at_infinity_W": 1.0464635306407853e+26,
+    "peak_wavelength_um": 0.007618156681690329
+   },
+   {
+    "r_over_rg": 6.0,
+    "r_m": 106344.27851367956,
+    "captured_fraction": 0.14644660940672627,
+    "radiator_T_K": 439256.14817895595,
+    "T_at_infinity_K": 358651.1431396001,
+    "escaping_power_at_infinity_W": 1.707106781186548e+26,
+    "peak_wavelength_um": 0.008080275374647259
+   },
+   {
+    "r_over_rg": 10.0,
+    "r_m": 177240.4641894659,
+    "captured_fraction": 0.05728112757642689,
+    "radiator_T_K": 340246.34932326275,
+    "T_at_infinity_K": 304325.586473182,
+    "escaping_power_at_infinity_W": 2.2625252938165754e+26,
+    "peak_wavelength_um": 0.009522695852112913
+   },
+   {
+    "r_over_rg": 30.0,
+    "r_m": 531721.3925683978,
+    "captured_fraction": 0.007049698245350511,
+    "radiator_T_K": 196441.32137257318,
+    "T_at_infinity_K": 189780.3464352822,
+    "escaping_power_at_infinity_W": 2.7802608449130186e+26,
+    "peak_wavelength_um": 0.015270285118739938
+   },
+   {
+    "r_over_rg": 100.0,
+    "r_m": 1772404.6418946593,
+    "captured_fraction": 0.0006619381621305043,
+    "radiator_T_K": 107595.34294188004,
+    "T_at_infinity_K": 106513.95526561371,
+    "escaping_power_at_infinity_W": 2.9380539018033365e+26,
+    "peak_wavelength_um": 0.027207702434608322
+   },
+   {
+    "r_over_rg": 1000.0,
+    "r_m": 17724046.418946594,
+    "captured_fraction": 6.736545381025305e-06,
+    "radiator_T_K": 34024.63493232628,
+    "T_at_infinity_K": 33990.593268042874,
+    "escaping_power_at_infinity_W": 2.993979830783129e+26,
+    "peak_wavelength_um": 0.08525888257221532
+   },
+   {
+    "r_over_rg": 100000.0,
+    "r_m": 1772404641.8946593,
+    "captured_fraction": 6.7498651112885e-10,
+    "radiator_T_K": 3402.4634932326276,
+    "T_at_infinity_K": 3402.42946842757,
+    "escaping_power_at_infinity_W": 2.9999399979750807e+26,
+    "peak_wavelength_um": 0.8517443276610546
+   },
+   {
+    "r_over_rg": 240000.0,
+    "r_m": 4253771140.547182,
+    "captured_fraction": 1.1718653825099068e-10,
+    "radiator_T_K": 2196.2807408947797,
+    "T_at_infinity_K": 2196.2715897059607,
+    "escaping_power_at_infinity_W": 2.999974999648443e+26,
+    "peak_wavelength_um": 1.3195089412361736
+   }
+  ],
+  "note": "Capturing a large fraction of the waste heat needs radiators within a few r_g, which the required area forces to ~1e5-1e6 K: the escaping remainder is EUV/soft-X-ray, resembling accretion emission. A 300 K radiator sphere (r ~ 2e9 m, ~1e5 r_g) captures ~1e-10."
+ },
+ "C_attribution": {
+  "errors": "10 % per band, 14 bands; continuous-parameter natural classes; natural explanation = chi2_red < 2 and luminosity in the class range (when the distance is known)",
+  "rows": [
+   {
+    "arch": "stellar swarm",
+    "T_ind": 300.0,
+    "T_c": 300.0,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 78.0708477576934,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 46.41121425805208,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 72.24904005304097,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 105.46570879933883,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 79.44373885457146,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.8780459228732629,
+    "FIR_submm_share": 0.0271282442543713,
+    "hard_share_X_UV": 5.937800755044838e-05,
+    "radiator_area_rel_300K": 1.0
+   },
+   {
+    "arch": "stellar swarm",
+    "T_ind": 300.0,
+    "T_c": 300.0,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 78.0708477576934,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 46.41121425805208,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 72.24904005304097,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 105.46570879933883,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 79.44373885457146,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.8780459228732629,
+    "FIR_submm_share": 0.0271282442543713,
+    "hard_share_X_UV": 5.937800755044838e-05,
+    "radiator_area_rel_300K": 1.0
+   },
+   {
+    "arch": "stellar swarm",
+    "T_ind": 1000.0,
+    "T_c": 300.0,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 58.778803563151236,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 56.679606601991374,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 24.115806416701638,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 23.183824113426798,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 99.80256417008746,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.7371726724422568,
+    "FIR_submm_share": 0.0011064553066515938,
+    "hard_share_X_UV": 3.953591006695758e-05,
+    "radiator_area_rel_300K": 0.0081
+   },
+   {
+    "arch": "stellar swarm",
+    "T_ind": 1000.0,
+    "T_c": 300.0,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 58.778803563151236,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 56.679606601991374,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 24.115806416701638,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 23.183824113426798,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 99.80256417008746,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.7371726724422568,
+    "FIR_submm_share": 0.0011064553066515938,
+    "hard_share_X_UV": 3.953591006695758e-05,
+    "radiator_area_rel_300K": 0.0081
+   },
+   {
+    "arch": "stellar swarm",
+    "T_ind": 60.0,
+    "T_c": 60.0,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 55.19448264082764,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 73.99584938251108,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 89.84799501044854,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 92.60569242787669,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 56.286285656339004,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.04057865125669449,
+    "FIR_submm_share": 0.8431325709937701,
+    "hard_share_X_UV": 7.282409181930519e-05,
+    "radiator_area_rel_300K": 625.0
+   },
+   {
+    "arch": "stellar swarm",
+    "T_ind": 60.0,
+    "T_c": 60.0,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 55.19448264082764,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 73.99584938251108,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 89.84799501044854,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 92.60569242787669,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 56.286285656339004,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.04057865125669449,
+    "FIR_submm_share": 0.8431325709937701,
+    "hard_share_X_UV": 7.282409181930519e-05,
+    "radiator_area_rel_300K": 625.0
+   },
+   {
+    "arch": "stellar swarm",
+    "T_ind": 20.0,
+    "T_c": 20.0,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 44.059061443459726,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 64.24895329254088,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 81.56884928819983,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 83.5328449588712,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 44.44491319222416,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.004878394612056989,
+    "FIR_submm_share": 0.8972650339126378,
+    "hard_share_X_UV": 6.12811982878881e-05,
+    "radiator_area_rel_300K": 50625.0
+   },
+   {
+    "arch": "stellar swarm",
+    "T_ind": 20.0,
+    "T_c": 20.0,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 44.059061443459726,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 64.24895329254088,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 81.56884928819983,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 83.5328449588712,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 44.44491319222416,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.004878394612056989,
+    "FIR_submm_share": 0.8972650339126378,
+    "hard_share_X_UV": 6.12811982878881e-05,
+    "radiator_area_rel_300K": 50625.0
+   },
+   {
+    "arch": "stellar swarm",
+    "T_ind": "protostar-like 20-1000 K",
+    "T_c": null,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 92.31463996710423,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 71.30075425861304,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 32.81630944128287,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 49.84347101362742,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 96.9181035116384,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.7858693774259211,
+    "FIR_submm_share": 0.0665259045166562,
+    "hard_share_X_UV": 5.14942799634294e-05,
+    "radiator_area_rel_300K": 378.71107481216535
+   },
+   {
+    "arch": "stellar swarm",
+    "T_ind": "protostar-like 20-1000 K",
+    "T_c": null,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 92.31463996710423,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 71.30075425861304,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 32.81630944128287,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 49.84347101362742,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 96.9181035116384,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.7858693774259211,
+    "FIR_submm_share": 0.0665259045166562,
+    "hard_share_X_UV": 5.14942799634294e-05,
+    "radiator_area_rel_300K": 378.71107481216535
+   },
+   {
+    "arch": "fusion",
+    "T_ind": 300.0,
+    "T_c": 300.0,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 99.9844619060845,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 37.892168633167834,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 2.0239907642707364,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 98.35194332557036,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 99.98501768416097,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.9698640898637276,
+    "FIR_submm_share": 0.030126619256009075,
+    "hard_share_X_UV": 1.7565437750003216e-130,
+    "radiator_area_rel_300K": 1.0
+   },
+   {
+    "arch": "fusion",
+    "T_ind": 300.0,
+    "T_c": 300.0,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 99.9844619060845,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 37.892168633167834,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 2.0239907642707364,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 98.35194332557036,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 99.98501768416097,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.9698640898637276,
+    "FIR_submm_share": 0.030126619256009075,
+    "hard_share_X_UV": 1.7565437750003216e-130,
+    "radiator_area_rel_300K": 1.0
+   },
+   {
+    "arch": "fusion",
+    "T_ind": 1000.0,
+    "T_c": 300.0,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 111.08406344752765,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 53.446163402606615,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 0.5380880400162876,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 60.784328576661856,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 111.10972926165493,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [
+     "embedded protostar envelope"
+    ],
+    "attributable_as_anomalous": false,
+    "midIR_W1_W4_share": 0.7871755905389148,
+    "FIR_submm_share": 0.0013492251879372817,
+    "hard_share_X_UV": 1.397581757178927e-35,
+    "radiator_area_rel_300K": 0.0081
+   },
+   {
+    "arch": "fusion",
+    "T_ind": 1000.0,
+    "T_c": 300.0,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 111.08406344752765,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 53.446163402606615,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 0.5380880400162876,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 60.784328576661856,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 111.10972926165493,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [
+     "embedded protostar envelope"
+    ],
+    "attributable_as_anomalous": false,
+    "midIR_W1_W4_share": 0.7871755905389148,
+    "FIR_submm_share": 0.0013492251879372817,
+    "hard_share_X_UV": 1.397581757178927e-35,
+    "radiator_area_rel_300K": 0.0081
+   },
+   {
+    "arch": "fusion",
+    "T_ind": 60.0,
+    "T_c": 60.0,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 66.66666686207503,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 55.22705399697341,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 65.43334681908823,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 66.66502054814805,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 66.66666752253626,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.03961822725633499,
+    "FIR_submm_share": 0.9603817725301502,
+    "hard_share_X_UV": 2.0951295433741316e-284,
+    "radiator_area_rel_300K": 625.0
+   },
+   {
+    "arch": "fusion",
+    "T_ind": 60.0,
+    "T_c": 60.0,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 66.66666686207503,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 55.22705399697341,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 65.43334681908823,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 66.66502054814805,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 66.66666752253626,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.03961822725633499,
+    "FIR_submm_share": 0.9603817725301502,
+    "hard_share_X_UV": 2.0951295433741316e-284,
+    "radiator_area_rel_300K": 625.0
+   },
+   {
+    "arch": "fusion",
+    "T_ind": 20.0,
+    "T_c": 20.0,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 44.44522389157679,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 44.44519690701631,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 44.44520523436207,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 44.4452164981053,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 44.445223896729395,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 8.993547033463501e-10,
+    "FIR_submm_share": 0.9999999943594469,
+    "hard_share_X_UV": 1.3972663712517958e-282,
+    "radiator_area_rel_300K": 50625.0
+   },
+   {
+    "arch": "fusion",
+    "T_ind": 20.0,
+    "T_c": 20.0,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 44.44522389157679,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 44.44519690701631,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 44.44520523436207,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 44.4452164981053,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 44.445223896729395,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 8.993547033463501e-10,
+    "FIR_submm_share": 0.9999999943594469,
+    "hard_share_X_UV": 1.3972663712517958e-282,
+    "radiator_area_rel_300K": 50625.0
+   },
+   {
+    "arch": "fusion",
+    "T_ind": "protostar-like 20-1000 K",
+    "T_c": null,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 111.1101842563578,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 66.0972846339942,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 1.7486254982504208,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 109.36446548751363,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 111.11019373668105,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [
+     "embedded protostar envelope"
+    ],
+    "attributable_as_anomalous": false,
+    "midIR_W1_W4_share": 0.855635535282822,
+    "FIR_submm_share": 0.07281104825549371,
+    "hard_share_X_UV": 1.870563124470386e-36,
+    "radiator_area_rel_300K": 378.7110748121655
+   },
+   {
+    "arch": "fusion",
+    "T_ind": "protostar-like 20-1000 K",
+    "T_c": null,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 111.1101842563578,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 66.0972846339942,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 1.7486254982504208,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 109.36446548751363,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 111.11019373668105,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [
+     "embedded protostar envelope"
+    ],
+    "attributable_as_anomalous": false,
+    "midIR_W1_W4_share": 0.855635535282822,
+    "FIR_submm_share": 0.07281104825549371,
+    "hard_share_X_UV": 1.870563124470386e-36,
+    "radiator_area_rel_300K": 378.7110748121655
+   },
+   {
+    "arch": "accretion (ADAF host)",
+    "T_ind": 300.0,
+    "T_c": 300.0,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 122.21927060087066,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 63.01333312609596,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 35.863269088670194,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 109.43047587992481,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 111.10894279076656,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.9630828304509942,
+    "FIR_submm_share": 0.034598979313132085,
+    "hard_share_X_UV": 0.0022906569186333923,
+    "radiator_area_rel_300K": 1.0
+   },
+   {
+    "arch": "accretion (ADAF host)",
+    "T_ind": 300.0,
+    "T_c": 300.0,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 122.21927060087066,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 63.01333312609596,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 35.863269088670194,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 109.43047587992481,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 111.10894279076656,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.9630828304509942,
+    "FIR_submm_share": 0.034598979313132085,
+    "hard_share_X_UV": 0.0022906569186333923,
+    "radiator_area_rel_300K": 1.0
+   },
+   {
+    "arch": "accretion (ADAF host)",
+    "T_ind": 1000.0,
+    "T_c": 300.0,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 133.33151801660313,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 78.55743409484772,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 41.440277038023204,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 100.65249807209045,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 122.22084361471268,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.7860549885912073,
+    "FIR_submm_share": 0.004777167736239541,
+    "hard_share_X_UV": 0.001490208939131701,
+    "radiator_area_rel_300K": 0.0081
+   },
+   {
+    "arch": "accretion (ADAF host)",
+    "T_ind": 1000.0,
+    "T_c": 300.0,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 133.33151801660313,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 78.55743409484772,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 41.440277038023204,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 100.65249807209045,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 122.22084361471268,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.7860549885912073,
+    "FIR_submm_share": 0.004777167736239541,
+    "hard_share_X_UV": 0.001490208939131701,
+    "radiator_area_rel_300K": 0.0081
+   },
+   {
+    "arch": "accretion (ADAF host)",
+    "T_ind": 60.0,
+    "T_c": 60.0,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 88.8888368347499,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 88.8888368347499,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 88.8888368347499,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 77.77777776687297,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 77.77777776687297,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.05259329481242597,
+    "FIR_submm_share": 0.9445157761450186,
+    "hard_share_X_UV": 0.0028678751364225653,
+    "radiator_area_rel_300K": 625.0
+   },
+   {
+    "arch": "accretion (ADAF host)",
+    "T_ind": 60.0,
+    "T_c": 60.0,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 88.8888368347499,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 88.8888368347499,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 88.8888368347499,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 77.77777776687297,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 77.77777776687297,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.05259329481242597,
+    "FIR_submm_share": 0.9445157761450186,
+    "hard_share_X_UV": 0.0028678751364225653,
+    "radiator_area_rel_300K": 625.0
+   },
+   {
+    "arch": "accretion (ADAF host)",
+    "T_ind": 20.0,
+    "T_c": 20.0,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 88.88883723639172,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 88.88883723639172,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 88.88883723639172,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 77.77777776319228,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 77.77777776319225,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.011482484747671134,
+    "FIR_submm_share": 0.9861275288003263,
+    "hard_share_X_UV": 0.002370922903313674,
+    "radiator_area_rel_300K": 50625.0
+   },
+   {
+    "arch": "accretion (ADAF host)",
+    "T_ind": 20.0,
+    "T_c": 20.0,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 88.88883723639172,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 88.88883723639172,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 88.88883723639172,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 77.77777776319228,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 77.77777776319225,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.011482484747671134,
+    "FIR_submm_share": 0.9861275288003263,
+    "hard_share_X_UV": 0.002370922903313674,
+    "radiator_area_rel_300K": 50625.0
+   },
+   {
+    "arch": "accretion (ADAF host)",
+    "T_ind": "protostar-like 20-1000 K",
+    "T_c": null,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 133.33239345037018,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 88.39108496195982,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 25.607573218404756,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 120.52626685891505,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 122.22130459128734,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.8516283229164829,
+    "FIR_submm_share": 0.07596958596916008,
+    "hard_share_X_UV": 0.0019630435642207433,
+    "radiator_area_rel_300K": 378.71107481216546
+   },
+   {
+    "arch": "accretion (ADAF host)",
+    "T_ind": "protostar-like 20-1000 K",
+    "T_c": null,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 133.33239345037018,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 88.39108496195982,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 25.607573218404756,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 120.52626685891505,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 122.22130459128734,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.8516283229164829,
+    "FIR_submm_share": 0.07596958596916008,
+    "hard_share_X_UV": 0.0019630435642207433,
+    "radiator_area_rel_300K": 378.71107481216546
+   },
+   {
+    "arch": "spin (MAD jet)",
+    "T_ind": 300.0,
+    "T_c": 300.0,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 86.50096774319081,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 31.54588557120481,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 0.9333652791821646,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 86.16328055974573,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 86.50096774319081,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [
+     "embedded protostar envelope"
+    ],
+    "attributable_as_anomalous": false,
+    "midIR_W1_W4_share": 0.9677099408197818,
+    "FIR_submm_share": 0.030075280834863802,
+    "hard_share_X_UV": 0.0020155975263591334,
+    "radiator_area_rel_300K": 1.0
+   },
+   {
+    "arch": "spin (MAD jet)",
+    "T_ind": 300.0,
+    "T_c": 300.0,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 86.50096774319081,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 31.54588557120481,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 0.9333652791821646,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 86.16328055974573,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 86.50096774319081,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [
+     "embedded protostar envelope"
+    ],
+    "attributable_as_anomalous": false,
+    "midIR_W1_W4_share": 0.9677099408197818,
+    "FIR_submm_share": 0.030075280834863802,
+    "hard_share_X_UV": 0.0020155975263591334,
+    "radiator_area_rel_300K": 1.0
+   },
+   {
+    "arch": "spin (MAD jet)",
+    "T_ind": 1000.0,
+    "T_c": 300.0,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 98.2662961933076,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 42.46654918893741,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 0.6196539328803833,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 6.820229486515203,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 98.2662961933076,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [
+     "embedded protostar envelope"
+    ],
+    "attributable_as_anomalous": false,
+    "midIR_W1_W4_share": 0.7882848366729392,
+    "FIR_submm_share": 0.0017108683955745334,
+    "hard_share_X_UV": 0.0013081897123931718,
+    "radiator_area_rel_300K": 0.0081
+   },
+   {
+    "arch": "spin (MAD jet)",
+    "T_ind": 1000.0,
+    "T_c": 300.0,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 98.2662961933076,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 42.46654918893741,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 0.6196539328803833,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 6.820229486515203,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 98.2662961933076,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [
+     "embedded protostar envelope"
+    ],
+    "attributable_as_anomalous": false,
+    "midIR_W1_W4_share": 0.7882848366729392,
+    "FIR_submm_share": 0.0017108683955745334,
+    "hard_share_X_UV": 0.0013081897123931718,
+    "radiator_area_rel_300K": 0.0081
+   },
+   {
+    "arch": "spin (MAD jet)",
+    "T_ind": 60.0,
+    "T_c": 60.0,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 60.61315167100767,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 55.18974974479338,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 55.45194448875726,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 60.61315167100767,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 60.61315167100767,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.03962609109859107,
+    "FIR_submm_share": 0.9576011717301958,
+    "hard_share_X_UV": 0.002533982698503574,
+    "radiator_area_rel_300K": 625.0
+   },
+   {
+    "arch": "spin (MAD jet)",
+    "T_ind": 60.0,
+    "T_c": 60.0,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 60.61315167100767,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 55.18974974479338,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 55.45194448875726,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 60.61315167100767,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 60.61315167100767,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.03962609109859107,
+    "FIR_submm_share": 0.9576011717301958,
+    "hard_share_X_UV": 0.002533982698503574,
+    "radiator_area_rel_300K": 625.0
+   },
+   {
+    "arch": "spin (MAD jet)",
+    "T_ind": 20.0,
+    "T_c": 20.0,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 44.43993446650148,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 44.43993446650148,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 44.43993446650148,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 44.43993446650148,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 44.43993446650148,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.00010176719463104211,
+    "FIR_submm_share": 0.9976141232453324,
+    "hard_share_X_UV": 0.002087425604520454,
+    "radiator_area_rel_300K": 50625.0
+   },
+   {
+    "arch": "spin (MAD jet)",
+    "T_ind": 20.0,
+    "T_c": 20.0,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 44.43993446650148,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 44.43993446650148,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 44.43993446650148,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 44.43993446650148,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 44.43993446650148,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.00010176719463104211,
+    "FIR_submm_share": 0.9976141232453324,
+    "hard_share_X_UV": 0.002087425604520454,
+    "radiator_area_rel_300K": 50625.0
+   },
+   {
+    "arch": "spin (MAD jet)",
+    "T_ind": "protostar-like 20-1000 K",
+    "T_c": null,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 110.59744013594181,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 65.80782365849635,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 1.6969066277019909,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 60.67593032455969,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 110.59744013594181,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [
+     "embedded protostar envelope"
+    ],
+    "attributable_as_anomalous": false,
+    "midIR_W1_W4_share": 0.854020609464583,
+    "FIR_submm_share": 0.07268240168665317,
+    "hard_share_X_UV": 0.0017232789721845245,
+    "radiator_area_rel_300K": 378.7110748121657
+   },
+   {
+    "arch": "spin (MAD jet)",
+    "T_ind": "protostar-like 20-1000 K",
+    "T_c": null,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 110.59744013594181,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 65.80782365849635,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 1.6969066277019909,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 60.67593032455969,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 110.59744013594181,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [
+     "embedded protostar envelope"
+    ],
+    "attributable_as_anomalous": false,
+    "midIR_W1_W4_share": 0.854020609464583,
+    "FIR_submm_share": 0.07268240168665317,
+    "hard_share_X_UV": 0.0017232789721845245,
+    "radiator_area_rel_300K": 378.7110748121657
+   },
+   {
+    "arch": "hybrid users (beamed, 1 AU)",
+    "T_ind": 300.0,
+    "T_c": 300.0,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 99.9844619060845,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 37.892168633167834,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 2.0239907642707347,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 98.35194332557036,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 99.98501768416097,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.9698640898637274,
+    "FIR_submm_share": 0.030126619256009058,
+    "hard_share_X_UV": 1.7565437750003208e-130,
+    "radiator_area_rel_300K": 1.0
+   },
+   {
+    "arch": "hybrid users (beamed, 1 AU)",
+    "T_ind": 300.0,
+    "T_c": 300.0,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 99.9844619060845,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 37.892168633167834,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 2.0239907642707347,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 98.35194332557036,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 99.98501768416097,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.9698640898637274,
+    "FIR_submm_share": 0.030126619256009058,
+    "hard_share_X_UV": 1.7565437750003208e-130,
+    "radiator_area_rel_300K": 1.0
+   },
+   {
+    "arch": "hybrid users (beamed, 1 AU)",
+    "T_ind": 1000.0,
+    "T_c": 300.0,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 111.09534901545351,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 56.92598895279674,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 1.5806242236229946,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 62.87747577272765,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 111.1097316001927,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [
+     "embedded protostar envelope"
+    ],
+    "attributable_as_anomalous": false,
+    "midIR_W1_W4_share": 0.7928212349790634,
+    "FIR_submm_share": 0.00223853642221213,
+    "hard_share_X_UV": 1.3543921217818926e-35,
+    "radiator_area_rel_300K": 0.0081
+   },
+   {
+    "arch": "hybrid users (beamed, 1 AU)",
+    "T_ind": 1000.0,
+    "T_c": 300.0,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 111.09534901545351,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 56.92598895279674,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 1.5806242236229946,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 62.87747577272765,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 111.1097316001927,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [
+     "embedded protostar envelope"
+    ],
+    "attributable_as_anomalous": false,
+    "midIR_W1_W4_share": 0.7928212349790634,
+    "FIR_submm_share": 0.00223853642221213,
+    "hard_share_X_UV": 1.3543921217818926e-35,
+    "radiator_area_rel_300K": 0.0081
+   },
+   {
+    "arch": "hybrid users (beamed, 1 AU)",
+    "T_ind": 60.0,
+    "T_c": 60.0,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 66.66666686207503,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 55.227053996973396,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 65.43334681908823,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 66.66502054814805,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 66.66666752253626,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.03961822725633499,
+    "FIR_submm_share": 0.9603817725301501,
+    "hard_share_X_UV": 2.095129543374131e-284,
+    "radiator_area_rel_300K": 625.0
+   },
+   {
+    "arch": "hybrid users (beamed, 1 AU)",
+    "T_ind": 60.0,
+    "T_c": 60.0,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 66.66666686207503,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 55.227053996973396,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 65.43334681908823,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 66.66502054814805,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 66.66666752253626,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 0.03961822725633499,
+    "FIR_submm_share": 0.9603817725301501,
+    "hard_share_X_UV": 2.095129543374131e-284,
+    "radiator_area_rel_300K": 625.0
+   },
+   {
+    "arch": "hybrid users (beamed, 1 AU)",
+    "T_ind": 20.0,
+    "T_c": 20.0,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 44.44522389157679,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 44.44519690701631,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 44.44520523436207,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 44.44521649810532,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 44.4452238967294,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 8.9935470334635e-10,
+    "FIR_submm_share": 0.9999999943594471,
+    "hard_share_X_UV": 1.3972663712517956e-282,
+    "radiator_area_rel_300K": 50625.0
+   },
+   {
+    "arch": "hybrid users (beamed, 1 AU)",
+    "T_ind": 20.0,
+    "T_c": 20.0,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 44.44522389157679,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 44.44519690701631,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 44.44520523436207,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 44.44521649810532,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 44.4452238967294,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [],
+    "attributable_as_anomalous": true,
+    "midIR_W1_W4_share": 8.9935470334635e-10,
+    "FIR_submm_share": 0.9999999943594471,
+    "hard_share_X_UV": 1.3972663712517956e-282,
+    "radiator_area_rel_300K": 50625.0
+   },
+   {
+    "arch": "hybrid users (beamed, 1 AU)",
+    "T_ind": "protostar-like 20-1000 K",
+    "T_c": null,
+    "distance_known": true,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 111.11018425635777,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 66.0972846339942,
+      "luminosity_consistent": false,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 1.7486254982504086,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 109.36446548751363,
+      "luminosity_consistent": false,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 111.11019373668105,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [
+     "embedded protostar envelope"
+    ],
+    "attributable_as_anomalous": false,
+    "midIR_W1_W4_share": 0.8556355352828221,
+    "FIR_submm_share": 0.07281104825549368,
+    "hard_share_X_UV": 1.8705631244703867e-36,
+    "radiator_area_rel_300K": 378.7110748121654
+   },
+   {
+    "arch": "hybrid users (beamed, 1 AU)",
+    "T_ind": "protostar-like 20-1000 K",
+    "T_c": null,
+    "distance_known": false,
+    "classes": {
+     "debris/circumstellar dust (L_d/L* <= 0.01)": {
+      "chi2_red": 111.11018425635777,
+      "luminosity_consistent": true,
+      "context": "main-sequence star"
+     },
+     "dust-enshrouded evolved star (OH/IR, post-AGB)": {
+      "chi2_red": 66.0972846339942,
+      "luminosity_consistent": true,
+      "context": "AGB/post-AGB (L >~ 1e3 L_sun)"
+     },
+     "embedded protostar envelope": {
+      "chi2_red": 1.7486254982504086,
+      "luminosity_consistent": true,
+      "context": "molecular cloud, outflows"
+     },
+     "background obscured AGN (no parallax)": {
+      "chi2_red": 109.36446548751363,
+      "luminosity_consistent": true,
+      "context": "extragalactic"
+     },
+     "quiescent X-ray binary": {
+      "chi2_red": 111.11019373668105,
+      "luminosity_consistent": true,
+      "context": "old/young field, Galactic plane"
+     }
+    },
+    "natural_explanations": [
+     "embedded protostar envelope"
+    ],
+    "attributable_as_anomalous": false,
+    "midIR_W1_W4_share": 0.8556355352828221,
+    "FIR_submm_share": 0.07281104825549368,
+    "hard_share_X_UV": 1.8705631244703867e-36,
+    "radiator_area_rel_300K": 378.7110748121654
+   }
+  ]
+ },
+ "C_qualitative_discriminants": {
+  "variability": "radiator arrays: steady (engineering-controlled); XRB/AGN/jets: stochastic; protostars: weeks-years accretion bursts",
+  "polarisation": "thermal radiators: ~unpolarised (unless engineered surfaces); jets: synchrotron 10-50 %; dust: scattering-polarised in near-IR",
+  "context": "protostellar envelopes occur in molecular clouds with associated outflows/masers; a protostar-like SED in an old field population or beside a 12 M_sun black hole is a context anomaly",
+  "spectroscopy": "no silicate/ice features or molecular lines from engineered blackbody panels unless deliberately mimicked"
+ },
+ "D_detectability": {
+  "L_W": 2.75e+26,
+  "rows": {
+   "T=300 K": {
+    "W3_1mJy_distance_pc": 8226.070513360666
+   },
+   "T=1000 K": {
+    "W3_1mJy_distance_pc": 3554.8406615432914
+   },
+   "T=60 K": {
+    "W3_1mJy_distance_pc": 68.81764627177738
+   }
+  },
+  "note": "Detectability (flux) is distinct from attribution (SED/context anomaly)."
+ },
+ "verdict": "Physical capture is ineffective for stellar-mass hosts at 1e26 W unless radiators sit within a few r_g, where the required area forces ~1e5-1e6 K emission that resembles accretion. Spectral redistribution only moves the waste heat between bands (single-temperature radiators remain sharply peaked). Single-temperature designs are SED-anomalous for every synthetic natural class at 10 % photometry; designs that spread radiators over a protostar-like temperature range can be fitted by natural envelope templates at a large radiator-area cost, but remain context anomalies outside star-forming regions. Economic advantage (E89) and low attributability are compatible only for camouflage engineered at extra mass in environments rich in natural analogues. Synthetic templates; not survey-validated."
+}

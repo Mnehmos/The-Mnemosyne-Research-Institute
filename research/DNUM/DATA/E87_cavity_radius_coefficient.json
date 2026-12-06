@@ -1,0 +1,131 @@
+{
+ "experiment": "E87",
+ "python": "3.13.18",
+ "A_weak_field_LP": {
+  "convergence": {
+   "500": 0.9053114355616919,
+   "1000": 0.9048650748042202,
+   "2000": 0.9046418830110273,
+   "4000": 0.9045303138612377,
+   "8000": 0.9044745245430423
+  },
+  "richardson_limit": 0.904418735224847,
+  "Rmax20_N1600": 0.9053316119833752,
+  "matter_outer_radius_Rc": 1.8137595478819002,
+  "trivial_bound": 0.5,
+  "note": "ln D -> 0 limit: kappa_weak ~ 0.904 > 1/2 > 1/(2 sqrt2)"
+ },
+ "B_full_GR_search": [
+  {
+   "band": [
+    0.01,
+    0.03
+   ],
+   "S": 0.3,
+   "ratio": 1.0124321328391195,
+   "ratio_fine": 1.0124324849736417,
+   "lnD": 0.01726951476787731,
+   "dec_violation": 0.0,
+   "xmax": 0.030154579686437376
+  },
+  {
+   "band": [
+    0.3,
+    0.5
+   ],
+   "S": 1.0,
+   "ratio": 0.8161233043312127,
+   "ratio_fine": 0.8161255062518415,
+   "lnD": 0.4837986096718002,
+   "dec_violation": 0.0,
+   "xmax": 0.5541795677920753
+  },
+  {
+   "band": [
+    0.8,
+    1.2
+   ],
+   "S": 2.5,
+   "ratio": 0.6677228252131235,
+   "ratio_fine": 0.6677278392146647,
+   "lnD": 1.1494232264450697,
+   "dec_violation": 0.0,
+   "xmax": 0.7609543901684543
+  },
+  {
+   "band": [
+    1.5,
+    2.5
+   ],
+   "S": 1.0,
+   "ratio": 0.5703382883591633,
+   "ratio_fine": 0.5703434689872641,
+   "lnD": 1.557643073646523,
+   "dec_violation": 0.0,
+   "xmax": 0.8153419939762395
+  },
+  {
+   "band": [
+    3,
+    4
+   ],
+   "S": 2.5,
+   "ratio": 1.193820914690913,
+   "ratio_fine": 1.1938202216343798,
+   "lnD": 3.192390349468763,
+   "dec_violation": 0.0,
+   "xmax": 0.7972454466476663
+  },
+  {
+   "band": [
+    6,
+    8
+   ],
+   "note": "no admissible optimum found"
+  }
+ ],
+ "C_failed_collocation": {
+  "method": "trapezoidal direct collocation, N = 60 nodes on s in [0, ln 2.5], SLSQP",
+  "reported": [
+   {
+    "L": 1.0,
+    "ratio": 0.523
+   },
+   {
+    "L": 1.5,
+    "ratio": 0.37
+   },
+   {
+    "L": 2.0,
+    "ratio": 0.418
+   }
+  ],
+  "reintegrated": [
+   {
+    "L": 1.0,
+    "ratio": 0.613,
+    "dec_violation": 0.484,
+    "z_end": -0.18
+   },
+   {
+    "L": 1.5,
+    "ratio": 0.527,
+    "dec_violation": 0.368,
+    "z_end": -0.114
+   },
+   {
+    "L": 2.0,
+    "ratio": 0.53,
+    "dec_violation": 0.097,
+    "z_end": -0.054
+   }
+  ],
+  "verdict": "artifact: the optimiser exploited the coarse discretisation near x -> 1; not admissible configurations"
+ },
+ "verdict": {
+  "proved_lower": 0.35355339059327373,
+  "weak_field_limit": 0.904418735224847,
+  "best_admissible_full_GR": 0.5703434689872641,
+  "statement": "kappa lies between the proved 0.354 and the smallest admissible value found; see bands for the ln D dependence."
+ }
+}
