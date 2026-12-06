@@ -91,7 +91,7 @@ def tb(rows, fr): B.append(("tbl", rows, [W_ * f for f in fr]))
 def fig(f, cpt): B.append(("fig", f, cpt, 0.95))
 v4 = e4["verdict"]; lim = e5["B_thin_shell"]["causal_stable_DEC_limit"]; sr = {r["rho_c"]: r for r in e5["A2_sturm_count"]["rows"]}
 cs = e7["correlated"]; ind = e7["independent"]; thr = e8["D_thresholds_Msun_full_hiding"]
-cap = {r["r_over_rg"]: r for r in e8["B_capture_raytrace"]}
+capr = {r["r_over_rg"]: r for r in e8["B_capture_raytrace"]}
 At = e0["A_transfer"]; dg = e0["B_degeneracy"]["rows"]; dph = e0["C_phase"]["median_abs_phase_difference_rad"]
 Pp("<b>Input.</b> DNUM Principal Research Checkpoint 05 (PR05) and Verification Order 05, archived in "
    "<i>PRINCIPAL/DNUM-Principal-Research-Checkpoint-05.md</i>. <b>Executed:</b> E93 (Israel-junction surface layers), E94 (cavity constant with shells and "
@@ -112,14 +112,14 @@ fig("CLAUDE-DNUM-CP20_overview.png",
 H2("1 · Theorem: proof audit and surface layers (item 1)")
 tb([["Proof ingredient", "Classification"]] + [[r["item"], r["kind"]] for r in e3["C_classification"]],
    [0.5, 0.5])
-Pp("Israel conditions: 8πRσ = 2(q₋ − q₊), 8πR𝒫 = [(2 − x + z)/(2q)], q = √(1 − x). The certificate jump is <b>exactly</b> "
-   "J = Δx + (√2/2)(ŝ − P̂) (sympy: residual 0, F′ ≡ 1), so the surface DEC 𝒫 ≤ σ gives J ≥ Δx > 0 for every layer. "
-   f"Random check: {e3['B_numerical']['samples']:,} layers, {e3['B_numerical']['violations']} violations. Light-shell limit 𝒫/σ = x/(4(1 − x)) reproduces Newtonian hoop balance. "
+Pp("Israel conditions: 8πRσ = 2(q₋ − q₊), 8πRp_s = [(2 − x + z)/(2q)], q = √(1 − x). The certificate jump is <b>exactly</b> "
+   "J = Δx + (√2/2)(ŝ − P̂) (sympy: residual 0, F′ ≡ 1), so the surface DEC p_s ≤ σ gives J ≥ Δx > 0 for every layer. "
+   f"Random check: {e3['B_numerical']['samples']:,} layers, {e3['B_numerical']['violations']} violations. Light-shell limit p_s/σ = x/(4(1 − x)) reproduces Newtonian hoop balance. "
    "This replaces CP19's smoothing argument. No novelty claim (P02 private).")
 H2("2 · Cavity constant and stability-restricted resource theory (items 1–2)")
 tb([["Class", "κ = M_p/(R_c ln D)", "Source"],
     ["Proved lower bound", f"{v4['proved_lower']:.4f}", "CL-127"],
-    ["Single DEC shell, D = 5 (2m/R = 24/25, 𝒫 = σ)", f"{e3['B_single_shell']['kappa_at_Dmax']:.4f}", "E93 B, E94 A (exact)"],
+    ["Single DEC shell, D = 5 (2m/R = 24/25, p_s = σ)", f"{e3['B_single_shell']['kappa_at_Dmax']:.4f}", "E93 B, E94 A (exact)"],
     ["Shell towers, n ≤ 5", "no improvement (≥ 0.516 at ln D = 2)", "E94 B (numerical)"],
     ["Smooth DEC (CP19)", f"{v4['previous_best_smooth']:.3f}", "E87"],
     ["Causal-stable single shells", f"{lim['kappa']:.3f} (2m/R ≤ {lim['x']:.3f}, D ≤ {lim['D']:.2f})", "E95 B"],
@@ -150,7 +150,7 @@ bl("PR05.4's T ∝ M^{−1/2} scaling is correct, but its temperatures are 1.63�
    "<b>P_sink ≤ 108πσT∞⁴(GM/c²)²</b> (equality with full enclosure).",
    f"Full hiding of 1.1×10²⁶ W: M ≥ {sci(thr['T=300'], 1)} M☉ at 300 K, {sci(thr['T=1000'], 1)} at 1000 K, {sci(thr['T=2000'], 1)} at 2000 K. "
    "Stellar and intermediate masses hide a negligible fraction.",
-   f"Ray-traced capture of isotropic emission: {cap[3]['static']:.2f} at 3 r_g, {cap[6]['static']:.3f} at 6 r_g (static), {cap[6]['orbiting']:.2f} (orbiting).",
+   f"Ray-traced capture of isotropic emission: {capr[3]['static']:.2f} at 3 r_g, {capr[6]['static']:.3f} at 6 r_g (static), {capr[6]['orbiting']:.2f} (orbiting).",
    "Competitive only for supermassive hosts, and only if the host is starved (Eddington ratio ≲ 3×10⁻¹¹–3×10⁻⁹); the signature becomes a 'dark nucleus' "
    "below its Bondi expectation (OQ-95). Observability: WISE-class detection distances computed per mass class; not validated against surveys.")
 H2("6 · Computing and horizon channels (items 6–7)")
@@ -162,7 +162,8 @@ H2("7 · Transfer operators and identifiability (item 8)")
 tb([["Bounce model", "max |det T − 1|", "max ||α|² − |β|² − 1|", "|β|² at lowest k"]] +
    [[n, sci(v["max_det_dev"], 1), sci(v["max_norm_dev"], 1), f"{v['rows'][0]['beta2']:.3g}"] for n, v in At.items()],
    [0.25, 0.25, 0.25, 0.25])
-bl("Models: S stiff LQC-like (E92), W wide stiff, R radiation-like, M matter-like, X asymmetric. Transfer is symplectic in every model.",
+bl("Models: S stiff LQC-like (E92), W wide stiff, R radiation-like, M matter-like, X asymmetric. Transfer is symplectic in every model. "
+   "Caveat: for model M at k ≲ 0.1 the integration window is not adiabatic (k·η ≈ 6), so its large low-k |β|² are finite-time values.",
    "Degeneracy: for random-phase states the output spectrum fixes only (n_in + ½)(1 + 2|β|²); a different pre-bounce spectrum through a different bounce reproduces it "
    f"to {sci(max(v['max_spectrum_mismatch'] for v in dg.values()), 1)}, except where positivity n_in ≥ 0 excludes the alternative "
    f"(degenerate fraction of k: " + ", ".join(f"{k} {v['fraction_k_degenerate']:.2f}" for k, v in dg.items()) + ").",
@@ -178,8 +179,6 @@ H2("9 · Status")
 bl("Claims: CL-145–CL-153. Errata: E88-LBL, E91-SCOPE. Superseded: CL-137 (κ ≤ 0.570). Updated: OQ-88, OQ-89, OQ-91, OQ-92. Opened: OQ-94–OQ-96.",
    "Literature: arxiv.org remains blocked; FMM, Hayward, Borde, Brady–Louko–Poisson and Friedman–Ipser–Sorkin are cited from memory and unread (MISSING_SOURCES #40–43).",
    "Publication: P01 and P02 remain private. <b>Nothing was submitted; no submission without explicit authorisation.</b>")
-bl("Claims: CL-134–CL-144; erratum E85-LAT; failed method CL-138. Closed: OQ-90. Updated: OQ-89 (bounds), OQ-91 (stiff family). Opened: OQ-92 (stable-branch constant), OQ-93 (survey validation).",
-   "Publication: standalone proof and private outline (<i>PREPRINTS/P02/P02_outline_PRIVATE.md</i>). Blocked on full-text prior art. <b>No submission without explicit authorisation.</b>")
 # ---------------------------------------------------------------- render
 import re
 from PIL import Image as PILImage

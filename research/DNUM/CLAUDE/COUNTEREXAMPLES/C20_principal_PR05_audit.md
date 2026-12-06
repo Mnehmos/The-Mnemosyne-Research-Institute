@@ -78,8 +78,24 @@ Input: `PRINCIPAL/DNUM-Principal-Research-Checkpoint-05.md` (Verification Order 
 - This is a **reservoir effect available at N ≈ 1**, not a time-dilation advantage. Static DEC support near a horizon gives D ≤ √(1+4ε) ≤ √5, the ISCO gives √2, and photon-rocket hovering costs ~mc⁵/(4GM) (≈10¹² W per kg at 10⁹ M☉). The E91 negative result for intrinsic time-dilation advantage stands.
 - Preservation: cryogenic storage against a horizon sink suppresses Arrhenius degradation, again a reservoir effect.
 
-## C20-8 Geometric inheritance (item 8, E100)
-(see below — filled from E100 data)
+## C20-8 Transfer operators and identifiability (item 8, E100)
+Five specified bounces (S stiff LQC-like = E92; W wide stiff; R radiation-like; M matter-like; X asymmetric stiff→radiation). Tensor equation μ″ + (k² − a″/a)μ = 0, 21 k values in [0.032, 10].
+
+| Model | max \|det T − 1\| | \|β\|² at k = 0.032 / 0.32 / 1 / 3.2 |
+|---|---|---|
+| S | 1.9×10⁻¹⁰ | 5.3 / 0.58 / 0.020 / 1.1×10⁻⁶ |
+| W | 1.9×10⁻¹⁰ | 2.5 / 0.026 / 2.2×10⁻⁶ / ~0 |
+| R | 1.9×10⁻¹⁰ | 428 / 3.1 / 0.046 / 9.8×10⁻⁷ |
+| M | 3.6×10⁻⁸ | 3.1×10⁷ / 48 / 0.084 / 4.7×10⁻⁷ |
+| X | 1.8×10⁻¹⁰ | 58 / 1.4 / 0.036 / 1.4×10⁻⁶ |
+
+- **det T = 1 verified** in every model (symplectic transfer; |α|² − |β|² = 1 to the same accuracy). S reproduces E92.
+- Values below ~10⁻¹⁷ are the numerical floor.
+- **Caveat (model M, low k):** the background grid ends at t = 10⁷, where the matter-like conformal time is only ≈ 2×10², so for k ≲ 0.1 the in/out states are not adiabatic (k·η ≈ 6). The large M values at low k are finite-time amplifications, not asymptotic Bogoliubov coefficients. det T = 1 is unaffected.
+- **Degeneracy:** for random-phase (diagonal) states, the output spectrum determines only (n_in + ½)(1 + 2|β|²). An alternative pre-bounce spectrum through another bounce reproduces it to rounding (≤ 7.6×10⁻¹⁰ absolute, on outputs up to ~10⁷). It does so at every k where the alternative needs n_in ≥ 0. Degenerate fraction of k: S→W 1.00, R→S 1.00, S→X 0.57, S→R 0.43, S→M 0.38. Only the vacuum-positivity bound excludes a bounce, and only where it would overproduce.
+- **Phase:** median |Δ arg(αβ)| relative to S is W 0.11, X 0.16, R 0.73, M 2.30 rad. Phase-coherent (squeezed) observables can therefore partly discriminate the bounces where |β| is not negligible.
+- **Vector and anisotropic modes (analytic):** vector modes decay as a⁻² with no mixing. Bianchi-I shear σ²/ρ is inherited unchanged through a classical stiff phase; effective-LQC corrections are not modelled. Scalar transfer equals tensor transfer only in model S.
+- **Verdict:** reversibility (det T = 1) does **not** imply observational recoverability. PR05.5's identifiability concern is confirmed. Nothing here bears on parent–child formation.
 
 ## C20-9 Parent–child geometry (item 9, E101)
 - For f = 1 − 2m(r)/r: G^t_t = G^r_r = −2m′/r² and G^θ_θ = −m″/r. **NEC ⇔ d(m′/r²)/dr ≤ 0**, valid in both static and dynamical regions (exact, sympy).

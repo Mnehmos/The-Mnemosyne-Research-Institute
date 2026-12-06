@@ -89,7 +89,7 @@ def test_E100_symplectic_and_degeneracy():
     for n, v in d["A_transfer"].items():
         assert v["max_det_dev"] < 1e-6 and v["max_norm_dev"] < 1e-5
     for k, v in d["B_degeneracy"]["rows"].items():
-        assert v["max_spectrum_mismatch"] < 1e-9
+        assert v["max_spectrum_mismatch"] < 1e-8      # absolute; outputs reach ~3e7 in model M
 
 
 def test_E101_nec_criterion_and_fmm():
