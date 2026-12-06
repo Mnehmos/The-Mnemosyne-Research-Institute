@@ -91,3 +91,16 @@ def test_E111_calibration_identities_and_sharpness():
         assert r["ratio_exact"] == pytest.approx(r["ratio_numeric"], abs=1e-12) and r["ratio_exact"] < 1
     assert d["B_sharpness"]["rows"][-1]["ratio_exact"] > 0.999
     assert d["B_sharpness"]["outer_shell"]["P_over_sigma"] == pytest.approx(-1.0, abs=1e-9)
+
+
+def test_E104_evaluator_rejects_out_of_bounds():
+    """Run 1 of E104 was invalidated by an unbounded Nelder-Mead polish: out-of-bounds parameters scored DEC-violating
+    layouts as kappa < 0.354. The evaluator must reject them."""
+    import sys
+    sys.path.insert(0, os.path.join(ROOT, "CLAUDE", "EXPERIMENTS"))
+    import E104_kappa_conjecture_hybrid as E
+    base = lambda x1, zf, S, t: [x1, zf, S] + [0.0] * (2 * E.K) + [t]
+    lo, hi = E.inner_z_interval(0.2)
+    assert E.evaluate(base(0.96, (0 - lo) / (hi - lo), 0.0, 0.0))[0] == pytest.approx(4 / (5 * np.log(5)), rel=1e-12)
+    for p in (base(0.96, 1.5, 0.0, 0.0), base(0.96, 3.0, 0.0, 0.0), base(0.5, 0.5, -2.0, 1.0), base(1.2, 0.5, 0.0, 0.0)):
+        assert E.evaluate(p)[0] == 10.0

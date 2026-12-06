@@ -16,6 +16,10 @@ B  Analytic inner-shell feasible interval z1 in [(3q+1)(q-1), 6q - 5q^2 - 1].
 C  Differential evolution over (x1, z1, S, 6+6 spline knots, x_+) from several seeds; families: free, tension-only envelope
    (z <= 0), pressure-only (z >= 0), stiff-marginal (u = |z| = |v|, w = 0+). Best candidates re-integrated at rtol 1e-12.
 Unsuccessful searches are NOT proof (VO06 item 1).
+FAILED METHOD (run 1, 2026-12-06, aborted after 56 min): the Nelder-Mead polish was unbounded and evaluate() did not check
+bounds; out-of-bounds parameters encode DEC-violating inner shells (zf > 1: kappa 0.33-0.42) or an "outer" shell inside the
+cavity (S < 0: kappa 0.29), i.e. spurious counterexamples, some below the proved bound 0.354. Fixed: evaluate() rejects
+out-of-bounds input and the polish is bounded. Regression test: test_E104_evaluator_rejects_out_of_bounds.
 Output: DATA/E104_kappa_conjecture_hybrid.json
 """
 import json, os, sys, platform, time
@@ -62,7 +66,13 @@ def build(p, family):
     return x1, z1, S, lw, th, t_out
 
 
+def in_bounds(p):
+    return all(lo <= float(v) <= hi for v, (lo, hi) in zip(p, bounds()))
+
+
 def evaluate(p, family="free", rtol=1e-8, detail=False):
+    if not in_bounds(p):          # fix (run 1 bug): out-of-bounds parameters encode DEC-violating or unphysical layouts
+        return 10.0, None
     b = build(p, family)
     if b is None:
         return 10.0, None
@@ -117,7 +127,7 @@ def run(args):
     t0 = time.time()
     r = differential_evolution(f, bounds(), seed=seed, popsize=12, maxiter=150, tol=1e-10, polish=False, workers=1,
                                init="sobol", mutation=(0.5, 1.0), recombination=0.8)
-    r2 = minimize(f, r.x, method="Nelder-Mead", options=dict(maxiter=1500, xatol=1e-9, fatol=1e-12))
+    r2 = minimize(f, r.x, method="Nelder-Mead", bounds=bounds(), options=dict(maxiter=1500, xatol=1e-9, fatol=1e-12))
     best = r2.x if r2.fun < r.fun else r.x
     kap_fine, det = evaluate(best, family, rtol=1e-12, detail=True)
     return dict(family=family, seed=seed, kappa_search=float(min(r.fun, r2.fun)), kappa_fine=float(kap_fine), detail=det,
@@ -145,7 +155,7 @@ if __name__ == "__main__":
     out["B_sanity_single_shell"] = dict(kappa=evaluate(p0)[0], expected=KAPPA_SHELL)
     print(out["A_single_shell"], out["B_sanity_single_shell"], flush=True)
     jobs = [("free", 1), ("free", 2), ("free", 3), ("tension", 1), ("tension", 2), ("pressure", 1), ("pressure", 2), ("stiff", 1), ("stiff", 2)]
-    with Pool(3) as pool:
+    with Pool(4) as pool:
         res = pool.map(run, jobs)
     for r in res:
         print(r["family"], r["seed"], r["kappa_fine"], flush=True)

@@ -15,6 +15,12 @@ PR06.1 reads "Because for , the coefficient decreases …" and "The DEC permits 
 
 **Search for counterexamples.** (E104_RESULT)
 
+**Failed method (E104 run 1, aborted).** The first run's Nelder–Mead polish was unbounded, and the evaluator did not check bounds. Out-of-bounds parameters encode configurations that are not admissible:
+- DEC-violating inner shells score κ = 0.33–0.42;
+- an "outer" shell placed inside the cavity scores κ = 0.29.
+
+Some of these scores are below the proved bound of 0.354. They are spurious counterexamples. The bug was found by inspection before any result was reported, and the run was stopped. It is fixed by a bounds check in the evaluator and a bounded polish, with a regression test (`test_E104_evaluator_rejects_out_of_bounds`). The log is kept in the scratchpad only.
+
 ## C21-2 Stability (item 2, E105)
 
 **Collisionless (Einstein) shells, test-particle versus collective.**

@@ -240,6 +240,8 @@ the pre-submission checklist.
 
 ## Appendix B — Failed methods (kept as warnings)
 
+- E104 run 1: an unbounded local polish (Nelder–Mead) after a bounded global search left the admissible parameter box. Out-of-box points encode DEC-violating layers and score below the proved bound. Every admissibility constraint must be enforced inside the objective, not only by the optimiser's bounds.
+
 A Hamilton–Jacobi–Bellman value function (E83 G) gave a spurious positive value through grid cutoff. Coarse direct collocation (E87 C)
 gave configurations that violated the DEC on re-integration. The E104 search avoids this failure mode by building the DEC into the
 parametrisation.
