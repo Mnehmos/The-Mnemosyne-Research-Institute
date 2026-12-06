@@ -226,3 +226,15 @@ Model M's low-k values are genuine (erratum E100-CAV). PR06's figure should be r
 - **Erratum CL127-MIN.** `MATH/CL127_proof.md` placed the cubic's minimum at σ = 1; it is at σ = √2/4. The value 0.1768 is unchanged.
 - **Erratum E100-CAV.** The C20/CP20 caveat that model M's low-k |β|² values were finite-time artefacts is withdrawn. Exact Hankel matching (E109) reproduces E100's value of 3.07×10⁷ at k = 0.032 to 2×10⁻⁴, independently of the matching time. PR06's omission of model M from its figure followed from this caveat.
 - P01 and P02 remain private. Nothing was submitted. Full-text prior art is still blocked (arxiv.org).
+
+
+## Addendum (post-CP21, 2026-12-06): shell towers (E112)
+
+- **Lemma.** A static DEC shell between two vacua satisfies q₋q₊ ≥ 1/5. Exactly: 𝒫 − σ = −(q₋ − q₊)(5q₋q₊ − 1)/(2q₋q₊).
+- **Theorem (CL-164).** Every finite tower of vacuum-separated DEC shells around a flat cavity has κ ≥ 4/(5 ln 5). Equality holds only for the single saturated shell. The proof is in `MATH/kappa_DEC_shell_towers_proof.md`:
+  - F is concave in each shell's q₊;
+  - each q₊ endpoint either deletes the shell, merges it with the next, or saturates it;
+  - in a fully saturated tower every outer shell has R ≥ 6/5 > √5κ₀.
+- **Verification.** Symbolic identities; 159,963 random towers of 1–8 shells, with no violation; a guarded optimum equal to κ₀ for n = 2–5. The proof has not been checked by a human reader.
+- **Failed method.** An unguarded tower optimiser reported κ = 0.4848. That was a round-off artefact (negative shell mass at R ~ 10¹⁴), not a counterexample.
+- **Scope.** The conjecture is now proved for thin-shell towers. Configurations with continuous matter remain open; E104 run 2 is searching them.

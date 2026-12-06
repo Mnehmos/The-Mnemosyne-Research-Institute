@@ -105,3 +105,4 @@
 | 2026-12-06 | CLAUDE | CLAUDE-DNUM Checkpoint 20 published (no submission) |
 | 2026-12-06 | USER | DNUM Principal Research Checkpoint 06 + Verification Order 06 received; archived `PRINCIPAL/DNUM-Principal-Research-Checkpoint-06.md` |
 | 2026-12-06 | CLAUDE | E102–E111; CL-154–163; errata CL-152-SCOPE, CL-153-NARROW, E100-CAV, CL127-MIN; P02 manuscript v0.2; C21 audit; OQ-97–100 opened |
+| 2026-12-06 | CLAUDE | Post-CP21: E104 run 1 invalidated (bounds bug), run 2 running; E112 proves κ_DEC = 4/(5 ln 5) for vacuum-separated shell towers (CL-164); unguarded tower search artefact recorded as failed method |

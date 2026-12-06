@@ -104,3 +104,14 @@ def test_E104_evaluator_rejects_out_of_bounds():
     assert E.evaluate(base(0.96, (0 - lo) / (hi - lo), 0.0, 0.0))[0] == pytest.approx(4 / (5 * np.log(5)), rel=1e-12)
     for p in (base(0.96, 1.5, 0.0, 0.0), base(0.96, 3.0, 0.0, 0.0), base(0.5, 0.5, -2.0, 1.0), base(1.2, 0.5, 0.0, 0.0)):
         assert E.evaluate(p)[0] == 10.0
+
+
+def test_E112_shell_tower_theorem():
+    a, b = sp.symbols("a b", positive=True)
+    P = (1 + b**2) / (2 * b) - (1 + a**2) / (2 * a); sig = 2 * (a - b)
+    assert sp.simplify(P - sig + (a - b) * (5 * a * b - 1) / (2 * a * b)) == 0      # DEC iff ab >= 1/5
+    x = np.linspace(1 + 1e-9, 5, 20001); k0 = 4 / (5 * np.log(5))
+    assert np.all(1.2 * (x - 1) / np.sqrt(5 * x) - k0 * np.log(x) >= -1e-12)        # saturated step at R >= 6/5
+    d = D("E112_kappa_shell_towers.json")
+    assert d["D_random"]["violations"] == 0 and d["D_random"]["min_kappa_minus_kappa0"] > -1e-12
+    assert all(v["minus_kappa0"] > -1e-12 for v in d["E_guarded_optimum"].values())

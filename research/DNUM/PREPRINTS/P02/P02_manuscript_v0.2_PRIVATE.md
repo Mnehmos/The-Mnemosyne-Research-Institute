@@ -210,6 +210,11 @@ Hence 1/(2√2) ≤ κ ≤ 4/(5 ln 5). Whether κ = 4/(5 ln 5) (proposed by the 
 over DEC-admissible hybrid configurations (inner layer, smooth anisotropic envelope with DEC built in, outer layer; four sub-families)
 is reported in Appendix A (E104); a search that fails to beat the shell is not a proof.
 
+*Shell towers (proved).* For a layer between two vacua the surface DEC is equivalent to q₋q₊ ≥ 1/5. For any finite tower of
+vacuum-separated DEC layers around the cavity, M_p ≥ (4/(5 ln 5)) R_c ln D, with equality only for the single saturated layer
+(proof: `MATH/kappa_DEC_shell_towers_proof.md`, checked in E112). Hence the conjecture can fail only for configurations containing
+continuous matter.
+
 ## 11 Stability (remarks; numerical, qualified)
 
 The configurations that approach equality are not dynamically stable in the families examined: for p = ρ − ρ_s the first mass
@@ -236,6 +241,7 @@ the pre-submission checklist.
 | Proposition 4 (explicit family) | E111 B | exact = numerical to 10⁻¹⁵ |
 | Smooth family p = ρ − ρ_s | E86 E | ratios 0.40–0.968 |
 | κ_shell; hybrid search | E94, E104 | 0.49707 exact; hybrid search run 2 in progress at v0.2 (run 1 invalidated, Appendix B) |
+| Shell towers: κ ≥ 4/(5 ln 5) | E112 | proof + 1.6×10⁵ random towers, no violation |
 | Stability | E95, E105 | as §11 |
 
 ## Appendix B — Failed methods (kept as warnings)

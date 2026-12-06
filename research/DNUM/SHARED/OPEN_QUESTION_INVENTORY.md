@@ -97,3 +97,4 @@ value × tractability, ranked 1 (highest) to 3. "Result" cites the experiment th
 | OQ-98 | New (E110) |
 | OQ-99 | New (E106) |
 | OQ-100 | New (E108) |
+| OQ-89 | Proved for vacuum-separated shell towers (E112, CL-164); continuous/hybrid open (E104) |

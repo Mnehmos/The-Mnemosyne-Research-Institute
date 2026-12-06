@@ -169,3 +169,4 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E110 | Correction of inheritance statement; degenerate inner horizons | `CLAUDE/EXPERIMENTS/E110_degenerate_inner_horizons.py` | — | `DATA/E110_degenerate_inner_horizons.json` | complete |
 | E111 | P02 calibration coefficients and analytic sharpness construction | `CLAUDE/EXPERIMENTS/E111_P02_calibration_and_sharpness.py` | — | `DATA/E111_P02_calibration_and_sharpness.json` | complete |
 | T-CP21 | Regression tests for E102–E111 (9 new) | `TESTS/test_cp21_regressions.py` | — | — | see CP21 |
+| E112 | κ_DEC for vacuum-separated DEC shell towers: proof checks, random towers, guarded optimisation, failed unguarded method | `CLAUDE/EXPERIMENTS/E112_kappa_shell_towers.py` | — | `DATA/E112_kappa_shell_towers.json` | complete |

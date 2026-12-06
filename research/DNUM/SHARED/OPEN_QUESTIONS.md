@@ -313,3 +313,5 @@ recoil repayment, is not modelled.
 **OQ-99 · Starved-flow physics**: can magnetically arrested inflow be sustained at Ṁ ~ 1e-15 Eddington, and what is its radiative signature?
 
 **OQ-100 · Calibrated attribution**: with a real black-hole mass function and Eddington-ratio distribution, what fraction of quiescent nuclei are naturally indistinguishable from enclosed sinks?
+
+- **OQ-89 (update, post-CP21)**: conjecture κ_DEC = 4/(5 ln 5) **proved for all finite towers of vacuum-separated DEC thin shells** (CL-164, E112). Open for configurations with continuous matter (envelopes, hybrids; E104).
