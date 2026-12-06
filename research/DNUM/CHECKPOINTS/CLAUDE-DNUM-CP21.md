@@ -11,3 +11,4 @@
 - Claims CL-154–CL-163; OQ-89, 95, 96 updated; OQ-97–100 opened; prior art L77–L80; missing sources 44–48
 - Source caveat: arxiv.org refused by the network policy; novelty not established.
 - No submission made or authorised. P01 and P02 private.
+- Post-CP21 revisions (2026-12-06; hashes above are the CP21 build): C21 audit md e2c4e5f8352379efbdf69b23026a96fb8226b8d13d8a355455edbf83ba1645dc · PDF c2770a6dad4aa2482b29fd6262f761e3b4772acd91b27b26e7418e13b1f8e991 (addenda: E112 towers, E104 outcome, E107/E108 errata); P02 md 6932b54a0e442b5e0893a8e78061f14a03ffc8a8db73c37cb57e290810f6684b · PDF 0e0cc9e094336aa4ab15b53722afd08b822f446d467738902815f35197dd228f (§10: towers proved, conjecture refuted). See CP22.

@@ -111,3 +111,4 @@ user's authorisation (Directive 12, item 3).
 - P02 private manuscript v0.2 (`PREPRINTS/P02/P02_manuscript_v0.2_PRIVATE.md`): full hypotheses, analytic β > 0 certificate, three-line layer lemma, analytic sharpness construction (CL-162). Still blocked on full-text prior art and an independent human proof check.
 - E102/E103 results (CL-154–157) are model-level; possible short note only after prior-art review (L76, L80).
 - **No submission without explicit authorisation. P01 and P02 private.**
+- (CP22, 2026-12-06) κ_DEC counterexample (CL-166) is numerical, triple-checked; before any write-up it needs an interval-validated certificate, a literature search on optimal DEC redshift bounds, and independent human review. P02 §10 updated. **No submission without explicit authorisation. P01 and P02 private.**

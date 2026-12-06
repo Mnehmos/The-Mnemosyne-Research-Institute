@@ -25,12 +25,15 @@ def profiles(p, family):
     lw, th, t_out = np.array(p[3:3 + K]), np.array(p[3 + K:3 + 2 * K]), p[3 + 2 * K]
     q1 = np.sqrt(1 - x1)
     zlo, zhi = (3 * q1 + 1) * (q1 - 1), 6 * q1 - 5 * q1**2 - 1
+    if family == "pressure": zlo = max(zlo, 0.0)
     z1 = zlo + zf * (zhi - zlo)
     ss = np.linspace(0, S, K); Wf = CubicSpline(ss, lw); Vf = CubicSpline(ss, th)
-    assert family == "free"
+    assert family in ("free", "pressure")
 
     def mats(s, z):
-        u = abs(z) + np.exp(np.clip(Wf(s), -30, 5)); return u, u * np.tanh(Vf(s))
+        u = abs(z) + np.exp(np.clip(Wf(s), -30, 5)); v = u * np.tanh(Vf(s))
+        if family == "pressure" and z < 0: v = max(v, 0.0)
+        return u, v
 
     def rhs(s, y):
         x, z, lnN = y; u, v = mats(s, z); one = 1 - x
@@ -39,7 +42,7 @@ def profiles(p, family):
     return sol, mats, S, t_out, x1, z1
 
 
-def check(p, family="free"):
+def check(p, family="free", x_plus=None):
     sol, mats, S, t_out, x1, z1 = profiles(p, family)
     R2 = np.exp(S)
     # metric functions on the envelope, as functions of r: m(r) = x r / 2, Phi(r) = lnN (cavity value 0 at r = 1)
@@ -73,6 +76,7 @@ def check(p, family="free"):
     qs = np.linspace(qe, 1e-4, 4000)
     Pq = (1 + qs**2) / (2 * qs) - (1 + qe**2 + ze) / (2 * qe); sg = 2 * (qe - qs)
     idx = np.flatnonzero(np.abs(Pq) <= sg + 1e-13); qp = qs[idx[min(int(t_out * len(idx)), len(idx) - 1)]]
+    if x_plus is not None: qp = np.sqrt(1 - x_plus)                                 # claimed q+ (see E112b amendment)
     mplus = (1 - qp**2) * R2 / 2
     dPhi_vac = mplus / (R2 * (R2 - 2 * mplus))                                       # outside: N = c sqrt(1 - 2M/r)
     sig2 = -(qp - qe) / (4 * np.pi * R2)
@@ -92,15 +96,16 @@ if __name__ == "__main__":
     rows = []
     for l in open(os.path.join(ROOT, "DATA", "E104_partial_run3.jsonl")):
         c = json.loads(l)
-        if c["family"] == "free" and c["kappa_fine"] < K0 - 1e-6:
-            r = dict(seed=c["seed"], kappa_E104=c["kappa_fine"], params=c["params"], **check(c["params"]))
+        if c["family"] in ("free", "pressure") and c["kappa_fine"] < K0 - 1e-6:
+            r = dict(seed=c["seed"], family=c["family"], kappa_E104=c["kappa_fine"], params=c["params"],
+                     **check(c["params"], c["family"], c["detail"]["x_plus"]))
             rows.append(r); print(json.dumps(r, indent=1, default=float))
     # strict-interior certificate: seed-3 configuration backed off every saturation (zf <= 0.999, tanh knots <= 3.5,
     # t_out <= 0.99), so all DEC margins are >= ~5e-4 and the claim does not rest on round-off at saturated constraints.
-    base = [r for r in rows if r["seed"] == 3][0]["params"]
+    base = [r for r in rows if r["seed"] == 3 and r["family"] == "free"][0]["params"]
     cert = list(base); cert[1] = min(cert[1], 0.999); cert[3 + K:3 + 2 * K] = [min(t, 3.5) for t in cert[3 + K:3 + 2 * K]]
     cert[-1] = min(cert[-1], 0.99)
-    rc = dict(seed="3-certificate (backed off)", params=cert, **check(cert))
+    rc = dict(seed="3-certificate (backed off)", family="free", params=cert, **check(cert))
     rows.append(rc); print(json.dumps({k: v for k, v in rc.items() if k != "params"}, indent=1, default=float))
     json.dump(dict(experiment="E112c", python=platform.python_version(), kappa0=K0, rows=rows),
               open(os.path.join(ROOT, "DATA", "E112c_einstein_tensor_check.json"), "w"), indent=1, default=float)

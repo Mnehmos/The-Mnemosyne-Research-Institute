@@ -1,0 +1,11 @@
+# CLAUDE-DNUM Checkpoint 22 · 2026-12-06
+- Input: DNUM Principal Research Synthesis 07 + Verification Order 07, archived in `PRINCIPAL/DNUM-Principal-Research-Checkpoint-07.md`
+- Report: `REPORTS/CLAUDE-DNUM-CP22.md` (sha256 68192251faa3f19522e91826fa0ce6666fe879d0faece745497ac5d128a3ecd7) · PDF `REPORTS/CLAUDE-DNUM_Checkpoint_22.pdf` (sha256 f7233303ac31901c8bbc3a4d89981357b7eb3c9c4dba251990e35708e288a835); figure `FIGURES/CLAUDE-DNUM-CP22_overview.png` (`CLAUDE/EXPERIMENTS/make_figures_cp22.py`)
+- Intake memo: `CLAUDE/COUNTEREXAMPLES/C22_principal_PRS07_intake.md` (sha256 e311201934728abb1c6a1f3454992f3b96a79d8e26141f69cc39ad00c28c7a0b) · PDF (sha256 6923a2caf41136d6dff60569d075ec267e60c55378abbb784b681a3bdcef062e)
+- Counterexample note: `MATH/kappa_DEC_counterexample.md` (sha256 6ef714282c06e2200df7ea1d101f3a24430ea76e9ccf6d3d9b4fa54e9952decc) · PDF (sha256 912c9000d901ace76daca983c5571ae52768275c7b2a3f99e7bb0cc797fa5f2b); shell-tower proof `MATH/kappa_DEC_shell_towers_proof.md`
+- Experiments: E104 run 3 (complete), E107 v2 (erratum), E112, E112b, E112c, E117; data in `DATA/`
+- **Result: κ_DEC = 4/(5 ln 5) refuted numerically (CL-166); bracket 0.35355 ≤ κ_DEC ≤ 0.494202; strict-interior certificate κ = 0.494524.**
+- Errata: CL-160-ERR (E107 round-off), CL-161-ERR (attribution scope). Failed methods: E104 run 2 (chattering), E112b q₊ re-encoding (amended, C22-6)
+- Tests: `TESTS/test_cp22_regressions.py` (5); full suite 172 pass
+- Claims CL-165, CL-166; OQ-89 updated, OQ-101 opened; MISSING_SOURCES 49–50; PRIOR_ART L81
+- No submission made or authorised. P01 and P02 private. No novelty claimed.

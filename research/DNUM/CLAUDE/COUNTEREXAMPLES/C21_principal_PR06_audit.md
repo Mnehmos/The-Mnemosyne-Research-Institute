@@ -238,3 +238,7 @@ Model M's low-k values are genuine (erratum E100-CAV). PR06's figure should be r
 - **Verification.** Symbolic identities; 159,963 random towers of 1–8 shells, with no violation; a guarded optimum equal to κ₀ for n = 2–5. The proof has not been checked by a human reader.
 - **Failed method.** An unguarded tower optimiser reported κ = 0.4848. That was a round-off artefact (negative shell mass at R ~ 10¹⁴), not a counterexample.
 - **Scope.** The conjecture is now proved for thin-shell towers. Configurations with continuous matter remain open; E104 run 2 is searching them.
+
+## Addendum 2 (2026-12-06, VO07): E104 outcome
+
+Run 2 was stopped (tension-family chattering; C22-5). Run 3 completed, and four seeds in the free and pressure families give κ ≈ 0.4942 < 4/(5 ln 5). They are confirmed by an independent re-check (E112b) and a metric-level Einstein-tensor check (E112c). A strict-interior certificate gives κ = 0.494524. **The conjecture is false (numerical; CL-166).** See C22-6 and `MATH/kappa_DEC_counterexample.md`. The E107 sink deposit is corrected to 5.879 M⊕/Gyr (CL-160-ERR).
