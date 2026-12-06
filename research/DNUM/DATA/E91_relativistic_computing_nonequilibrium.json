@@ -1,0 +1,145 @@
+{
+ "experiment": "E91",
+ "python": "3.13.18",
+ "A_theorem": "Passive rejection needs T_hw >= D T_sky in every escaping direction; shielding, directionality or a non-equilibrium envelope cannot lower it because heat transport (radiative or conductive, any number of stages) only moves heat down the Tolman temperature N T and the final emission to infinity must exceed T_CMB at infinity.",
+ "B_refrigeration": {
+  "rows": [
+   {
+    "D": 1,
+    "T_hw": 4.0,
+    "T_rej": 4.0,
+    "carnot_work_per_heat": 0.0,
+    "energy_at_inf_per_bit_over_kTCMBln2": 1.4676206200697122
+   },
+   {
+    "D": 1,
+    "T_hw": 300.0,
+    "T_rej": 300.0,
+    "carnot_work_per_heat": 0.0,
+    "energy_at_inf_per_bit_over_kTCMBln2": 110.07154650522841
+   },
+   {
+    "D": 10,
+    "T_hw": 4.0,
+    "T_rej": 28.61775,
+    "carnot_work_per_heat": 6.1544375,
+    "energy_at_inf_per_bit_over_kTCMBln2": 1.0500000000000003
+   },
+   {
+    "D": 10,
+    "T_hw": 300.0,
+    "T_rej": 300.0,
+    "carnot_work_per_heat": 0.0,
+    "energy_at_inf_per_bit_over_kTCMBln2": 11.00715465052284
+   },
+   {
+    "D": 110,
+    "T_hw": 4.0,
+    "T_rej": 314.79525,
+    "carnot_work_per_heat": 77.6988125,
+    "energy_at_inf_per_bit_over_kTCMBln2": 1.0500000000000003
+   },
+   {
+    "D": 110,
+    "T_hw": 300.0,
+    "T_rej": 314.79525,
+    "carnot_work_per_heat": 0.049317500000000125,
+    "energy_at_inf_per_bit_over_kTCMBln2": 1.0500000000000003
+   },
+   {
+    "D": 1000.0,
+    "T_hw": 4.0,
+    "T_rej": 2861.775,
+    "carnot_work_per_heat": 714.44375,
+    "energy_at_inf_per_bit_over_kTCMBln2": 1.0500000000000003
+   },
+   {
+    "D": 1000.0,
+    "T_hw": 300.0,
+    "T_rej": 2861.775,
+    "carnot_work_per_heat": 8.539250000000001,
+    "energy_at_inf_per_bit_over_kTCMBln2": 1.0500000000000005
+   },
+   {
+    "D": 10000.0,
+    "T_hw": 4.0,
+    "T_rej": 28617.749999999996,
+    "carnot_work_per_heat": 7153.437499999999,
+    "energy_at_inf_per_bit_over_kTCMBln2": 1.0500000000000003
+   },
+   {
+    "D": 10000.0,
+    "T_hw": 300.0,
+    "T_rej": 28617.749999999996,
+    "carnot_work_per_heat": 94.39249999999998,
+    "energy_at_inf_per_bit_over_kTCMBln2": 1.0500000000000003
+   }
+  ],
+  "note": "Ideal Carnot; >= 1.05 x floor; equals ~1.05 at any D once refrigeration is needed. Conventional ideal computer at 1.05 T_CMB: 1.05."
+ },
+ "C_preservation": {
+  "temperature_independent": "deep/conventional = 1/D (radioactive decay, tunnelling): the only intrinsic preservation gain",
+  "arrhenius": [
+   {
+    "Ea_eV": 0.01,
+    "log10_ratio_deep_over_conventional": {
+     "D=2": 8.504306177402542,
+     "D=10": 14.849605111519741,
+     "D=110": 15.409182639646337
+    }
+   },
+   {
+    "Ea_eV": 0.1,
+    "log10_ratio_deep_over_conventional": {
+     "D=2": 87.75233173500125,
+     "D=10": 157.49605111519742,
+     "D=110": 172.4643605628874
+    }
+   },
+   {
+    "Ea_eV": 0.5,
+    "log10_ratio_deep_over_conventional": {
+     "D=2": 439.9657786576622,
+     "D=10": 791.4802555759871,
+     "D=110": 870.48737355507
+    }
+   },
+   {
+    "Ea_eV": 1.0,
+    "log10_ratio_deep_over_conventional": {
+     "D=2": 880.2325873109884,
+     "D=10": 1583.9605111519743,
+     "D=110": 1743.0161397952982
+    }
+   }
+  ],
+  "arrhenius_note": "log10 ratio > 0 means the deep store degrades faster per external time; the passive Tolman floor makes deep storage hotter",
+  "non_suspendable": {
+   "T_loc_K": 300.0,
+   "D_max_passive_CMB": 104.83004429069372,
+   "note": "biology at fixed 300 K ages D times slower per external time; passive ceiling ~105 in the CMB; conventional alternatives: none at fixed temperature except relativistic motion (gamma); suspension (freezing) is the competitor when the process can be suspended"
+  },
+  "cosmic_rays": {
+   "energy_per_particle_factor": "D",
+   "dose_per_external_time_factor": "~D",
+   "dose_per_local_time_factor": "~D^2",
+   "example_D100_unshielded_Sv_per_local_yr": 5000.0,
+   "note": "0.5 Sv/yr deep-space GCR dose (order of magnitude) x D^2 per local year; shielding must stop D-times harder spectra"
+  }
+ },
+ "D_ambient_ceiling_300K": {
+  "CMB (deep space)": {
+   "T_amb": 2.7255,
+   "D_max": 110.07154650522841
+  },
+  "1 AU from a Sun-like star (278.6 K)": {
+   "T_amb": 278.6,
+   "D_max": 1.0768126346015792
+  },
+  "black-hole industrial hub (600 K, E85/E89)": {
+   "T_amb": 600.0,
+   "D_max": 0.5
+  }
+ },
+ "verdict": "No intrinsic computational or thermodynamic advantage beyond the equilibrium model: the Tolman/Killing argument is geometry- and equilibrium-independent, refrigeration returns the conventional floor k T_CMB ln2 per bit, Arrhenius degradation is worse at depth (the passive floor is hotter), cosmic-ray damage grows ~D per external time. The genuine niche is slowing temperature-independent or non-suspendable processes at fixed temperature by D <= T_loc/T_amb (~105 for 300 K in the CMB; impossible passively beside a 600 K black-hole hub)."
+}
