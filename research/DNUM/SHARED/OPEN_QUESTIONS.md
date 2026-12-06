@@ -316,3 +316,4 @@ recoil repayment, is not modelled.
 
 - **OQ-89 (update, post-CP21)**: conjecture κ_DEC = 4/(5 ln 5) **proved for all finite towers of vacuum-separated DEC thin shells** (CL-164, E112). Open for configurations with continuous matter (envelopes, hybrids; E104).
 - **OQ-101 (VO07 E117)**: how would a 1e26 W load couple to a BZ circuit or jet (load impedance, current closure, placement) without being destroyed by the jet it taps? Flux and spin supply are not binding (CL-165).
+- **OQ-89 (update, VO07)**: conjecture κ_DEC = 4/(5 ln 5) **refuted numerically** (CL-166): κ = 0.494524 (strict interior) / 0.494202 (saturated). Bracket 0.35355 ≤ κ_DEC ≤ 0.494202. Open: the true value; interval-validated certificate; more layers/knots (E112 part 3); stability of the minimiser.

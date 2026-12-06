@@ -28,7 +28,7 @@ def israel(qm, zm, qp, zp):
     return sig, P
 
 
-def check(p, family, k_e104):
+def check(p, family, k_e104, x_plus_claimed=None):
     r = dict(family=family, kappa_E104=k_e104)
     r["strictly_in_bounds"] = bool(all(lo < v < hi or (lo == v == 0.0 and i in (2,)) for i, (v, (lo, hi)) in enumerate(zip(p, BOUNDS))))
     r["in_closed_bounds"] = bool(all(lo <= v <= hi for v, (lo, hi) in zip(p, BOUNDS)))
@@ -94,7 +94,14 @@ def check(p, family, k_e104):
     idx = np.flatnonzero(np.abs(Ps) <= sigs + 1e-13)
     if len(idx) == 0:
         r["verdict"] = "outer shell infeasible"; return r
-    qp = qs[idx[min(int(t_out * len(idx)), len(idx) - 1)]]
+    qp_grid = qs[idx[min(int(t_out * len(idx)), len(idx) - 1)]]
+    # AMENDMENT (2026-12-06, after the first run-3 candidates; documented in C22-6): E104 encodes q+ as an INDEX into a
+    # 4000-point grid of the DEC-feasible range, which is discontinuous in the integrated end state; a re-integration that
+    # differs at 1e-8 can land one cell away and re-encode a NEIGHBOURING configuration. The claimed configuration is the
+    # one with E104's reported x_plus, so verify that q+ directly (its DEC is re-checked below); the grid-derived value is
+    # reported alongside. The criteria themselves are unchanged.
+    qp = np.sqrt(1 - x_plus_claimed) if x_plus_claimed is not None else qp_grid
+    r["q_plus_grid_vs_claimed"] = [float(qp_grid), float(qp)]
     sig2, P2 = israel(qe, ze, qp, 0.0)
     r["outer_shell"] = dict(sigma=float(sig2), P=float(P2), dec_margin=float(sig2 - abs(P2)), q_plus=float(qp))
     R = np.exp(S)
@@ -114,7 +121,8 @@ def check(p, family, k_e104):
 
 if __name__ == "__main__":
     d = json.load(open(os.path.join(ROOT, "DATA", "E104_kappa_conjecture_hybrid.json")))
-    rows = [dict(seed=c["seed"], **check(c["params"], c["family"], c["kappa_fine"])) for c in d["C_search"]]
+    rows = [dict(seed=c["seed"], **check(c["params"], c["family"], c["kappa_fine"], (c["detail"] or {}).get("x_plus")))
+            for c in d["C_search"]]
     for r in rows:
         print(r["family"], r["seed"], r.get("kappa_E104"), r.get("kappa_independent"), r.get("verdict"), flush=True)
     out = dict(experiment="E112b", python=platform.python_version(), kappa0=K0, rows=rows,

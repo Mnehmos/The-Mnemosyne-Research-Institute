@@ -67,7 +67,7 @@ PRS07's E112 is the same number as the shell-tower experiment run after CP21. Th
 
 | VO07 | Assignment | Status at intake |
 |---|---|---|
-| E112 | Global cavity constant and counterexamples | **Part 1 done:** theorem for all finite towers of vacuum-separated DEC shells (`MATH/kappa_DEC_shell_towers_proof.md`, CL-164; unrefereed). **Part 2:** E104 hybrid shell–envelope–shell search. Run 2 was **stopped at 3 h 02 min** (failed method, C22-5); run 3 started 20:15 UTC; result E104_STATUS. **Part 3 (queued):** higher spline resolution and an independent energy-condition re-check of every candidate, then the variational argument. |
+| E112 | Global cavity constant and counterexamples | **Part 1 done:** theorem for all finite towers of vacuum-separated DEC shells (`MATH/kappa_DEC_shell_towers_proof.md`, CL-164; unrefereed). **Part 2:** E104 hybrid shell–envelope–shell search. Run 2 was **stopped at 3 h 02 min** (failed method, C22-5); run 3 started 20:15 UTC. **Result: the conjecture is refuted numerically** (C22-6, CL-166). **Part 3 (queued):** higher spline resolution and an independent energy-condition re-check of every candidate, then the variational argument. |
 | E113 | Collective and nonradial stability | queued |
 | E114 | Physically attainable entropy sinks | queued |
 | E115 | Multi-objective civilization architecture | queued |
@@ -118,3 +118,33 @@ Loss and fix:
 - The pressure family keeps its original clamp. It completed in run 2, and changing it would alter the family. The per-evaluation budget protects it.
 
 Lesson: a sign constraint imposed as a discontinuous clamp in an ODE right-hand side needs the sliding-mode (Filippov) treatment, or the constraint should be built into the parametrisation.
+
+## C22-6 E112 part 2 result: κ_DEC = 4/(5 ln 5) is false (numerical, triple-checked)
+
+Two free-family seeds of E104 run 3 independently converged to the same structure:
+- an inner pressure-dominated shell;
+- a thin envelope, Δr ≈ 0.09 R_c, with p_t ≈ ρ;
+- a nearly saturated outer shell.
+
+They give κ = 0.4942023 and 0.4942016, against 4/(5 ln 5) = 0.4970679.
+
+| Check | Result |
+|---|---|
+| E112b independent re-check (own decoding, LSODA, 4× DEC grid, both shells) | reproduced to ≤ 2×10⁻¹², all criteria met: COUNTEREXAMPLE |
+| E112c metric-level check (Einstein tensor by finite differences; shell stresses from the jump in extrinsic curvature) | matter matches the model to ≤ 6×10⁻⁷; DEC holds on the Einstein-tensor values; κ agrees to 10⁻¹¹ |
+| Strict-interior certificate (all saturations backed off) | κ = 0.494524, all DEC margins ≥ 4×10⁻⁴ |
+
+**Amendment to E112b, made after the first candidates were read.**
+- E104 encodes the outer shell's q₊ as an index into a 4000-point grid of the feasible range. That index is discontinuous in the integrated end state.
+- E112b's LSODA re-integration differed at about 10⁻⁸, landed one cell away for seeds 1 and 2, and so checked a neighbouring configuration (Δκ ~ 10⁻⁴).
+- E112b now verifies the claimed q₊ (E104's reported x₊) directly and reports the grid value alongside.
+- With that change, seed 2 reproduces to 6×10⁻¹³. The third check, E112c, had independently matched E104 to 10⁻¹² before the amendment.
+- The rejection criteria are unchanged.
+
+**Consequences.**
+- OQ-89 bracket: 0.35355 ≤ κ_DEC ≤ 0.494202.
+- P02 §10 is updated.
+- The shell-tower theorem (CL-164) stands; it excludes continuous matter.
+- The principal's hypothesis in PRS07 §I.01 ("No admissible combination … can outperform the optimal single shell") is falsified.
+
+Full write-up: `MATH/kappa_DEC_counterexample.md`. Not interval-validated. No novelty claim and no submission.

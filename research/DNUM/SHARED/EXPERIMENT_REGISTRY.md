@@ -174,3 +174,5 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E112b | Independent admissibility re-check of E104 run-2 candidates (own decoding, LSODA/DOP853, 4x grid DEC, both shells) | `CLAUDE/EXPERIMENTS/E112b_verify_E104_candidates.py` | — | `DATA/E112b_verify_E104_candidates.json` | awaiting E104 |
 | E117 | Self-powered starved hosts: BZ flux, MAD inflow, external flux confinement, spin, inflow radiation (rejection criteria R1–R4) | `CLAUDE/EXPERIMENTS/E117_starved_bz_hosts.py` | — | `DATA/E117_starved_bz_hosts.json` | complete |
 | T-CP22 | Regression tests for E107 v2, E112b, E117 | `TESTS/test_cp22_regressions.py` | — | — | 3 pass |
+| E104 run 3 | Hybrid search with Filippov tension rule, eval budget, per-job saves | `CLAUDE/EXPERIMENTS/E104_kappa_conjecture_hybrid.py` | — | `DATA/E104_partial_run3.jsonl`, `DATA/E104_kappa_conjecture_hybrid.json` | running (free family: counterexample) |
+| E112c | Einstein-tensor (metric-level) re-check of E104 counterexamples + strict-interior certificate | `CLAUDE/EXPERIMENTS/E112c_einstein_tensor_check.py` | — | `DATA/E112c_einstein_tensor_check.json` | complete: confirmed |

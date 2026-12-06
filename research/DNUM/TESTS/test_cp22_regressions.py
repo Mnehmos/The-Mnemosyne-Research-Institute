@@ -49,3 +49,19 @@ def test_E104_run3_tension_family_no_chatter():
     for _ in range(40):
         E.evaluate([rng.uniform(a, b) for a, b in E.bounds()], "tension")
     assert time.time() - t < 30 and E.UNRESOLVED[0] == 0
+
+
+def test_E112_kappa_conjecture_counterexample():
+    """CL-166: a strict-interior DEC configuration with kappa < 4/(5 ln 5), checked at the metric level (E112c)."""
+    import E104_kappa_conjecture_hybrid as E
+    import E112b_verify_E104_candidates as V
+    d = D("E112c_einstein_tensor_check.json")
+    cert = [r for r in d["rows"] if str(r["seed"]).startswith("3-certificate")][0]
+    k, det = E.evaluate(cert["params"], "free", rtol=1e-12, detail=True)
+    assert k == pytest.approx(0.494524, abs=2e-6) and k < V.K0 - 2e-3
+    r = V.check(cert["params"], "free", k, det["x_plus"])
+    assert r["counterexample"] and r["inner_shell"]["dec_margin"] > 1e-3 and r["outer_shell"]["dec_margin"] > 1e-4
+    assert min(r["envelope_pointwise"]["u_minus_absz"], r["envelope_pointwise"]["u_minus_absv"]) > 3e-4
+    assert max(cert["agreement_rel"].values()) < 1e-5 and cert["kappa"] == pytest.approx(k, rel=1e-9)
+    assert cert["dec_envelope"]["min_rho_minus_abs_pr"] > 0 and cert["dec_envelope"]["min_rho_minus_abs_pt"] > 0
+    assert all(s["dec_margin_rel"] > 1e-3 for s in cert["shells"].values())

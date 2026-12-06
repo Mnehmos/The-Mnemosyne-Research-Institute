@@ -206,14 +206,15 @@ Define κ := inf GM_p/(c² R_c ln D) over cavity configurations. The Corollary g
 derivative (ln D − D + 1)/(D² ln²D) is negative for D > 1. Since the surface DEC at the cavity wall requires q₊ ≥ 1/5 (from (8.1)
 with z = 0: P̂ ≤ ŝ ⇔ 5q² − 6q + 1 ≤ 0), D ≤ 5 and κ_shell ≥ 4/(5 ln 5) ≈ 0.49707, attained at 2Gm/(c²R) = 24/25 with 𝒫 = σ_s.
 
-Hence 1/(2√2) ≤ κ ≤ 4/(5 ln 5). Whether κ = 4/(5 ln 5) (proposed by the principal investigator as a conjecture) is open. A search
-over DEC-admissible hybrid configurations (inner layer, smooth anisotropic envelope with DEC built in, outer layer; four sub-families)
-is reported in Appendix A (E104); a search that fails to beat the shell is not a proof.
+Hence 1/(2√2) ≤ κ ≤ 4/(5 ln 5). The conjecture κ = 4/(5 ln 5) (proposed by the principal investigator) is **false**
+(numerical, triple-checked; `MATH/kappa_DEC_counterexample.md`): an inner pressure-dominated layer held by a thin anisotropic
+envelope with p_t ≈ ρ and a second layer gives κ = 0.494524 with every DEC margin ≥ 4×10⁻⁴ (0.494202 at saturation), so
+1/(2√2) ≤ κ ≤ 0.494202. The exact value is open.
 
 *Shell towers (proved).* For a layer between two vacua the surface DEC is equivalent to q₋q₊ ≥ 1/5. For any finite tower of
 vacuum-separated DEC layers around the cavity, M_p ≥ (4/(5 ln 5)) R_c ln D, with equality only for the single saturated layer
 (proof: `MATH/kappa_DEC_shell_towers_proof.md`, checked in E112). Hence the conjecture can fail only for configurations containing
-continuous matter.
+continuous matter — and it does (above).
 
 ## 11 Stability (remarks; numerical, qualified)
 

@@ -108,3 +108,4 @@
 | 2026-12-06 | CLAUDE | Post-CP21: E104 run 1 invalidated (bounds bug), run 2 running; E112 proves κ_DEC = 4/(5 ln 5) for vacuum-separated shell towers (CL-164); unguarded tower search artefact recorded as failed method |
 | 2026-12-06 | USER | DNUM Principal Research Synthesis 07 + Verification Order 07 (E112–E121) received; archived `PRINCIPAL/DNUM-Principal-Research-Checkpoint-07.md` |
 | 2026-12-06 | CLAUDE | PRS07 intake (C22): E107 1.2 % discrepancy diagnosed as float round-off, v2 fixed (CL-160-ERR); attribution wording narrowed (CL-161-ERR); VO07 E112 = existing shell-tower E112 + E104; MISSING_SOURCES 49, PRIOR_ART L81 |
+| 2026-12-06 | CLAUDE | E104 run 3: free-family seeds 2, 3 find κ = 0.494202 < 4/(5 ln 5); confirmed by E112b and E112c (Einstein tensor) and a strict-interior certificate κ = 0.494524 — conjecture refuted numerically (CL-166) |
