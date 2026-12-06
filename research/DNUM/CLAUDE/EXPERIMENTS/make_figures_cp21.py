@@ -7,8 +7,10 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 D = lambda f: json.load(open(os.path.join(ROOT, "DATA", f)))
-d102, d103, d104, d105, d109 = (D(f) for f in ["E102_entropy_sink_reconciliation.json", "E103_horizon_computing_lifecycle.json",
-                                               "E104_kappa_conjecture_hybrid.json", "E105_collective_vs_test_particle.json",
+DONE104 = os.path.exists(os.path.join(ROOT, "DATA", "E104_kappa_conjecture_hybrid.json"))
+d104 = D("E104_kappa_conjecture_hybrid.json") if DONE104 else None
+d102, d103, d105, d109 = (D(f) for f in ["E102_entropy_sink_reconciliation.json", "E103_horizon_computing_lifecycle.json",
+                                               "E105_collective_vs_test_particle.json",
                                                "E109_inheritance_inverse_problem.json"])
 fig, ax = plt.subplots(2, 2, figsize=(11, 8.2))
 # (a) capacity in units of pi sigma T^4 r_g^2
@@ -24,6 +26,9 @@ for r in d102["C_kerr"]["rows"]:
     if r["a"] in (0.9, 0.998):
         a.plot(3.0, 108 * r["capacity_over_108pi"], "o", c="#d62728", ms=4)
 a.plot([], [], "o", c="#d62728", ms=4, label="Kerr a = 0.9, 0.998 (isotropic bath)")
+from matplotlib.ticker import FixedLocator, FixedFormatter, NullFormatter
+a.xaxis.set_major_locator(FixedLocator([2, 3, 5, 10, 20, 40])); a.xaxis.set_major_formatter(FixedFormatter(["2", "3", "5", "10", "20", "40"]))
+a.xaxis.set_minor_formatter(NullFormatter())
 a.set_xlabel("radiator radius x = r/r_g"); a.set_ylabel("capacity / (πσT⁴r_g²)"); a.set_ylim(5, 600); a.legend(fontsize=6.3)
 a.set_title("(a) E102: 108π is the Class I bound; Tolman T unbounded inside x = 3", fontsize=9)
 # (b) T* vs effective areal mass
@@ -36,22 +41,25 @@ b.axhline(2.725, c="k", ls="--", lw=1, label="CMB 2.725 K")
 b.set_xlabel("ρ(1 + L/τ)  (kg m⁻², radiator areal mass × replacements)"); b.set_ylabel("lifecycle-optimal T* (K)")
 P = [r["P_best_horizon_beats_best_conventional"] for r in d103["C_lifecycle"]["rows"]]
 Ps = [r["P_best_horizon_beats_best_conventional"] for r in d103["C_lifecycle"]["rows_speculative_thin_longlived"]]
-b.text(0.03, 0.04, f"P(horizon wins): baseline max {max(P):.3f}; speculative max {max(Ps):.3f}", transform=b.transAxes, fontsize=7)
+b.text(0.06, 0.1, f"P(horizon wins): baseline max {max(P):.3f}; speculative max {max(Ps):.3f}", transform=b.transAxes, fontsize=7)
 b.legend(fontsize=6.5, title="energy source", title_fontsize=6.5)
 b.set_title("(b) E103: T* = [3ρ(1+L/τ)e/(εnσL)]^¼; sub-CMB helps only if T* < 2.7 K", fontsize=8.6)
 # (c) kappa search
 c_ = ax[1, 0]
 fams = ["free", "tension", "pressure", "stiff"]
 for i, fam in enumerate(fams):
-    ks = [r["kappa_fine"] for r in d104["C_search"] if r["family"] == fam]
+    ks = [r["kappa_fine"] for r in d104["C_search"] if r["family"] == fam] if DONE104 else []
     c_.plot([i] * len(ks), ks, "o", c="#1f77b4", ms=6)
 c_.axhline(4 / (5 * np.log(5)), c="#d62728", lw=1.5, label="single shell 4/(5 ln 5) = 0.4971")
 c_.axhline(1 / (2 * np.sqrt(2)), c="k", ls=":", lw=1, label="proved lower bound 0.354")
 c_.axhline(d105["C_boundary"]["0.0"]["kappa"], c="#2ca02c", ls="--", lw=1, label="collectively stable collisionless shells ≥ 0.773")
 c_.set_xticks(range(len(fams))); c_.set_xticklabels([f + "\nenvelope" for f in fams], fontsize=8)
 c_.set_ylabel("κ = M_p/(R_c ln D) found"); c_.legend(fontsize=7)
-v = d104["verdict"]
-c_.set_title(f"(c) E104: shell–envelope–shell search, best κ = {v['best_found']:.4f} (no proof either way)", fontsize=8.6)
+if DONE104:
+    c_.set_title(f"(c) E104: shell–envelope–shell search, best κ = {d104['verdict']['best_found']:.4f} (no proof either way)", fontsize=8.6)
+else:
+    c_.text(1.5, 0.62, "E104 run 2 (corrected search)\nstill running at build time", ha="center", fontsize=9, color="#6b7785")
+    c_.set_ylim(0.3, 0.85); c_.set_title("(c) κ hierarchy: proved 0.354 ≤ κ_DEC ≤ 0.497", fontsize=9)
 # (d) mode mixing incl. model M
 dd = ax[1, 1]
 A = d109["A_asymptotic"]

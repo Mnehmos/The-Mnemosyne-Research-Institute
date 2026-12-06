@@ -1,0 +1,13 @@
+# CLAUDE-DNUM Checkpoint 21 · 2026-12-06
+- Input: DNUM Principal Research Checkpoint 06 (gravitational entropy infrastructure, resource optimality and information inheritance) + Verification Order 06, archived in `PRINCIPAL/DNUM-Principal-Research-Checkpoint-06.md`
+- Report: `REPORTS/CLAUDE-DNUM-CP21.md` (sha256 116a85921271d41d56542994ba9d8e6080eb9f1fa142504007301f46a256d3b8) · PDF `REPORTS/CLAUDE-DNUM_Checkpoint_21.pdf` (sha256 fc237893f9e64b4fc6d7089dda0f7e9027d490d7c6204639dd66b99aa267df9a), built by `REPORTS/build_cp21_pdf.py`
+- Audit: `CLAUDE/COUNTEREXAMPLES/C21_principal_PR06_audit.md` (sha256 f1c51bc08d445cf0800a9c6d8fd76d7420fc2cdf07c95214ab6708bbc9e1d6d2) · PDF (sha256 0dd70b2500f719936857e1070ef73933bf7c06d287a82159e3ba778cd74d3c22)
+- Private manuscript: `PREPRINTS/P02/P02_manuscript_v0.2_PRIVATE.md` (sha256 26fc2d90ee5036eca0d7efe9d642106db1fa5e2f74df7c2e7e86aa1b0d15417b) · PDF (sha256 3ff0c07137943ad8312c13ed1e9bb9e2fa779b0c6845ef9a5d78e5a164f00cf2); not submitted, no novelty claim
+- Experiments: E102, E103, E105–E111 complete; data `DATA/E10x*.json`, `DATA/E110*.json`, `DATA/E111*.json`; figure `FIGURES/CLAUDE-DNUM-CP21_overview.png` (`CLAUDE/EXPERIMENTS/make_figures_cp21.py`)
+- **E104 (κ_DEC counterexample search): run 1 invalidated by a bounds bug (unbounded Nelder–Mead polish admitted DEC-violating configurations; spurious κ 0.29–0.42); fixed; run 2 in progress at build time — no search result reported in this checkpoint.** Single-shell 4/(5 ln 5) proved.
+- Tests: `TESTS/test_cp21_regressions.py` (10 new incl. out-of-bounds regression); full suite 165 pass, 1 pending (E104 data not yet produced)
+- Key results: 108π is the Class I bound only (125π/142π static DEC shells at fixed T∞; 112π global at fixed local T); Kerr 0.887× at a = 0.998, bath spins host down; étendue invariance; T* = [3ρ(1+L/τ)e/(εnσL)]^¼; horizon computing never wins at baseline, ≤ 1.8 % speculative; reversible conventional wins 100 %; collisionless shells collectively unstable beyond 2M/R = 0.469; distributed networks no concealment gain; host ledgers close; Sgr A* hides 6.3 % at 300 K; identifiability rank 21/23 from spectrum alone, full with phase or parametric prior; inner-extremal n = 3 power-law blueshift but ρ < 0 in minimal family; analytic sharpness construction for P02
+- Errata: CL-152-SCOPE, CL-153-NARROW, E100-CAV (caveat withdrawn), CL127-MIN
+- Claims CL-154–CL-163; OQ-89, 95, 96 updated; OQ-97–100 opened; prior art L77–L80; missing sources 44–48
+- Source caveat: arxiv.org refused by the network policy; novelty not established.
+- No submission made or authorised. P01 and P02 private.

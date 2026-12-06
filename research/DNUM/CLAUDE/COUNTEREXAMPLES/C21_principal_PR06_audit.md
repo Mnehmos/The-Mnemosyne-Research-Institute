@@ -13,7 +13,12 @@ PR06.1 reads "Because for , the coefficient decreases …" and "The DEC permits 
 - The single-shell minimum is exactly 4/(5 ln 5) = 0.497068.
 - The PR06 widget is correct: D = 2.530, κ = 0.6515, 𝒫/σ = 0.3826, 0.429 Jupiter masses for a 1 m cavity.
 
-**Search for counterexamples.** (E104_RESULT)
+**Search for counterexamples.**
+- Configuration: an inner DEC shell, then an envelope that satisfies the DEC by construction (u = |z| + w with w ≥ 0 and |v| ≤ u, from 6 + 6 spline knots), then an outer DEC shell.
+- Method: bounded differential evolution with a bounded Nelder–Mead polish.
+- Coverage: four envelope families (free, tension, pressure, stiff-marginal), 9 runs.
+- **Status at CP21 build: run 2 (corrected) was still in progress. No search result is reported here.**
+- The proved bracket stands at 1/(2√2) = 0.354 ≤ κ_DEC ≤ 4/(5 ln 5) = 0.497, and the conjecture is open. An unsuccessful search would not prove it.
 
 **Failed method (E104 run 1, aborted).** The first run's Nelder–Mead polish was unbounded, and the evaluator did not check bounds. Out-of-bounds parameters encode configurations that are not admissible:
 - DEC-violating inner shells score κ = 0.33–0.42;

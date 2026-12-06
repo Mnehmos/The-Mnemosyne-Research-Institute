@@ -235,7 +235,7 @@ the pre-submission checklist.
 | Lemma 3 (layers) | E93 A; test_cp20 | residual 0; 2×10⁵ random layers |
 | Proposition 4 (explicit family) | E111 B | exact = numerical to 10⁻¹⁵ |
 | Smooth family p = ρ − ρ_s | E86 E | ratios 0.40–0.968 |
-| κ_shell; hybrid search | E94, E104 | 0.49707; see E104 |
+| κ_shell; hybrid search | E94, E104 | 0.49707 exact; hybrid search run 2 in progress at v0.2 (run 1 invalidated, Appendix B) |
 | Stability | E95, E105 | as §11 |
 
 ## Appendix B — Failed methods (kept as warnings)

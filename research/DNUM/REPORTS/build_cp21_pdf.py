@@ -78,8 +78,10 @@ def sci(x, d=2):
     return f"{m}×10{sup}"
 
 # ---------------------------------------------------------------- content
-e2, e3, e4, e5, e6, e7, e8, e9, e10, e11 = (D(f) for f in ["E102_entropy_sink_reconciliation.json", "E103_horizon_computing_lifecycle.json",
-    "E104_kappa_conjecture_hybrid.json", "E105_collective_vs_test_particle.json", "E106_specialized_networks.json",
+E104_DONE = os.path.exists(os.path.join(ROOT, "DATA", "E104_kappa_conjecture_hybrid.json"))
+e4 = D("E104_kappa_conjecture_hybrid.json") if E104_DONE else None
+e2, e3, e5, e6, e7, e8, e9, e10, e11 = (D(f) for f in ["E102_entropy_sink_reconciliation.json", "E103_horizon_computing_lifecycle.json",
+    "E105_collective_vs_test_particle.json", "E106_specialized_networks.json",
     "E107_host_evolution_closure.json", "E108_dark_infrastructure_attribution.json", "E109_inheritance_inverse_problem.json",
     "E110_degenerate_inner_horizons.json", "E111_P02_calibration_and_sharpness.json"])
 W_ = W = 6.9 * inch
@@ -88,31 +90,33 @@ def H2(t): B.append(("h2", t))
 def Pp(t): B.append(("p", t))
 def bl(*i): B.append(("bul", list(i)))
 def tb(rows, fr): B.append(("tbl", rows, [W_ * f for f in fr]))
-def fig(f, cpt): B.append(("fig", f, cpt, 0.95))
-v4 = e4["verdict"]; Aw = e2["A_PR06_widgets"]; Be = e2["B_enclosures"]; kr = {r["a"]: r for r in e2["C_kerr"]["rows"]}
+def fig(f, cpt): B.append(("fig", f, cpt, 0.74))
+v4 = e4["verdict"] if E104_DONE else None; Aw = e2["A_PR06_widgets"]; Be = e2["B_enclosures"]; kr = {r["a"]: r for r in e2["C_kerr"]["rows"]}
 att = e2["F_attainable"]; cb = e5["C_boundary"]; L6 = e6["ledgers"]; c6 = e6["comparisons"]
 lc = e3["C_lifecycle"]; thr = e3["D_optimal_temperature"]["sub_CMB_threshold_rho_eff_kg_m2"]
 Pb = max(r["P_best_horizon_beats_best_conventional"] for r in lc["rows"]); Ps = max(r["P_best_horizon_beats_best_conventional"] for r in lc["rows_speculative_thin_longlived"])
 Prev = min(r["P_reversible_conv_beats_irrev_horizon"] for r in lc["rows"])
 A9 = e9["A_asymptotic"]; F9 = e9["B_fisher"]; cmp9 = A9["comparison_E100_lowest_k"]["M"]
 sh = e11["B_sharpness"]; g8 = e8["A_galactic"]
-cx = "counterexample found" if v4["counterexample"] else "no counterexample found"
+cx = ("counterexample found" if v4["counterexample"] else "no counterexample found") if E104_DONE else ""
+K104 = (f"the hybrid search found best κ = {v4['best_found']:.4f} ({cx})" if E104_DONE else
+        "the corrected hybrid counterexample search (E104 run 2) was still running when this checkpoint was built")
 Pp("<b>Input.</b> DNUM Principal Research Checkpoint 06 (PR06) and Verification Order 06, archived in "
    "<i>PRINCIPAL/DNUM-Principal-Research-Checkpoint-06.md</i>. <b>Executed:</b> E102 (entropy-sink reconciliation, primary), E103 (horizon computing lifecycle, primary), "
    "E104 (κ conjecture), E105 (collective versus test-particle stability), E106 (specialised networks), E107 (host closure), E108 (attribution), "
-   "E109 (inheritance as an inverse problem), E110 (degenerate inner horizons) and E111 (P02 calibration and sharpness). 9 new tests. "
+   "E109 (inheritance as an inverse problem), E110 (degenerate inner horizons) and E111 (P02 calibration and sharpness). 10 new tests (165 pass; the E104 test awaits run 2 data). "
    "Full audit: <i>CLAUDE/COUNTEREXAMPLES/C21_principal_PR06_audit.md</i>. Private manuscript: <i>PREPRINTS/P02/P02_manuscript_v0.2_PRIVATE.md</i> (not submitted).")
 Pp("<b>Headline.</b> All PR06 widget arithmetic checks out (deposited mass 5.88 versus PR06's 5.89 M⊕/Gyr). "
    "<b>Erratum CL-152-SCOPE:</b> CP20's 108πσT∞⁴r_g² is the Class I bound only; with Tolman-fixed temperature, static DEC shells reach "
    f"{Be['tolman_one_sided_at_limit']:.0f}π one-sided and {Be['tolman_two_sided_at_limit']:.0f}π two-sided, and at fixed local temperature the global bound is 112π (CL-08). "
    f"<b>Horizon computing:</b> the lifecycle-optimal rejection temperature T* has a closed form; under baseline technology the horizon never wins (P = {Pb:.3f}), "
    f"and reversible conventional computing beats irreversible horizon computing in {100*Prev:.0f} % of draws. "
-   f"<b>κ conjecture:</b> 4/(5 ln 5) is proved for a single shell; the hybrid search found best κ = {v4['best_found']:.4f} ({cx}); a search is not a proof. "
+   f"<b>κ conjecture:</b> 4/(5 ln 5) is proved for a single shell; {K104}; a search is not a proof. E104 run 1 was invalidated by a bounds bug (fixed). "
    "<b>Erratum E100-CAV:</b> model M's low-k mode mixing is genuine.")
 fig("CLAUDE-DNUM-CP21_overview.png",
     "Figure 1. (a) E102: sink capacity in units of πσT⁴r_g² by radiator radius, at fixed local and fixed Tolman temperature, with the static-DEC shell limit and Kerr. "
-    "(b) E103: lifecycle-optimal rejection temperature against radiator areal mass × replacements; a sub-CMB reservoir helps only below the dashed line. "
-    "(c) E104: best κ per envelope family against the single-shell value. (d) E109: |β_k|² from exact asymptotic matching, including model M.")
+    "(b) E103: lifecycle-optimal rejection temperature against radiator areal mass × replacements; a sub-CMB reservoir helps only below the dashed line. " +
+    ("(c) E104: best κ per envelope family against the single-shell value. " if E104_DONE else "(c) the κ hierarchy (E104 search pending). ") + "(d) E109: |β_k|² from exact asymptotic matching, including model M.")
 H2("1 · Entropy-sink reconciliation (item 3, primary)")
 tb([["Configuration", "Capacity (πσT⁴r_g²)", "Status"],
     ["Fixed T∞ (Tolman), enclosure at x ≥ 3", "108 (Class I)", "CP20 CL-152, scope narrowed"],
@@ -136,15 +140,24 @@ bl("Verified: Ṅ ≤ 108πσG²M²T³/(c⁴k ln 2). Energy at infinity per eras
    f"Matched Monte Carlo (1,500 draws per case): baseline P(horizon wins) ≤ {Pb:.3f}; speculative ultra-thin long-lived radiators ≤ {Ps:.3f}. "
    f"Reversible conventional beats irreversible horizon computing in ≥ {100*Prev:.0f} % of draws. Reversibility is the dominant lever.")
 H2("3 · Cavity constant κ_DEC = 4/(5 ln 5)? (item 1)")
-fams = {}
-for r in e4["C_search"]:
-    fams.setdefault(r["family"], []).append(r["kappa_fine"])
-tb([["Envelope family", "Runs", "Best κ found", "vs 4/(5 ln 5)"]] +
-   [[f, str(len(v)), f"{min(v):.5f}", "below" if min(v) < v4["kappa_shell"] - 1e-6 else "not below"] for f, v in fams.items()],
-   [0.3, 0.15, 0.25, 0.3])
-bl("Single shell proved: dκ/dD = (ln D − D + 1)/(D² ln² D) < 0, DEC permits D ≤ 5, so κ_shell ≥ 4/(5 ln 5) = 0.49707 (sympy residual 0).",
-   "Search space: inner DEC shell + DEC-by-construction envelope (12 spline knots) + outer DEC shell; differential evolution plus Nelder–Mead, 9 runs.",
-   f"Result: best κ = {v4['best_found']:.5f} ({v4['best_family']}); {cx}. <b>The conjecture is neither proved nor refuted</b>; the proved bracket remains 0.354 ≤ κ_DEC ≤ 0.497.")
+bl("Single shell proved: dκ/dD = (ln D − D + 1)/(D² ln² D) < 0, DEC permits D ≤ 5, so κ_shell ≥ 4/(5 ln 5) = 0.49707 (sympy residual 0). "
+   "PR06's garbled lines reconstruct as 'ln D < D − 1 for D > 1' and 'DEC permits D ≤ 5'; the PR06 widget (x = 0.8438: D = 2.530, κ = 0.6515, P/σ = 0.383) is verified.",
+   "Search space: inner DEC shell + DEC-by-construction envelope (u = |z| + w, |v| ≤ u; 6+6 spline knots) + outer DEC shell; differential evolution plus bounded Nelder–Mead; "
+   "four envelope families, 9 runs.",
+   "<b>Failed method (run 1, aborted before reporting).</b> The local polish was unbounded and the objective did not check bounds; out-of-box points encode DEC-violating "
+   "inner shells (κ 0.33–0.42) or an outer shell inside the cavity (κ 0.29, below the proved 0.354): spurious counterexamples. Fixed by an in-objective bounds check and a "
+   "bounded polish; regression test added.")
+if E104_DONE:
+    fams = {}
+    for r in e4["C_search"]:
+        fams.setdefault(r["family"], []).append(r["kappa_fine"])
+    tb([["Envelope family", "Runs", "Best κ found", "vs 4/(5 ln 5)"]] +
+       [[f, str(len(v)), f"{min(v):.5f}", "below" if min(v) < v4["kappa_shell"] - 1e-6 else "not below"] for f, v in fams.items()],
+       [0.3, 0.15, 0.25, 0.3])
+    bl(f"Result: best κ = {v4['best_found']:.5f} ({v4['best_family']}); {cx}. <b>The conjecture is neither proved nor refuted</b>; the proved bracket remains 0.354 ≤ κ_DEC ≤ 0.497.")
+else:
+    bl("<b>Status: run 2 (corrected) was still in progress when this checkpoint was built; no search result is reported.</b> "
+       "The proved bracket remains 0.354 ≤ κ_DEC ≤ 4/(5 ln 5) = 0.497; the conjecture is open.")
 H2("4 · Stability (item 2)")
 bl("Collisionless thin shells: every test-particle orbit is stable over the whole static range (the shell sits at a kink of the single-particle potential).",
    f"Collective radial mode (μ, ℓ conserved per particle) is unstable beyond 2M/R = {cb['0.0']['x_crit']:.3f} (flat cavity, R = 4.26M, κ = {cb['0.0']['kappa']:.3f}); "
@@ -216,7 +229,7 @@ def build_pdf(path):
         elif k == "tbl": S += [table(b[1], b[2]), Spacer(1, 8)]
         elif k == "fig":
             fp = os.path.join(ROOT, "FIGURES", b[1]); w, h = PILImage.open(fp).size
-            S.append(KeepTogether([Image(fp, width=W, height=W * h / w), P(b[2], cap)]))
+            S.append(KeepTogether([Image(fp, width=W * b[3], height=W * b[3] * h / w), P(b[2], cap)]))
     doc.build(S)
 
 
