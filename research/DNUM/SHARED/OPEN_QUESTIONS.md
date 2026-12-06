@@ -262,7 +262,7 @@ recoil repayment, is not modelled.
 **OQ-82 · Moving-node lens links**: retarded positions, Doppler, SNR budgets and pointing for co-orbiting nodes in the strong field (CL-120 is static).
 
 ### CP16 updates (2026-12-05) — principal lineage PR01
-**OQ-83 · Proper-resource redshift bound**: prove (or refute) ln D ≤ ∫√(x/(1−x)) d ln m − ½ ln(1−x_max) for static spherical DEC matter (CL-124); identify equality cases.
+**OQ-83 · Proper-resource redshift bound** — *CLOSED (strong form) 2026-12-06 by CL-127-PROVED (E83)*: prove (or refute) ln D ≤ ∫√(x/(1−x)) d ln m − ½ ln(1−x_max) for static spherical DEC matter (CL-124); identify equality cases.
 
 **OQ-84 · Accessibility cost**: combine signal delay and proper resources into a single access-cost functional for the resource vector 𝓡 (PR01 §6); is there a trade-off bound between ln D, M_proper and round-trip time?
 
@@ -271,6 +271,12 @@ recoil repayment, is not modelled.
 ### CP17 updates (2026-12-06) — principal lineage PR02
 **OQ-86 · Meaning of W**: does W = ∫dm/(1−x) = ∫ρ√g_rr dV_proper relate to binding energy, assembly work or optical geometry? Not a conserved charge; no literature name found (snippet level).
 
-**OQ-87 · Prove CL-127**: ln D ≤ 2√2 ∫dM_p/r for static spherical DEC matter around a flat cavity; equality only asymptotically (stiff x = ½ plateau)? A proof settles OQ-83 in its strong form.
+**OQ-87 · Prove CL-127** — *CLOSED 2026-12-06: proved by calibration (E83, CL-127-PROVED)*: ln D ≤ 2√2 ∫dM_p/r for static spherical DEC matter around a flat cavity; equality only asymptotically (stiff x = ½ plateau)? A proof settles OQ-83 in its strong form.
 
 **OQ-88 · Envelope transit bound**: is there a general lower bound on the light time across a deep-redshift envelope proportional to D R_c/c (observed 3–70 D R_c/c)?
+
+**OQ-89 · Optimal cavity-radius constant**: what is inf M_p/(R_c ln D) over DEC configurations (proved ≥ 1/(2√2) ≈ 0.354; observed ≥ 1.13)?
+
+**OQ-90 · Embedded thin shells**: prove the CL-127 certificate jump condition for DEC shells with matter on both sides directly (currently only as limits of continuous layers).
+
+**OQ-91 · Stability and formation**: do dynamical stability, causal material response or finite formation resources strengthen CL-127 or its cavity-radius form?

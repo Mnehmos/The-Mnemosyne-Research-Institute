@@ -90,3 +90,8 @@ user's authorisation (Directive 12, item 3).
 ### CP17 (2026-12-06)
 - Resource-bound note: PR02.1 identity is standard structure; PR02.2/PR02.3 bounds are correct but not sharp. A publishable result needs a proof of CL-127 (OQ-87) or an equivalent C_max-free proper-mass bound.
 - **No submission without explicit authorisation.**
+
+### CP18 (2026-12-06)
+- CL-127 is now a theorem with an explicit calibration certificate (E83) — a publishable candidate (short note: C_max-free proper-mass bound for extreme redshift). Before any draft: read Visser 2003, Ivanov 2002, Andréasson 2006 in full (blocked); prove embedded thin shells directly (OQ-90).
+- E84/E85 are negative or model-dependent results; suitable only as supporting material.
+- **No submission without explicit authorisation.**

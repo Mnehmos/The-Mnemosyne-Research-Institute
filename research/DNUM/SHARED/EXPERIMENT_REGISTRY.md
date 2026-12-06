@@ -136,3 +136,7 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | T-CP16 | Regression tests for E81 (6 new) | `TESTS/test_cp16_regressions.py` | — | — | 119/119 pass |
 | E82 | Verification of Principal Research Checkpoint 02: exact redshift identity, thin shells, proper-mass and W bounds, CL-127 search, cavity access, corrections | `CLAUDE/EXPERIMENTS/E82_principal_PR02_verification.py` | — | `DATA/E82_principal_PR02_verification.json` | complete |
 | T-CP17 | Regression tests for E82 (7 new) | `TESTS/test_cp17_regressions.py` | — | — | 126/126 pass |
+| E83 | CL-127 proof: structure equations, pointwise obstruction, steady states, calibration scan and symbolic certificate, fast/tension layers, HJB (failed), random and thin-shell checks | `CLAUDE/EXPERIMENTS/E83_CL127_proof_attempt.py` | — | `DATA/E83_CL127_proof_attempt.json` | complete (theorem) |
+| E84 | Matched-throughput gravitational computing audit (energy, entropy, ambient, capture aperture) | `CLAUDE/EXPERIMENTS/E84_matched_throughput_audit.py` | — | `DATA/E84_matched_throughput_audit.json` | complete |
+| E85 | Integrated multi-node industrial network optimizer (7-objective Pareto) | `CLAUDE/EXPERIMENTS/E85_industrial_network_optimizer.py` | — | `DATA/E85_industrial_network_optimizer.json` | complete |
+| T-CP18 | Regression tests for E83–E85 (7 new, incl. independent certificate rederivation) | `TESTS/test_cp18_regressions.py` | — | — | 133/133 pass |

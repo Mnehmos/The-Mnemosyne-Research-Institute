@@ -70,3 +70,9 @@ not be shown in the mobile app. This needs the user's action in the environment 
 |---|---|---|---|
 | 35 | Andréasson 2006 (gr-qc/0605097); Ivanov 2002 (gr-qc/0201090) full texts | Prior art for thin-shell DEC bound and DEC redshift bounds (CL-126, CL-127) | Blocked (HTTP 000) |
 | 30 (repeat) | Directive 14 Addendum D content | still not received | Open |
+
+## CP18 additions (2026-12-06)
+| # | Item | Why | Status |
+|---|---|---|---|
+| 36 | Visser 2003 (gr-qc/0306038) full text | Novelty check for CL-127-PROVED (central-redshift bounds) | Blocked (HTTP 000) |
+| 37 | Real-survey catalogues for concealment validation (WISE/Gaia/IRAS selection functions) | Verification Order 03 item 6 | Open |

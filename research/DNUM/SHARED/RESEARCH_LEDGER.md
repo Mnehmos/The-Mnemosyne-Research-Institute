@@ -94,3 +94,6 @@
 | 2026-12-06 | USER | DNUM Principal Research Checkpoint 02 + Verification Order 02 received; archived `PRINCIPAL/DNUM-Principal-Research-Checkpoint-02.md` |
 | 2026-12-06 | CLAUDE | E82 verification of PR02; 7 tests (126/126); C17 audit; CL-126–129; CL-125 relabelled (0.304 escaping vs 0.321 binding); erratum CP16-MSG-ERR (signal time 1.536e-7 s, PDF correct) |
 | 2026-12-06 | CLAUDE | CLAUDE-DNUM Checkpoint 17 published (no submission) |
+| 2026-12-06 | USER | DNUM Principal Research Checkpoint 03 + Verification Order 03 received; archived `PRINCIPAL/DNUM-Principal-Research-Checkpoint-03.md` |
+| 2026-12-06 | CLAUDE | E83 proves CL-127 (calibration certificate; HJB attempt failed and recorded); E84 matched-throughput audit (no advantage); E85 integrated industrial optimizer (5184 designs, 78 Pareto); 7 tests (133/133); C18 audit; OQ-83 and OQ-87 closed; OQ-89–91 opened |
+| 2026-12-06 | CLAUDE | CLAUDE-DNUM Checkpoint 18 published (no submission) |

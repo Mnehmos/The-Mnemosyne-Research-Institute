@@ -93,3 +93,4 @@ re-checked (do not cite until checked) · ❌ not found.
 | L68 | Ashtekar & Wilson-Ewing 2009 (0903.3397); Agullo, Olmedo & Sreenath 2020 (2006.01883): bounce in all effective solutions, post-bounce isotropisation | CL-121 | E80 | ⚠️ snippet |
 | L69 | Lemos & Zaslavskii 2020, arXiv:2004.06117, PRD 102, 044060 — pits with zero ADM mass and maximal mass defects; Zel'dovich–Letelier string-fluid stars in the quasiblack-hole limit | CL-114, PR01 | E81 | ⚠️ search snippet; unread |
 | L70 | Andréasson 2006 (gr-qc/0605097): Buchdahl inequality for static shells, 24/25 for an infinitely thin DEC shell; Ivanov 2002 (gr-qc/0201090): anisotropic surface-redshift bounds 3.842 (SEC) / 5.211 (DEC) | CL-126, PR02 | E82 | ⚠️ search snippets; unread |
+| L71 | Visser 2003 (gr-qc/0306038): bounds on central redshift of static stars; Buchdahl 1959; Ivanov 2002; Andréasson 2006 — no 2√2 proper-mass bound found | CL-127-PROVED novelty | E83 | ⚠️ search snippets; unread |
