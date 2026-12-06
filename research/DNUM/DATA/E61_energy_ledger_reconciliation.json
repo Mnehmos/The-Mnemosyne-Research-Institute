@@ -1,0 +1,133 @@
+{
+ "experiment": "E61",
+ "python": "3.13.18",
+ "A_efficiencies": {
+  "0.0": {
+   "binding": 0.057190958417936755,
+   "escaping": 0.0569362866663962,
+   "captured_share": 0.004194051496434709
+  },
+  "0.5": {
+   "binding": 0.0821179933392241,
+   "escaping": 0.08138404034304275,
+   "captured_share": 0.008758103065139102
+  },
+  "0.9": {
+   "binding": 0.15575299199446402,
+   "escaping": 0.1519152444667511,
+   "captured_share": 0.024546647132253935
+  },
+  "0.998": {
+   "binding": 0.3209941656162,
+   "escaping": 0.30417913620438186,
+   "captured_share": 0.05234023532143373
+  }
+ },
+ "A_E53_correction": {
+  "fuel_binding_Mearth": 38.15965029413108,
+  "fuel_escaping_Mearth": 40.269116610747126,
+  "advantage_vs_fusion_binding": 45.21044586143662,
+  "advantage_vs_fusion_escaping": 42.842131859772095
+ },
+ "A_audit": {
+  "E30": "binding (0.057\u20130.321) \u2014 erratum CL-41 already recorded in CP09",
+  "E35": "computes both; source of the escaping values (correct)",
+  "E39": "uses escaping (E35-B) \u00d7 covering \u00d7 conversion (correct)",
+  "E49-B": "binding (0.057 / 0.155 / 0.32) \u2014 CL-41 error repeated; fuel 18\u2013103 M\u2295 becomes 19\u2013103 M\u2295 (a=0.998: 18 \u2192 19)",
+  "E53": "binding 0.321 \u2014 CL-41 error repeated; 38.2 \u2192 40.3 M\u2295; advantage 45\u00d7 \u2192 43\u00d7"
+ },
+ "B_ledger_per_kg": {
+  "binding_released": 0.3209941656162,
+  "escaping": 0.30417913620438186,
+  "captured_by_hole": 0.016815029411818117,
+  "collected": 0.30417913620438186,
+  "useful": 0.14600598537810328,
+  "dissipated_local": 0.30417913620438186,
+  "hole_mass_growth": 0.6958208637956181,
+  "units": "fractions of delivered rest-mass energy m c^2"
+ },
+ "C_penalty": {
+  "a=0.5": {
+   "Omega_H": 0.13397459621556135,
+   "factor_1_over_4kappaMirr": 1.1153550716504106,
+   "l0_isotropic_or_polar": -0.11535507165041059,
+   "photons_equatorial_beam_mean": -0.26709426732574304,
+   "mean_xi": -1.0154584887878173,
+   "photons_prograde_grazing": 0.4967469639600297,
+   "xi_max": 4.096266658713869,
+   "photons_retrograde_grazing": -1.0325750495050436,
+   "xi_min": -6.138155724715452,
+   "matter_from_rest_prograde_marginal": 0.394828284477461,
+   "matter_from_rest_retro_marginal": -0.780238966157534,
+   "reversible_threshold_l": 7.464101615137755,
+   "capture_area_equatorial": 83.56102138747883
+  },
+  "a=0.9": {
+   "Omega_H": 0.3133945031366293,
+   "factor_1_over_4kappaMirr": 1.9438769551391961,
+   "l0_isotropic_or_polar": -0.9438769551391961,
+   "photons_equatorial_beam_mean": -2.121434181482493,
+   "mean_xi": -1.932955589212484,
+   "photons_prograde_grazing": 0.7889455665585366,
+   "xi_max": 2.844421403476168,
+   "photons_retrograde_grazing": -5.106128238819534,
+   "xi_min": -6.832319230446668,
+   "matter_from_rest_prograde_marginal": 0.6598158829547077,
+   "matter_from_rest_retro_marginal": -3.841727131938719,
+   "reversible_threshold_l": 3.190866431897927,
+   "capture_area_equatorial": 79.5870885237735
+  },
+  "a=0.998": {
+   "Omega_H": 0.4693317021457332,
+   "factor_1_over_4kappaMirr": 11.534070187480621,
+   "l0_isotropic_or_polar": -10.534070187480621,
+   "photons_equatorial_beam_mean": -22.79189863171889,
+   "mean_xi": -2.26438911372054,
+   "photons_prograde_grazing": 0.8928088298588313,
+   "xi_max": 2.110887794552834,
+   "photons_retrograde_grazing": -48.409157254779394,
+   "xi_min": -6.996666271399961,
+   "matter_from_rest_prograde_marginal": 0.7767201001074431,
+   "matter_from_rest_retro_marginal": -36.664160404277006,
+   "reversible_threshold_l": 2.1306892234811956,
+   "capture_area_equatorial": 76.60480867066539
+  },
+  "a=0_capture_area_check": {
+   "expected": 84.82300164692441
+  },
+  "note": "penalty > 0 means the extractable reservoir grows (deposit carries enough angular momentum); check vs E57: l = 0 at a = 0.998 gives -10.53"
+ },
+ "D_etendue_cap": {
+  "10 Msun": {
+   "A_cap_m2": 18502443797.827766,
+   "Pmax_W_at_3K": 84981.7787606077,
+   "Pmax_W_at_30K": 849817787.606077,
+   "Pmax_W_at_300K": 8498177876060.77,
+   "Pmax_W_at_3000K": 8.498177876060768e+16,
+   "Tmin_K_for_1e+20W": 17570.729806447955,
+   "Tmin_K_for_1e+26W": 555635.2633978504,
+   "Tmin_K_for_1e+30W": 5556352.633978505
+  },
+  "4e6 Msun": {
+   "A_cap_m2": 2.9603910076524423e+21,
+   "Pmax_W_at_3K": 1.359708460169723e+16,
+   "Pmax_W_at_30K": 1.3597084601697231e+20,
+   "Pmax_W_at_300K": 1.359708460169723e+24,
+   "Pmax_W_at_3000K": 1.359708460169723e+28,
+   "Tmin_K_for_1e+20W": 27.78176316989252,
+   "Tmin_K_for_1e+26W": 878.5364903223979,
+   "Tmin_K_for_1e+30W": 8785.364903223977
+  },
+  "1e10 Msun": {
+   "A_cap_m2": 1.8502443797827766e+28,
+   "Pmax_W_at_3K": 8.498177876060769e+22,
+   "Pmax_W_at_30K": 8.49817787606077e+26,
+   "Pmax_W_at_300K": 8.49817787606077e+30,
+   "Pmax_W_at_3000K": 8.49817787606077e+34,
+   "Tmin_K_for_1e+20W": 0.5556352633978504,
+   "Tmin_K_for_1e+26W": 17.570729806447957,
+   "Tmin_K_for_1e+30W": 175.70729806447957
+  }
+ },
+ "D_note": "Radiance (I_nu/nu^3) is invariant along rays, so a hole fed by radiation that is thermal at T as seen from far away absorbs at most sigma T^4 A_cap. Waste heat at 300 K exceeding this must first be pumped to higher temperature (work Q (T_min/T - 1)) \u2014 a hole is a large heat sink only for SMBH masses or for hot heat."
+}

@@ -1,0 +1,157 @@
+shadow {'a': 0.0, 'inc_deg': 5.0, 'analytic': 84.82300164692441, 'mc': 84.58432, 'mc_se': 0.19038827911755493}
+shadow {'a': 0.0, 'inc_deg': 45.0, 'analytic': 84.82300164692441, 'mc': 84.58432, 'mc_se': 0.19038827911755493}
+shadow {'a': 0.0, 'inc_deg': 89.9, 'analytic': 84.82300164692441, 'mc': 84.58432, 'mc_se': 0.19038827911755493}
+G_inf {'a': 0.0, 'G_inf_rg2': 1065.8559385048893, 'G_inf_over_108pi2': 0.9999424563104646, 'A_min': 84.82300164692441, 'A_max': 84.82300164692441, 'equivalent_isotropic_cross_section': 84.81812061845218}
+shadow {'a': 0.5, 'inc_deg': 5.0, 'analytic': 82.38092177929383, 'mc': 82.16128, 'mc_se': 0.1889630370519695}
+shadow {'a': 0.5, 'inc_deg': 45.0, 'analytic': 82.96159009464606, 'mc': 82.79168, 'mc_se': 0.18934233416471868}
+shadow {'a': 0.5, 'inc_deg': 89.9, 'analytic': 83.56104992595277, 'mc': 83.45792, 'mc_se': 0.18973668009424008}
+G_inf {'a': 0.5, 'G_inf_rg2': 1044.9861391464804, 'G_inf_over_108pi2': 0.9803632639644266, 'A_min': 82.36861896187918, 'A_max': 83.56105309290422, 'equivalent_isotropic_cross_section': 83.15735475383876}
+shadow {'a': 0.9, 'inc_deg': 5.0, 'analytic': 75.94778221117703, 'mc': 75.79328, 'mc_se': 0.18478675809457779}
+shadow {'a': 0.9, 'inc_deg': 45.0, 'analytic': 77.59611887065765, 'mc': 77.55136, 'mc_se': 0.18600359352812515}
+shadow {'a': 0.9, 'inc_deg': 89.9, 'analytic': 79.58711205924885, 'mc': 79.73632, 'mc_se': 0.1874474405857386}
+G_inf {'a': 0.9, 'G_inf_rg2': 983.6808549783162, 'G_inf_over_108pi2': 0.9228491532658317, 'A_min': 75.92292729157123, 'A_max': 79.58712435271394, 'equivalent_isotropic_cross_section': 78.27883524733043}
+shadow {'a': 0.998, 'inc_deg': 5.0, 'analytic': 73.31987953048953, 'mc': 73.1968, 'mc_se': 0.18289757563838838}
+shadow {'a': 0.998, 'inc_deg': 45.0, 'analytic': 74.50487405677141, 'mc': 74.57216, 'mc_se': 0.18391211157054338}
+shadow {'a': 0.998, 'inc_deg': 89.9, 'analytic': 76.60483843121327, 'mc': 76.65984, 'mc_se': 0.18539274507902406}
+G_inf {'a': 0.998, 'G_inf_rg2': 945.7557605001311, 'G_inf_over_108pi2': 0.8872693804669687, 'A_min': 73.30439083406755, 'A_max': 76.60485390737405, 'equivalent_isotropic_cross_section': 75.26085212061528}
+{
+ "neon_F_cap_W_m2": 24.19299404367489,
+ "neon_Mcrit_1e26W_300K_Msun_recomputed": 549264961.5295807,
+ "neon_Mcrit_stated_Msun": 170000000.0,
+ "schw_static_ceiling_coeff_W_per_rg2": 155836.92989281088,
+ "schw_static_Mcrit_1e26W_300K_Msun": 17154633.624985173,
+ "cp01_shell_r20_capacity_W_recomputed": 4.4039472376806187e+24,
+ "cp01_shell_r20_capacity_W_stated": 4.4e+24,
+ "cp01_shell_area_m2_recomputed": 1.7537050798365225e+23,
+ "cp01_one_Lsun_sink_temperature_K_recomputed": 916.0173723940168,
+ "hosts": [
+  {
+   "host": "Sgr A*",
+   "M": 4000000.0,
+   "neon_capacity_W": 5.303422068855921e+21,
+   "schw_liouville_ceiling_W": 5.436971898371132e+24,
+   "kerr_a0.0_liouville_ceiling_gmax1_W": 5.4366590349482e+24,
+   "kerr_a0.5_liouville_ceiling_gmax1_W": 5.330207516369988e+24,
+   "kerr_a0.9_liouville_ceiling_gmax1_W": 5.017504912741921e+24,
+   "kerr_a0.998_liouville_ceiling_gmax1_W": 4.824058687884073e+24
+  },
+  {
+   "host": "M87*",
+   "M": 6500000000.0,
+   "neon_capacity_W": 1.4004348900572672e+28,
+   "schw_liouville_ceiling_W": 1.4357003919136276e+31,
+   "kerr_a0.0_liouville_ceiling_gmax1_W": 1.4356177764160092e+31,
+   "kerr_a0.5_liouville_ceiling_gmax1_W": 1.4075079222914505e+31,
+   "kerr_a0.9_liouville_ceiling_gmax1_W": 1.324934891020914e+31,
+   "kerr_a0.998_liouville_ceiling_gmax1_W": 1.2738529972693885e+31
+  },
+  {
+   "host": "Phoenix-class",
+   "M": 100000000000.0,
+   "neon_capacity_W": 3.3146387930349524e+30,
+   "schw_liouville_ceiling_W": 3.398107436481959e+33,
+   "kerr_a0.0_liouville_ceiling_gmax1_W": 3.397911896842626e+33,
+   "kerr_a0.5_liouville_ceiling_gmax1_W": 3.3313796977312437e+33,
+   "kerr_a0.9_liouville_ceiling_gmax1_W": 3.135940570463702e+33,
+   "kerr_a0.998_liouville_ceiling_gmax1_W": 3.015036679927547e+33
+  }
+ ],
+ "isco_best_planar_Pi_sr": 3.0313799964966757,
+ "isco_best_planar_flux_W_m2_eps0.9": 398.86853008041237,
+ "isco_flux_gain_vs_14deg_cone": 16.486943673046294,
+ "sgrA_T_needed_for_1e26W_under_schw_ceiling_K": 621.2722885838112
+}
+{
+ "T_c": 300.0,
+ "eta": 0.75,
+ "F_c_W_m2": 24.192994043674894,
+ "critical_mu_sigmaA_W_m2": 12.096497021837447,
+ "cp03_mu_sigmaA_W_m2": 0.02,
+ "scans": [
+  {
+   "mu_sigmaA_W_m2": 0.02,
+   "T_opt_K": 300.0000095146752,
+   "W_tot_over_Q": 0.0008267278259278727,
+   "W_at_Tc_over_Q": 0.0008266856083994646,
+   "pumping_beneficial_predicted": false,
+   "pumping_beneficial_found": false
+  },
+  {
+   "mu_sigmaA_W_m2": 0.2,
+   "T_opt_K": 300.0000095146752,
+   "W_tot_over_Q": 0.008266897672271485,
+   "W_at_Tc_over_Q": 0.008266856083994646,
+   "pumping_beneficial_predicted": false,
+   "pumping_beneficial_found": false
+  },
+  {
+   "mu_sigmaA_W_m2": 2.0,
+   "T_opt_K": 300.0000095146752,
+   "W_tot_over_Q": 0.08266859613570762,
+   "W_at_Tc_over_Q": 0.08266856083994645,
+   "pumping_beneficial_predicted": false,
+   "pumping_beneficial_found": false
+  },
+  {
+   "mu_sigmaA_W_m2": 12.08440052481561,
+   "T_opt_K": 300.0000095146752,
+   "W_tot_over_Q": 0.49950000004228984,
+   "W_at_Tc_over_Q": 0.49950000000000006,
+   "pumping_beneficial_predicted": false,
+   "pumping_beneficial_found": false
+  },
+  {
+   "mu_sigmaA_W_m2": 12.108593518859283,
+   "T_opt_K": 300.0856827800675,
+   "W_tot_over_Q": 0.500499809636462,
+   "W_at_Tc_over_Q": 0.5005,
+   "pumping_beneficial_predicted": true,
+   "pumping_beneficial_found": true
+  },
+  {
+   "mu_sigmaA_W_m2": 20.0,
+   "T_opt_K": 345.6678575056435,
+   "W_tot_over_Q": 0.7671818835337967,
+   "W_at_Tc_over_Q": 0.8266856083994645,
+   "pumping_beneficial_predicted": true,
+   "pumping_beneficial_found": true
+  },
+  {
+   "mu_sigmaA_W_m2": 200.0,
+   "T_opt_K": 641.7175409749278,
+   "W_tot_over_Q": 2.51331127230581,
+   "W_at_Tc_over_Q": 8.266856083994645,
+   "pumping_beneficial_predicted": true,
+   "pumping_beneficial_found": true
+  }
+ ]
+}
+{
+ "kardashev_1e26": 2.0,
+ "ballast_kg_s_1e26W_1MJkg": 1e+20,
+ "ballast_Msun_yr": 0.0015870292234733236,
+ "carnot_lift_300K_to_1e9K_W_per_Q": 3333332.3333333335,
+ "T1500_flux_ratio": 625.0,
+ "T1500_flux_W_m2_14deg_eps0.9": 15120.621277296807,
+ "tidal_ratio_sgr_to_1e11": 625000000.0,
+ "LEdd_sgrA_W": 5.028412786624097e+37,
+ "mdot0_1e-6_kg_s": 559486376889803.4,
+ "mdot0_1e-6_Msun_yr": 8.87921230259328e-09,
+ "cp03_hot_stream_enthalpy_W_recomputed": 2.3091121117393056e+26,
+ "cp03_hot_stream_enthalpy_W_stated": 2.31e+26,
+ "cp03_cold_entropy_acceptance_W_recomputed": 6.60245671674653e+19,
+ "cp03_cold_entropy_acceptance_W_stated": 6.6e+19,
+ "sgrA_accretion_vs_ballast_ratio_at_1e-8Msun_yr": 158702.92234733235,
+ "peters_tGW_yr_1000rg": 4877616227.838231,
+ "peters_tGW_yr_100rg": 487761.6227838231,
+ "ring_period_days_1000rg": 45.30944841859489,
+ "ring12_binding_J": 1.0722886261576798e+46,
+ "ring_N_for_mu_2.5e-6": 97.24478508833226,
+ "ring_N_for_mu_2.5e-4": 20.95075384189983,
+ "earth_intercept_W": 1.7354943656730547e+17,
+ "solar_flux_0.5AU_W_m2": 5444,
+ "gaia_bh1_light_years_480pc": 1565.5487999999998,
+ "reversible_1e19_fits_under_neon_sgrA_cap": true,
+ "neon_stellar_bh_10Msun_capacity_W": 33146387930.349518,
+ "cp02_10000_sinks_W_under_neon_formula": 331463879303495.2
+}

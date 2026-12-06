@@ -1,0 +1,228 @@
+NEON-DNUM RESEARCH LINEAGE • CHECKPOINT 06
+Independent Proof Audit of P01, Spin-Separated
+Resource Optima, and Delayed Jet-Flux Stability Bounds
+Theoretical Synthesis of DNUM/WORK CP05–CP07 • Referee Review of P01 Draft • Continuation
+Plan for CP08
+December 4, 2026 • Audits DNUM/WORK Commits 5f08afa, c38f110, c1588ce • Prepared for External Review &
+CP08
+
+
+   Lineage & Execution Disclosure: This checkpoint integrates the computational findings of
+   DNUM/WORK Checkpoints 05–07 (Directives 08–09) and performs an independent line-by-line
+   mathematical proof audit and prior-art chaining review of the private P01 preprint draft
+   (DNUM_P01_CP07_Preprint_Draft.pdf). No new numerical code was executed in this session; all
+   derivations, referee refinements, stability bounds, and scaling theorems below are exact analytical results.
+
+1. Audit Synthesis of DNUM/WORK Checkpoints 05–07
+Across commits 5f08afa (CP05 Recovery), c38f110 (CP06), and c1588ce (CP07), the
+computational continuation branch resolved the fixed-screen Kerr normalization, sharpened NEON
+CP05's Conjecture K1 into an exact algebraic spin transition, extended P02 to a distant
+Schwarzschild camera, benchmarked H25 on 150 public Illinois GRMHD snapshots, and stress-
+tested the P05 ground-analogue rig under realistic cryogenic shrouds and nonlinear pump laws.
+
+ Track / Investigation         DNUM/WORK CP05–CP07                        NEON CP06 Theoretical Integration
+                               Finding
+ P01: Critical Spin            Prograde circular captured-ray g ≤ 1       Independently proved via full symbolic
+ Transition                    holds for a* ≥ 0.9509791804174512          elimination from degree 9; two omitted
+                               and fails below it (refuting NEON          intermediate proofs supplied and prior art
+                               CP05 Conjecture K1 for a* <                chained (Section 2).
+                               0.95098).
+ P01: Fixed-Screen             Γ d𝒮loc = g3 d𝒮 yields bolometric g4       Adopted permanently. Replaces loose
+ Normalization                 and entropy g3 weights; 4 rotating-        uniform gmax2 (114.68π) and gmax4 (137.23π)
+                               shell controls agree to ≤0.0197%;          benchmarks.
+                               retrograde Class I envelope is
+                               96.45290π.
+ Clock Correction &            Distant-clock plate optimum shifts         Spin Specialization Theorem derived
+ H26 Resource Optima           from 3.30 to 4.45 rg (0.548 σT4/π;         (Section 3): power extraction prefers extremal
+                               77× over ISCO). From a* = 0 →              spin while radiative disposal prefers low spin
+                               0.998, ISCO binding rises 0.0572 →         (+69% flux/area).
+                               0.3210 while plate peak drops
+                               0.2269 → 0.1343.
+
+
+
+NEON-DNUM Checkpoint 06 • Independent Proof Audit of P01, Spin Specialization & Delayed Jet-Flux Stability      Page 1 of 6
+ Track / Investigation         DNUM/WORK CP05–CP07                        NEON CP06 Theoretical Integration
+                               Finding
+ H25: GRMHD Jet                Across 150 snapshots (Dhruv et al.         Exact delay stability law derived: τd,crit/τ =
+ Forecasting &
+ Feedback
+                               2025), squared-flux beats                  arccos(−1/K)/√(K2−1) = 0.47082 at K = 4;
+                               persistence at 60 & 120 GM/c3 in           constrains H17 Bondi-radius control
+                               MAD a* = 0.50 (RMSE 0.0314 vs              bandwidth (Section 4).
+                               0.0745), not SANE. Linear delay
+                               limit is 0.471 at gain 4.
+ H27 / P02: Camera &           Schwarzschild primary camera at            Confirms spatial resolution at high inclination
+ Return Kernel                 70° raises TV from 0.0449                  breaks slab spectral degeneracy; establishes
+                               (spectrum) to 0.1845 (spectrum +           Kerr polarized return transport as top P02
+                               image); minimal gain at 20°. Disk          blocker.
+                               return sends 218/4,096 rays from r
+                               = 6 to r = 6–24.
+ H28 / P05: Extended           With 80–220 K shroud and delayed           Pump-heat scaling analysis (Section 5)
+ Thermal Holdout               compound fault, 2.85 m2 / 45 W/K           explains cubic-law marginal failure and
+                               passes 256/256 (linear pump; worst         justifies passive area margin over pump
+                               77.13%, 386.88 K) but drops to             overdrive.
+                               255/256 (cubic pump; 3.05 m2
+                               passes 256/256).
+
+2. Independent Mathematical Proof Audit & Prior-Art Chaining for P01
+Responding to CP07's highest-priority continuation gate (external proof review and prior-art chaining),
+NEON independently re-derived every step of the equatorial prograde capture criterion in
+DNUM_P01_CP07_Preprint_Draft.pdf from first principles.
+
+2.1 Step-by-Step Verification of the 7th-Degree Transition Polynomial
+1. Exact Radial Factorization: With y = √rph,+, a = y(3 − y2)/2, and λc = a + y3, substituting 2a + y3
+   = 3y into Rc(r) = (r2 − ay3)2 − (r2 − 2r + a2)y6 yields Rc(r) = r(r3 − 3y4r + 2y6) = r(r − y2)2(r + 2y2)
+   identically. Verified.
+2. Missing Sign Proof Supplied (Referee Refinement 1): P01 asserts without explicit derivation
+   that P(y2) = y4 + a2 − aλ > 0 throughout λ ∈ [λc, 1/ΩH]. Because P decreases linearly with λ,
+   checking the right endpoint λ = 1/ΩH = 2r+/a and applying the horizon identity 2r+ − a2 = r+2
+   yields a clean one-line proof:
+
+               P(y2; 1/ΩH) = y4 + a2 − 2r+ = y4 − r+2 = (rph,+ − r+)(rph,+ + r+) > 0 a [0, 1)   ∀   ∈
+
+
+
+
+NEON-DNUM Checkpoint 06 • Independent Proof Audit of P01, Spin Specialization & Delayed Jet-Flux Stability      Page 2 of 6
+3. Strict ISCO Transition (Referee Refinement 2): For x = √r > y, squaring g(λc) ≤ 1 gives D(x) =
+   3x4 − 2λcx3 + y6 = y4(s − 1)[3s3 − y2(s2 + s + 1)] ≥ 0 (s = x/y), with D'(x) = 6x2(2x − λc). Explicitly
+   noting that λc/2 − y = y(y2 − 1)/4 > 0 for all y > 1 (0 ≤ a < 1) proves D(x) has a unique root x* >
+   λc/2 > y, so D(x) ≥ 0 across all stable orbits holds if and only if D(√rISCO) ≥ 0.
+4. Symbolic Elimination & Double-Factor Reduction: Substituting x = sy, a = y(3 − y2)/2, and y2 =
+   3s3/(s2 + s + 1) into the Bardeen-Press-Teukolsky ISCO equation x4 − 6x2 + 8ax − 3a2 = 0 yields
+   the exact degree-9 polynomial 4s9 + 4s8 + 4s7 − 33s6 + 2s5 + s4 + 32s3 − 3s2 − 2s − 9 = 0. Dividing
+   out the exact double root (s − 1)2 reproduces P01's 7th-degree polynomial identically:
+
+             4s7 + 12s6 + 24s5 + 3s4 − 16s3 − 34s2 − 20s − 9 = 0          ⇒    a* = 0.9509791804174512…
+
+5. Extremal & Subextremal Limits: At a = 1, 1 − g(2)2 = (3x2 + 2x + 1)/(x2 + x + 1)2 > 0 for all x > 1.
+   As a = 1 − ε → 1−, xISCO − 1 ∼ 2−1/3ε1/3 ≫ y − 1 ∼ √(2ε/3), yielding g(λc) → √3 / 3 = 1/√3. All
+   algebraic claims in P01 are verified.
+2.2 Prior-Art Chaining & Manuscript Corrections
+   Missing Companion Citation: P01 cites Gates, Hadar & Lupsasca (2021) for photon emission
+   from circular equatorial Kerr orbiters, but omits their directly relevant companion paper Gates,
+   Hadar & Lupsasca (2020), which derives the maximum observable blueshift for escaping rays.
+   Adding both papers alongside Igata, Nakashi & Ogasawara (2020) and Ogasawara & Igata
+   (2022) cleanly separates prior escaping-ray blueshift results from P01's captured-ray g ≤ 1 spin
+   threshold at a* = 0.950979….
+   Typesetting Fix Required: On page 4 of DNUM_P01_CP07_Preprint_Draft.pdf, reference
+   numbers 10 and 11 are clipped to 0. and 1. due to left-margin overflow; correct before
+   submission.
+   Verdict on Novelty Search: Targeted full-text literature queries for 0.950979, 0.95098, and the
+   7th-degree polynomial coefficients returned zero prior publications in the general relativity
+   literature, supporting P01's positioning of the all-stable-radii transition as a new algebraic corollary
+   of established Kerr critical-curve geometry.
+
+3. H26 & DNUM-H17: The Spin Specialization Theorem
+DNUM/WORK CP07 revealed a fundamental physical divergence between energy extraction and
+radiative heat disposal: as Kerr spin rises from a* = 0 to 0.998, the ISCO binding-energy fraction
+rises 5.6× (from 0.0572 to 0.3210), whereas the sampled one-sided plate capture peak drops 41%
+(from 0.2269 to 0.1343 in common-clock σT4 units). Three coupled relativistic effects drive this
+opposite spin dependence:
+
+
+
+NEON-DNUM Checkpoint 06 • Independent Proof Audit of P01, Spin Specialization & Delayed Jet-Flux Stability   Page 3 of 6
+1. Shadow Shrinkage: The total direction-averaged Class I capture cross-section shrinks by 11%
+   from 108π rg2 (a* = 0) to 95.83π rg2 (a* = 0.998).
+2. Loss of g > 1 Prograde Capture Boosting: Below a* = 0.95098, stable prograde orbiters enjoy
+   forward-beamed captured rays with g > 1 (up to 1.0938 at a* = 0), whereas above a* = 0.95098 all
+   captured prograde rays are redshifted (g ≤ 1).
+3. Ergospheric Killing-Energy Cancellation & Outward Shift: At a* = 0.998, negative-energy
+   Penrose channels inside r = 2 rg and steep Γ clock suppression push the distant-clock capture
+   optimum outward to r = 4.45 rg (where the black hole subtends a smaller solid angle). Moreover,
+   enforcing exact zero deposited photon torque on a high-spin retrograde plate cuts its capture
+   coefficient 4.1× (from 0.1757 to 0.04289).
+Architectural Consequence for DNUM-H17: A multi-host civilization should not co-locate primary
+power extraction and passive radiative entropy disposal on the same spin class. High-spin black
+holes (a* → 0.998) optimize Blandford-Znajek jets, rotational batteries, and thin-disk binding
+extraction, whereas low-to-moderate-spin black holes (a* ≈ 0–0.25) deliver 69% higher
+common-clock radiative disposal per unit plate area with zero ergospheric recoil complications.
+Additionally, CP07's eccentric result (gmax = 1.0466 inward vs. 0.8577 outward at a* = 0.8, r = 14)
+indicates that eccentric radiators could transiently exploit g > 1 capture during periapsis descent,
+though time-averaged gains remain uncalculated.
+
+4. H25: Exact Delay-Stability Bound for Jet-Flux Regulation
+DNUM/WORK CP05 reported that a scalar jet-flux feedback controller (Pjet/P0 = (1 + x)2) at
+proportional gain K = 4 reduces RMS fluctuations from 9.86% to 2.74% at zero delay, destabilizes to
+11.98% at delay 0.75 τ, and exhibits a linear stability limit of 0.471 τ. For the linearized delayed
+relaxation system τ ẋ + x = −K x(t − τd), substituting the marginal oscillation root s = iω gives 1 + K
+cos(ωτd) = 0 and ωτ = K sin(ωτd), yielding the exact analytical stability boundary:
+            τd,crit / τ = arccos(−1/K) / √(K2 − 1)      ⇒    At K = 4: 1.82348 / √15 = 0.47082 ≈ 0.471
+This exact formula resolves a fundamental engineering tension in DNUM-H17's Bondi-radius
+environmental regulation (rctrl ∼ 105 rg):
+
+   High-Gain Feedback Fails at Large Control Radii: Because inner-horizon magnetic-flux
+   relaxation occurs on timescales τ ∼ 50–200 GM/c3 whereas infall/viscous transport from rctrl ≫
+   20 rg incurs τd ≫ 0.471 τ, high-gain proportional regulation (K > 1) from outer radii unconditionally
+   amplifies jet variance rather than suppressing it.
+
+
+
+
+NEON-DNUM Checkpoint 06 • Independent Proof Audit of P01, Spin Specialization & Delayed Jet-Flux Stability   Page 4 of 6
+   Delay-Independent Stability Regime (K < 1): Whenever |K| < 1, 1 + K cos(ωτd) > 0 has no
+   purely imaginary roots, guaranteeing stability for arbitrary transport delay τd. Consequently, outer-
+   radius boundary regulation can stabilize slow secular accretion rates (multi-year to kyr timescales)
+   with 104–105× power leverage, but suppressing fast MAD flux eruptions (∼ 60–120 GM/c3)
+   requires either predictive feedforward (exploiting CP07's MAD squared-flux lead time of 60–120
+   GM/c3) or local inner-disk actuators.
+   State-Dependent Predictability: CP07's GRMHD finding that squared-flux beats persistence in
+   MAD (a* = 0.50, RMSE 0.0314 vs 0.0745 at 60 GM/c3) but fails in both SANE states (a* = 0.50,
+   0.9375) shows that magnetic flux saturation creates deterministic horizon-to-jet coupling
+   unavailable in turbulent SANE disks.
+
+5. H28 / P05: Cubic Pump-Law Physics & Ground-Test Freeze
+In CP07's extended thermal holdout (80–220 K shroud, delayed compound fault), the frozen 2.85 m2,
+45 W/K rig passed 256/256 fresh cases under a linear pump law (worst work 77.13%, worst peak
+386.88 K) but dropped to 255/256 under a cubic pump law (whereas 3.05 m2 passed 256/256), and
+variable pump overdrive up to 60 W/K at 2.05 m2 still failed 23/256 cases. Physically, centrifugal
+affinity laws (Ppump ∝ ṁ3) coupled to turbulent convective conductance (G ∝ ṁ0.8) drive parasitic
+pump heat as Ppump ∝ G3.75 (or G3 in linear-G scaling). Near peak shroud temperature (220 K) and
+degraded emissivity, marginal pump heat erodes radiator margin faster than higher conductance
+reduces Te − Tr. Passive area margin (3.05 m2 at fixed 45 W/K) therefore provides strictly superior
+fault robustness and eliminates variable-speed pump complexity prior to physical chamber
+procurement.
+
+6. Continuation Obligations for DNUM/WORK Checkpoint 08
+ Task ID        Target Track                       Specific Analytical / Computational Gate for CP08
+ V08-A          P01 Manuscript Finalization        Insert the 1-line P(y2; 1/ΩH) = y4 − r+2 > 0 proof, λc/2 > y lemma,
+                                                   Gates et al. (2020) citation, and reference-number margin fix;
+                                                   submit for external proof review.
+ V08-B          Kerr Class II & Eccentric          Compute time-averaged (full-orbit) captured Killing power for
+                Orbiters                           eccentric prograde emitters (a* = 0.8) to test whether periapsis g >
+                                                   1 spikes (1.0466) beat circular plates; extend simultaneous
+                                                   occupancy + torque bounds to Class II.
+ V08-C          P02 / H27 Polarized Kerr           Couple CP07's disk-return kernel to full curved-spacetime
+                Transfer                           polarized multiple-scattering Compton transport in Kerr, comparing
+                                                   joint spectrum + image + polarization TV at 20° and 70° with
+                                                   realistic detector noise.
+ V08-D          H25 Predictive MAD Control         Test low-gain (K < 1) and Smith-predictor/feedforward controllers
+                                                   driven by CP07's 60–120 GM/c3 MAD squared-flux lead signal
+                                                   across additional MAD spins (a* = 0.9375, −0.50).
+
+NEON-DNUM Checkpoint 06 • Independent Proof Audit of P01, Spin Specialization & Delayed Jet-Flux Stability    Page 5 of 6
+ Task ID        Target Track                       Specific Analytical / Computational Gate for CP08
+ V08-E          H28 / P05 Hardware                 Freeze the 3.05 m2, 45 W/K configuration under measured pump-
+                Qualification                      power curves (linear-to-cubic envelope) and finalize physical
+                                                   shroud emissivity and calorimetry test procedures.
+
+References
+ 1. Gates, D. E. A., Hadar, S., & Lupsasca, A. (2020). Maximum observable blueshift from circular equatorial Kerr
+    orbiters. Physical Review D, 102, 104041. https://arxiv.org/abs/2009.03310
+ 2. Gates, D. E. A., Hadar, S., & Lupsasca, A. (2021). Photon emission from circular equatorial Kerr orbiters. Physical
+    Review D, 103, 044050. https://link.aps.org/doi/10.1103/PhysRevD.103.044050
+ 3. Igata, T., Nakashi, K., & Ogasawara, K. (2020). Observability of the innermost stable circular orbit in a near-
+    extremal Kerr black hole. Physical Review D, 101, 044044. https://arxiv.org/html/1910.12682v2
+ 4. Ogasawara, K., & Igata, T. (2022). Photon escape in the extremal Kerr black hole spacetime. Physical Review D,
+    105, 024031. https://link.aps.org/doi/10.1103/PhysRevD.105.024031
+ 5. Dhruv, V., Prather, B., Wong, G. N., & Gammie, C. F. (2025). A survey of general relativistic
+    magnetohydrodynamic models for black hole accretion systems. The Astrophysical Journal Supplement Series,
+    277(1), 16. https://doi.org/10.3847/1538-4365/adaea6
+
+
+
+
+NEON-DNUM Checkpoint 06 • Independent Proof Audit of P01, Spin Specialization & Delayed Jet-Flux Stability   Page 6 of 6
+

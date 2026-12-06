@@ -1,0 +1,25 @@
+{"gamma": 1.0, "theta": 8.43, "illum": "inward_beam", "n": 1000000, "X_out": 1338.5512513352126, "X_all": 1138.9089650609392, "f_out": 0.7445381011095266, "P_out_per_seed": 995.8735770961335, "A_compton_unweighted": 1137.8106847040465, "neon_pred": 1137.8106847040465, "exact_axis_pred": 1137.8106847040465}
+{"gamma": 2.0, "theta": 8.43, "illum": "inward_beam", "n": 1000000, "X_out": 169.9976944455544, "X_all": 346.5194698339391, "f_out": 0.1273427791279492, "P_out_per_seed": 2.898158209811173, "A_compton_unweighted": 1137.8106847040465, "neon_pred": 71.1131677940029, "exact_axis_pred": 81.69113171976173}
+{"gamma": 4.0, "theta": 8.43, "illum": "inward_beam", "n": 1000000, "X_out": 41.03787500660083, "X_all": 299.0005618661161, "f_out": 0.031009267344735667, "P_out_per_seed": 0.04037934998346823, "A_compton_unweighted": 1137.8106847040465, "neon_pred": 17.778291948500726, "exact_axis_pred": 18.356561860400006}
+{"gamma": 8.905352640242407, "theta": 8.43, "illum": "inward_beam", "n": 1000000, "X_out": 8.14738872058695, "X_all": 287.93615290776154, "f_out": 0.006340031269837158, "P_out_per_seed": 0.00032646411800265766, "A_compton_unweighted": 1137.8106847040465, "neon_pred": 3.5868050549088615, "exact_axis_pred": 3.609598765204694}
+{"gamma": 1.0, "theta": 8.43, "illum": "inward_lambertian", "n": 1000000, "X_out": 1293.6548468751243, "X_all": 1143.2703652964813, "f_out": 0.6622044323219108, "P_out_per_seed": 856.471149642707, "A_compton_unweighted": 1141.6447148051448, "neon_pred": 1141.6447148051448, "exact_axis_pred": 1141.6447148051448}
+{"gamma": 2.0, "theta": 8.43, "illum": "inward_lambertian", "n": 1000000, "X_out": 178.54622394527715, "X_all": 3002.0189609055656, "f_out": 0.038093098421203314, "P_out_per_seed": 2.8772927522153564, "A_compton_unweighted": 1141.6447148051448, "neon_pred": 71.35279467532155, "exact_axis_pred": 81.96640269604704}
+{"gamma": 4.0, "theta": 8.43, "illum": "inward_lambertian", "n": 1000000, "X_out": 40.87908258521756, "X_all": 13170.305844988703, "f_out": 0.002885767518814247, "P_out_per_seed": 0.04186961365241154, "A_compton_unweighted": 1141.6447148051448, "neon_pred": 17.838198668830387, "exact_axis_pred": 18.41841715115407}
+{"gamma": 8.905352640242407, "theta": 8.43, "illum": "inward_lambertian", "n": 1000000, "X_out": 6.634675153716813, "X_all": 67342.02909124436, "f_out": 0.000170712376143453, "P_out_per_seed": 0.0003827806030748048, "A_compton_unweighted": 1141.6447148051448, "neon_pred": 3.598891352508421, "exact_axis_pred": 3.621761869756908}
+{"gamma": 1.0, "theta": 8.43, "illum": "isotropic", "n": 1000000, "X_out": 1148.972060108585, "X_all": 1144.5276719110693, "f_out": 0.4993399151505548, "P_out_per_seed": 573.7242623454234, "A_compton_unweighted": 1141.6447148051448, "neon_pred": 1141.6447148051448, "exact_axis_pred": 1141.6447148051448}
+{"gamma": 2.0, "theta": 8.43, "illum": "isotropic", "n": 1000000, "X_out": 167.25819003742328, "X_all": 7969.577334427757, "f_out": 0.014028531143306188, "P_out_per_seed": 2.347755413408209, "A_compton_unweighted": 1141.6447148051448, "neon_pred": 71.35279467532155, "exact_axis_pred": 81.96640269604704}
+{"gamma": 4.0, "theta": 8.43, "illum": "isotropic", "n": 1000000, "X_out": 33.489836871420906, "X_all": 35277.83974458148, "f_out": 0.0010704308592575037, "P_out_per_seed": 0.035870609106279906, "A_compton_unweighted": 1141.6447148051448, "neon_pred": 17.838198668830387, "exact_axis_pred": 18.41841715115407}
+{"gamma": 8.905352640242407, "theta": 8.43, "illum": "isotropic", "n": 1000000, "X_out": 4.21512346939337, "X_all": 179334.6028958084, "f_out": 0.0001013545283435312, "P_out_per_seed": 0.0004274817097908616, "A_compton_unweighted": 1141.6447148051448, "neon_pred": 3.598891352508421, "exact_axis_pred": 3.621761869756908}
+{
+ "held_over_rain_X_out": {
+  "inward_beam": 164.29205690811588,
+  "inward_lambertian": 194.98390153290407,
+  "isotropic": 272.58325134517173
+ },
+ "cp02_E10_mean_X": {
+  "held": 1296.961249060727,
+  "rain": 4.840681756175309,
+  "ratio": 267.9294600200023
+ },
+ "cp02_E10_peak_ratio": 199.52623149688796
+}

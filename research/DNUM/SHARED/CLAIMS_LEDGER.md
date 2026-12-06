@@ -1,0 +1,430 @@
+# DNUM Claims Ledger
+
+Claim IDs: **H01-xx / H02-xx / H03-xx** are historical DNUM Checkpoints 01–03; **N01-Cxx** is NEON-DNUM CP01; **CL-xx** are new
+CLAUDE-DNUM results. "Evidence" points to an experiment ID in `EXPERIMENT_REGISTRY.md`.
+
+**Verdicts:** REPRODUCED (independent computation agrees within stated uncertainty) · TIGHTENED (agrees and sharpened) ·
+CONSISTENT (no contradiction; weaker test) · DISCREPANT (small unexplained difference) · REFUTED (contradicted by
+computation or arithmetic) · UNTESTED · OPEN.
+
+**Classes:** [EXACT] analytic identity or theorem · [NUM] numerical result under stated model · [COND] conditional engineering or
+scenario model.
+
+## Historical claims
+
+| ID | Claim (source) | Class | Verdict | CLAUDE-DNUM evidence |
+|---|---|---|---|---|
+| H01-01 | a=0.998 prograde ISCO emitter: 58.80% isotropic photons escape; 5.850% of proper power per distant second; clock 0.09267; mean escaping shift 1.0735 (CP01) | NUM | REPRODUCED | E01-C, 2 seeds × 2²² rays: 58.79±0.02% / 58.81±0.02%; 5.848 / 5.850 ±0.003%; shift 1.0733; clock 0.0926703 (exact) |
+| H01-02 | a=0.999999: 55.014% / 0.4131% (CP01) | NUM | REPRODUCED | E01-C: 54.97±0.02% (2σ low) / 0.4129% |
+| H01-03 | Inward Lambertian: 43.5% photons, 4.737% power (CP01) | NUM | REPRODUCED | E01-C: 43.49±0.02%, 4.738±0.003% |
+| H01-04 | Inward emission at r ≤ r_ISCO cannot reach within 40.83° of either pole; ≥24.3% of sky (CP01/CP02) | EXACT | **TIGHTENED** | E01-E v2: supremum attained → cap = 40.830500° exactly, sky 24.3353%. Same for off-equatorial launches. Direct integration: 2830 escaping rays, none beyond 44.5° from the equator plane bound |
+| H01-05 | Rotational reservoir 27.1%, 1.94×10⁵³ J at Sgr A* (CP01) | EXACT | REPRODUCED | E01-A: 0.270886; 1.936×10⁵³ J |
+| H01-06 | Schwarzschild clock 10⁻⁴ orbit lies 177 m above photon orbit; 102 s / 0.010 s e-fold (CP01) | EXACT | REPRODUCED | E01-A: 177.2 m; 102.4 s |
+| H01-07 | ~34 proper days per distant year at the a=0.998 ISCO (CP01) | EXACT | REPRODUCED | 33.85 d |
+| H01-08 | Sgr A* r=20 filtered 300 K shell: area 1.75×10²³ m², capacity 4.40×10²⁴ W, 916 K for 1 L☉ (CP01) | EXACT | REPRODUCED | E02-C: 1.754×10²³, 4.404×10²⁴ W, 916.0 K |
+| H01-09 | Ballast 7.03×10⁷ kg/s for 20 TW at 0.3 MJ/kg; 0.0213 M☉/yr per L☉ (CP01) | EXACT | DISCREPANT (5%) | Straight division: 6.67×10⁷ kg/s; 0.0203 M☉/yr. Consistent factor 1.054 unexplained (possibly a delivery-loss factor) |
+| H01-10 | 12-ring at 1000 r_g: period 45.3 d, binding 1.07×10⁴⁶ J; Peters 4.88 Gyr / 488 kyr (CP01) | EXACT | REPRODUCED | E02-E: 45.31 d; 1.072×10⁴⁶ J; 4.878 Gyr; 487.8 kyr |
+| H01-11 | Equal-ring stability boundary m/M → 2.299/N³ (CP01) | NUM | REPRODUCED | E03-A: μ_crit N³ = 2.2990 at N=200; but 2.453 at N=7, 2.354 at N=12 (finite-N coefficient higher); N ≤ 6 unstable for all μ |
+| H01-12 | 12 × 10 M☉ around 4×10⁶ M☉ passes linear screening and a 40-orbit control (CP01) | NUM | REPRODUCED | E03-B: μ = 2.5×10⁻⁶ ≪ μ_crit(12) = 1.36×10⁻³; 40 orbits, max deviation 6×10⁻⁶, ΔE/E 10⁻¹¹ |
+| H01-13 | 300 K, 1 L☉ isotropic source: 1.08 mJy at 10 µm at Sgr A* (CP01) | EXACT | REPRODUCED | E02-F: 1.083 mJy (d = 8.178 kpc) |
+| H01-14 | Earth intercepts 1.74×10¹⁷ W (CP01) | EXACT | REPRODUCED | 1.735×10¹⁷ W |
+| H02-01 | Two isotropic runs 59.19% / 58.39% bracket 58.8% (CP02) | NUM | CONSISTENT | Our ±0.02% runs sit at 58.8%. CP02's spread (±0.4%) is larger than expected for its ray counts; not resolvable without its archive |
+| H02-02 | Sufficient exclusion 37.3388° for inward emission at r ≤ 1.316970655 (CP02) | EXACT | **TIGHTENED** | E01-E v2: supremum attained at r_t = r₀ → 37.338821°. CP02's "sufficient" bound is exact |
+| H02-03 | 14° aperture centred 22° retrograde-of-inward captures all directions at the ISCO (CP02) | EXACT | REPRODUCED | E01-G: 0 / 2,117,152 escapes; minimum radial-potential margin 0.850 > 0; min launch E = 0.0688 > 0; first escapes only when widened to 31° |
+| H02-04 | 1 MW node: 2,771 m² collector, 1,439 m² radiator (1 AU); 693 m² at 0.5 AU (CP02) | COND | DISCREPANT (2–5%) | E06-B: 2,634 / 658 m² from stated inputs (5% factor unexplained); radiator 1,404 m² with a 7% transfer-loss term |
+| H03-01 | Stationary rain-density control: 6.96×10⁻⁷ escaping/injected Killing power, ṁ₀=10⁻⁶ (CP03) | NUM | REPRODUCED (cutoff-dependent) | E01-T: (6.963±0.022)×10⁻⁷ at near-horizon cutoff h=10⁻³. Values 5.62 / 6.96 / 7.07 ×10⁻⁷ for h = 10⁻², 10⁻³, 10⁻⁴; converged ≈ 7.1×10⁻⁷ |
+| H03-02 | Radial rain: (1.505±0.034)×10⁻¹⁰; ~4,600× suppression (CP03) | NUM | REPRODUCED | E01-T, independent method (first-order path quadrature): (1.424±0.059) and (1.504±0.063) ×10⁻¹⁰, 2 seeds. Cutoff-insensitive (1.424×10⁻¹⁰ at h = 10⁻²…10⁻⁴). Quadrature-converged (48 vs 24 panels). Emission-law insensitive (Lambertian 1.419×10⁻¹⁰). Suppression ≈ 4,700× |
+| H03-03 | Hot-stream bound: 2.31×10²⁶ W enthalpy accepts entropy of only 6.60×10¹⁹ W at 300 K (CP03) | EXACT | REPRODUCED | E02-E: 2.309×10²⁶ W; 6.602×10¹⁹ W (Ṁ_a = 0.2 × 10⁻⁶ Ṁ_Edd) |
+| H03-04 | B ≈ 48 G gives magnetic energy ≈ rest energy at 6 r_g in the rain case (CP03) | EXACT | REPRODUCED | E02-F: 47.8 G with the B²/4π = ρc² convention |
+| H03-05 | 0.5 AU redundant-loop fault table (404.64 / 397.49 / 391.68 / 386.16 K) (CP03) | NUM | UNTESTED | CP03 model and parameters not in the archive. NEON's surrogate disagrees (see N01-C15) |
+| H03-06 | H ≈ 20.85 best quiet lifecycle value (CP03 2,160-point grid) | COND | UNTESTED | Grid inputs not archived. Agree with NEON that it is a grid optimum, not a bound |
+| H03-07 | Matched natural and engineered injections are indistinguishable on 2 days of EHT closure phases (CP03) | NUM | UNTESTED | E05 not executed this checkpoint. The TV bound (power ≤ α + TV) is a standard identity [EXACT] |
+
+## NEON-DNUM CP01 claims
+
+| ID | Claim | Class | Verdict | Evidence |
+|---|---|---|---|---|
+| N01-C01 | K = (log₁₀P − 6)/10; 10²⁶ W → K = 2.0 | EXACT | REPRODUCED | identity |
+| N01-C02 | a=0.998 ISCO 1.23697 r_g; clock 0.092670 | EXACT | REPRODUCED | E01-A; NEON script line 1 (verbatim run) |
+| N01-C03 | Heat pumping above T_c is suboptimal unless area-constrained; "T_rad,opt < T_c" | EXACT | **PARTLY REFUTED** | Conclusion holds for CP03 parameters. "T_opt < T_c" is unphysical: the optimum is the corner T = T_c. Exact criterion: pumping helps iff μ_HK σ_A > F_cap(T_c)/(4η−1); E02-D scan confirms both sides of the threshold (C01-4) |
+| N01-C04 | Theorem 1: M ≳ 1.7×10⁸ M☉ disposes of 10²⁶ W at 300 K through a 14° cone with zero pump work | COND | **REFUTED** | (i) Arithmetic: NEON's own script gives 5.49×10⁸ M☉. (ii) Premise: the 14° cone is not limiting; the ISCO admits a 74.8° all-capture cap and Π_cap = 3.03 sr (16.5×). (iii) 𝒢δ = 1 is arbitrary; replaced by the Liouville ceiling P ≤ (σT⁴/π) g²_max G_∞, giving the necessary condition M ≳ 1.7×10⁷ M☉ for infinity-connected channels (C01-1…3). Horizon-born channels open (OQ-01) |
+| N01-C05 | T_e ~ 5×10¹⁰ K electrons amplify escaping energy ~10³× (A = 1+4Θ+16Θ²), threatening cold-infall containment (→ 1.76×10⁻⁷) | NUM | **REFUTED for infall; CONFIRMED for held gas** | E01-T, Maxwell–Jüttner first-order transport in the same flow and aperture. Rain: 9.0×10⁻¹¹ (Θ=1.69), **1.18×10⁻⁹** (Θ=8.43; seed 2: 1.19×10⁻⁹), 4.74×10⁻⁹ (Θ=16.9). So ×8.3, not ×1172, and 150× below NEON's 1.76×10⁻⁷. Static-ZAMO gas: 4.6×10⁻⁵ / **1.09×10⁻³** / 4.36×10⁻³ (×1570). The formula A is also inexact: exact gain is 1+(4/3)⟨γ²β²⟩ (−14% at Θ=1) |
+| N01-C06 | Lifecycle H ≈ 20.85 is a grid optimum, not a bound; UMBH / high-T / reversible logic can exceed it | COND | CONSISTENT, with a new constraint | Any escape route must respect the Liouville ceiling (C01-3). Not quantified for H this checkpoint |
+| N01-C07 | Natural nuclear clusters can serve as distributed infrastructure without mega-scale assembly | COND | UNTESTED | No dynamical capture or station-keeping simulation yet (E03-C planned) |
+| N01-C08 | Ballast: 10²⁰ kg/s ≈ 1,585 M☉/yr, >10¹¹× Sgr A* supply | EXACT | **REFUTED (arithmetic, 10⁶)** | 1.59×10⁻³ M☉/yr; 1.6×10⁵× a 10⁻⁸ M☉/yr supply. Verdict "not viable at 10²⁶ W" survives (C01-6) |
+| N01-C09 | Carnot lift 300 K → 10⁹ K costs ≥ 3.3×10⁶ Q̇ | EXACT | REPRODUCED | 3.33×10⁶ |
+| N01-C10 | 1,500 K loads: 625× flux, 15.1 kW/m² through the 14° cone | EXACT | REPRODUCED (arithmetic) | 15.12 kW/m². The 14° premise is conservative (see N01-C04) |
+| N01-C11 | Reversible logic with ξ = 10⁻⁷: 10¹⁹ W fits under Sgr A*'s 5.3×10²¹ W; "H_eff ~ 10⁶" | COND | CONSISTENT / definitional concern | Arithmetic true. H_eff mixes workload-equivalent power into a metric defined on P_useful, so it is not comparable to CP03's H. NEON should define a matched-workload metric (OQ-06) |
+| N01-C12 | ISCO tidal acceleration ∝ M⁻²; 6.25×10⁸ from Sgr A* to 10¹¹ M☉ | EXACT | REPRODUCED | (10¹¹/4×10⁶)² = 6.25×10⁸. "Eliminates structural bottlenecks" untested |
+| N01-C13 | t_GW = 4.88 Gyr at 1000 r_g (4×10⁶ + 10 M☉) | EXACT | REPRODUCED | 4.878 Gyr |
+| N01-C14 | 300 K waste photons (~10¹³ Hz) are absorbed by synchrotron self-absorption and re-emitted at ~230 GHz | NUM | **REFUTED as stated** | E02-F: τ_SSA per r_g ≤ 7×10⁻⁸ at the 300 K Wien peak (all cases). The flow is optically thin, and SSA rivals Thomson only for σ ≳ 1, r ≲ 2, ν ≲ 10¹³ Hz. It is a second interaction channel of the same order as Thomson, not absorption (C01-7) |
+| N01-C15 | §8 0.5 AU two-node fault model (implied: 30 s guard keeps electronics safe) | NUM | **REFUTED / inconsistent with CP03** | Verbatim run: 456.3 K unguarded, 400.9 K guarded (784 s > 390 K). Off-equilibrium initial condition. Needs ≤ 60% load or G_backup ≥ 7×10⁴ W/K (C01-8) |
+| N01-C16 | Gaia BH1: 9.62 M☉, ~478 pc, non-accreting | — | CONSISTENT (literature) | Matches El-Badry et al. (2023) as recalled; not recomputed |
+| N01-C17 | MAD states halt infall and drive outflows that destroy aberration trapping | COND | **SUPPORTED as the dominant risk** | E01-T: removing inflow (static-ZAMO control) raises leakage 4,900× cold and ~10⁶× hot (Θ=8.43) relative to rain. Velocity structure, not T_e, controls containment |
+| N01-C18 | Multi-messenger discriminants (polarization, coherence, SED shelf, LISA multipoles) | COND | UNTESTED | Hypotheses; no injection yet |
+| N01-C19 | §3.1: per-sink capacity 3.3×10¹⁰ W explains CP02's ~5.5×10¹⁶ W for 10⁴ sinks | EXACT | **INCONSISTENT** | 10⁴ × 3.31×10¹⁰ = 3.3×10¹⁴ W, 166× below the CP02 figure (C01-9, OQ-07) |
+
+## New CLAUDE-DNUM results
+
+| ID | Result | Class | Evidence |
+|---|---|---|---|
+| CL-01 | Polar blind-zone caps of CP01/CP02 are suprema, attained by rays turning tangentially at r₀ (not merely sufficient) | EXACT (numerically certified) | E01-E v2 |
+| CL-02 | At the a=0.998 ISCO (orbiting frame) the largest all-capture cap is 74.8°, and the best planar captured projected solid angle is 3.03 sr, of which 0.69 sr is past-infinity-connected | NUM (0.41° grid) | E01-H |
+| CL-03 | Liouville capture ceiling P_rest ≤ (σT⁴/π) g²_max G_∞ for infinity-connected channels. G_∞ = 108π² r_g² (a=0), 0.887 × that at a=0.998 | EXACT (theorem) + NUM (G_∞) | E02-AB, C01-3 |
+| CL-04 | Exact heat-pump optimality criterion μσ_A > F_cap(T_c)/(4η−1) | EXACT | E02-D |
+| CL-05 | Hot-electron leakage in rain is only ×(0.6–33) over cold for Θ_e = 1.7–17, but ×(66–6,300) in held (ZAMO) gas | NUM (O(τ), ṁ₀=10⁻⁶) | E01-T |
+| CL-06 | Static-ZAMO leakage is sensitive to the near-horizon cutoff (±20%); rain is not | NUM | E01-T |
+| CL-07 | Kerr shadow areas: 75.9–79.6 r_g² (a=0.9), 73.3–76.6 r_g² (a=0.998), across inclinations | NUM | E02-A |
+
+---
+
+## Checkpoint 02 additions (2026-12-04): NEON-DNUM CP02, collective synthesis, Directive 04
+
+### NEON-DNUM CP02 claims (analytical; NEON executed no code)
+| ID | Claim | Class | CLAUDE-DNUM verdict | Evidence |
+|---|---|---|---|---|
+| N02-A1 | Class II horizon-trapped channels are 100% accessible in collapse-formed holes (Birkhoff/Kerr uniqueness) | THEOREM (claimed) | **PROOF INVALID; CONDITIONAL RESULT HOLDS** | Birkhoff is spherical; collapsing rotating exteriors are not exactly Kerr. Capture is a future-segment property, so accessibility holds for settled exteriors (δ-close to Kerr), except near the separatrix. The claimed "dark past sky" fails in Kerr: 4.69 of 5.18 sr of the ISCO orbiter's captured directions see the external sky (C02-2, E08-F) |
+| N02-A2 | Static Schwarzschild infrastructure cannot exceed the 108π σT⁴ r_g² ceiling via Class II rays | THEOREM (claimed) | **FORMULAS VERIFIED; CONCLUSION AMENDED** | Shell formulas match numerics to 10⁻⁶. The global bound over distributed static radiators at local T is (108+4)π σT⁴ r_g² (Class II adds exactly 4π). At fixed *Tolman* temperature there is no bound, but static material support is impossible (C02-4, C02-5, E08-A–D) |
+| N02-A2s | Entropy throughput Ṡ∞ = 108π(1−2/x)^{3/2} σT³ | EXACT | **RELABEL** | This is reservoir entropy Q/T. Radiated entropy is 4/3 larger (E08-A) |
+| N02-A2k | Kerr orbiters exceed g ≤ 1 via Doppler boosting (g_max > 1) and E < 0 channels | COND | **REFUTED (g_max); REFRAMED (E<0)** | g_max over captured rays at the a=0.998 ISCO is 0.837. The 2.34 sr "Class II" is 0.66 sr horizon-born E>0 plus 1.68 sr E≤0 (Penrose) channels, which pump Killing energy into the radiator's orbit (C02-3, E08-E) |
+| N02-B | Linear mixing f = (1−φ) f_rain + φ f_held; doubling at φ ≈ 1.08×10⁻⁶; f ≥ 10⁻⁶ at φ ≥ 9.2×10⁻⁴ | ANALYTIC | **ARITHMETIC REPRODUCED; EXACT AT O(τ) FOR φ = ELECTRON FRACTION; LOCATION-BLIND** | Heterogeneous transport is additive (shell sum 1.094×10⁻³ vs full 1.093×10⁻³). For this aperture only gas inside r_ISCO matters; gas at r < 1.1 gives 61% of the leakage (C02-6, E10) |
+| N02-C | Ballast 1.59×10⁻³ M☉/yr; Ṁ/Ṁ_Edd = 1.8×10⁻², 1.1×10⁻⁵, 7.2×10⁻⁷ | EXACT | **REPRODUCED** | units_audit.py, test_units.py |
+| N02-C' | Ballast "reinstated as physically viable" for SMBH/UMBH | COND | **UNTESTED (feasibility not established by Eddington ratios)** | C02-9 |
+| N02-F | Escaping peak at ~83 eV (300 K × mean gain 1,140); soft X-ray tail | NUM (inferred) | **REFUTED FOR INFALL; ROUGHLY RIGHT FOR HELD GAS** | Escaping spectra: rain is 93% IR, peak 0.22 eV, conditional mean gain ×4.8. Held gas peaks ≈ 45 eV with 9.8% in 0.3–2 keV (C02-7, E10-D) |
+| N02-G1 | Exact pre-fault steady state 343.13 / 371.70 K | EXACT | **REPRODUCED** | E11, units_audit.py |
+| N02-G2 | Fault radiator equilibrium ≈ 364 K at 60% load | EXACT | **MINOR DISCREPANCY** | 359.8 K recomputed (ε = 0.78, Q_sol = 472.6 kW) |
+| N02-G3 | P_guard ≤ 0.58 P_nom at G = 2.2×10⁴ W/K holds Te ≤ 390 K | NUM (claimed) | **CONFIRMED** | Peak 384.2 K; exact limit 0.629 P_nom; tolerable delay 67.8 s (E11) |
+| N02-G4 | G ≥ 4.2×10⁴ W/K at 0.95 P_nom holds Te ≤ 390 K | NUM (claimed) | **REFUTED** | Peak 408.4 K. Needs G ≥ 2.23×10⁵ W/K for the fault phase alone, and no G suffices once the recovery overshoot is included, unless recovery is capped (C02-8) |
+
+### Collective synthesis (NEON CP02 review) and Directive 04
+| ID | Claim | CLAUDE-DNUM verdict | Evidence |
+|---|---|---|---|
+| S02-1 | Ballast = 1,587 M☉/yr; CLAUDE CP01 and NEON CP02 off by 10⁶ | **REFUTED (the synthesis is off by 10⁶; its own widget shows 1.59×10⁻³)** | C02-1; test_units.py |
+| S02-2 | Ballast/Eddington: 17,800×, 11.3×, 0.72× | **REFUTED (each ×10⁶ too high)** | C02-1 |
+| S02-3 | A1 should be conditional on a settled Kerr exterior | **AGREED, with the added Kerr dark-sky failure** | C02-2 |
+| S02-4 | Radiated entropy carries a 4/3 factor | **AGREED** | E08-A |
+| S02-5 | "Getting closer reduces distant-frame throughput" | **TRUE ONLY AT FIXED LOCAL T; REVERSED AT FIXED TOLMAN T** | C02-5 |
+| S02-6 | Linear mixing needs a spatially resolved kernel | **AGREED; kernel delivered** | E10 |
+
+### New CLAUDE-DNUM results (CP02)
+| ID | Result | Class | Evidence |
+|---|---|---|---|
+| CL-08 | Global Killing-power bound for any static Schwarzschild radiators at local T ≤ T: P∞ ≤ 112π σT⁴ r_g² (Class II integral exactly 1/2) | EXACT | E08-B |
+| CL-09 | Radiated-entropy bound: Class I 144π, Class II 21.07π (σT³ r_g²); rest-frame captured power is log-divergent | EXACT/NUM | E08-B |
+| CL-10 | Static thin shell in Schwarzschild needs p/σ = 1/(2(x−2)): violates DEC for x < 2.5; real materials need x ≳ 8×10⁸ | EXACT (Israel junction) | E08-C |
+| CL-11 | At fixed Tolman temperature, inward shells inside 3 r_g give P∞ = 4πx²σT∞⁴/(1−2/x). With a material cap T_max the optimum is P* = 4x*²(T_max/T∞)² π σT∞⁴ r_g² at x* = 2/(1−(T∞/T_max)²) | EXACT | E08-D |
+| CL-12 | ISCO orbiter (a=0.998) captured étendue: Class I 0.693, Class II(E>0) 0.661, E≤0 1.678 sr; g_max 0.837; net captured Killing 0.051 σT⁴/π | NUM | E08-E |
+| CL-13 | Spatial containment kernel: for the certified aperture only r < r_ISCO matters; near-horizon held gas is 2.2× more potent per unit optical depth | NUM (O(τ)) | E10 |
+| CL-14 | Escaping hot-scattered spectra: infall stays IR (median 0.12 eV); held gas peaks ≈ 45 eV | NUM | E10-D |
+| CL-15 | Thermal: recovery-overshoot failure mode; capped recovery fixes it. Matched-workload ranking thermostat > fixed shed. Dominant sensitivities: ε_fault, A_r, baffle leakage | NUM (energy closure ≤ 1.2×10⁻⁹) | E11 |
+
+### Self-corrections to CLAUDE-DNUM CP01
+| CP01 statement | Correction |
+|---|---|
+| "Holding 390 K requires keeping ≤ 60% of the load" | Exact limit 62.9% (30 s delay), 63.2% (instant) |
+| "Measure the electronics thermal capacitance and the response latency first" | **Wrong for this model.** The guarded peak is insensitive to C_e (−0.33 K per +10%) and delay (+0.08 K per +10 s). Measure fault-state ε_r, A_r and baffle leakage first (C02-8) |
+| "Only 0.69 sr ... the rest are horizon-born or E ≤ 0 rays" | Now split: 0.66 sr horizon-born with E > 0, 1.68 sr E ≤ 0 |
+
+## NEON CP03 (received 2026-12-05) — CLAUDE-DNUM CP03 verdicts
+| ID | Claim | CLAUDE-DNUM verdict | Evidence |
+|---|---|---|---|
+| N03-1 | Class II radiated-entropy supremum = 32π ln((1+√3)/√2) σT³r_g² | **VERIFIED** (10⁻⁴¹; double 1.1×10⁻¹⁶) | E12-B |
+| N03-2 | Rest-frame Class II power ~ 4 ln(1/ε) | **VERIFIED; exact form 4 ln(1/ε) − 3** | E12-C |
+| N03-3 | 75 % of the 4π Class II bound is DEC-forbidden; ≤ 1π remains | **VERIFIED**; entropy share in DEC zone 12.8 % | E12-D |
+| N03-4 | 112π unattainable (occlusion, DEC, materials) | **TRUE for finite structures; supremum approached by angle-selective shells; opaque stacks ≤ 0.925π** | E12-E, C03-4 |
+| N03-5 | H09: reversible cycle zero net work; δ_loss < 3.4×10⁻¹⁰ | **VERIFIED; helical accounting 1.20×10⁻¹⁰; hot-fluid bypass closed for 300 K heat** | E13-D |
+| N03-6 | Helical identity on CP02 channels | **VERIFIED** (≤ 6×10⁻¹⁵) | E13-B |
+| N03-7 | Coupled modes: torque-balanced removes recoil; Penrose = station-keeping | **ARITHMETIC VERIFIED; ORBITAL READING QUALIFIED** (self-powered station gains l in every mode) | E13-C, C03-3 |
+| N03-8 | Escaping gain A/(4γ²) exact | **COEFFICIENT REFUTED** (MC 8.15 vs 3.59); γ⁻² scaling confirmed | E14, C03-1 |
+| N03-9 | Isotropic seeds escape the filter | **REFUTED** (single scattering: 4.22) | E14, C03-2 |
+| N03-10 | MAD eruption hardening diagnostic | **UNTESTED** (OQ-17) | — |
+| N03-11 | Ballast Δh rock 0.18 / water 0.78 / H₂ 4.0 MJ/kg | **H₂ VERIFIED (3.96); water consistent (≈0.74); rock unverified** | E15-A |
+| N03-12 | Plunge 440 s / 8.2 d from 10 r_g | **UNDERSTATED ×1.51** (664 s / 12.5 d) | E15-B, C03-5 |
+| N03-13 | Ablation 18 m / 290 m | **LOWER BOUND ONLY** (ions, ram: up to 1.3 km / 22 km) | E15-D, C03-6 |
+| N03-14 | De-orbit barrier 1.41 km/s | **VERIFIED** (conditional on dissipation) | E15-E |
+| N03-15 | N5 Liouville ceiling 1.27×10³¹ W at M87* | **INCONSISTENT with 6.5×10⁹ M☉ (1.436×10³¹ W)** | E15-F |
+| N03-16 | Recovery law eliminates overshoot | **VERIFIED; = CP02 thermostat as k_p→∞; needs ≥ 2 K margin** | E16 |
+| N03-17 | 1:1000 benchtop dynamically similar | **VERIFIED** | E16 benchtop |
+| N03-18 | Acceptance ≥ 75 % fault work at 22 W/K | **INFEASIBLE** (max 66.6 %; needs ≥ 41 W/K) | E16, C03-7 |
+
+### New CLAUDE-DNUM results (CP03)
+| ID | Result | Class | Evidence |
+|---|---|---|---|
+| CL-16 | One opaque static shell captures 4(x−2)(x−3)²(x+6)/x² of Class II (max 0.925π at x = 2.2823); no opaque stack does better | EXACT + MC | E12-E |
+| CL-17 | Kerr Class I ceiling for g ≤ 1 emitters = 4σT⁴⟨A_shadow⟩: 95.83π at a* = 0.998 | NUM (Bardeen) | E13-E |
+| CL-18 | Self-powered ISCO radiator: μ dl = −L̇ + lΠ > 0 for every emission mix | EXACT | E13-C |
+| CL-19 | Single-scattering escaping gain in rain ≈ A/(1.75γ²) (beam); escaping power suppressed 3×10⁶ at γ = 8.9 | MC | E14 |
+| CL-20 | Steady-state thermostat bound during the 0.5 AU fault: 62.3 % at 22 kW/K; 75 % needs 41 kW/K | EXACT (model) | E16 |
+
+## Collective synthesis of NEON CP03 and Directive 06 (received 2026-12-05) — CLAUDE-DNUM CP04 verdicts
+| ID | Claim | CLAUDE-DNUM verdict | Evidence |
+|---|---|---|---|
+| S03-1 | (1−β)/(1+β) → 1 for highly relativistic infall | **REFUTED** (→ 1/(4γ²)) | C04-1 |
+| S03-2 | Capacity 1.489×10²⁹ W at 1 % (6.5×10⁹ M☉, 300 K) | **ARITHMETIC VERIFIED; uses unattainable 112π** (108π: 1.44×10²⁹; a*=0.998: 1.27×10²⁹) | C04-3 |
+| S03-3 | Penrose mode table (mass/spin directions) | **VERIFIED; all three modes spin the hole down** | C04-4 |
+| S03-4 | Spectral hardness may diagnose inflow velocity | **CONDITIONAL**: degenerate with Θₑ; shape separates only γ ≳ 4 | E18, C04-2 |
+| H12 | Gravitational comparative advantage | **PARTLY COUNTER-EVIDENCED**: N2 time-dilated archive and N3 cryo-compute fail break-even under stated cost models; full network not run | E21, C04-7 |
+| H13 | Concentration → observational sparsity | **COUNTEREXAMPLE**: flux-limited counts ∝ N^(−1/2); concentration raises detectability unless emission suppressed | E21-E, C04-6 |
+
+### New CLAUDE-DNUM results (CP04)
+| ID | Result | Class | Evidence |
+|---|---|---|---|
+| CL-21 | Orbiting radiator (a*=0.998): E≤0 channels vanish at r ≥ 2; captured Killing power peaks near r ≈ 3; self-powered radiators drift outward at every radius | NUM | E17 |
+| CL-22 | Radiation recoil exceeds plasma drag only for n ≲ 1 cm⁻³ (v_rel 0.1c); GW torque irrelevant below ~10²⁴ kg | EXACT scalings | E17 budget |
+| CL-23 | Escaping-gain suppression in inflow is Θₑ-dependent (γ = 8.9: 0.0040–0.118) | MC (±3–5 %) | E18, E18b |
+| CL-24 | Re-cooling H₂ ballast with 300 K rejection costs 3.07× its absorbed heat | EXACT (CoolProp) | E19 |
+| CL-25 | Mass-optimal irreversible compute temperature T* = (3Σ_r/(ε m_g σ))^{1/4} | EXACT (model) | E21-A |
+| CL-26 | MPC holds ≤ 389.0 K under compound faults; fixed shed fails at ε_r −10 % | NUM | E20 |
+
+### Self-correction to CLAUDE-DNUM CP03
+| CP03 statement | Correction |
+|---|---|
+| X_out(Lambertian, γ=8.905) = 6.63 | 8-seed mean 6.00 ± 0.10 (6.63 was a +2σ draw); beam 8.28 ± 0.10; isotropic 4.08 ± 0.05. Conclusions unchanged |
+| "coefficient ≈ A/(1.75γ²)" | Valid only at Θₑ = 8.43; the suppression is Θₑ-dependent (E18) |
+
+## NEON CP05 and its collective synthesis (received 2026-12-05) — CLAUDE-DNUM CP05 verdicts
+| ID | Claim | CLAUDE-DNUM verdict | Evidence |
+|---|---|---|---|
+| N05-1 | OQ-03 rule 1: matched comparisons on distant-clock work ΓP_loc; 1/Γ = 10.791 | **VERIFIED** | E24-A |
+| N05-2 | OQ-03 rule 2: P_supply,∞ = ΓP_loc + ΩL̇_γ | **REFUTED** (missing Γ; correct Γ²P_loc + ΩL̇_γ,∞) | E24-A, C05-1 |
+| N05-3 | Conjecture K1: g ≤ 1 on all K1 captured rays | **NUMERICALLY SUPPORTED** (not proved) | E22, C05-3 |
+| N05-4 | K1 Class II finite, confined to r_ISCO ≤ r ≤ r_ph | **QUALIFIED** (retrograde r_ph = 3.998; value not computed) | E22 |
+| N05-5 | K2 retrograde orbits reach g > 1 | **CONFIRMED** (1.094) | E22 |
+| N05-6 | K3 scaling envelope P_max(a*, γ_max) | **DERIVED**: [γ(1+β)]² × 95.83π, Doppler-trivial | E22, C05-5 |
+| N05-7 | r ≈ 3 r_g gives 11.4× the ISCO per area | **QUALIFIED** (proper clock; distant-clock peak r ≈ 4.5, 77–89×) | E22, C05-2 |
+| N05-8 | Tail-On escape kinematics and electron selection | **VERIFIED** (hot, fast regime) | E23-B |
+| N05-9 | Two-component law X_out ≈ c₀ + c₁⟨γₑ²βₑ²⟩/γ² | **APPROXIMATE** (rms 19–22 %, Θₑ-dependent coefficients) | E23-A, C05-6 |
+| N05-10 | Polarization breaks the Θₑ–γ degeneracy | **CONDITIONAL** (correct sign; 1–3 % for broad seeds; not general) | E23-C, C05-7 |
+| N05-11 | P01 prior-art positioning complete | **INCOMPLETE** (omits Opatrný et al.; Hsiao et al.) | C05-8 |
+| N05-12 | Bench v2.0 law + gates at 22 / 45 W/K | **PEAK VERIFIED; GATES FAIL at ε_fault −10 %** | E25, C05-9 |
+| N05-13 | T* ≈ 300–1,000 K | **QUALIFIED** (own sweep 28–1,557 K) | E24-B |
+| S05-1 | Explorers: 1.274×10²⁹ W; 2.08×10⁵³ J; 5.42×10³⁴ W; K = 2.873 | **VERIFIED** | E24-B |
+| H17 | Gravitational infrastructure substitution | **CONDITIONAL**: m_g,BH ≤ m_g,★(4Γ − 1)/3; impossible inside r = 1.686 | E24-D, C05-10 |
+| H19 | Jet interception | **COUNTER-EVIDENCE (anchoring)**: m/P = x²GM/c⁵ | E24-C, C05-11 |
+| H20 | Cascade integration | **BOUNDED**: ΣW ≤ mc²(1 − E_final) | E24-F, C05-13 |
+| H21 | Control leverage | **SPECULATIVE**: Λ ≈ 6.5×10⁻³ τ/t_g | E24-E, C05-12 |
+| H18, H22 | Functional geography; computational productivity | **NOT EXECUTABLE** without cost data | — |
+
+### New CLAUDE-DNUM results (CP05)
+| ID | Result | Class | Evidence |
+|---|---|---|---|
+| CL-27 | Class I ceiling (g ≤ 1) vs spin: 108π → 95.57π (a* 0 → 0.9999); entropy 144π → 127.4π | NUM (Bardeen) | E22-E |
+| CL-28 | K3 supremum [γ(1+β)]² × 4σT⁴⟨A_sh⟩, attained far from the hole | EXACT + NUM | E22-C |
+| CL-29 | Distant-clock per-area capture peaks at r ≈ 4.5 (a* = 0.998, K1) | NUM | E22-D |
+| CL-30 | Matched distant-clock break-even m_g,BH ≤ m_g,★(4Γ − 1)/3 | EXACT (model) | E24-D |
+| CL-31 | Statite anchoring m/P = x²GM/c⁵ | EXACT | E24-C |
+| CL-32 | Bench v2.0 robust gates need G ≥ 41.9 kW/K (63 %) and ≥ 141 kW/K (75 %) at ε_fault −10 % | NUM (model) | E25 |
+
+## Added at CLAUDE-DNUM CP06 (2026-12-05)
+
+| ID | Claim | Class | Verdict / evidence |
+|---|---|---|---|
+| P01-T2 | Captured-ray g ≤ 1 for all stable prograde circular emitters iff a ≥ a* = 0.9509791804174512 (WORK/P01 CP08) | EXACT | **VERIFIED** E26, E26b; closes OQ-24 |
+| P01-DEC | DEC-restricted Class II: π (power), 2.6911π (entropy); totals 109π, 146.69π; single shell 0.68π | EXACT (shell model) | **VERIFIED** E26-C |
+| CL-05-ERR | CP05 "K2 envelope ≤ 114.7π" and K3 power [γ(1+β)]² × 95.83π used a g² weight; fixed-screen weight is g⁴ | — | **ERRATUM** C06-1: 137.2π uniform, 96.45π ray-wise (WORK); K3 power [γ(1+β)]⁴ × 95.83π |
+| N06-1 | Delay law τ_d,crit/τ = arccos(−1/K)/√(K²−1) | EXACT (PA) | **VERIFIED** E26c |
+| N06-2 | Spin specialisation: low spin +69 % disposal per plate area; mechanisms; "do not co-locate" | — | ratio verified; mechanisms and architecture **SPECULATIVE** |
+| N06-3 | No prior publications of the threshold | — | **UNVERIFIABLE** |
+| CL-33 | Landauer–Tolman invariance: bits per distant second ≤ P_∞/(kT_∞ ln 2) at any static depth with a Tolman sink | EXACT | E27-I1 |
+| CL-34 | Stable-orbit clock dilation ≤ 10.8× at a = 0.998 (30.5× at 0.9999) | EXACT | E27-I2 |
+| CL-35 | Thomson-Eddington feeding of a Hawking source fails below ≈ 3.8×10¹⁰ kg (P ≈ 2.4×10¹¹ W) | OoM | E27-I3 |
+| CL-36 | 10 M☉ ring members around Sgr A* need ≳ 10³ r_g for Gyr survival; N ≲ 100 | EXACT (Peters, E03) | E27-I4 |
+| S06-1 | Synthesis widgets: 3.398×10²⁷ W (10⁹ M☉, 300 K, 1 %); Sgr A* 10 % rotational stock at 10³⁶ W lasts 6.59×10⁸ yr | — | **VERIFIED** E28-A |
+| H31 | Coupled source–sink advantage | — | **COUNTER-EVIDENCE as stated**: horizon sink rate ∝ M² vs stock ∝ M; stock processing via own horizon takes 10¹⁷–10²⁶ yr at ≤ 3,000 K; black-sky gain is 1/(1 − (T_bg/T)⁴) ≈ 1 in the field. Survives only in bright environments (C06S-2) |
+| H32 | Gravitational machinery rather than habitation | — | **CONDITIONAL**: reduces to H17 plus E24/E27-I1 (C06S-3) |
+| H33 | Mass-specialised black-hole network | — | **SPECULATIVE**: needs a transport cost model; beaming apertures 10⁵–10⁸ m (C06S-3) |
+| H34 | Natural infrastructure substitution | — | **SPECULATIVE**: testable against WORK H24 break-even (C06S-3) |
+| CL-37 | Own-horizon disposal time of the rotational stock t = f_rot Mc²/(112πσT⁴r_g²) ∝ 1/(MT⁴) | EXACT | E28-B |
+| CL-38 | Black-sky disposal gain over an ambient sky at T_bg: 1/(1 − (T_bg/T)⁴) per unit étendue | EXACT | E28-B |
+
+## Added at CLAUDE-DNUM CP07 (2026-12-05)
+
+| ID | Claim | Class | Verdict / evidence |
+|---|---|---|---|
+| S06A-1 | Addendum: Sgr A* ceiling 5.575×10²⁴ W, 1.184×10²¹ yr; 2.91× at T_bg/T = 0.9; "stock ≠ rate" | AN | **VERIFIED / ACCEPTED** (C07-1) |
+| H35 | Environmental radiative contrast | AN+CV | **CONDITIONAL, NARROW**: needs in-band brightness in nearly all directions within ~25 r_g; none of 6 modelled natural environments qualifies (C07-2) |
+| H36 | Functional separation | AN | **CS**: power beams, waste heat does not; remote shadow share 27(r_g/D)² (C07-4) |
+| H31 (rev.) | Coupled source–sink as rates | AN | **NARROWED**: shadow = bounded bonus radiator of area 4⟨A_sh⟩; Sgr A* shadow-cooled useful output 0.022–219 L☉ for 300–3000 K (C07-3) |
+| H32 | Machinery not habitation | — | **MERGED** into H17 (per addendum) |
+| CL-39 | Hole sink ≡ ideal dark-sky radiator of area 4⟨A_sh⟩ (339 r_g² Schwarzschild, 301 r_g² at a = 0.998) | EXACT | E29-C |
+| CL-40 | Static radiator in an isotropic T_∞ background: sky outside the shadow at T_∞/√f; shadow fraction 1/10/25/40 % at r = 25.0/7.40/4.45/3.41 | EXACT | E29-A |
+| CL-41 | Accretion vs fusion energy per unit fuel: 8.0× (a = 0) to 45× (a = 0.998) | EXACT | E30 |
+| CL-42 | Power per unit central mass: holes and stars both Eddington-capped (6.32 W/kg, Thomson) | EXACT | E30 |
+| P01-v0.2 | Corrected manuscript with all reviewer fixes | — | `PREPRINTS/P01/P01_v0.2.md/.pdf`; human review outstanding |
+
+## CLAUDE CP08 (2026-12-05) — Directive 14 screens
+| ID | Claim | Status | Evidence |
+|---|---|---|---|
+| CL-43 | One-way clock-domain acceleration: client speed-up S = D/(1 + t_rt/t_job) ≤ D, never above an ideally suspended local client (duty cycle 1/D) | EXACT (AN), NEGATIVE | E31-B |
+| CL-44 | No static region's clock runs faster than the asymptotic one under the strong energy condition (lapse subharmonic, N ≤ 1) | AN (standard maximum principle) | — |
+| CL-45 | Clock ratio without continuous power: static DEC shell D ≤ 2.236; stable Schwarzschild orbit ≤ 1.414; Kerr ISCO 10.8 at a = 0.998 and the only energy-releasing route; SR flight (D−1)mc² | EXACT | E31-A, E27 I2 |
+| CL-46 | Direct feedback across clock domains is design-unstable beyond λ(D h_c + τ) ≈ 0.9; autonomy ratio must be ≥ D | CV (test case) | E31-C, D |
+| CL-47 | External isotropic photon dose per coordinate time on a static slow-clock archive is ×1.97 (D = 1.41), ×3.10 (D = 2), ×16.8 (D = 10) | EXACT | E31-E |
+| CL-48 | Synthetic micro holes cannot host clock domains for hardware: ≥ 0.8 M☉ (1 µm), ≥ 800 M☉ (1 m) at 10⁴ m s⁻² tidal tolerance | AN, NEGATIVE | E32 |
+| CL-49 | Fed micro-hole converter optimum M = 3.83×10¹⁰ kg, 2.42×10¹¹ W, 6.32 W/kg (= Eddington per kg) | EXACT (photon-only Hawking) | E32 |
+| CL-50 | EM positioning of a hole needs M ≳ 2.3×10²¹ kg even at 10⁻⁶ m s⁻² and the Schwinger field | AN, NEGATIVE | E32 |
+| CL-51 | Concealment ceiling: total concealable power ≤ 4σT⁴⟨A_sh⟩; e.g. 3.4×10¹⁷ W (10 M☉, 3000 K), 6.3×10²⁸ W (Sgr A*, 3000 K) | EXACT | E33-A |
+| CL-52 | Gravitational concealment loosens null-result bounds on N by ≤ 1.09× under sampled host mixes; ≤ 49× only if every civilisation sits at one 4×10¹⁰ M☉ hole with 3000 K radiators | CV (assumption-dependent) | E33-B |
+| CL-53 | Orbiting radiators capture 10–36 % less Killing energy than static ones at r = 20–4 and absorb 8–137 % more isotropic background | CV (converged ≤ 10⁻⁴) | E34-A |
+| CL-54 | Fuel delivery binds at stellar holes: Bondi supply in warm ISM ≈ 2×10²⁴ W (10 M☉) | AN (assumed environment) | E34-B |
+| RCE-ABANDON | "Gravitational coprocessors raise intrinsic computational performance"; "fast-clock regions"; "micro-hole clock domains" | REFUTED / ABANDONED | CL-43, CL-44, CL-48 |
+
+## CLAUDE CP09 (2026-12-05) — audit of NEON Directive-14 CP01–CP02
+| ID | Claim | Status | Evidence |
+|---|---|---|---|
+| CL-55 | Escaping thin-disk efficiency (Novikov–Thorne flux, Lambertian, exact Kerr capture, transparent disk): 0.0569, 0.0814, 0.1519, **0.3042** at a = 0, 0.5, 0.9, 0.998 (captured share 0.4–5.2 %) | CV; agrees with Thorne 1974 (0.30) | E35-B |
+| CL-41-ERRATUM | CL-41 and C07-5 call 1 − E_ISCO the accretion "efficiency". It is the binding energy; the escaping efficiency is CL-55. The ratio vs fusion becomes 8.0×–43× (was 8–45×) | ERRATUM (NEON C-01 accepted) | E35-B |
+| CL-56 | Kerr ISCO γ ε^{1/3} → 1.4548 (= 4^{2/3}/√3); ε(γ = 10³) = 3.07×10⁻⁹ | EXACT (numerical limit) | E35-A |
+| CL-57 | Static feedback x' = λx + u(t−τ) is stabilisable iff λτ < 1 | AN + CV | E35-F |
+| CL-58 | Uniform-density compact-star centres reach γ ≥ 2 (2.18 for 2 M☉, 10 km); surfaces ≤ 1.85 for causal compactness (lit) and ≤ 3 (Buchdahl) | AN | E35-D |
+| CL-59 | A 1 rad LISA phase signature from station keeping costs ≥ 1.8×10³³ W (photon rocket), ≥ 4.5 decades above the Sgr A* concealment ceiling | AN (Newtonian + Peters) | E35-G |
+| NEON-SDT | NEON "Serial-Depth Theorem": true vs parallel clusters, dominated by local suspension | NARROWED | C09-2 item 1 |
+
+## CLAUDE CP10 (2026-12-05) — Directive 15
+| ID | Claim | Status | Evidence |
+|---|---|---|---|
+| CL-60 | Time-scaling equivalence: dilation, uniform underclocking and fine-grained suspension give identical experienced cycle times; dilation is unique only for clients that can neither suspend nor underclock, and it is never selective | AN | E36-A, B |
+| CL-61 | Bound-unstable prograde Kerr orbits (r_mb < r < r_ISCO) release energy on placement and reach D = 5.8 / 43 / 185 at a = 0.9 / 0.998 / 0.9999; instability e-fold ≥ 12–51 min at Sgr A* | EXACT (geodesics) + CV (Lyapunov, analytic check) | E36-E |
+| CL-45-ERRATUM | "Kerr ISCO … the only energy-releasing route" is false (CL-61) | ERRATUM | E36-E |
+| CL-62 | Multi-tier clock networks reduce to two nodes + underclocking except for latency (40–272× shorter round trips) and non-scalable members; mid-tier supervisors cut far-node autonomy demand by only 1–4 % | AN + CV | E37 |
+| CL-63 | Camouflage ceilings exceed capture ceilings by 10⁷–10¹³ in hostile nuclei; spectral identifiability of single-T waste heat is 0.1–46 % of band flux with a constrained natural SED and nil with a flexible one | CV (environment inputs assumed) | E38 |
+| CL-52-NARROWED | CL-52 applies to capture-based concealment only | NARROWED | E38 |
+| CL-64 | Kerr radiators: orbiting < static/ZAMO capture at every a; higher capture always with higher background heating; at the a = 0.998 ISCO 17 % of photons have negative Killing energy | CV | E40-A |
+| CL-65 | Schwarzschild thin disk: 1.65 % of Killing output returns to the disk | CV | E40-B |
+| CL-66 | Thin-disk spin-up reproduces Bardeen (M/M₀ = 2.202 at a = 0.998); delivery energy ≤ 10⁻⁵ of yield; natural supply sets the H24 overhead budget (5×10²⁴–3×10³⁷ W) | EXACT / AN | E39 |
+| CL-67 | Any GW-phase technosignature mechanism must exchange ≥ δ·L_GW with the orbit (≥ 5.8×10³² W for 1 rad); AGN migration raises the attribution cost to 10³⁸–10⁴⁰ W | AN (Newtonian + quadrupole; migration torque order-of-magnitude) | E41 |
+| CL-68 | Gravitational cavity: interior D = 1/√(1−2M/R) with p/σ = (1−s)/(4s); D ≤ 5 (DEC), < 3 (collisionless), 1 + 4σ_y/(ρc²) for real materials | EXACT (derived; matches 25/12 bound) | E42-A |
+| C09-ERRATUM | C09-2 item 3 / CP09 "no static self-supported structure obeying DEC exceeds γ = 2.236" holds only for light structures around a hole | ERRATUM | E42-A |
+| CL-69 | Photon-ring delay lines: loss e^{λT} per orbit, λT = 2π, 0.39, 0.088 at a = 0, 0.998, 0.9999 | EXACT (numerical) | E42-D |
+| CL-70 | Under silence, only local power (and, near threshold, waste-heat temperature) is identifiable; capture, camouflage, attribution and clock ratio are not; surviving high-power corners rely on cold waste heat | M (prior-dependent; 7 prior sets) | E43 |
+| CL-71 | Parent–child inheritance: EC bounce density 3.9×10⁵⁸ kg m⁻³ (neutrons); baryon inheritance needs 8×10²² M☉ without particle production; inherited spin must be suppressed by ~60 e-folds | AN (model-dependent) | E44 |
+| CL-61-CLAR | CL-61 precision: D = 185 is the value at r = 1.0005 r_mb; sup over bound orbits (E → 1) is 5.81 / 43.8 / 199.0 at a = 0.9 / 0.998 / 0.9999 | CLARIFICATION (regression test) | C11-3 |
+| CL-72 | Dynamic thin-shell cavity (flat interior): radially stable iff η = dp/dσ > η_crit(R); η_crit = 1 at R = 2.370 M, so causal-and-stable cavities have D ≤ 2.53; the DEC shell (D = 5) needs η ≥ 4.75 | AN + numerical (closed-form σ(R), FD converged to 1e-8); compare Idrissov 2026 (unread) | E46-A |
+| CL-73 | Collisionless (Einstein-cluster) shell: static solutions to D < 3 but radially stable only for R > 4.265 M (D ≤ 1.372) | numerical | E46-B |
+| CL-74 | Nested static DEC shells multiply the core clock ratio: D_core = 5^K with outer 2M/R = 0.96; two shells with mass ratio 0.5 give D ≈ 12. Stability not analysed | numerical (exploratory; literature status unknown) | E46-C |
+| CL-75 | Station keeping on bound-unstable orbits: Δv rate ≈ 2.2 λ_τ² σ_nav + drag; Sgr A*: 0.6–1.9 km/s per proper yr (1 mm nav, n_e 1e5, A/m 1e-4) up to ~5e8 m/s (dense gas, A/m 1e-2); hovering ≥ 6e14 m/s per yr | M (LQG simulation; environment assumed) | E47 |
+| CL-76 | Photon ring is an open resonator: energy e-fold time 1/λ at every frequency (eikonal; Leaver-verified); plasma loss ≤ 1e-3 per orbit; Sgr A* e-fold 106 s – 49 min; a delay line, not memory | EXACT (QNM) + AN | E48 |
+| CL-77 | Multichannel identifiability (Asimov, correct natural families): spectrum alone 0.1–1 % in synchrotron hosts; extra channels ≤ 2× except dusty (core fraction, ~10×, if warm dust is resolved) and AGN (reverberation/core 2–3×); super-Eddington 3000 K stays 6–22 % | M (model families assumed; misspecification untested) | E45 |
+| CL-78 | Radiative ledger at a = 0.998: first law holds for every captured photon; isotropic emission feeds the hole; beamed escape gain is emitter recoil; extraction ≤ 0.34 per local joule at the ISCO (10° cones), delivered as emitter orbital energy | EXACT (geodesic MC; identity checks) | E49-A |
+| CL-79 | At matched output (1e26 W, 1 Gyr) a hole changes the fuel ledger (accretion 18–103 M⊕ vs fusion 840 M⊕; spin reservoir of a 10 M⊙ hole lasts ~1e5 Gyr given an extraction mechanism) but not the entropy ledger (sink temperature) | AN | E49-B |
+| CL-80 | Cold waste heat (3–30 K) evades MIR surveys (84 % of the high-N, high-P corner survives) but not FIR/sub-mm all-sky limits (0 %) under stated limits and attribution priors | M (survey limits and priors assumed) | E50 |
+| CL-81 | Curvature inheritance for OS parents: |Ω_k| = (2GM/R₀c²)(M_obs/M_child)^{2/3}; no-production children need M ≥ M_obs and R₀ ≥ 200 R_s; stellar parents need production amplification ≥ 1e22 | AN (derived; identity checked) | E51-A |
+| CL-82 | Rotation obstruction: the EC bounce precedes the Kerr inner horizon only if a* < √(2R_b/r_g) (2.6e-7 for 10 M⊙; ≤ 6e-9 for ≥ 1e6 M⊙) | AN (necessary condition; not a rotating model) | E51-B |
+| CL-70-NARROW | CL-70 narrowed: which parameters silence constrains depends on the survey set (MIR vs FIR/sub-mm) and attribution priors | NARROWING | E50 |
+
+### CP12 (2026-12-05, Directive 17)
+| ID | Claim | Status | Source |
+|---|---|---|---|
+| CL-83 | Concentric thin shells in spherical symmetry decouple exactly (Birkhoff) until they cross: collective radial stability is the conjunction of single-shell stabilities with Schwarzschild interiors; failure propagates inward only | AN (established GR; numerically reproduced) | E52 |
+| CL-84 | Per-shell max lapse jump falls with mass ratio q = m_in/m_out: DEC 4.92→1.23, causal-stable 2.53→1.11, collisionless 1.37→1.03 (q = 0→0.9); "5^K" is the q → 0 limit only | N (thin shell, linear EOS) | E52 |
+| CL-85 | Constructive example: six causal (p/σ ≤ 0.39), radially stable shells (q = 0.1) give D_core = 179 at outer 2M/R = 0.835 — arbitrarily large central redshift with bounded compactness is possible in the radial thin-shell model | N (radial only; non-radial, thickness, nonlinear basins, assembly not analysed) | E52 |
+| CL-86 | Mass for a 1 m core: D = 10/100/1000 needs 0.0023/0.023/0.23 M⊙ (causal-stable continuum), 0.0009/0.0027/0.0086 M⊙ (DEC), 1.1/1.1e4/1.2e8 M⊙ (collisionless) | N | E52 |
+| CL-79-ERR | Erratum: E49-B radiator 2.18e23 m² assumed Q = P_u; with locally consumed work Q = P_u/η_c → 4.54e23 m² (η_c = 0.48) | ERRATUM | E53 |
+| CL-87 | With material-temperature-limited thermal conversion, radiator area, entropy rate and replacement mass are source-independent (star = fusion = accretion); a hole's advantages are fuel (45× vs fusion) and power concentration (> 1 star above ~L⊙); replacement mass (~114 M⊕/Gyr at 1e26 W, 95 % recycling) exceeds accretion fuel (38 M⊕) | M (μ, lifetime, recycling assumed) | E53 |
+| CL-88 | Radiation floor: grey radiators cannot reject heat below T_eff = 4.0 K (local ISRF), 10.8 K (CMZ), 59 K (central parsec); spectrally selective ones approach the CMB | AN (field energy densities from literature, search level) | E54-A |
+| CL-89 | Optimal waste-heat temperature for an energy-limited irreversible computer under a material budget: T*⁴ = Pμ/(σM) + T_CMB⁴ (e.g. 23 K for 1e26 W, μ = 1e-3 kg m⁻², Earth-mass radiators) | AN | E54-B |
+| CL-90 | With real all-sky point-source limits (IRAS, AllWISE W4, AKARI FIS, Planck PCCS2), a 1e26 W radiator at 3.5–300 K is detectable to 0.5–2.5 kpc (1–2 % of the Galactic disc); 1e28 W to most of the disc except near 30 K (12 %) | M (synthetic sources; confusion/cirrus not modelled; not a census) | E54-C |
+| CL-91 | Nonlinear Kerr station keeping: polar motion is stable (ω_θ² > 0) on all tested unstable circular orbits; recovery needs a_max ≈ 2–5 λ²δr₀; outage tolerance ≈ ln(a_max/λ²δr₀)/λ | N | E55-A/B |
+| CL-92 | Lifecycle: station-keeping Δv ∝ D·T·σ_nav; at 4e6 M⊙, a = 0.998, σ = 1 mm, D_max = 3.7 for 1 Gyr (passive ISCO gives 10.8); stellar-mass holes infeasible for ≥ 1e3 yr | C (white navigation noise only) | E55-D |
+| CL-93 | The photon ring is an IIR comb filter (27.3 dB per half orbit): delay yes, addressable memory no, computation no (LTI passive); communication gain (SGL 1.2e11 at 1 μm, 548 AU) is the only candidate genuine advantage | AN | E56 |
+| CL-94 | Penrose split with photon-fate checks: η ≤ 0.2021 at a = 0.99999 (→ 0.207), 0.1655 at a = 0.998; captured photons satisfy E − Ω_H L ≥ 0; spin-to-infinity fraction 0.57–0.98 | N (reproduces Wald limit) | E57-A |
+| CL-95 | A hole is a destructive waste-heat sink for a spin economy: dumping isotropic (L = 0) heat into an a = 0.998 hole lowers the extractable reservoir by 10.5 J per J (0.12 at a = 0.5); only co-rotating dumping at L = E/Ω_H is reversible | AN (identity) | E57-C |
+| CL-96 | EC torsion and Bianchi-I shear both scale as a⁻⁶: bounce iff Σ₀ < n₀/n_C; at horizon formation Σ₀ < 5e-42 (10 M⊙) to 5e-58 (1e9 M⊙); rotation implies shear (Ellis, recalled) — the bounce is fine-tuned against anisotropy | AN (toy-validated; not a rotating model) | E58 |
+
+### CP13 (2026-12-05, Directive 18)
+| ID | Claim | Status | Source |
+|---|---|---|---|
+| CL-97 | Mass–redshift bound for static p_r = 0 matter with 2m/r ≤ C: M ≥ (C R_c/2)[D√(1−C)]^{2(1−C)/C}, saturated by constant compactness; C = 4/5 (DEC), 2/3 (null tangential), 1/3 (stable circular geodesics) give M ∝ D^0.5, D^1, D^4; E52 stacks lie 1.5–16× above | verified original (theorem, p_r = 0 only) | E59 |
+| CL-98 | Newtonian membrane model: fluid thin shells are unstable for every ℓ ≥ 2; shear modulus alone cannot stabilise; bending rigidity κ_b ≥ 0.05 P R² (large κ) or a solid shell h/R ≈ 1.5–2.0 ε (Zoelly 1.65 ε) can; shells couple tidally for ℓ ≥ 1 | reproduced (fluid instability, relayed literature) + verified (Newtonian thresholds) | E60 |
+| CL-99 | Heat-deposition penalty d(M − M_irr)/dE = 1 − (1 − Ω_H l)/(4κ M_irr): at a = 0.998, −10.5 (l = 0), −22.8 (equatorial-beam mean), −48.4 (retrograde grazing), +0.89 (prograde grazing); reversible at l = 1/Ω_H = 2.13 | verified original (in stated model) | E61 |
+| CL-100 | Étendue cap on a hole as a radiative sink: P ≤ σT⁴·27πM²; 1e26 W needs T ≥ 5.6e5 K (10 M⊙), 879 K (4e6 M⊙), 17.6 K (1e10 M⊙) | verified original (radiance invariance) | E61 |
+| CL-101 | Specialisation (separate producer and sink holes) gains a fixed factor 11.5 in reservoir lifetime at a = 0.998 but matters only where the reservoir binds (10 M⊙ at ~1e30 W over 1 Gyr); in cold space a hole sink is equivalent to radiators at the same temperature; real gain only under a hot sky | conditional | E62 |
+| CL-102 | With MIR+FIR+sub-mm coverage, a thermal blind spot sits at 28.6 K (d_max 507/293/160 pc at 1e26 W for plane factor 1/3/10); with MIR or MIR+FIR only, the coldest radiators are least visible; no census claim | model-dependent | E63 |
+| CL-103 | SGL link economics: aperture-averaged gain ≈ 6e9 for a 1 m aperture at 650 AU (≈ 4.8e9 m² equivalent area, ~5e6× mass advantage for one fixed target); coronal refraction limits λ ≳ 2 mm; orbiting-node alignments around holes last 1e-14–1e-13 s | conditional | E64 |
+| CL-104 | Orbit domains: D_isco/D_mb = 1.41/2 (a = 0), 2.70/5.81 (0.9), 10.79/43.81 (0.998); placement costs mass ratio 1.12–1.32; disposal energy 1 − E; drag and GW decay negligible; thermal load near Sgr A* (2300–5060 K) severe | conditional | E65 |
+| CL-105 | Newtonian rotating dust: Σ(2M) = 1.03 a*⁴ (vorticity ≈ 0.52 a*²); EC bounce needs a* < 4.6e-11 (10 M⊙) to 4.6e-15 (1e9 M⊙); viscous damping needs Knudsen ≈ 0.5–0.8 over 32–44 e-folds; particle production 5e-37 | verified original (Newtonian) | E66 |
+| CL-72-RECLASS | CL-72 single-shell threshold 2.3704 M reproduces Idrissov 2026 R_crit = 2.3703931 (8 s.f., relayed; text unread) → reproduced prior work | RECLASSIFICATION | E59 |
+| CL-87-ERR | Erratum: E53 used binding efficiency 0.321 as escaping (CL-41 repeated); fuel 38.16 → 40.27 M⊕, advantage 45.2× → 42.8× | ERRATUM | E61 |
+| CL-79-ERR2 | Erratum: E49-B fuel used binding efficiencies (CL-41 repeated); a = 0.998 fuel 18 → 19 M⊕ | ERRATUM | E61 |
+| CL-96-ERR | Erratum: E58 heuristic Σ ~ a*² was the vorticity; derived Σ = 1.03 a*⁴ moves the spin bound from 1e-21–1e-29 to 4.6e-11–4.6e-15; fine-tuning stands | ERRATUM | E66 |
+| CL-92-NOTE | 18 of 36 E55 D_max entries exceed D_mb (unbound-unstable domain, E > 1); disturbances there mean escape; bound-domain caps recorded in E65 | NARROWING | E65 |
+
+### CP14 (2026-12-05, Directive 19)
+| ID | Claim | Status | Source |
+|---|---|---|---|
+| CL-106 | Sharp mass–redshift bound for static p_r = 0 matter with 2m/r ≤ C: 2M/R_c ≥ 1 − D⁻² for D ≤ (1−C)^−1/2, C[D√(1−C)]^{2(1−C)/C} above; equality by a thin shell at R_c (low) or shell + constant-C envelope (high); exact identity ln D = ∫g(x) dm/m; finite density ρ_max gives the sharp bound via r(m) = (R_c³ + 3m/4πρ_max)^1/3 | verified (independent proof); novelty unconfirmed | E67 |
+| CL-107 | With 0 ≤ p_r ≤ wρ: ln D ≤ (1+w)∫m/[r(r−2m)]dr (identity ∫m′/(r−2m) = ∫m/(r(r−2m))); exponent 2(1−C)/[C(1+w)] attained by a self-similar anisotropic envelope; under DEC that envelope needs C ≤ 4/(4+(1+w)²), α_DEC = (1+w)/2; smooth DEC optimisation finds ≤ +0.14 in ln D from p_r (conjecture α_DEC = ½) | verified (bound) / conjecture (DEC) | E67 |
+| CL-108 | Static thin shell p/σ (exact Israel) = 0.183 at C = 2/3 (2.2× Newtonian C/8), 0.382 at the causal-stable radius; local dispersion ω² = (κ_b k⁴ − p k²)/σ; stabilising elastic layer needs h/R ≥ 0.37 and prestrain ≥ 17 % at C = 2/3 even with c_L = c | exploratory (local; global ℓ ≥ 2 relativistic not computed) | E68 |
+| CL-109 | Capture coefficients: 27πM² collimated beam; 108πσT∞⁴M² isotropic Class I; 112π static-emitter supremum (local T); Kerr 95.83π at a = 0.998; geometric optics valid (Mω ≥ 5e7) | reproduced (P01) | E69 |
+| CL-110 | Specialisation reduces total cost only where co-location is blocked (hot sites) or the producer reservoir binds; otherwise it transfers cost (1/η_link reservoir, link apertures; a sink hub ≡ radiator of area 108πr_g²). Spin-equilibrium cycle (extraction + ISCO re-spin + harvested accretion light) converts ≤ 0.97 (reversible) / 0.65 (BZ-like) of rest mass at a = 0.998 | conditional / idealised | E70 |
+| CL-111 | Refrigeration never beats the rejection temperature (heat per bit at T_r = kT_r ln 2 for any T_c). With sub-mm coverage, the in-band (≤ 1000 K) stealth optimum stays at 28.6 K: ×1.2e4 radiator mass for 4.4× less distance (fixed power), ×1150 mass for 14× (fixed bit rate); without sub-mm coverage colder always wins | model-dependent | E71 |
+| CL-112 | Lens links: gain ≥ 10 windows 0.6–6 ms (10 M⊙) and 3.7–37 min (4e6 M⊙) per pass; co-orbiting antipodal nodes aligned permanently; white dwarf (0.6 M⊙) focal distance 0.145 AU, gain 7e10 at 1 μm; SGL beats equal-area arrays below ~5e6 targets | conditional | E72 |
+| CL-113 | Under Bianchi-I shear ∝ a⁻⁶: EC torsion bounces iff S < B for every w (fine-tuned); ρ²-type corrections bounce for any shear when w > 0, fine-tuned only for dust | reproduced in form (scaling) | E73 |
+| CL-97-ERR | Erratum: E59 power-law bound valid only for D ≥ (1−C)^−1/2; weak-field branch 2M/R_c ≥ 1 − D⁻² (CL-106) | ERRATUM | E67 |
+| CL-97-NOTE | DEC ⇔ x ≤ 4/5 holds for p_r = 0 continua only; a core surface layer (x ≤ 0.96 DEC; 0.8437 causal) lowers the minimum mass ×0.802 / ×0.868 | NARROWING | E67 |
+| CL-100-ERR | Erratum: E61/E62 étendue cap is 108πσT⁴M² (×4 vs 27π); T_min ÷ √2 (1e26 W: 3.9e5 K, 621 K, 12.4 K) | ERRATUM | E69 |
+| CL-102-NARROW | 28.6 K is a local minimum between MIR and sub-mm coverage; E63 has no NIR/optical surveys | NARROWING | E71 |
+| CL-103-NARROW | E64's 1e-14–1e-13 s is the Airy-core time at 1 μm, not a useful-gain window; co-orbiting nodes are permanently aligned | NARROWING | E72 |
+| CL-84-RECLASS | E52 per-shell finite-q radial criterion = Idrissov eq. 33 (relayed; agreement 1.4e-7) → reproduced prior work | RECLASSIFICATION | E68 |
+| CL-114 | No mass–redshift bound for static spherical DEC matter with radial tension: explicit empty-cavity configurations (p_r = wρ, −1 < w < 0, DEC with 0.1 % margin, verified from the Einstein tensor) reach ln D = 194 / 401 at 2M/R_c ≈ 12.6 (w = −0.99 / −0.995). Stationary envelopes obey α ≥ (1+w)/2 | verified (construction); novelty unconfirmed (gravastar-type physics, likely known) | E74 |
+| CL-115 | p_r ≥ 0, DEC: exact identity ln D = ∫(u+P)/(2(1−x)) ds; rigorous outer bound ln D_out ≤ 3 ln(M/m₁) + P₁/x₁ − ½ln(1−x₁) (α ≥ ⅓); periodic-profile optimisation converges to x = 0.8, P = 0 (α = ½) | ⅓ proved; ½ numerical (conjecture OQ-70a) | E74 |
+| CL-116 | Spin equilibrium (G = c = M = 1): constant a* needs dJ = 2a*M dM; at a* = 0.998, η = 0.321 (accretion), 0.592 (Ω_F = Ω_H), 0.337 (Ω_H/2), 0.418 (Ω_ISCO). Best closed finite cycles: 0.632 (reversible, a₁ = 0.82), 0.436 (disk-coupled, ≈ Li–Paczyński ~43 %); energy conserved to 1e-12, area non-decreasing, hole grows every cycle | reproduced (synthesis formula) + new cycles (idealised; prior art Li & Paczyński 2000) | E75 |
+| CL-117 | Historical thermal-capture audit: only E61/E62 misused 27π (CL-100-ERR); E28's 112π is a consistent upper bound; all others use 108π / ⟨A_shadow⟩ correctly. With NIR/optical limits (recalled), ~28 K is the global minimum of the synthetic model and the 300 K comparison distance rises to 5,560 pc (×10.8 gain at fixed power) | consistent / model-dependent (synthetic; recalled limits) | E76 |
+| CL-118 | Cooling pays only if hardware energy per op falls faster than T_c (CMOS-like ∝ T²: ×15 at T_r = 300 K, f = 0.3; superconducting step: ×9); barrier-limited reliability gains nothing; redshift relabels T_r (cost per bit at infinity = k T_r,∞ ln 2) | exploratory (illustrative hardware laws) | E77 |
+| CL-119 | Heat transport break-even vs a 300 K, 1 kg/m² radiator: 1 MJ/kg carriers ≤ 36 min round trip; 100 MW/m² heat pipes ≤ 240 m; copper (ΔT = 100 K) ≤ 0.1 m; radiative beams never (étendue). Over AU scales only work transport competes | verified (order-of-magnitude parameters) | E78 |
+| CL-120 | Antipodal lens links, exact Schwarzschild: gain ×0.68 (5 r_s), ×0.85 (10 r_s), ×0.97 (50 r_s) of the thin-lens value; Einstein b 6.45M vs 4.47M at 5 r_s. Wave optics caps gain at πw (1.2e12 for 10 M⊙ at 1 μm); finite sources at √(1+4/y_s²); image delays 0.04–0.4 ms (10 M⊙), 16–164 s (4e6 M⊙) | verified (static geometry; motion/retardation not included) | E79 |
+| CL-121 | Homogeneous shear inherited at O(1) through a bounce falls below CMB limits unless T_bounce ≲ 0.14 MeV (below BBN), even without inflation; observable inheritance needs perturbation-level channels | exploratory (recalled shear limit) | E80 |
+| CL-110-ERR | Erratum: E70's spin-equilibrium efficiencies 0.97 / 0.65 restored J, not a* (hole mass grew, a* fell); withdrawn. Replaced by CL-116 | ERRATUM | E75 |
+| CL-122 | PR01 constant-C envelope identities verified: M_proper = M_env/√(1−C); p_t/ρ = C(1+w)²/[4(1−C)]; DEC ⇒ k ≤ √(C/(1−C)) ⇒ M_p/M_env ≥ √(1+(ln D_env/ln q)²) (equality at DEC saturation); radial signal time formula exact | verified (restricted geometry; principal lineage PR01) | E81 |
+| CL-123 | The restricted bound does not transfer verbatim to non-constant compactness: E74 tension configurations reach M_p/M_ADM = 0.64–0.67 of it (ln D = 194–401) while still paying M_p/M_ADM ∝ ln D | verified | E81 |
+| CL-124 | Candidate extent-free bound ln D ≤ ∫√(x/(1−x)) d ln m − ½ln(1−x_max) ⇒ ln D ≤ ∫dM_proper/m − ½ln(1−x_max): 0 violations (200 random DEC profiles with tension + E74) | conjecture (numerical) | E81 |
+| CL-125 | PR01 industry: at 2e26 W primary, fuel/yr 9.86e18 (fusion), 2.19e17 (ISCO 0.321; PR01's 2.31e17 implies 0.304), 1.61e17 (disk cycle), 1.11e17 (reversible cycle); radiator 4.354e23 m² (1.24 AU) unchanged by fuel efficiency | verified arithmetic | E81 |
+| CL-114-RECLASS | Radial-tension (string-fluid) configurations near 2m/r → 1 with bounded ADM mass are closely related prior art (Lemos & Zaslavskii 2020 pits; Zel'dovich–Letelier string fluid) | RECLASSIFICATION | E81 |
+| CL-126 | PR02.1 exact identity d ln[N/√(1−x)]/dr = 4πr(ρ+p_r)/(1−x) ⇒ ln D = ∫4πr(ρ+p_r)/(1−x)dr (flat cavity, asymptotically flat, horizonless; vacuum intervals contribute 0); thin shells add ½ln[(1−x_in)/(1−x_out)]; one DEC shell ≤ 24/25 (D ≤ 5), separated DEC shells give D = 5ⁿ | verified (symbolic + 317 configurations; shell DEC bound is prior art) | E82 |
+| CL-127 | Candidate C_max-free proper-mass bound ln D ≤ 2√2 ∫dM_p/r ⇒ M_p ≥ R_c ln D/(2√2): 0 violations (317 configurations, 12 adversarial optimisations, best 0.961; nested shells ≤ 0.74); approached by stiff x = ½ plateau | conjecture (numerical) | E82 |
+| CL-128 | PR02.2 M_p ≥ (c²R_c/2G)√(1−C_max) ln D and PR02.3 W ≥ (c²R_c/2G) ln D verified, not sharp (min margins ×3.35, ×2.85); sharper ln D ≤ 2W̃, W̃ = ∫dm/(r(1−x)), asymptotically sharp (1.007); W ≥ M_p ≥ M; in E74 W ∝ (ln D)² (≈2.1 R_c), M_p ∝ ln D, M bounded | verified | E82 |
+| CL-129 | PR02.4 cavity access: t_center→wall = D R_c/c, round trip ≥ 2DR_c/c (table reproduced); envelope transit adds 3–70 D R_c/c in tested families; throughput per channel ≤ B_loc/D, received power ∝ D⁻² | verified (latency); throughput scaling analytic | E82 |
+| CL-125-RELABEL | PR01 fuel row: 2.31e17 kg/yr is η = 0.304 (escaping radiation, capture-limited; Thorne ≈ 0.30), 2.19e17 is η = 0.321 (ISCO binding); both retained with labels (supersedes "implies 0.304" wording) | RELABEL | E82 |
+| CP16-MSG-ERR | Erratum: the CP16 chat summary gave 1.54×10⁻⁸ s for D_env = 10, q = 10, R₁ = 1 m; correct value 1.536×10⁻⁷ s (as in the CP16 PDF) | ERRATUM | E82 |
+| CL-127-PROVED | THEOREM: static spherical horizonless asymptotically flat piecewise-C¹ DEC matter around a cavity or regular centre obeys ln D ≤ 2√2 ∫dM_p/r (geometrized), hence M_p ≥ c²R_c ln D/(2√2G). Calibration Φ = −(√2/4)z/√(1−x) + b(x); 2√2 asymptotically sharp (stiff x = ½); unique affine calibration. Supersedes CL-127 (conjecture). Embedded thin shells only as limits; novelty not established | proved (symbolic certificate) | E83 |
+| CL-130 | Cavity-radius consequence M_p ≥ c²R_c ln D/(2√2G) is not shown sharp (observed min M_p/(R_c ln D) = 1.13 vs 0.354) | verified (bound); sharpness open | E83, E82 |
+| CL-131 | PR03.3 matched-throughput scaling (nF/D, nP/D², n ∝ D) correct kinematically; no advantage under full accounting: symmetric blueshift of supply, Tolman-invariant entropy per operation, D ≤ T_loc/T_amb (110 at 300 K in the CMB), capture-cross-section mass 1.8e8–6.1e10 M☉ for 1e26 W at D = 3–100 (6e13–1.8e11 × a cold sheet radiator) | verified (negative) | E84 |
+| CL-132 | Integrated 7-objective industrial optimizer (5184 designs, 78 ε-Pareto): fuel ordering spin < accretion < stellar < fusion; observable power ≈ 1.3–2.8e26 W for all architectures at matched output; central BH minimises latency, distributed BH networks minimise infrastructure; deep computing gives fuel saving ≤ 1e-7 at ≥ 7.8e39 kg aperture mass | verified (model-dependent) | E85 |
+| CL-133 | HJB value-function approach to CL-127 produced a positive value (artifact of cutoff/interpolation; not realised by its own policy) | FAILED METHOD | E83 |
+| CL-134 | (2026-12-06) CL-127 standalone proof verified independently of E83: Einstein-tensor rederivation (residuals 0), exact certificate decomposition, interval-arithmetic polynomial bounds (β ≥ 0.174; factored disc₊ ≥ 0; disc₋ ≥ 5e-13 on σ ≤ 0.37075), closed-form b(x). `MATH/CL127_proof.md` | verified | E86 |
+| CL-135 | (2026-12-06) OQ-90 closed: across any DEC surface layer (vacuum-bounded or embedded) the certificate rate is c(x,ν)u with c = 1 + (√2/2)(1−ν)/√(1−x) ≥ 1, so the jump margin ≥ Δx > 0; thin shells are strictly sub-optimal. 400 random embedded layers: min margin 0.016 | PROVED | E86 D |
+| CL-136 | (2026-12-06) Sharp family with a causal EOS p = ρ − ρ_s: ratio → 1 (0.968 at ρ_c/ρ_s = 1e15); first mass maximum at ρ_c/ρ_s = 2.02 (ln D = 1.42, ratio 0.636); near-sharp members are radially unstable (zero-mode nodes 1 at 64.5, 4 at 1e6; 2.70 inconclusive) | verified (numerical) | E86 E, E88 D |
+| CL-137 | (2026-12-06) Cavity-radius constant κ = inf M_p/(R_c ln D): 0.354 ≤ κ ≤ 0.570 (DEC-admissible full-GR configuration at ln D = 1.56); weak-field limit 0.90442 (LP, Richardson). Supersedes CL-130's observed 1.13 | verified (bounds); κ open | E87 |
+| CL-138 | (2026-12-06) Coarse direct collocation for OQ-89 reported 0.37–0.52; re-integration shows DEC violations 0.10–0.48 | FAILED METHOD | E87 C |
+| CL-139 | (2026-12-06) Resource–access inequality D ≤ min[exp(2√2GM_p/(c²R_c)), c t_RTT/(2R_c)] is necessary, not sufficient; PR04 widget binding constraint = latency (D ≤ 1.499e8); proper volume V_p ≥ c²R_c ln D/(2√2Gρ_max) (D = 1e10, R_c = 1 m: water 1.1e25 m³ … nuclear 4.8e10 m³) | verified | E88 A, B |
+| CL-140 | (2026-12-06) Strength-limited matter (|p| ≤ ερc²): ln D ≤ (1+ε)K_p/√(1−x_max), closed-configuration x_max ≈ 8ε for small ε (0.0080 at 1e-3 … 0.86 at 1) | verified (numerical bound on x_max) | E88 C |
+| CL-141 | (2026-12-06) Optimizer audit (20 000 draws): ADAF accretion efficiency median 0.012; acquired fuel spin 2.5e16 < hybrid spin 4.6e16 < accretion 5.8e18 < fusion 4.7e19 kg/yr; ≈48 % of spin draws fully naturally supplied; replacement (600–11 000 M⊕/Gyr) dominates black-hole lifecycles; PR04's 181× / 17.5× / PR04.3 lifecycle figures superseded (≈1000× / ≈7× / C19-6) | verified (model-dependent) | E89 |
+| E85-LAT | (2026-12-06) Erratum: E85 central latency 6.7 ns omitted geometry; corrected 245–304 s (BH/fusion), hybrid 1302 s | ERRATUM | E89 |
+| CL-142 | (2026-12-06) Observability: black-hole capture of waste heat needs radiators within a few r_g (≥ 1e5 K); single-temperature 20–300 K radiators fit no synthetic natural class; 1000 K and protostar-like designs fit an embedded-protostar envelope at ≈380× radiator area (context anomaly). Not survey-validated | verified (synthetic) | E90 |
+| CL-143 | (2026-12-06) No intrinsic advantage of deep computing beyond equilibrium baths: refrigeration ≥ kT_CMB ln2 per bit at infinity; passive rejection needs T_hw ≥ D T_sky; deep storage worse for Arrhenius degradation and cosmic-ray dose | verified (negative) | E91 |
+| CL-144 | (2026-12-06) Perturbations through the effective LQC bounce a = (1+t²)^{1/6}: |β_k|² ≳ 1 for k ≲ 0.13 k_b, adiabatic above ≈ 2 k_b; pre-bounce features inherited unchanged at high k, distorted (×3.4) near k_b. Scalar = tensor only under the dressed-metric V = 0 assumption; no parent–child formation shown | verified (model) | E92 |
+| CL-145 | (2026-12-06) Surface layers from the Israel conditions: certificate jump J = Δx + (√2/2)·8πR(σ_s − 𝒫) exactly (F′ ≡ 1); surface DEC ⇒ J ≥ Δx. Replaces the smoothing argument of CL-135 | PROVED (exact) | E93 |
+| CL-146 | (2026-12-06) κ_DEC ≤ 0.497: single DEC shell on the cavity wall at 2m/R = 24/25 (D = 5), κ = (1 − 1/D)/ln D; towers of ≤ 5 shells do not improve. Supersedes CL-137's 0.570. 0.354 ≤ κ_DEC ≤ 0.497 | verified (explicit configuration) | E93 B, E94 |
+| CL-147 | (2026-12-06) Causal-stable single shells (β² ≤ 1, V″ > 0): 2m/R ≤ 0.844, D ≤ 2.53, κ ≥ 0.652, weighted ratio 0.543 within that class | verified (numerical, exact potential) | E95 B |
+| E88-LBL | (2026-12-06) Erratum: E88/C19/CP19 stiff-family "ρ_c/ρ_s" values are central pressures p_c/ρ_s; turning point at ρ_c/ρ_s = 3.02; the "inconclusive 2.70" point is ρ_c/ρ_s = 3.70 and has 1 unstable mode | ERRATUM | E95 A |
+| CL-148 | (2026-12-06) Stiff-family radial modes by Sturm count with surface regular-singular-point test: 0 unstable for ρ_c/ρ_s ≤ 3.00, 1 for 3.05–~137, 2 at 137.6–10³, 4 at 10⁶ | verified (numerical) | E95 A2 |
+| CL-149 | (2026-12-06) Einstein-cluster (p_r = 0, constant C) circular orbits stable iff C < 2/3 (test-particle) | PROVED (exact) | E95 C |
+| CL-150 | (2026-12-06) PR05.2 confirmed (C ≤ 4ε/(1+4ε), R_out/R_c ≥ D_env^{1/(2ε)}); wall surface layer needed (ratio ≤ ε/2, D_total = D_env√(1+4ε)); general strength bound R_out/R_c ≥ e⁻¹D^{2(1−x_max)/((1+ε)x_max)}; family transit t ≥ (2/C)D ln D R_c/c for C ≤ 2/3 | verified (exact; general bound conditional on x_max) | E96 |
+| CL-151 | (2026-12-06) Replacement-adjusted lifecycle (per-draw totals): hybrid spin lowest (P = 0.49–0.53), central spin highest; durability beats conversion except for fusion (P 0.23–0.29); sum-of-medians biased (fusion 10 348 vs 14 131 M⊕); PR05.3 sums inconsistent on natural consumption | verified (model-dependent) | E97 |
+| CL-152 | (2026-12-06) Black-hole waste-heat sink bound P ≤ 108πσT∞⁴(GM/c²)² (geometric optics; equality with an enclosure); full hiding of 1.1e26 W needs M ≥ 1.8e7 M☉ (300 K), 1.6e6 (1000 K); requires the host starved (Eddington ratio ≲ 1e-11–1e-9); PR05.4 temperatures 1.63× the bound | PROVED (bound) / verified (application) | E98 |
+| E91-SCOPE | (2026-12-06) Scope erratum: E91's Tolman floor holds for matter- or equilibrium-terminated channels only; horizon-terminated channels have floor T_H (reservoir effect at N ≈ 1, not time dilation); static DEC depth near a horizon D ≤ √5 | ERRATUM / verified | E99 |
+| CL-153 | (2026-12-06) NEC for f = 1 − 2m(r)/r interiors ⇔ d(m′/r²)/dr ≤ 0; FMM matching r₀³ = 2Mℓ² satisfies the NEC; Hayward inner horizon κ₋ ≈ 1/ℓ; inheritance limited to (M, J, Q) plus blueshift-unstable perturbations | verified (exact + numerical) | E101 |
+| CL-152-SCOPE | (2026-12-06) Scope erratum: CL-152's 108πσT∞⁴r_g² is the Class I (photon sphere and outside) capacity only. At fixed T∞ closed enclosures inside the photon sphere reach 4x³/(x−2) (E08/C02-5); static DEC thin shells (x ≥ 5/2) give ≤ 125π one-sided, 142π two-sided; at fixed local T the global bound is 112π (CL-08) | ERRATUM / verified | E102 |
+| CL-153-NARROW | (2026-12-06) CL-153's "inheritance limited to (M, J, Q)" narrowed: (M, J, Q) are the stationary exterior's macroscopic descriptors; exterior uniqueness does not bound infalling information; in the E101 models transfer into the core is blocked by mass inflation (κ₋ > 0); no parent–child formation model exists | ERRATUM | E110 |
+| E100-CAV | (2026-12-06) Withdrawn caveat: model M's large low-k |β|² in E100 are not finite-time artefacts; exact Hankel matching reproduces 3.07e7 at k = 0.032 to 2e-4 independent of matching time | ERRATUM / verified | E109 |
+| CL127-MIN | (2026-12-06) `MATH/CL127_proof.md`: minimum of h(σ) = −8σ³ + 11√2σ² − 8σ + √2 on (0,1] is √2/8 at σ = √2/4 (not at σ = 1); value 0.1768 unchanged | ERRATUM / verified (sympy) | E111 |
+| CL-154 | (2026-12-06) Kerr sink capacity (isotropic bath, mean shadow area): 0.980, 0.923, 0.887 × 108π at a = 0.5, 0.9, 0.998; captured ⟨ξ⟩ < 0 (−1.54 r_g at 0.998): bath spins the host down; geometric optics, superradiance neglected | verified (numerical) | E102 C |
+| CL-155 | (2026-12-06) Étendue: a closed radiating sphere at radius x delivers 108(1 − 2/x)² πσT⁴r_g² (fixed local T) whether Lambertian or concentrating; optics cannot raise the ceiling; radiator aperture area at fixed local T is minimal at x = 4 | verified (analytic + numerical) | E102 D |
+| CL-156 | (2026-12-06) Lifecycle-optimal rejection temperature at fixed erasure rate: T* = [3ρ(1+L/τ)e_fuel/(εnσL)]^{1/4}, independent of load and hardware temperature; a sub-CMB (horizon) reservoir can help only if ρ(1+L/τ) ≲ 9e-5 kg m⁻² (fusion) or 7e-6 (accretion/spin) | verified (analytic + numerical) | E103 D |
+| CL-157 | (2026-12-06) Matched lifecycle comparison: horizon computing wins 0/1500 in every baseline case and ≤ 1.8 % with speculative ultra-thin long-lived radiators; reversible conventional computing beats irreversible horizon computing in 100 % of draws; no time-dilation gain (Tolman), refrigeration cannot beat T_hot (Carnot) | model-dependent | E103 |
+| CL-158 | (2026-12-06) Collisionless thin shells: test-particle orbits stable over the whole static range; collective radial mode unstable beyond 2M/R = 0.469 (flat cavity), 0.453 (M₋ = 0.05), 0.363 (M₋ = 0.15); collectively stable collisionless cavity shells have κ ≥ 0.773 | verified (numerical) | E105 |
+| CL-159 | (2026-12-06) Specialised networks at matched 1e26 W × 1 Gyr: centralised stellar 19 M⊕, supermassive 813 M⊕ (+14 M⊕ natural inflow), distributed 239 M⊕ manufactured; distributed escaping heat ≈ centralised stellar (median ratio 0.99): no concealment gain; BZ needs only ~2e-15 Eddington inflow | model-dependent | E106 |
+| CL-160 | (2026-12-06) Host ledgers close (area consistency ≤ 1e-11, dA ≥ 0); a closed extraction–return cycle is not renewable; 1e9 M☉ sink-only host gains 5.95 M⊕/Gyr; 10 M☉ a = 0.9 spin reservoir lasts ~8e13 yr at 1e26 W | verified (numerical) | E107 |
+| CL-161 | (2026-12-06) Attribution: Sgr A* hides 6.3 % of 1e26 W at 300 K (full hiding at 599 K; 560 K with static-DEC bonus); deposited mass 1e-7–1e-5 of natural inflow; 1e26 W is 1e-10–1e-12 of host-galaxy luminosity; population fractions illustrative (placeholder distributions) | model-dependent | E108 |
+| CL-162 | (2026-12-06) Analytic sharpness of ln D ≤ 2√2∫dM_p/r: DEC shell | stiff p = ρ self-similar envelope for S e-folds | DEC tension shell (P = −σ, q₊ = 1/√3) gives ratio = 1 − 0.6461/(S + 2√2(1 − 1/√3)) → 1 | verified (exact + numerical 1e-15) | E111 B |
+| CL-163 | (2026-12-06) Inner-extremal regular interiors: untrapped core needs odd multiplicity (n = 2 excluded); n = 3 gives power-law blueshift 1/|f| ∝ v^1.5 and bounded linear energy density v^(1−2p); minimal quartic family: 0/7244 samples with ρ ≥ 0 everywhere | verified (sign argument + scan) | E110 |

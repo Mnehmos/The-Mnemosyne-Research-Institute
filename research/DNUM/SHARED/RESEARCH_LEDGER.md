@@ -1,0 +1,107 @@
+# DNUM Research Ledger (dated, append-only)
+
+| date | agent | entry |
+|---|---|---|
+| 2026-12-04 | historical | DNUM CP01–CP03 PDFs received. Archived read-only in `HISTORICAL/` with SHA-256 sums. Code and data archives not supplied |
+| 2026-12-04 | NEON | NEON-DNUM CP01 received (equations partly lost in transmission). Archived in `NEON/THEORY/`. NEON-CP00 not supplied |
+| 2026-12-04 | CLAUDE | Directive 01 received; workspace established |
+| 2026-12-04 | CLAUDE | NEON §8 suite executed verbatim: Theorem-1 arithmetic discrepancy (5.49×10⁸ vs 1.7×10⁸ M☉); thermal model disagrees with CP03 |
+| 2026-12-04 | CLAUDE | E01 vacuum transport: CP01/CP02 reproduced; polar caps shown to be exact suprema (after F01 optimizer failure) |
+| 2026-12-04 | CLAUDE | E01-H: ISCO all-capture cap 74.8°, Π_cap 3.03 sr; 71% of captured directions not infinity-connected |
+| 2026-12-04 | CLAUDE | E01-T: CP03 static and rain leakage reproduced by first-order quadrature. Hot electrons ×8 in rain vs ×1570 in held gas; NEON N01-C05 refuted for infall |
+| 2026-12-04 | CLAUDE | E02: Liouville capture ceiling derived; G_∞(a) computed two ways; exact heat-pump criterion; NEON ballast arithmetic off by 10⁶; SSA optically thin |
+| 2026-12-04 | CLAUDE | E03: Maxwell-ring μ_crit N³ → 2.2990 confirmed; finite-N coefficients tabulated |
+| 2026-12-04 | CLAUDE | E06: NEON thermal surrogate fails its 390 K criterion; guard design envelope computed |
+| 2026-12-04 | CLAUDE | CLAUDE-DNUM Checkpoint 01 published (`REPORTS/CLAUDE-DNUM-CP01.md`) |
+| 2026-12-04 | NEON | NEON-DNUM CP02 received (analytical, no code executed). Archived in `NEON/THEORY/` |
+| 2026-12-04 | collective | Synthesis of NEON CP02 and Directive 04 received; archived in `NEON/DIRECTIVES/` |
+| 2026-12-04 | CLAUDE | Directive 04's mandatory ballast "correction" (1,587 M☉/yr) audited and refuted. It is the synthesis that is off by 10⁶. Unit regression tests added |
+| 2026-12-04 | CLAUDE | E08: A2 shell formulas verified; Class II bound 4π σT⁴ r_g² (exact); Tolman-temperature reversal; static support excluded; Kerr ISCO class split (most "Class II" is E ≤ 0); g_max 0.837 |
+| 2026-12-04 | CLAUDE | E10: containment kernel. Linear mixing exact at O(τ) but location-dependent; infall escaping spectra stay IR |
+| 2026-12-04 | CLAUDE | E11: NEON 0.58 shed confirmed; 0.95/4.2e4 refuted; recovery overshoot found; CP01 ground-test priority self-corrected |
+| 2026-12-04 | CLAUDE | CLAUDE-DNUM Checkpoint 02 published (`REPORTS/CLAUDE-DNUM-CP02.md`) |
+| 2026-12-05 | NEON | NEON-DNUM CP03 received (analytical, no code executed). Archived in `NEON/THEORY/` with text extraction |
+| 2026-12-05 | CLAUDE | E12: Class II entropy closed form verified to 10⁻⁴¹; opaque stacks ≤ 0.925π; selective shells → 4π |
+| 2026-12-05 | CLAUDE | E13: helical identity verified; every ISCO mode raises a self-powered station's l; Kerr Class I ceiling 95.83π |
+| 2026-12-05 | CLAUDE | E14: double-Doppler coefficient refuted (8.15 vs 3.59); isotropic-seed exemption refuted |
+| 2026-12-05 | CLAUDE | E15: plunge time ×1.51; ablation flux a lower bound; H₂ enthalpy verified; M87* ceiling inconsistency |
+| 2026-12-05 | CLAUDE | E16: recovery law = thermostat limit; ≥ 2 K margin needed; ≥ 75 % benchtop criterion infeasible at 22 W/K |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 03 published (`REPORTS/CLAUDE-DNUM-CP03.md`, PDF) |
+| 2026-12-05 | collective | Synthesis of NEON CP03 and Directive 06 received; abridged transcription archived in `NEON/DIRECTIVES/` |
+| 2026-12-05 | CLAUDE | E17: orbiting Kerr radiators vs radius; recoil < drag unless n ≲ 1 cm⁻³; no station-keeping at the ISCO |
+| 2026-12-05 | CLAUDE | E18/E18b: Compton suppression Θₑ-dependent; hardness degenerate; CP03 MC value self-corrected |
+| 2026-12-05 | CLAUDE | E19: ballast re-cooling costs 3.1× absorbed heat; supply 10²–10⁵× short |
+| 2026-12-05 | CLAUDE | E20: MPC robust under compound faults; fixed shed fails; NEON law marginal |
+| 2026-12-05 | CLAUDE | E21: H12 node break-evens (N2, N3 fail); H13 counterexample (N^−1/2 detectability) |
+| 2026-12-05 | CLAUDE | Preliminary prior-art search for P01–P03 (not systematic) |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 04 published (`REPORTS/CLAUDE-DNUM-CP04.md`, PDF) |
+| 2026-12-05 | CLAUDE | Session synthesis of CP01–CP04 published (`REPORTS/CLAUDE-DNUM-Session-Synthesis.md`, PDF); transcribed from checkpoint reports and ledgers, no new computation |
+| 2026-12-05 | NEON | NEON-DNUM CP05 received (analytical, no simulations). Archived with a re-rendered CP03 (identical text). No NEON CP04 supplied |
+| 2026-12-05 | collective | Synthesis of NEON CP05, Directive 07 and the "established open questions" note received; transcribed in `NEON/DIRECTIVES/` |
+| 2026-12-05 | CLAUDE | E22: Conjecture K1 numerically supported; K2 retrograde g = 1.094; K3 supremum derived; distant-clock optimum r ≈ 4.5 |
+| 2026-12-05 | CLAUDE | E23: Tail-On kinematics verified; two-component law ±20–50 %; polarization contrast 1–3 % for broad seeds |
+| 2026-12-05 | CLAUDE | E24: OQ-03 supply rule corrected (Γ²); H17 break-even inequality; H19 anchoring x²GM/c⁵; H20 bound; H21 toy |
+| 2026-12-05 | CLAUDE | E25: bench v2.0 peak ≤ 388.95 K; gates fail at ε_fault −10 % |
+| 2026-12-05 | CLAUDE | Targeted prior-art check; P01 manuscript draft v0.1 (`PREPRINTS/P01/`) |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 05 published (`REPORTS/CLAUDE-DNUM-CP05.md`, PDF) |
+| 2026-12-05 | CLAUDE | Archived NEON CP06, WORK CP05–CP08, four WORK P01 drafts, the P01 review and the research audit (`WORK/PROVENANCE_CP06.md`) |
+| 2026-12-05 | CLAUDE | E26/E26b: P01 Theorem 2 verified; reviewer's DEC numbers confirmed; corrected transition figure; one false counterexample from a coarse grid found and fixed |
+| 2026-12-05 | CLAUDE | ERRATUM to CP05: K2 envelope 114.7π used g² weight; correct 137.2π uniform / 96.45π ray-wise (C06-1) |
+| 2026-12-05 | CLAUDE | E26c: NEON CP06 closed forms verified; E27: audit kill-screens (Landauer–Tolman invariance, dilation ≤ 10.8×, Hawking feeding, rings, rotational stock) |
+| 2026-12-05 | CLAUDE | P01 CP08 revision notes with replacement text; CLAUDE-DNUM Checkpoint 06 published |
+| 2026-12-05 | CLAUDE | Audited the collective synthesis of CLAUDE CP06 (E28): numbers verified; H31 sink rate-limited ∝ 1/(MT⁴); black-sky gain only in bright environments; H32–H34 classified with falsification criteria (C06S) |
+| 2026-12-05 | CLAUDE | Archived the CP06 synthesis addendum and Directive 12; addendum numbers verified (C07-1) |
+| 2026-12-05 | CLAUDE | E29: hole sink ≡ 4⟨A_sh⟩ dark-sky radiator; GR static-sky contrast; spectral environments → H35 narrow; H31 as rates; H36 asymmetry |
+| 2026-12-05 | CLAUDE | E30: accretion 8–45× fusion per fuel; Eddington caps both; rotational stock up to 29 % Mc² |
+| 2026-12-05 | CLAUDE | P01 v0.2 manuscript + PDF; bibliography check; publication-readiness matrix created |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 07 published |
+| 2026-12-05 | CLAUDE | Directive 14 + Addenda A–B (assigned to NEON) archived; CLAUDE executes the verification share |
+| 2026-12-05 | CLAUDE | RCE prior-art matrix (`SHARED/PRIOR_ART_RCE.md`); open-question inventory Q01–Q25 |
+| 2026-12-05 | CLAUDE | E31: one-way clock-domain acceleration ≡ suspension; Kerr ISCO the only energy-positive route (D ≤ 10.8) |
+| 2026-12-05 | CLAUDE | E32: micro holes excluded as clock domains; converter optimum 3.8×10¹⁰ kg, Eddington-capped |
+| 2026-12-05 | CLAUDE | E33: concealment ceiling; concealment barely affects waste-heat bounds. E34: orbiting radiators worse than static |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 08 published |
+| 2026-12-05 | NEON | D14 Checkpoints 01–02 received via user paste; archived `NEON/THEORY/NEON-DNUM-D14_Checkpoints_01-02.md` |
+| 2026-12-05 | CLAUDE | E35: Thorne 0.30 reproduced (0.304); CL-41 erratum; Reilly & Lloyd and Reiss & Feng located; NEON Serial-Depth Theorem narrowed by suspension |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 09 published |
+| 2026-12-05 | USER | Directive 15 received; archived `NEON/DIRECTIVES/DNUM-Directive-15.md` |
+| 2026-12-05 | CLAUDE | E36–E44 executed; negative-results audit C10; errata CL-45 and C09-2 item 3; CL-52 narrowed |
+| 2026-12-05 | CLAUDE | Environment change for arXiv/Semantic Scholar/OpenAlex access proposed; the app could not show the approval, nothing changed |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 10 published |
+| 2026-12-05 | USER | Collective synthesis of CP10 and Directive 16 received; archived `NEON/DIRECTIVES/DNUM-Collective-Synthesis-CP10_and_Directive-16.md` |
+| 2026-12-05 | CLAUDE | E45–E51 executed; 21 regression tests added (37/37 pass); C11 response audit; CL-61 clarification (sup D = 199 at a = 0.9999); CL-70 narrowed |
+| 2026-12-05 | CLAUDE | Missing-sources request filed (`SHARED/MISSING_SOURCES_REQUEST.md`); Addendum D still absent |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 11 published |
+| 2026-12-05 | USER | Collective synthesis of CP11 and Directive 17 received; archived `NEON/DIRECTIVES/DNUM-Collective-Synthesis-CP11_and_Directive-17.md` |
+| 2026-12-05 | CLAUDE | Full-text fetch path refused by the session permission system; not worked around. Astronomical archives still blocked (HTTP 000) |
+| 2026-12-05 | CLAUDE | E52–E58 executed; 16 regression tests added (53/53 pass); C12 audit; errata CL-79-ERR (radiator ×2.08) and E46 5^K superseded |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 12 published |
+| 2026-12-05 | USER | Collective synthesis of CP12 and Directive 18 received; archived `NEON/DIRECTIVES/DNUM-Collective-Synthesis-CP12_and_Directive-18.md` |
+| 2026-12-05 | CLAUDE | arXiv/archives still blocked (HTTP 000); delegated fetch refused by the auto-mode classifier — not worked around. Relayed Idrissov/Reiss–Feng content unverified |
+| 2026-12-05 | CLAUDE | E59–E66 executed; 17 regression tests (70/70 pass); C13 audit; errata CL-87-ERR, CL-79-ERR2, CL-96-ERR; CL-72 reclassified as reproduced |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 13 published (no submission) |
+| 2026-12-05 | USER | Collective synthesis of CP13 and Directive 19 received; archived `NEON/DIRECTIVES/DNUM-Collective-Synthesis-CP13_and_Directive-19.md` |
+| 2026-12-05 | CLAUDE | arXiv still HTTP 000 for the three cited URLs; Idrissov eq. 33 used as relayed |
+| 2026-12-05 | CLAUDE | E67–E73 executed; 25 tests (95/95); C14 audit; errata CL-97-ERR, CL-100-ERR; narrowings CL-97-NOTE, CL-102, CL-103; CL-84 reclassified |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 14 published (no submission) |
+| 2026-12-05 | USER | Collective synthesis of CP14 and Directive 20 received; archived `NEON/DIRECTIVES/DNUM-Collective-Synthesis-CP14_and_Directive-20.md`. Addendum D export referenced but not included |
+| 2026-12-05 | CLAUDE | arXiv/ADS still HTTP 000; literature checked via web-search snippets only (Li–Paczyński, GSM, Andréasson, 2411.14018, AWE) |
+| 2026-12-05 | CLAUDE | E74–E80 executed; 18 tests (113/113); C15 audit; erratum CL-110-ERR (E70 spin cycle); OQ-70 split: full DEC refuted (CL-114), p_r ≥ 0 α ≥ ⅓ proved, ½ numerical (CL-115) |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 15 published (no submission) |
+| 2026-12-05 | USER | DNUM Principal Research Checkpoint 01 (new principal lineage) received; archived `PRINCIPAL/DNUM-Principal-Research-Checkpoint-01.md` |
+| 2026-12-05 | CLAUDE | E81 verification of PR01; 6 tests (119/119); C16 audit; CL-114 reclassified as related prior art (Lemos & Zaslavskii 2020); PR01 widget label and accretion fuel row corrected |
+| 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 16 published (no submission) |
+| 2026-12-06 | USER | DNUM Principal Research Checkpoint 02 + Verification Order 02 received; archived `PRINCIPAL/DNUM-Principal-Research-Checkpoint-02.md` |
+| 2026-12-06 | CLAUDE | E82 verification of PR02; 7 tests (126/126); C17 audit; CL-126–129; CL-125 relabelled (0.304 escaping vs 0.321 binding); erratum CP16-MSG-ERR (signal time 1.536e-7 s, PDF correct) |
+| 2026-12-06 | CLAUDE | CLAUDE-DNUM Checkpoint 17 published (no submission) |
+| 2026-12-06 | USER | DNUM Principal Research Checkpoint 03 + Verification Order 03 received; archived `PRINCIPAL/DNUM-Principal-Research-Checkpoint-03.md` |
+| 2026-12-06 | CLAUDE | E83 proves CL-127 (calibration certificate; HJB attempt failed and recorded); E84 matched-throughput audit (no advantage); E85 integrated industrial optimizer (5184 designs, 78 Pareto); 7 tests (133/133); C18 audit; OQ-83 and OQ-87 closed; OQ-89–91 opened |
+| 2026-12-06 | CLAUDE | CLAUDE-DNUM Checkpoint 18 published (no submission) |
+| 2026-12-06 | USER | DNUM Principal Research Checkpoint 04 + Verification Order 04 received; archived `PRINCIPAL/DNUM-Principal-Research-Checkpoint-04.md` |
+| 2026-12-06 | CLAUDE | E86–E92; standalone proof `MATH/CL127_proof.md`; OQ-90 closed; κ bounds 0.354–0.570; E85 latency erratum; collocation failure recorded; 13 tests (146/146); C19 audit; CL-134–144; OQ-92–93 opened |
+| 2026-12-06 | CLAUDE | CLAUDE-DNUM Checkpoint 19 published (no submission) |
+| 2026-12-06 | USER | DNUM Principal Research Checkpoint 05 + Verification Order 05 received; archived `PRINCIPAL/DNUM-Principal-Research-Checkpoint-05.md` |
+| 2026-12-06 | CLAUDE | E93–E101; CL-145–153; errata E88-LBL, E91-SCOPE; κ_DEC ≤ 0.497; enclosure sink bound; P02 draft v0.1; C20 audit; OQ-94–96 opened |
+| 2026-12-06 | CLAUDE | CLAUDE-DNUM Checkpoint 20 published (no submission) |
+| 2026-12-06 | USER | DNUM Principal Research Checkpoint 06 + Verification Order 06 received; archived `PRINCIPAL/DNUM-Principal-Research-Checkpoint-06.md` |
+| 2026-12-06 | CLAUDE | E102–E111; CL-154–163; errata CL-152-SCOPE, CL-153-NARROW, E100-CAV, CL127-MIN; P02 manuscript v0.2; C21 audit; OQ-97–100 opened |

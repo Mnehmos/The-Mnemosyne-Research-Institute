@@ -1,0 +1,426 @@
+{
+ "experiment": "E83",
+ "python": "3.13.18",
+ "A_structure": {
+  "xprime_residual": "0",
+  "zprime_residual": "0",
+  "note": "p_r' from the anisotropic TOV equation; the tt/rr Einstein equations were verified in E74/E82."
+ },
+ "B_pointwise": {
+  "example": {
+   "x": 0.99,
+   "w": 0.0,
+   "coefficient": 9.999999999999995
+  },
+  "sup_under_radial_DEC": "unbounded: (1+w)/sqrt(1-x) <= 2/sqrt(1-x) -> infinity as x -> 1",
+  "verdict": "PR03 correct: a proof must use the tangential DEC and the global boundary conditions."
+ },
+ "C_steady_states": {
+  "max_L": -9.89897795733441e-07,
+  "argmax_x": 0.49999950504999996,
+  "proof": "u = x; |v| <= u gives (x+z) <= 2 sqrt(x(1-x)); z <= x. For x >= 1/2: L <= 2 sqrt(x)(1 - sqrt(2x))/sqrt(1-x) <= 0; for x <= 1/2: L <= 2x[1/(1-x) - sqrt2/sqrt(1-x)] <= 0. Equality only at x = 1/2, z = u = 1/2 (stiff)."
+ },
+ "D_affine_calibration": {
+  "scan": {
+   "0.0": {
+    "n_infeasible_x": 248,
+    "x_range": [
+     0.5032775919732442,
+     0.99999999
+    ]
+   },
+   "0.05": {
+    "n_infeasible_x": 217,
+    "x_range": [
+     0.5032775919732442,
+     0.9999992435366725
+    ]
+   },
+   "0.1": {
+    "n_infeasible_x": 206,
+    "x_range": [
+     0.5032775919732442,
+     0.9999964888082657
+    ]
+   },
+   "0.15": {
+    "n_infeasible_x": 197,
+    "x_range": [
+     0.5032775919732442,
+     0.9999906739665312
+    ]
+   },
+   "0.2": {
+    "n_infeasible_x": 176,
+    "x_range": [
+     0.5032775919732442,
+     0.9999715196413156
+    ]
+   },
+   "0.25": {
+    "n_infeasible_x": 108,
+    "x_range": [
+     0.5032775919732442,
+     0.8575585284280937
+    ]
+   },
+   "0.3": {
+    "n_infeasible_x": 68,
+    "x_range": [
+     0.5032775919732442,
+     0.7251170568561872
+    ]
+   },
+   "0.35": {
+    "n_infeasible_x": 0,
+    "x_range": null
+   },
+   "0.4": {
+    "n_infeasible_x": 105,
+    "x_range": [
+     0.1523076923076923,
+     0.49665551839464883
+    ]
+   },
+   "0.45": {
+    "n_infeasible_x": 151,
+    "x_range": [
+     0.0,
+     0.49665551839464883
+    ]
+   },
+   "0.5": {
+    "n_infeasible_x": 151,
+    "x_range": [
+     0.0,
+     0.49665551839464883
+    ]
+   },
+   "0.55": {
+    "n_infeasible_x": 151,
+    "x_range": [
+     0.0,
+     0.49665551839464883
+    ]
+   },
+   "0.6": {
+    "n_infeasible_x": 151,
+    "x_range": [
+     0.0,
+     0.49665551839464883
+    ]
+   },
+   "0.65": {
+    "n_infeasible_x": 151,
+    "x_range": [
+     0.0,
+     0.49665551839464883
+    ]
+   },
+   "0.7": {
+    "n_infeasible_x": 151,
+    "x_range": [
+     0.0,
+     0.49665551839464883
+    ]
+   },
+   "0.75": {
+    "n_infeasible_x": 152,
+    "x_range": [
+     0.0,
+     0.49996655518394645
+    ]
+   },
+   "0.8": {
+    "n_infeasible_x": 154,
+    "x_range": [
+     0.0,
+     0.5065886287625417
+    ]
+   },
+   "0.85": {
+    "n_infeasible_x": 158,
+    "x_range": [
+     0.0,
+     0.5198327759197324
+    ]
+   },
+   "0.9": {
+    "n_infeasible_x": 164,
+    "x_range": [
+     0.0,
+     0.5396989966555183
+    ]
+   },
+   "0.95": {
+    "n_infeasible_x": 172,
+    "x_range": [
+     0.0,
+     0.5661872909698996
+    ]
+   },
+   "1.0": {
+    "n_infeasible_x": 183,
+    "x_range": [
+     0.0,
+     0.6026086956521739
+    ]
+   },
+   "1.05": {
+    "n_infeasible_x": 198,
+    "x_range": [
+     0.0,
+     0.6522742474916388
+    ]
+   },
+   "1.1": {
+    "n_infeasible_x": 219,
+    "x_range": [
+     0.0,
+     0.7218060200668897
+    ]
+   },
+   "1.15": {
+    "n_infeasible_x": 249,
+    "x_range": [
+     0.0,
+     0.8211371237458194
+    ]
+   },
+   "1.2": {
+    "n_infeasible_x": 291,
+    "x_range": [
+     0.0,
+     0.9701337792642141
+    ]
+   },
+   "1.25": {
+    "n_infeasible_x": 315,
+    "x_range": [
+     0.0,
+     0.9992945197689281
+    ]
+   },
+   "1.3": {
+    "n_infeasible_x": 321,
+    "x_range": [
+     0.0,
+     0.9993864092726586
+    ]
+   },
+   "1.35": {
+    "n_infeasible_x": 322,
+    "x_range": [
+     0.0,
+     0.9994663300768794
+    ]
+   },
+   "1.4": {
+    "n_infeasible_x": 323,
+    "x_range": [
+     0.0,
+     0.9995358411166387
+    ]
+   },
+   "1.45": {
+    "n_infeasible_x": 323,
+    "x_range": [
+     0.0,
+     0.9995358411166387
+    ]
+   },
+   "1.5": {
+    "n_infeasible_x": 323,
+    "x_range": [
+     0.0,
+     0.9995358411166387
+    ]
+   },
+   "1.55": {
+    "n_infeasible_x": 324,
+    "x_range": [
+     0.0,
+     0.9995962982741403
+    ]
+   },
+   "1.6": {
+    "n_infeasible_x": 324,
+    "x_range": [
+     0.0,
+     0.9995962982741403
+    ]
+   },
+   "1.65": {
+    "n_infeasible_x": 324,
+    "x_range": [
+     0.0,
+     0.9995962982741403
+    ]
+   },
+   "1.7": {
+    "n_infeasible_x": 324,
+    "x_range": [
+     0.0,
+     0.9995962982741403
+    ]
+   },
+   "1.75": {
+    "n_infeasible_x": 325,
+    "x_range": [
+     0.0,
+     0.9996488808265784
+    ]
+   },
+   "1.8": {
+    "n_infeasible_x": 325,
+    "x_range": [
+     0.0,
+     0.9996488808265784
+    ]
+   },
+   "1.85": {
+    "n_infeasible_x": 325,
+    "x_range": [
+     0.0,
+     0.9996488808265784
+    ]
+   },
+   "1.9": {
+    "n_infeasible_x": 325,
+    "x_range": [
+     0.0,
+     0.9996488808265784
+    ]
+   },
+   "1.95": {
+    "n_infeasible_x": 325,
+    "x_range": [
+     0.0,
+     0.9996488808265784
+    ]
+   },
+   "2.0": {
+    "n_infeasible_x": 325,
+    "x_range": [
+     0.0,
+     0.9996488808265784
+    ]
+   }
+  },
+  "feasible_k": [
+   "0.35"
+  ],
+  "derivation": "Slope condition (u -> inf) is linear in z over all real z => a' = a/(2(1-x)) => a = C/sqrt(1-x); quadratic terms at u = |z| need C <= 0. Small k fails for x > 1/2, large k fails for x < 1/2; only k = sqrt2/4 survives (single feasible point b' = -1/4 at x = 1/2)."
+ },
+ "D2_symbolic_proof": {
+  "Phi": "Phi(x,z) = -(sqrt2/4) z/sqrt(1-x) + b(x),  b'(x) = 1 + 1/(1-x) - (3 sqrt2/2)/sqrt(1-x) - (sqrt2/8) x/(1-x)^(3/2)",
+  "slope_condition": "1",
+  "B2_times_s3": "(s - 1)*(s + 1)*(4*s - sqrt(2))/4",
+  "disc2_times_s6": "-s**2*(s - 1)*(s + 1)*(2*s**2 - 2*sqrt(2)*s + 1)/2",
+  "B1_times_s3": "(4*s**3 + sqrt(2)*s**2 + 4*s - sqrt(2))/4",
+  "disc1_times_s6": "-s**2*(2*s**4 + 7*s**2 - 1)/2",
+  "B1_nonneg_for_s_ge": [
+   0.2964360180046554
+  ],
+  "disc1_nonneg_for_s_le": [
+   0.37075410829509015
+  ],
+  "beta_roots_in_0_1": [],
+  "argument": "For fixed (x,z), dPhi/ds - L is linear in v (worst case v = u since Phi_z < 0) and linear in u >= |z|: it suffices that (a) the u-slope is >= 0 [it equals 1], (b) the value at u = |z| is >= 0 for z = +t and z = -t (quadratics A t^2 + B t + C, A = k/(2 s^3) > 0, C = x beta >= 0), and (c) vacuum (u = z = 0): -x b' >= 0. (b+) 4AC - B2^2 = s^2(1-s^2)(sqrt2 s - 1)^2/(2 s^6) >= 0; (b-) B1 >= 0 for s >= 0.2964 and 4AC - B1^2 = s^2(1 - 7 s^2 - 2 s^4)/(2 s^6) >= 0 for s <= 0.3708; (c) beta > 0 on (0,1]. Then Int L ds <= Phi(x,z)|_end - Phi|_start = 0 because x, z -> 0 at the cavity wall (or a regular centre) and at infinity.",
+  "theorem": "Static, spherically symmetric, horizonless, asymptotically flat matter obeying the DEC (rho >= |p_r|, |p_t|), piecewise-C1 outside a flat cavity or regular centre: ln D <= 2 sqrt2 (G/c^2) Int dM_p / r. Hence M_p >= c^2 R_c ln D /(2 sqrt2 G).",
+  "equality": "dPhi/ds - L = 0 only at x = 1/2, z = u = v = 1/2 (stiff steady state): the constant 2 sqrt2 is asymptotically sharp."
+ },
+ "E_fast_layer": {
+  "gain_threshold_x": 0.875,
+  "gain_0_to_7_8": -1.5774127078125448,
+  "gain_7_8_to_1me": [
+   {
+    "eps": 0.01,
+    "gain": 1.0914140692574927
+   },
+   {
+    "eps": 0.0001,
+    "gain": 5.187467372791377
+   },
+   {
+    "eps": 1e-08,
+    "gain": 14.34180488267414
+   }
+  ],
+  "note": "inside a dense layer z/u -> 0 (no radial stress in the thin limit), so the layer's ln D gain is (1/2)ln[(1-x0)/(1-x1)] and its K_p is sqrt(1-x0) - sqrt(1-x1): unbounded excess unless the exit is charged. For thin shells the Israel DEC (24/25 for one shell) charges it; continuous exits must carry the tension z ~ -x back to zero."
+ },
+ "F_tension_layer_exit": [
+  {
+   "eps": 0.01,
+   "lnD_layer": 2.302585098645894,
+   "Kp_layer": 0.9002836088522436,
+   "excess_after_layer": -0.24380148059618145,
+   "lnD": 2.3087702729056656,
+   "Kp": 1.9421276781530525,
+   "ratio": 0.42029860717655054,
+   "excess": -3.1843963317027675
+  },
+  {
+   "eps": 0.001,
+   "lnD_layer": 3.453877651730541,
+   "Kp_layer": 0.968694876488354,
+   "excess_after_layer": 0.71399478746822,
+   "lnD": 3.4767516632222897,
+   "Kp": 2.5678684927196267,
+   "ratio": 0.4786917018017467,
+   "excess": -3.7862772343670175
+  },
+  {
+   "eps": 0.0001,
+   "lnD_layer": 4.605170206665908,
+   "Kp_layer": 0.9903284648086671,
+   "excess_after_layer": 1.8040983143928209,
+   "lnD": 4.684034623895067,
+   "Kp": 3.1833187662702556,
+   "ratio": 0.5202294977435494,
+   "excess": -4.319750521337302
+  },
+  {
+   "eps": 1e-06,
+   "lnD_layer": 6.907755323529693,
+   "Kp_layer": 0.9993329669112503,
+   "excess_after_layer": 4.081214853264825,
+   "lnD": 8.438355884447635,
+   "Kp": 5.065108704846317,
+   "ratio": 0.5890119063238715,
+   "excess": -5.887934966127732
+  }
+ ],
+ "G_HJB": {
+  "control_test_coef7_xmax0p9": 0.0,
+  "V00_vs_Ymax": {
+   "3.0": 0.0,
+   "4.0": 0.007137700470985397,
+   "6.0": 1.560227588019772,
+   "8.0": 3.46040820634825,
+   "12.0": 7.587962967910377
+  },
+  "grid_refinement_Ymax8": {
+   "81": 3.46,
+   "161": 3.52,
+   "241": 3.54
+  },
+  "realised_policy": {
+   "from (0, 0.05)": -0.37,
+   "from (x=0.918, z=0)": -3.55,
+   "from (x=0.982, z=-0.98)": -6.21,
+   "from (x=0.950, z=1.0)": 0.69
+  },
+  "realised_note": "Values reported by the scheme vs values realised by following its own argmax policy with exact dynamics: e.g. V = 3.61 but realised -3.55 at (0.918, 0); V = 1.35, realised -6.21 at (0.982, -0.98). The only positive realisation (0.69) starts at an unreachable state (z = 1 at x = 0.95). From (0, 0.05) the policy converges to the stiff x = 1/2 fixed point (ratio -> 0.999, net -0.37). The scheme overestimates (max over interpolated values); V(0,0) ~ Ymax - 4 tracks the fast-layer gain from x = 7/8 without the exit cost."
+ },
+ "H_checks": {
+  "random_samples": 2000000,
+  "min_G": 1.2015677532545782e-06,
+  "min_relative": 9.374170094645898e-09,
+  "violations": 0,
+  "max_bprime": -0.12132034355964283,
+  "vacuum_thin_shells_max_J_minus_db": -2.0734824853819437e-07,
+  "note": "thin shells bounded by vacuum: the certificate holds across every DEC shell (max <= 0). Shells embedded in matter are covered as limits of continuous DEC layers (not separately proved)."
+ },
+ "verdict": "CL-127 PROVED for piecewise-C1 static DEC matter (cavity or regular centre, horizonless, asymptotically flat) and for vacuum-bounded DEC thin shells, by the explicit calibration Phi = -(sqrt2/4) z/sqrt(1-x) + b(x) (D2). The constant 2 sqrt2 is asymptotically sharp (stiff x = 1/2 plateau). Consequence: M_p >= c^2 R_c ln D /(2 sqrt2 G), with no compactness parameter. The HJB value function (G) was an artifact; targeted families (F) and steady states (C) are consistent with the theorem."
+}

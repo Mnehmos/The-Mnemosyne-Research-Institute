@@ -1,0 +1,167 @@
+{
+ "experiment": "E66",
+ "python": "3.13.18",
+ "A_spin_to_shear": {
+  "R0=1000|a*=0.0001": {
+   "reached_2M": true,
+   "centrifugal_halt": false,
+   "Sigma": 9.90188713592442e-17,
+   "vort_ratio": 5.208333135293982e-09,
+   "axis_ratio": 0.9999999714825657
+  },
+  "R0=1000|a*=0.001": {
+   "reached_2M": true,
+   "centrifugal_halt": false,
+   "Sigma": 2.1377949716674646e-12,
+   "vort_ratio": 5.208309889629263e-07,
+   "axis_ratio": 0.9999966241049658
+  },
+  "R0=1000|a*=0.01": {
+   "reached_2M": true,
+   "centrifugal_halt": false,
+   "Sigma": 6.744745366258275e-08,
+   "vort_ratio": 5.203901969859068e-05,
+   "axis_ratio": 0.9993618157700256
+  },
+  "R0=1000|a*=0.03": {
+   "reached_2M": true,
+   "centrifugal_halt": false,
+   "Sigma": 5.915271592124864e-06,
+   "vort_ratio": 0.00046500849451649057,
+   "axis_ratio": 0.9940075984239707
+  },
+  "R0=1000|a*=0.1": {
+   "reached_2M": true,
+   "centrifugal_halt": false,
+   "Sigma": 0.000752114495686503,
+   "vort_ratio": 0.004759322528601903,
+   "axis_ratio": 0.9346193629096315
+  },
+  "R0=10000|a*=1e-06": {
+   "reached_2M": true,
+   "centrifugal_halt": false,
+   "Sigma": 1.0646200577399838e-24,
+   "vort_ratio": 5.208333333311036e-13,
+   "axis_ratio": 0.9999999999969317
+  },
+  "R0=10000|a*=1e-05": {
+   "reached_2M": true,
+   "centrifugal_halt": false,
+   "Sigma": 1.0548710808942339e-20,
+   "vort_ratio": 5.208333331223129e-11,
+   "axis_ratio": 0.9999999996962023
+  },
+  "R0=10000|a*=0.0001": {
+   "reached_2M": true,
+   "centrifugal_halt": false,
+   "Sigma": 1.0545950153859694e-16,
+   "vort_ratio": 5.208333122390657e-09,
+   "axis_ratio": 0.9999999696276637
+  },
+  "R0=10000|a*=0.001": {
+   "reached_2M": true,
+   "centrifugal_halt": false,
+   "Sigma": 2.497819519201573e-12,
+   "vort_ratio": 5.208307585280744e-07,
+   "axis_ratio": 0.9999962922750526
+  },
+  "R0=10000|a*=0.01": {
+   "reached_2M": true,
+   "centrifugal_halt": false,
+   "Sigma": 1.136681452495009e-07,
+   "vort_ratio": 5.202387395739096e-05,
+   "axis_ratio": 0.9991436627497133
+  },
+  "R0=10000|a*=0.03": {
+   "reached_2M": true,
+   "centrifugal_halt": false,
+   "Sigma": 1.1876002285371073e-05,
+   "vort_ratio": 0.00046324225202251857,
+   "axis_ratio": 0.9911745963880475
+  },
+  "R0=10000|a*=0.1": {
+   "reached_2M": true,
+   "centrifugal_halt": false,
+   "Sigma": 0.001632043557730661,
+   "vort_ratio": 0.004537382013700146,
+   "axis_ratio": 0.9017370839295291
+  }
+ },
+ "A_fit": {
+  "exponent": 3.9979455350674344,
+  "coefficient": 1.0332869003869714,
+  "note": "small-spin asymptote \u03a3(2M) = k a*^p (p -> 4, k \u2248 1.03); steeper above a* ~ 1e-3; vorticity ratio \u2248 0.52 a*^2 \u2014 E58 heuristic \u03a3 ~ a*^2 was the vorticity, not the shear"
+ },
+ "B_viscous": {
+  "10 Msun|a*=0.001": {
+   "Sigma_initial": 1.048055589268674e-12,
+   "efolds_N": 31.717434073450942,
+   "required_mean_Gamma_over_H": 1.0651589528906695,
+   "required_Knudsen": 0.5325794764453348
+  },
+  "10 Msun|a*=0.1": {
+   "Sigma_initial": 0.00010381865269723464,
+   "efolds_N": 31.717434073450942,
+   "required_mean_Gamma_over_H": 1.3553971156099522,
+   "required_Knudsen": 0.6776985578049761
+  },
+  "10 Msun|a*=0.9": {
+   "Sigma_initial": 0.6780862976698433,
+   "efolds_N": 31.717434073450942,
+   "required_mean_Gamma_over_H": 1.4938759119741059,
+   "required_Knudsen": 0.7469379559870529
+  },
+  "10 Msun|a*_max_no_damping": 4.5719774746457036e-11,
+  "4e6 Msun|a*=0.001": {
+   "Sigma_initial": 1.048055589268674e-12,
+   "efolds_N": 40.31691395751103,
+   "required_mean_Gamma_over_H": 1.157909277018185,
+   "required_Knudsen": 0.5789546385090925
+  },
+  "4e6 Msun|a*=0.1": {
+   "Sigma_initial": 0.00010381865269723464,
+   "efolds_N": 40.31691395751103,
+   "required_mean_Gamma_over_H": 1.3862404881160864,
+   "required_Knudsen": 0.6931202440580432
+  },
+  "4e6 Msun|a*=0.9": {
+   "Sigma_initial": 0.6780862976698433,
+   "efolds_N": 40.31691395751103,
+   "required_mean_Gamma_over_H": 1.4951821620467773,
+   "required_Knudsen": 0.7475910810233887
+  },
+  "4e6 Msun|a*_max_no_damping": 7.205011736665518e-14,
+  "1e9 Msun|a*=0.001": {
+   "Sigma_initial": 1.048055589268674e-12,
+   "efolds_N": 43.997887902752524,
+   "required_mean_Gamma_over_H": 1.1865294471724463,
+   "required_Knudsen": 0.5932647235862232
+  },
+  "1e9 Msun|a*=0.1": {
+   "Sigma_initial": 0.00010381865269723464,
+   "efolds_N": 43.997887902752524,
+   "required_mean_Gamma_over_H": 1.3957578949560152,
+   "required_Knudsen": 0.6978789474780076
+  },
+  "1e9 Msun|a*=0.9": {
+   "Sigma_initial": 0.6780862976698433,
+   "efolds_N": 43.997887902752524,
+   "required_mean_Gamma_over_H": 1.4955852344855591,
+   "required_Knudsen": 0.7477926172427796
+  },
+  "1e9 Msun|a*_max_no_damping": 4.5503893823322975e-15
+ },
+ "B_note": "Viscous (Navier\u2013Stokes) damping needs Knudsen \u2265 ~1 throughout the collapse, where hydrodynamics fails; free-streaming matter does not isotropise exponentially. Not excluded, not available within its own validity.",
+ "C_particle_production": {
+  "H_bounce_s": 4.6636634712645297e+24,
+  "produced_energy_density": 1.8513566589515118e+39,
+  "matter_energy_density": 3.496333556e+75,
+  "ratio": 5.295137404079852e-37
+ },
+ "D_mechanisms": {
+  "Einstein\u2013Cartan (Weyssenhoff)": "torsion \u221d a\u207b\u2076 = shear scaling: bounce requires \u03a30 < n0/n_C (E58); fine-tuned",
+  "LQC effective Bianchi I (recalled; Ashtekar & Wilson-Ewing 2009)": "bounce generic for all anisotropies \u2014 anisotropy is not an obstruction there",
+  "Black-hole cosmology / CNS (Smolin)": "no specific bounce dynamics; inherits whatever mechanism is assumed",
+  "\u039bCDM": "no bounce; no anisotropy problem of this kind"
+ }
+}

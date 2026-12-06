@@ -1,0 +1,315 @@
+# DNUM Open Questions (returned to NEON and the program)
+
+Each question cites the evidence that raised it. Status: OPEN unless noted.
+
+**OQ-01 · Throughput of capture channels not connected to infinity.**
+At the a=0.998 ISCO, 71% of captured directions are not past-infinity-connected: they are horizon-born or E ≤ 0 (E01-H).
+The Liouville ceiling (CL-03) does not bound them.
+Question for NEON: derive a phase-space bound on the total étendue of trapped (horizon-to-horizon) null geodesics that cross a
+radiator surface inside the photon region, and state whether the collapse-formed (no white hole) spacetime changes it.
+This decides whether Sgr A*-mass holes can exceed the ~5×10²⁴ W (300 K) ceiling.
+
+**OQ-02 · Moving radiators and g_max.**
+The ceiling scales with g²_max. For orbiting radiators at the ISCO, captured rays can have g > 1 (Doppler).
+Question: what is the supremum of ∫ g² dG_∞ over physically realizable (timelike, supported or geodesic) radiator worldlines?
+
+**OQ-03 · Distant-frame vs proper-frame load.**
+NEON's Q̇_c is a proper-frame rate while P_useful is defined on the distant clock. At Γ = 0.0927 these differ by ~11×.
+Theorem 1 must say which one is 10²⁶ W.
+
+**OQ-04 · Multiple scattering and SSA.**
+E01-T is exact to O(τ), and τ ≈ 3×10⁻⁷ at ṁ₀ = 10⁻⁶. CP03's ṁ₀ = 0.15 regime and SSA re-emission (C01-7) need a full Monte Carlo.
+Request: NEON to specify T_e(r), σ(r) and the electron distribution for a thermodynamically consistent hot inflow.
+
+**OQ-05 · Containment in magnetically arrested flows.**
+Static-ZAMO gas leaks 10³–10⁶× more than rain (CL-05). A MAD velocity field (stalled infall, v^r > 0 episodes) needs to be prescribed.
+Which flow fraction must be held stationary before leakage exceeds a target, say 10⁻⁶?
+
+**OQ-06 · Matched-workload metric.**
+"H_eff ~ 10⁶" for reversible logic is not comparable to H. Define H_work = (useful operations × Landauer-equivalent energy at T_op)
+/ L_esc,tech, or a similar workload-normalized metric, before comparing architectures (Experiment 04).
+
+**OQ-07 · CP02 distributed-sink figure.**
+What per-sink capacity produced CP02's ~5.5×10¹⁶ W for 10⁴ × 10 M☉ sinks? NEON's formula gives 3.3×10¹⁴ W (C01-9).
+
+**OQ-08 · Finite-N ring coefficient.**
+μ_crit N³ = 2.453 (N=7) → 2.299 (N→∞). Do 1PN precession and Peters decay shift the boundary at 100–1000 r_g?
+A symmetric ring cancels ℓ=2 radiation; what is the ℓ=N radiated power and lifetime?
+
+**OQ-09 · Unexplained 5% factors.**
+CP01 ballast (1.054×) and CP02 collector area (1.052×) share a ~5% factor. Is it a 95% delivery efficiency? Needs confirmation from the archive.
+
+**OQ-10 · Archive recovery.**
+The CP01 F05 files, CP02/CP03 bundles (C++ transport, lifecycle grid, EHT injection key) and NEON-CP00 were not supplied.
+H03-05…07 cannot be tested without them.
+
+---
+## Added at CLAUDE-DNUM CP02 (2026-12-04)
+
+**OQ-11 · Global Kerr bound for orbiting radiators.** The Schwarzschild static answer is exact (112π at fixed local T). For geodesic
+radiators in near-extremal Kerr we have only per-area numbers at the ISCO (CL-12). Needed: the supremum of ∫ g² dG over Class I + II
+(E>0) channels reachable by circular and plunging orbits, with E ≤ 0 channels kept in a separate orbital-energy ledger.
+
+**OQ-12 · Non-material support.** Static Tolman-temperature radiators beat the ceiling but cannot be supported by materials (CL-10).
+Can momentum-flux or field support (e.g. a dynamic ring, a stream-supported shell) reach x < 3 at finite cost, and what does that
+cost in energy and entropy?
+
+**OQ-13 · Kernel for other emitters.** E10 covers only the certified aperture, whose rays stay inside r_ISCO. Emitters with outward or
+off-plane launch directions will weight r > r_ISCO and higher latitudes. A kernel over launch direction is needed.
+
+**OQ-14 · Observational forward model.** E10-D spectra still lack absorption, extinction, instrument response and time dependence
+(orbital modulation). NEON should specify the reference natural-variability model to compare against.
+
+**OQ-15 · Ballast feasibility.** Ablation and shielding of cold ballast in 10⁹ K plasma; extraction and transport energy; the entropy
+ledger. Not executed.
+
+**OQ-11 update (2026-12-05).** Class I part solved for g ≤ 1 emitters (95.83π at a* = 0.998, E13-E). Orbiting/Class II part is
+unbounded without a kinematic constraint → OQ-16.
+
+**OQ-15 update (2026-12-05).** Lifecycle bounds in E15; ablation now model-limited → OQ-18.
+
+**OQ-16 · Kerr ceiling for orbiting emitters.** Requires NEON to specify the allowed emitter 4-velocity field.
+
+**OQ-17 · MAD hardening diagnostic.** GR transport with multiple scattering and a returning-radiation field.
+
+**OQ-18 · Ballast ablation.** Two-temperature RIAF ions, ram flux and plume radiation.
+
+**OQ-19 · Network cost model.** Cost model, objective weights and demand profile, required before any Pareto frontier.
+
+**OQ-20 · Station orbital evolution.** With an explicit power source (self-powered vs. beamed or accreted).
+
+**OQ-16 update (2026-12-05).** Per-area radius sweep done (E17). Global bound still needs an emitter velocity field.
+
+**OQ-17 update (2026-12-05).** Single-scattering degeneracy mapped (E18). GR multiple scattering with broadband seeds remains.
+
+**OQ-19 update (2026-12-05).** Break-even forms done (E21). Full directed-network optimization needs cost data.
+
+**OQ-21 · H13 population model.** Explicit priors, heterogeneous strategies and survey selection functions.
+
+**OQ-22 · Θₑ-independent velocity diagnostics.** Polarization or line features that break the (Θₑ, γ) degeneracy.
+
+**OQ-23 · Athermal decay.** Are there archive-decay channels for which time dilation beats cryogenic storage?
+
+## Added at CLAUDE-DNUM CP05 (2026-12-05)
+
+**OQ-03 closed with correction.** NEON CP05's rules adopted. The external-supply rule is corrected to Γ²P_loc + ΩL̇_γ,∞ (C05-1).
+
+**OQ-16 update.** K1 g ≤ 1 numerically supported on 20 radii (E22). K3 supremum derived: [γ(1+β)]² × 4σT⁴⟨A_sh⟩.
+K2 equatorial envelope ≤ 114.7π. Remaining parts → OQ-24…27.
+
+**OQ-17 / OQ-22 update.** Tail-On kinematics verified. The averaged law holds to rms ≈ 20 %, max 56 %. The flat-space polarization contrast
+is 1–3 % for broad seeds and up to 6 % (17 % at grazing escape) for beamed seeds (E23) → OQ-28.
+
+**OQ-24 · Proof of K1.** Analytic proof that g ≤ 1 on every captured ray of prograde circular emitters, for all a* and r ≥ r_ISCO.
+
+**OQ-25 · K1 Class II global value.** The étendue of horizon-born rays with turning points ≥ r_ISCO, and its g-weighted bound.
+
+**OQ-26 · Inclined K2.** Spherical (non-equatorial) bound orbits.
+
+**OQ-27 · Energy-charged K3.** Captured power per unit power spent holding the emitter's Lorentz factor against radiation recoil.
+
+**OQ-28 · GR polarized transport.** Multiple scattering, returning radiation and disk seeds, compared with Chan, Begelman & Dexter
+(2025).
+
+**OQ-29 · Bench gates.** A measured ε_fault tolerance, and a pump-heat scaling model, are needed before the 63 % / 75 % gates
+are meaningful.
+
+**OQ-30 · H21 flux retention.** Retention and expulsion timescales of injected magnetic flux near MAD saturation (needs GRMHD
+literature or models).
+
+## Added at CLAUDE-DNUM CP06 (2026-12-05)
+
+**OQ-24 · CLOSED** by P01 Theorem 2 (WORK proof; CLAUDE E26 verification). Threshold a* = 0.9509791804174512.
+The CP05 K2 envelope ≤ 114.7π is withdrawn (C06-1); use WORK's 96.45π ray-wise envelope.
+
+**OQ-31 · Energy conditions for non-shell supports.** The r ≥ 2.5 DEC threshold assumes a self-supported static shell.
+
+**OQ-32 · Hawking feeding.** A feeding mechanism for M ≲ 4×10¹⁰ kg holes under Klein–Nishina opacity and multi-species emission.
+
+**OQ-33 · Cold sink + rotational stock vs stellar infrastructure.** The first DNUM-ECON lifecycle comparison, at equal resource cost.
+
+**OQ-34 · Lineage merge.** The WORK lineage (commits 5ffa76a, c38f110, c1588ce) is not in this repository. Merge it, or
+archive its code and data, so that its GRMHD, camera, orbital-LP and thermal results can be rerun.
+
+**OQ-35 · Background temperature map.** T_bg seen by 300–1,000 K radiators in galactic nuclei (Sgr A* central parsec, M87*)
+vs the field. This decides where H31's sink half has any value (C06S-2c).
+
+**OQ-36 · H33 transport cost.** Cost per watt-parsec of beamed power, and the entropy penalty of exporting waste heat, between hosts.
+
+## Added at CLAUDE-DNUM CP07 (2026-12-05)
+
+**OQ-35 · PARTLY CLOSED** (E29): quiescent nuclei, clusters and RIAFs give no shadow advantage for selective, shaded
+radiators; the AGN dust cavity keeps a dark polar cone. Remaining → OQ-37.
+
+**OQ-37 · H35 in enshrouded or super-Eddington nuclei.** Environments bright in the mid-IR in nearly all directions within ~25 r_g.
+
+**OQ-38 · Orbiting radiators in bright skies.** Aberration and Doppler for circular-orbit radiators, replacing E29-A's static observers.
+
+**OQ-39 · Multiobjective break-even framework (P03).** Pareto axes from E30 plus construction energy, materials,
+reliability, latency and exposure, with no invented costs.
+
+**OQ-38 · Orbiting radiators — PARTLY CLOSED (CP08, E34-A).** Schwarzschild orbiters capture less and absorb more than
+static radiators; Kerr orbits remain open.
+
+**OQ-40 · Kerr and plasma channel effects for clock-domain links (E31 extension).**
+
+**OQ-41 · Feeding and gravitational positioning of micro holes (Q09).**
+
+**OQ-42 · Survey selection functions in the Fermi model (E33 extension).** Replace the single threshold P_det.
+
+See also `SHARED/OPEN_QUESTION_INVENTORY.md` (Q01–Q25, Directive 14 Addendum B).
+
+**OQ-43 · Read Reiss & Feng 2025 in full** and state exactly what E31/P06 adds (route costs, suspension equivalence,
+control limits). Blocked here: arXiv not reachable.
+
+**OQ-44 · Escaping efficiency with returning radiation absorbed by the disk** (E35-B treats the disk as transparent).
+
+**OQ-44 · partly answered (E40-B):** 1.65 % of a Schwarzschild disk's Killing output returns to the disk; the Kerr case
+and reprocessing are open.
+
+**OQ-45 · Stability of gravitational cavities** (E42-A): radial and non-spherical stability of DEC and Einstein-cluster
+shells, and whether any thick-shell equation of state approaches D = 3–5.
+
+**OQ-46 · Control cost of bound-unstable dilation** (E36-E): station-keeping thrust and noise budget for e-fold times of
+12–50 min at Sgr A*; compare Reiss & Feng's orbits.
+
+**OQ-47 · Far-IR closure of the cold-waste-heat survival channel** (E43): add 60–500 µm surveys to the population model.
+
+**OQ-48 · Radiative Penrose radiators** (E40-A): net energy budget of a radiator at the near-extremal ISCO that dumps
+negative-energy photons; literature check.
+
+**OQ-49 · Spin inheritance with torsion** (E44-C): does the Einstein–Cartan bounce itself dilute vorticity, or is
+inflation required?
+
+**OQ-50 · Full texts** of Reiss & Feng, Biamonte, Aaronson, Reilly & Lloyd, the "Falling Forward" OSF preprint (L27)
+and Hsiao et al. Blocked: the network policy refuses arXiv, Semantic Scholar and OpenAlex.
+
+**OQ-51 · Idrissov 2026 comparison** (E46-A): does arXiv:2610.17629's exact causal stability radius equal 2.370 M?
+Full text needed.
+
+**OQ-52 · Layered cavities** (E46-C): radial stability of nested shells; construction sequence; whether D_core = 5^K is
+already known (multi-shell Einstein–Vlasov steady states).
+
+**OQ-53 · E45 against real data** with misspecified natural models (JWST/MIRI, VLT/GRAVITY, ALMA polarimetry).
+
+**OQ-54 · Consistent rotating collapse** with torsion; what happens at the inner horizon with an EC spin fluid.
+
+**OQ-55 · Using Penrose-extracted energy**: E49 leaves it as emitter orbital energy; conversion to work at infinity, with
+recoil repayment, is not modelled.
+
+**OQ-56 · Addendum D** and the WORK data archive remain missing (request filed).
+
+### CP12 (2026-12-05)
+**OQ-57 · Non-radial stability of layered cavities** (ℓ ≥ 1 modes, finite thickness, nonlinear basins, assembly) — E52 covers radial only.
+
+**OQ-58 · Real-catalogue concealment and cold-radiator tests** (Directive 17 items 3–4) — blocked by network; datasets listed in the missing-sources request.
+
+**OQ-59 · Orbit-control environment terms**: gravitational-wave, tidal, drag and thermal disturbances in the nonlinear E55 model; correlated navigation noise.
+
+**OQ-60 · Does any economical communication architecture exploit lens gain** (SGL or compact-object) beyond equal-cost arrays?
+
+**OQ-61 · Shear damping in EC collapse** (viscosity, particle production) — the only route around CL-96 fine-tuning; plus inner-horizon/mass-inflation modelling (OQ-54).
+
+## Added at CLAUDE-DNUM CP13 (2026-12-05, Directive 18)
+
+**OQ-62 · Idrissov eqs. 27–33**: does the general interior-mass criterion already contain E52's finite-q jump maps and E59's bound? Needs the full text.
+
+**OQ-63 · Relativistic non-radial stability** of thin and layered shells: E60 is Newtonian; the strain estimate ε ≥ (C/8)(c/c_L)² is not computed.
+
+**OQ-64 · Scaling theorem with radial pressure**: extend CL-97 beyond p_r = 0 (isotropic and general anisotropic matter).
+
+**OQ-65 · Heat geometry in practice**: what angular-momentum distribution does real waste-heat deposition have (CL-99), and can collimation approach l = 1/Ω_H economically?
+
+**OQ-66 · Real-catalogue test of the 28.6 K blind spot** (needs VizieR/IRSA; beams currently recalled).
+
+**OQ-67 · Multi-target lens networks**: cost of SGL links when targets are many or moving, against equal-cost arrays.
+
+**OQ-68 · Relativistic spin → shear** (beyond Newtonian spheroids) and kinetic (Knudsen ≳ 1) isotropisation in collapse.
+
+**OQ-69 · Reiss & Feng reconciliation**: which of our specific computed results (E31, E47, E55, E65) are not anticipated? Needs the full text.
+
+## Added at CLAUDE-DNUM CP14 (2026-12-05, Directive 19)
+
+**OQ-70 · DEC exponent with radial pressure**: prove (or refute) α_DEC = ½ for anisotropic DEC matter with p_r ≥ 0, including surface layers.
+
+**OQ-71 · Global relativistic ℓ ≥ 2 perturbations of elastic, finite-thickness shells and coupled layers** (E68 gives only the local limit).
+
+**OQ-72 · Near-IR/optical survey limits** (2MASS, Gaia, WISE W1–W2) in the E63/E71 detectability model; does any blind spot survive full coverage?
+
+**OQ-73 · Spin-equilibrium engines**: realistic extraction (BZ, MAD) and accretion torques; literature comparison of the 0.65–0.97 cycle bound.
+
+**OQ-74 · Interior state at bounce density** (dust-like vs radiation-like) and mass inflation; decides between EC and ρ²-type mechanisms (CL-113).
+
+**OQ-75 · Compact-object lenses for communication**: white-dwarf/neutron-star plasma, magnetospheres, occultation geometry, prior art.
+
+**OQ-76 · Unifying cost relations** (mass–time, energy–entropy, capture, concealment, computation): a common invariance-based framework.
+
+### CP15 updates (2026-12-05)
+- **OQ-70 → split.** (a) p_r ≥ 0: is α = ½ optimal? Proved α ≥ ⅓; numerical optimum ½ (CL-115). (b) Full DEC: **answered — no bound** with radial tension (CL-114).
+- **OQ-72 → partly answered.** NIR/optical added with recalled limits (CL-117); real catalogues still blocked.
+- **OQ-73 → answered for ISCO thin disks** (CL-116); MAD/jet torques and photon capture remain.
+
+**OQ-77 · Stability-restricted mass–redshift law**: do 0 ≤ dp_r/dρ ≤ 1 or full relativistic elastic stability exclude the CL-114 tension configurations and restore a power law?
+
+**OQ-78 · Sharp p_r ≥ 0 exponent**: close the gap between the proved ⅓ and the numerical ½ (handle the P′ boundary term and oscillating profiles analytically).
+
+**OQ-79 · Literature tension**: arXiv:2411.14018 (snippet) reports DEC violation beyond some compactness for anisotropic stars; E74 reaches 2m/r = 0.99999 under the DEC with an empty cavity and radial tension. Resolve by reading.
+
+**OQ-80 · Spin cycles with realistic torques**: photon capture (Thorne a_eq = 0.998), MAD spin-down (GSM j ~ 0.9), jet efficiencies; optimal cycles under these.
+
+**OQ-81 · Kerr capture beyond isotropic Class I**: angular-momentum flux of captured isotropic radiation, ± Killing-energy channels, plasma.
+
+**OQ-82 · Moving-node lens links**: retarded positions, Doppler, SNR budgets and pointing for co-orbiting nodes in the strong field (CL-120 is static).
+
+### CP16 updates (2026-12-05) — principal lineage PR01
+**OQ-83 · Proper-resource redshift bound** — *CLOSED (strong form) 2026-12-06 by CL-127-PROVED (E83)*: prove (or refute) ln D ≤ ∫√(x/(1−x)) d ln m − ½ ln(1−x_max) for static spherical DEC matter (CL-124); identify equality cases.
+
+**OQ-84 · Accessibility cost**: combine signal delay and proper resources into a single access-cost functional for the resource vector 𝓡 (PR01 §6); is there a trade-off bound between ln D, M_proper and round-trip time?
+
+**OQ-85 · Formation cost**: proper mass is rest energy; what binding energy and assembly work does a deep-redshift envelope require (E_assembly vs M_ADM vs M_proper)?
+
+### CP17 updates (2026-12-06) — principal lineage PR02
+**OQ-86 · Meaning of W**: does W = ∫dm/(1−x) = ∫ρ√g_rr dV_proper relate to binding energy, assembly work or optical geometry? Not a conserved charge; no literature name found (snippet level).
+
+**OQ-87 · Prove CL-127** — *CLOSED 2026-12-06: proved by calibration (E83, CL-127-PROVED)*: ln D ≤ 2√2 ∫dM_p/r for static spherical DEC matter around a flat cavity; equality only asymptotically (stiff x = ½ plateau)? A proof settles OQ-83 in its strong form.
+
+**OQ-88 · Envelope transit bound**: is there a general lower bound on the light time across a deep-redshift envelope proportional to D R_c/c (observed 3–70 D R_c/c)?
+
+**OQ-89 · Optimal cavity-radius constant**: what is inf M_p/(R_c ln D) over DEC configurations (proved ≥ 1/(2√2) ≈ 0.354; observed ≥ 1.13)?
+  - *Update 2026-12-06 (E87):* 0.354 ≤ κ ≤ 0.570 (admissible configuration at ln D = 1.56); weak-field limit 0.904. Still open; dependence on ln D unresolved (search weak above ln D ≈ 3).
+
+**OQ-90 · Embedded thin shells**: prove the CL-127 certificate jump condition for DEC shells with matter on both sides directly (currently only as limits of continuous layers).
+  - **CLOSED 2026-12-06 (E86, CL-135):** layer coefficient c = 1 + (√2/2)(1−ν)/√(1−x) ≥ 1, margin ≥ Δx.
+
+**OQ-91 · Stability and formation**: do dynamical stability, causal material response or finite formation resources strengthen CL-127 or its cavity-radius form?
+  - *Update 2026-12-06 (E88):* for the causal stiff family the stable branch ends at ratio 0.636 (first mass maximum). Non-radial, anisotropic, elastic, collisionless, tension-supported stability and formation not advanced.
+
+**OQ-92 · Stable-branch constant**: what is sup ln D/(2√2K_p) over radially stable DEC configurations (≥ 0.636 from the stiff family)?
+
+**OQ-93 · Survey validation of attribution (E90)**: test the synthetic natural classes against real WISE/IRAS/Gaia catalogues (requires authorisation and network access).
+
+### Updates 2026-12-06 (CP20)
+- **OQ-88** (envelope transit): proved within the constant-compactness family (E96 D); general case open.
+- **OQ-89**: 0.354 ≤ κ_DEC ≤ 0.497 (single DEC shell, E94); κ_stable(single causal shells) = 0.652 (E95).
+- **OQ-91**: stiff-family modes resolved (E95 A2); collisionless orbit stability C < 2/3; non-radial, elastic, formation still open.
+- **OQ-92** (stable-branch constant): ≥ 0.636 (stiff family); single causal-stable shells reach weighted ratio 0.543.
+
+**OQ-94 · Multi-shell and hybrid κ_DEC**: does any configuration beat the single DEC shell (κ = 0.497 at D = 5), e.g. shells plus smooth matter or many-shell towers at large ln D?
+
+**OQ-95 · Starved supermassive sinks**: can a supermassive host be enclosed and starved while its energy source is maintained, and what is the residual "dark nucleus" signature against natural RIAF populations?
+
+**OQ-96 · Inner-extremal interiors**: do κ₋ = 0 regular interiors permit a finite perturbation transfer operator from parent to child core?
+
+### CP21 additions (2026-12-06, Verification Order 06)
+
+- **OQ-89 (update)**: single-shell minimum 4/(5 ln 5) proved (E104 A); hybrid shell–envelope–shell search: see E104 verdict; collectively stable collisionless shells κ ≥ 0.773 (E105). Global value still open.
+- **OQ-95 (update)**: BZ powering needs only ~2e-15 Eddington inflow (E106); whether a magnetically arrested flow can be sustained at that rate is unknown. EHT rings exclude complete mm-opaque enclosures of M87* and Sgr A* (E108, memory-level).
+- **OQ-96 (update)**: power-law blueshift for n = 3 gives a bounded linear transfer (E110), but the minimal family violates ρ ≥ 0; open in richer families.
+
+**OQ-97 · Horizon-computing technology threshold**: is there any credible radiator technology with areal mass × (1 + lifetime/replacement) ≲ 1e-4 kg m⁻²? Only then can a sub-CMB reservoir beat conventional cold computing (CL-156).
+
+**OQ-98 · Inner-extremal NEC**: does any inner-extremal regular interior (beyond the minimal quartic family) satisfy ρ ≥ 0 and the NEC everywhere?
+
+**OQ-99 · Starved-flow physics**: can magnetically arrested inflow be sustained at Ṁ ~ 1e-15 Eddington, and what is its radiative signature?
+
+**OQ-100 · Calibrated attribution**: with a real black-hole mass function and Eddington-ratio distribution, what fraction of quiescent nuclei are naturally indistinguishable from enclosed sinks?

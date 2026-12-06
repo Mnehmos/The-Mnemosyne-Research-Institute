@@ -1,0 +1,430 @@
+{
+ "experiment": "E96",
+ "python": "3.13.18",
+ "A_PR05_envelope": {
+  "pt_over_rho": "-C/(4*C - 4)",
+  "C_max": "4*epsilon/(4*epsilon + 1)",
+  "dlnD_ds": "-C/(2*C - 2)",
+  "Rout_exponent": "1/(2*epsilon)",
+  "wall_shell_P_over_sigma": "(2*epsilon - sqrt(4*epsilon + 1) + 1)/(2*(sqrt(4*epsilon + 1) - 1))",
+  "wall_shell_lnD": "log(4*epsilon + 1)/2",
+  "widget": {
+   "eps": 0.01,
+   "C_max": 0.03846153846153846,
+   "D_env": 10,
+   "log10_Rout_over_Rc": 50.0,
+   "wall_shell_ratio": 0.00495097567963758,
+   "D_total": 10.19803902718557
+  },
+  "assumptions": [
+   "static, spherical",
+   "p_r = 0 throughout the envelope (tangential support only; Einstein-cluster form)",
+   "constant compactness C (one-parameter family, not an optimum)",
+   "flat cavity; a DEC/strength-compatible surface layer on the wall",
+   "stability, supports and assembly excluded (orbit stability of the cluster form needs C < 2/3, E95 C)"
+  ]
+ },
+ "B_general_inequality": {
+  "statement": "R_out/R_c >= e^-1 D^{2(1-x_max)/((1+eps) x_max)}, x_max = sup 2m/r",
+  "check_family": "x_max = C = 4eps/(1+4eps) gives exponent 1/(2eps(1+eps)) \u2014 consistent with PR05 up to (1+eps) and e^-1",
+  "rows": [
+   {
+    "eps": 1e-12,
+    "D": 1.001,
+    "x_max_family": 3.999999999984e-12,
+    "x_max_numeric": 8e-12,
+    "log10_ratio_PR05_family": 217038739.65929645,
+    "log10_ratio_general_lower": 108519369.39437705
+   },
+   {
+    "eps": 1e-12,
+    "D": 2.0,
+    "x_max_family": 3.999999999984e-12,
+    "x_max_numeric": 8e-12,
+    "log10_ratio_PR05_family": 150514997831.9906,
+    "log10_ratio_general_lower": 75257498914.88368
+   },
+   {
+    "eps": 1e-12,
+    "D": 10.0,
+    "x_max_family": 3.999999999984e-12,
+    "x_max_numeric": 8e-12,
+    "log10_ratio_PR05_family": 500000000000.0,
+    "log10_ratio_general_lower": 249999999997.31567
+   },
+   {
+    "eps": 1e-09,
+    "D": 1.001,
+    "x_max_family": 3.9999999839999995e-09,
+    "x_max_numeric": 8e-09,
+    "log10_ratio_PR05_family": 217038.73965929644,
+    "log10_ratio_general_lower": 108518.93455849196
+   },
+   {
+    "eps": 1e-09,
+    "D": 2.0,
+    "x_max_family": 3.9999999839999995e-09,
+    "x_max_numeric": 8e-09,
+    "log10_ratio_PR05_family": 150514997.83199057,
+    "log10_ratio_general_lower": 75257497.80438331
+   },
+   {
+    "eps": 1e-09,
+    "D": 10.0,
+    "x_max_family": 3.9999999839999995e-09,
+    "x_max_numeric": 8e-09,
+    "log10_ratio_PR05_family": 499999999.99999994,
+    "log10_ratio_general_lower": 249999997.31570545
+   },
+   {
+    "eps": 1e-06,
+    "D": 1.001,
+    "x_max_family": 3.999984000064e-06,
+    "x_max_numeric": 8e-06,
+    "log10_ratio_PR05_family": 217.03873965929645,
+    "log10_ratio_general_lower": 108.0840986743932
+   },
+   {
+    "eps": 1e-06,
+    "D": 2.0,
+    "x_max_family": 3.999984000064e-06,
+    "x_max_numeric": 8e-06,
+    "log10_ratio_PR05_family": 150514.9978319906,
+    "log10_ratio_general_lower": 75256.38730470047
+   },
+   {
+    "eps": 1e-06,
+    "D": 10.0,
+    "x_max_family": 3.999984000064e-06,
+    "x_max_numeric": 8e-06,
+    "log10_ratio_PR05_family": 500000.0,
+    "log10_ratio_general_lower": 249997.31570776814
+   },
+   {
+    "eps": 0.001,
+    "D": 1.001,
+    "x_max_family": 0.00398406374501992,
+    "x_max_numeric": 0.007989999999999997,
+    "log10_ratio_PR05_family": 0.21703873965929646,
+    "log10_ratio_general_lower": 0.0
+   },
+   {
+    "eps": 0.001,
+    "D": 2.0,
+    "x_max_family": 0.00398406374501992,
+    "x_max_numeric": 0.007989999999999997,
+    "log10_ratio_PR05_family": 150.5149978319906,
+    "log10_ratio_general_lower": 74.2406590998407
+   },
+   {
+    "eps": 0.001,
+    "D": 10.0,
+    "x_max_family": 0.00398406374501992,
+    "x_max_numeric": 0.007989999999999997,
+    "log10_ratio_PR05_family": 500.0,
+    "log10_ratio_general_lower": 247.63053180570162
+   },
+   {
+    "eps": 0.01,
+    "D": 1.001,
+    "x_max_family": 0.038461538461538464,
+    "x_max_numeric": 0.07389999999999998,
+    "log10_ratio_PR05_family": 0.021703873965929644,
+    "log10_ratio_general_lower": 0.0
+   },
+   {
+    "eps": 0.01,
+    "D": 2.0,
+    "x_max_family": 0.038461538461538464,
+    "x_max_numeric": 0.07389999999999998,
+    "log10_ratio_PR05_family": 15.05149978319906,
+    "log10_ratio_general_lower": 7.035898821447892
+   },
+   {
+    "eps": 0.01,
+    "D": 10.0,
+    "x_max_family": 0.038461538461538464,
+    "x_max_numeric": 0.07389999999999998,
+    "log10_ratio_PR05_family": 50.0,
+    "log10_ratio_general_lower": 24.38115052673835
+   },
+   {
+    "eps": 0.1,
+    "D": 1.001,
+    "x_max_family": 0.28571428571428575,
+    "x_max_numeric": 0.417,
+    "log10_ratio_PR05_family": 0.0021703873965929644,
+    "log10_ratio_general_lower": 0.0
+   },
+   {
+    "eps": 0.1,
+    "D": 2.0,
+    "x_max_family": 0.28571428571428575,
+    "x_max_numeric": 0.417,
+    "log10_ratio_PR05_family": 1.505149978319906,
+    "log10_ratio_general_lower": 0.3309136605519522
+   },
+   {
+    "eps": 0.1,
+    "D": 10.0,
+    "x_max_family": 0.28571428571428575,
+    "x_max_numeric": 0.417,
+    "log10_ratio_PR05_family": 5.0,
+    "log10_ratio_general_lower": 2.107671944955261
+   },
+   {
+    "eps": 0.3,
+    "D": 1.001,
+    "x_max_family": 0.5454545454545454,
+    "x_max_numeric": 0.545,
+    "log10_ratio_PR05_family": 0.0007234624655309882,
+    "log10_ratio_general_lower": 0.0
+   },
+   {
+    "eps": 0.3,
+    "D": 2.0,
+    "x_max_family": 0.5454545454545454,
+    "x_max_numeric": 0.545,
+    "log10_ratio_PR05_family": 0.5017166594399687,
+    "log10_ratio_general_lower": 0.0
+   },
+   {
+    "eps": 0.3,
+    "D": 10.0,
+    "x_max_family": 0.5454545454545454,
+    "x_max_numeric": 0.545,
+    "log10_ratio_PR05_family": 1.6666666666666667,
+    "log10_ratio_general_lower": 0.8501091878215186
+   },
+   {
+    "eps": 1.0,
+    "D": 1.001,
+    "x_max_family": 0.8,
+    "x_max_numeric": 0.86,
+    "log10_ratio_PR05_family": 0.00021703873965929645,
+    "log10_ratio_general_lower": 0.0
+   },
+   {
+    "eps": 1.0,
+    "D": 2.0,
+    "x_max_family": 0.8,
+    "x_max_numeric": 0.86,
+    "log10_ratio_PR05_family": 0.1505149978319906,
+    "log10_ratio_general_lower": 0.0
+   },
+   {
+    "eps": 1.0,
+    "D": 10.0,
+    "x_max_family": 0.8,
+    "x_max_numeric": 0.86,
+    "log10_ratio_PR05_family": 0.5,
+    "log10_ratio_general_lower": 0.0
+   }
+  ],
+  "caveat": "x_max(eps) is numerical for eps >= 1e-3 (E88) and the small-eps law 8 eps is an extrapolation"
+ },
+ "C_natural_vs_artificial": {
+  "rows": [
+   {
+    "material": "structural steel (yield 1 GPa)",
+    "eps": 1.4084177924729348e-12,
+    "max_lnD_per_efold_of_radius": 5.633671169963151e-12,
+    "efolds_for_D2": 123036499583.06769,
+    "efolds_for_D10": 408718404663.91174
+   },
+   {
+    "material": "carbon nanotube fibre (100 GPa)",
+    "eps": 8.558846585027835e-10,
+    "max_lnD_per_efold_of_radius": 3.4235386603825216e-09,
+    "efolds_for_D2": 202465123.34081817,
+    "efolds_for_D10": 672574583.7826271
+   },
+   {
+    "material": "Earth core (360 GPa, rho 1.3e4)",
+    "eps": 3.0811847706100207e-10,
+    "max_lnD_per_efold_of_radius": 1.2324739116617401e-09,
+    "efolds_for_D2": 562403124.941528,
+    "efolds_for_D10": 1868262743.7176378
+   },
+   {
+    "material": "white dwarf (degenerate, ~1e-4)",
+    "eps": 0.0001,
+    "max_lnD_per_efold_of_radius": 0.00040036028823058447,
+    "efolds_for_D2": 1730.3085261861247,
+    "efolds_for_D10": 5750.282434055721
+   },
+   {
+    "material": "neutron star (~0.2)",
+    "eps": 0.2,
+    "max_lnD_per_efold_of_radius": 0.5851349418030307,
+    "efolds_for_D2": 0.18459372537911745,
+    "efolds_for_D10": 2.9351351773641756
+   }
+  ],
+  "natural_lnD_central": {
+   "Earth (centre)": 1.0499999999999999e-09,
+   "Sun (centre)": 1.4e-05,
+   "white dwarf 0.6 M_sun": 0.00030000000000000003,
+   "neutron star 1.4 M_sun": 0.6
+  },
+  "matched_requirement": {
+   "R_c_m": 1.0,
+   "D": 2,
+   "M_p_min_kg": 3.300016791803242e+26,
+   "M_p_min_Mearth": 55.256300723405815,
+   "note": "ordinary materials (eps <= 1e-9) need ~1e8-1e9 e-folds of radius for D = 2: impossible; only degenerate/nuclear matter (eps >= 1e-4) gives order-unity ln D, and such matter exists only inside self-gravitating natural objects of stellar mass"
+  }
+ },
+ "D_transit_family": {
+  "rows": [
+   {
+    "C": 0.01,
+    "D_env": 2.0,
+    "log10_t_over_DRc": 59.30947291530667,
+    "log10_bound": 2.1418554567091195,
+    "holds": true
+   },
+   {
+    "C": 0.01,
+    "D_env": 10.0,
+    "log10_t_over_DRc": 197.00656376950238,
+    "log10_bound": 2.6632456843634444,
+    "holds": true
+   },
+   {
+    "C": 0.01,
+    "D_env": 1000.0,
+    "log10_t_over_DRc": 591.0065637695022,
+    "log10_bound": 3.140366939083107,
+    "holds": true
+   },
+   {
+    "C": 0.0385,
+    "D_env": 2.0,
+    "log10_t_over_DRc": 14.76066571956076,
+    "log10_bound": 1.5563947272006189,
+    "holds": true
+   },
+   {
+    "C": 0.0385,
+    "D_env": 10.0,
+    "log10_t_over_DRc": 48.97388580193031,
+    "log10_bound": 2.077784954854944,
+    "holds": true
+   },
+   {
+    "C": 0.0385,
+    "D_env": 1000.0,
+    "log10_t_over_DRc": 146.8699896980342,
+    "log10_bound": 2.554906209574606,
+    "holds": true
+   },
+   {
+    "C": 0.2,
+    "D_env": 2.0,
+    "log10_t_over_DRc": 2.2587056809417,
+    "log10_bound": 0.8408254610451383,
+    "holds": true
+   },
+   {
+    "C": 0.2,
+    "D_env": 10.0,
+    "log10_t_over_DRc": 7.154901916556293,
+    "log10_bound": 1.3622156886994632,
+    "holds": true
+   },
+   {
+    "C": 0.2,
+    "D_env": 1000.0,
+    "log10_t_over_DRc": 21.154901959985743,
+    "log10_bound": 1.8393369434191256,
+    "holds": true
+   },
+   {
+    "C": 0.5,
+    "D_env": 2.0,
+    "log10_t_over_DRc": 0.6020599913279624,
+    "log10_bound": 0.4428854523731008,
+    "holds": true
+   },
+   {
+    "C": 0.5,
+    "D_env": 10.0,
+    "log10_t_over_DRc": 1.5563025007672873,
+    "log10_bound": 0.9642756800274257,
+    "holds": true
+   },
+   {
+    "C": 0.5,
+    "D_env": 1000.0,
+    "log10_t_over_DRc": 3.6016254795539444,
+    "log10_bound": 1.441396934747088,
+    "holds": true
+   },
+   {
+    "C": 0.6666666666666666,
+    "D_env": 2.0,
+    "log10_t_over_DRc": 0.3179467157648008,
+    "log10_bound": 0.3179467157648009,
+    "holds": true
+   },
+   {
+    "C": 0.6666666666666666,
+    "D_env": 10.0,
+    "log10_t_over_DRc": 0.8393369434191258,
+    "log10_bound": 0.8393369434191257,
+    "holds": true
+   },
+   {
+    "C": 0.6666666666666666,
+    "D_env": 1000.0,
+    "log10_t_over_DRc": 1.3164581981387882,
+    "log10_bound": 1.3164581981387882,
+    "holds": true
+   },
+   {
+    "C": 0.75,
+    "D_env": 2.0,
+    "log10_t_over_DRc": 0.21758810768306266,
+    "log10_bound": 0.2175881076830626,
+    "holds": true
+   },
+   {
+    "C": 0.75,
+    "D_env": 10.0,
+    "log10_t_over_DRc": 0.6321260222144783,
+    "log10_bound": 0.6321260222144782,
+    "holds": true
+   },
+   {
+    "C": 0.75,
+    "D_env": 1000.0,
+    "log10_t_over_DRc": 0.8573324964312685,
+    "log10_bound": 0.8573324964312685,
+    "holds": true
+   },
+   {
+    "C": 0.8,
+    "D_env": 2.0,
+    "log10_t_over_DRc": 0.16567932116616516,
+    "log10_bound": 0.16567932116616516,
+    "holds": true
+   },
+   {
+    "C": 0.8,
+    "D_env": 10.0,
+    "log10_t_over_DRc": 0.5338814657092491,
+    "log10_bound": 0.5338814657092491,
+    "holds": true
+   },
+   {
+    "C": 0.8,
+    "D_env": 1000.0,
+    "log10_t_over_DRc": 0.6850145704539629,
+    "log10_bound": 0.6850145704539629,
+    "holds": true
+   }
+  ],
+  "statement": "within the constant-compactness family: t_transit >= (2/C) D_env ln D_env R_c/c for C <= 2/3 (alpha <= 1); for 2/3 < C <= 4/5 the transit equals D_env R_c (1 - D_env^{-(alpha-1)/alpha})/((alpha-1)(1-C) c), still proportional to D R_c/c. Family result only; OQ-88 remains open in general."
+ }
+}

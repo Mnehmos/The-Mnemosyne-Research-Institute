@@ -1,0 +1,322 @@
+D N U M / P 01 M AN U S C RIP T
+
+
+Relativistic Phase-Space Bounds on
+Radiative Energy and Entropy
+Capture by Black Holes
+Private continuation draft for review · 4 December 2026
+
+
+Assumptions and measures
+Use 𝐺 = 𝑐 = 𝑀 = 1 for geodesics, 𝑟 = 𝐺𝑀/𝑐 for dimensional lengths, and normalize the
+                                             𝑔
+                                                                  2
+
+
+
+stationary Killing field to time at infinity. Adopt asymptotic flatness, a background unaffected
+by the sources, and vacuum geometrical optics. A mode is a directed trajectory at fixed
+positive Killing energy, invariant under time translation. Class I rays run from past null infinity
+to the future horizon. Class II rays lie in an inner allowed radial region and reach the future
+horizon following an outer turning point or a horizon-originating past branch of the eternal
+solution. The latter label refers to phase-space geometry of the stationary exterior. Classical
+emitters can populate future-directed segments above the horizon.
+
+Each passive surface has rest-frame photon occupation bounded by a blackbody at 𝑇.
+Surfaces or optical elements may block modes. Along a single ray, successive passive LTE
+interactions have scalar transfer 𝑓 = 𝑒 𝑓 + ( 1 − 𝑒 ) 𝑓 for a uniform source, so counting a
+                                             out
+                                                            −𝜏
+                                                                  in
+                                                                                      −𝜏
+                                                                                              eq
+
+
+ray once is essential. This assumes no external illumination brighter than the bound, no
+stimulated amplification, and no active mixing of additional modes. Geodesic phase-space
+transport follows [1, 2]. At fixed normalized screen measure 𝑑𝒢 = 𝑑𝛺 𝑑𝐴 , frequency                                    scr
+
+
+invariance of 𝐼 /𝜈 gives effective temperature 𝑔𝑇. Bose entropy occupation is monotone in
+                𝜈
+                    3
+
+
+
+occupation; integration over frequency gives a cubic temperature scaling for blackbody
+entropy. Thus upper contributions per unit stationary time are
+                                                       4                                           3
+                                                 𝜎𝑇                             ̇             4𝜎𝑇
+                                                            4                                                3
+                                    𝑑𝑃       =             𝑔 , 𝑑𝒢,        𝑑𝑆              =              𝑔       𝑑𝒢.
+                                         𝑡                                          rad
+                                                   𝜋                                          3𝜋
+
+
+Equalities describe saturated modes. This is a horizon-directed use of Killing-normalized ray
+labels. These photons are not observed at infinity.
+
+For the local plate calculation define 𝑑𝒢 = 𝑑𝐴            cos 𝜗 𝑑𝛺
+                                                            loc
+                                                                   , with a positive-projection
+                                                                       proper                      loc
+
+
+convention, 𝑔 = 𝐸/𝐸 and 𝛤 = 𝑑𝜏/𝑑𝑡. A ray contribution per unit stationary time is 𝜎𝑇 𝛤𝑔 𝑑𝒢 /𝜋.
+                        loc
+                                                                                                                                   4
+
+                                                                                                                                            loc
+
+For a stationary ensemble of emitting surfaces intersecting the ray bundle the corresponding
+rate measures satisfy 𝛤𝑑𝒢 = 𝑔 𝑑𝒢. In a static frame 𝛤 = 𝑔, giving the distinct 𝑑𝒢 = 𝑔 𝑑𝒢
+                              loc
+                                     3
+                                                                                                                             loc
+                                                                                                                                       2
+
+
+
+relation. Using a static projector on a moving source without checking this mapping changes
+the result. Negative Killing energy inside an ergoregion requires direct local bookkeeping. A
+moving-plane control uses a uniformly filled planar surface with material flowing tangentially
+at 0.9𝑐. In units of static flux per unit lab area, the local and screen integrals each give energy
+2.2941573 and entropy 1. The incorrect static-projector 𝑔 screen weighting gives energy        2
+
+
+
+0.6071355. This control isolates the rate mapping from Kerr geometry.
+
+
+
+
+                                                                                                                                           DNUM / 1
+Exact Schwarzschild ceilings
+                                                                                                                            √
+For static emitters at 𝑥 = 𝑟/𝑟 , let 𝑓 = 1 − 2/𝑥. Then 𝑔 = 𝛤 = 𝑓 and the positive radial potential
+                                                         𝑔
+
+
+at fixed impact parameter 𝑏 is proportional to 1 − 𝑏 𝑓/𝑥 , with 𝑏 in units of 𝑟 . Class I has 𝑏 < 27.           2   2
+                                                                                                                                                            𝑔
+                                                                                                                                                                                        2
+
+
+
+Its highest static redshift factor is attained in the limit 𝑥 → ∞. Direction-integrated screen
+measure is 4𝜋 𝑑 ( 𝑏 ) 𝑟 . This gives Class I coefficients 108𝜋 (power) and 144𝜋 (entropy).
+                     2           2       2
+                                         𝑔
+
+
+
+
+Class II has 𝑏 > 27 with 𝑏 = 𝑥 / ( 𝑥 − 2 ) on the inner turning-point branch 2 < 𝑥 < 3. Within
+                 2                               2           3
+                                                             𝑡        𝑡                                                                                             𝑡
+
+
+each captured ray’s accessible inner segment, 𝑓 is maximized at 𝑥 . Differentiation gives                                                 𝑡
+                                                                          2
+|𝑑 ( 𝑏 ) /𝑑𝑥 | = 2𝑥 ( 3 − 𝑥 ) / ( 𝑥 − 2 ) . The dimensionless energy and entropy integrals are
+    2                    2
+             𝑡           𝑡                   𝑡               𝑡
+
+
+
+                                     3   2           2                         3
+                                 ∫ 𝑓 |𝑑 ( 𝑏              )|           = ∫ 2 ( 3 − 𝑥 ) 𝑑𝑥 = 1,
+                                     2                                         2
+
+                                     3   3/2             2               1 √                                   √
+                                                                                  2       2
+                                 ∫ 𝑓             |𝑑 ( 𝑏      )|       = ∫ 4  2 + 𝑢 ( 1 − 𝑢 ) 𝑑𝑢 = 6 arsinh ( 1/  2 ),
+                                     2                                         0
+
+
+         √                                                                                                                               √
+with 𝑢 = 𝑥 − 2 . The Class II bounds are 4𝜋𝜎𝑇 𝑟 and 32𝜋 arsinh ( 1/ 2 ) 𝜎𝑇 𝑟 . Independent          4   2
+                                                                                                        𝑔
+                                                                                                                                                        3   2
+                                                                                                                                                            𝑔
+
+
+transformed-domain quadrature agrees with the closed forms to better than 10         in their
+                                                                                                                                                                        −12
+
+
+
+respective dimensionless coefficients.
+
+Passive opaque geometry reduces throughput. An inward-facing single spherical shell with
+2 < 𝑥 < 3 contributes 4𝜋𝑓 [ 𝑥 / ( 𝑥 − 2 ) − 27 ] in Class II power units, with a maximum near
+                                                 2       3
+
+
+
+𝑥 = 2.2823of about 0.925𝜋. The interior face of the innermost opaque shell screens the others.
+An ideal static thin shell in the test-shell limit needs tangential pressure to surface energy
+density 1/ [ 2 ( 𝑥 − 2 ) ] . The dominant-energy threshold 𝑥 ≥ 2.5 permits at most 25% of the
+unconstrained Class II power in that support model, before material and occlusion restrictions.
+
+
+Kerr constraints and numerical results
+Circular equatorial geodesics use the Bardeen–Press–Teukolsky frame [3]. For a photon with
+𝜆 = 𝐿/𝐸 and 𝑞 = 𝑄/𝐸 , define
+                                     2
+
+
+
+
+                                                                                            2
+                                                                                                                                2                   𝛤
+                                                                 2        2
+                                     𝑅 ( 𝑟 ) = (𝑟                    + 𝑎      − 𝑎𝜆 )            − 𝛥[𝑞 + ( 𝜆 − 𝑎 )                   ],   𝑔 =                    .
+                                                                                                                                               1 − 𝛺𝜆
+
+
+Our independent local classifier locates the largest positive stationary point of the radial
+quartic, tests whether its minimum produces a barrier outside the horizon, and uses the initial
+radial direction and allowed interval to determine fate. A static Schwarzschild cone is an
+external control. The finest direction refinement used 384,000 deterministic directions per
+radius. The maximum scaled null residual on the finest prograde grid was 2.3 × 10       and the
+                                                                                                                                                                          −15
+
+
+
+maximal helical residual was 6.7 × 10 . The prograde maximum in 𝜎𝑇 /𝜋 units is−16                                                               4
+
+
+
+approximately 0.886 per proper second at 3.30 𝑟 and 0.548 per distant second at 4.45 𝑟 . Peak               𝑔                                                                       𝑔
+
+
+positions are sensitive at the last grid intervals because the maxima are broad. A separately
+optimized plate normal for Killing power shifts the distant peak amplitude slightly, to 0.549.
+
+For equatorial positive-energy captured rays at 𝑎 = 0.998, set 𝑟 to the prograde equatorial                                          𝑝
+
+
+photon radius and 𝜆 = 𝑎 + 𝑟 . The horizon generator requires 𝜆 ≤ 1/𝛺 . Between 𝜆 and this
+                                                         3/2
+
+                                     𝑝                   𝑝                                                                                      𝐻                             𝑝
+
+
+upper limit, 𝑟 + 𝑎 − 𝑎𝜆 > 0, 𝑞 ≥ 0, and 𝑅 ( 𝑟 ; 𝜆, 𝑞 ) < 0 for 𝜆 > 𝜆 . For emitters outside 𝑟 this rules
+                 2
+                 𝑝
+                             2
+                                                                                        𝑝                                       𝑝                                               𝑝
+
+                                                                               √
+out capture in that interval. With 𝑥 =                                             𝑟   , the condition              𝑔 ( 𝜆𝑝 ) ≤ 1         is equivalent to
+                                                                                                                        2
+                                                                              4                 3
+                                                                          3𝑥       − 2𝜆 𝑥           + (𝑎− 𝜆 )               ≥ 0.
+                                                                                         𝑝                 𝑝
+
+
+
+
+                                                                                                                                                                                        DNUM / 2
+It holds at the prograde ISCO for this spin and its derivative is positive beyond the ISCO. This
+qualifies K1 at the stated spin. An all-spin proof remains open here.
+
+The Class I screen boundary uses spherical Kerr photon orbits mapped to impact coordinates
+at each incidence inclination, as in the high-frequency capture cross section [4]. We integrate
+4⟨𝐴  ⟩/𝜋 via Gauss–Legendre quadrature, isolating inclinations with endpoint-root brackets. At
+      scr
+
+48, 96 and 192 nodes per dimension the normalized 𝑔 ≤ 1 ceiling at 𝑎 = 0.998 was 95.83109,
+95.83054 and 95.83047. These values multiply 𝜋𝜎𝑇 𝑟 . Equatorial retrograde circular rays
+                                                             4   2
+                                                                 𝑔
+
+
+include 𝑔 > 1. Optimizing per-ray 𝑔 across retrograde radii at and outside their ISCO, then
+integrating 𝑔 , yields a relaxed value of 96.45290 at the finest quadrature. It allows
+                   4
+
+
+
+independent emitter choice per mode and overcounts any geometric placement unavailable
+to that family. The handoff value near 114.7 uses an unrecovered convention. A uniform 𝑔       2
+
+                                                                                               max
+
+screen multiplier yields a similar number, but cannot substitute for the fixed-measure
+bolometric integral. Inclined orbits and Kerr Class II are open. For a powered emitter with finite
+ZAMO-relative Lorentz factor 𝛾 ≤ 𝛾 , the local Doppler ratio obeys
+                                               max
+
+
+
+𝑔/𝑔
+      ZAMO
+             ≤ 𝛾
+               max
+                       (1 +
+                              √
+                               1− 𝛾
+                                   −2
+
+                                   max
+                                       ). On the same screen a verified modewise ZAMO envelope can
+
+therefore be multiplied by the fourth power of this Doppler limit for an energy bound and the
+third power for a radiated entropy bound. This bounds occupation in the stated passive model
+and excludes power and support costs of maintaining the velocity.
+
+
+Attainability and relation to earlier work
+Geometric photon capture and its angular momentum budget are standard in accretion [5, 6].
+Black-hole heat engines, incident energy harvesting and Dyson-scale radiation constraints
+have been considered in [7, 8, 9]. The scope here is a temperature- and occupancy-restricted
+radiative rate, not a limit on arbitrary relativistic luminosity [10]. In a Kerr energy and entropy
+ledger, the horizon heat rate is 𝐸 − 𝛺 𝐿 , with rates per stationary time. In a quasi-stationary
+                                           ̇
+                                                     𝐻
+                                                         ̇
+
+
+
+treatment the black hole entropy change follows this heat divided by the Hawking
+temperature [11]. Incident radiation, passive optical losses, thermal pumping, mass and
+angular-momentum support, finite luminous area, material strength and finite power delivery
+determine attainable net disposal. No limit on a whole industrial cycle follows from the capture
+bound alone.
+
+
+Data and review state
+The repository artifact snapshot contains inherited E17 raw data, the W01 and W02 source
+and raw results, numerical controls and artifact hashes. The original interrupted P01 draft was
+inaccessible. This continuation draft requires a direct independent screen-to-local transfer
+test, completion of literature chaining, and further checks of the relativistic admissible emitter
+families.
+
+
+
+
+                                                                                             DNUM / 3
+References
+1. R. W. Lindquist (1966), Relativistic transport theory, Ann. Phys. 37, 487–518.
+2. Z. Younsi, K. Wu and S. V. Fuerst (2012), General relativistic radiative transfer, A&A 545, A13. DOI.
+3. J. M. Bardeen, W. H. Press and S. A. Teukolsky (1972), Rotating Black Holes, ApJ 178, 347.
+4. C. F. B. Macedo et al. (2013), Absorption of planar massless scalar waves by Kerr black holes, PRD 88,
+   064033. DOI.
+5. K. S. Thorne (1974), Disk-Accretion onto a Black Hole. II. Evolution of the Hole, ApJ 191, 507.
+6. T. Igata, K. Nakashi and K. Ogasawara (2020), Observability of the innermost stable circular orbit in a near-
+   extremal Kerr black hole, PRD 101, 044044. DOI.
+7. T. Opatrný, L. Richterek and P. Bakala, Life under a black sun, arXiv:1601.02897.
+8. T. Y.-Y. Hsiao et al., A Dyson Sphere around a black hole, arXiv:2106.15181.
+9. J. T. Wright, Application of the Thermodynamics of Radiation to Dyson Spheres as Work Extractors and
+   Computational Engines, and their Observational Consequences, arXiv:2309.06564.
+0. A. Jowsey and M. Visser, Reconsidering maximum luminosity, arXiv:2105.06650.
+1. R. M. Wald, The Thermodynamics of Black Holes, arXiv:gr-qc/9912119.
+
+
+
+
+                                                                                                           DNUM / 4
+

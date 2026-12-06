@@ -1,0 +1,114 @@
+{
+ "experiment": "E56",
+ "python": "3.13.18",
+ "A_echo_delay": {
+  "g_per_half_orbit": 0.04321391826377225,
+  "loss_dB_per_half_orbit": 27.287527076836827,
+  "10 Msun": {
+   "T_half_orbit_s": 0.0008041884932158003,
+   "s_per_dB": 2.947091874435336e-05,
+   "delay_for_60dB_s": 0.0017682551246612015
+  },
+  "4e6 Msun": {
+   "T_half_orbit_s": 321.6753972863201,
+   "s_per_dB": 11.788367497741344,
+   "delay_for_60dB_s": 707.3020498644806
+  },
+  "1e10 Msun": {
+   "T_half_orbit_s": 804188.4932158003,
+   "s_per_dB": 29470.91874435336,
+   "delay_for_60dB_s": 1768255.1246612014
+  },
+  "fibre_s_per_dB": 2.448298865910607e-05,
+  "cavity_1km_R0.99999_s_per_dB": 0.15360731021079865,
+  "free_space_note": "free-space propagation to a mirror at distance d: delay 2d/c with diffraction loss only; for d = 1 AU, delay 1000 s",
+  "comb_filter_max_rel_error": 6.639306085261231e-16,
+  "comb_peak_to_trough_dB": 0.7511704720948094
+ },
+ "B_memory": {
+  "10 Msun|B=1e+06Hz": {
+   "bits_in_flight_60dB": 1768.2551246612015
+  },
+  "10 Msun|B=1e+12Hz": {
+   "bits_in_flight_60dB": 1768255124.6612015
+  },
+  "4e6 Msun|B=1e+06Hz": {
+   "bits_in_flight_60dB": 707302049.8644806
+  },
+  "4e6 Msun|B=1e+12Hz": {
+   "bits_in_flight_60dB": 707302049864480.6
+  },
+  "1e10 Msun|B=1e+06Hz": {
+   "bits_in_flight_60dB": 1768255124661.2014
+  },
+  "1e10 Msun|B=1e+12Hz": {
+   "bits_in_flight_60dB": 1.7682551246612014e+18
+  },
+  "note": "Capacity is bandwidth \u00d7 delay; access is a fixed schedule; the ring is a lossy delay line, not addressable memory."
+ },
+ "C_lens_gain": {
+  "Sun|lambda=1e-06m": {
+   "r_s_m": 2953.845147376436,
+   "gain": 116613132266.73167,
+   "gain_dB": 110.66747460798899,
+   "D_eq_for_1m_telescope_m": 341486.6502028032,
+   "focal_distance_AU": 547.6394094215983
+  },
+  "10 Msun BH|lambda=1e-06m": {
+   "r_s_m": 29538.451473764362,
+   "gain": 1166131322667.317,
+   "gain_dB": 120.66747460798899,
+   "D_eq_for_1m_telescope_m": 1079875.6051820584
+  },
+  "4e6 Msun BH|lambda=1e-06m": {
+   "r_s_m": 11815380589.505743,
+   "gain": 4.6645252906692666e+17,
+   "gain_dB": 176.68807452126862,
+   "D_eq_for_1m_telescope_m": 682973300.4056064
+  },
+  "Sun|lambda=0.001m": {
+   "r_s_m": 2953.845147376436,
+   "gain": 116613132.26673166,
+   "gain_dB": 80.66747460798899,
+   "D_eq_for_1m_telescope_m": 10798.756051820583,
+   "focal_distance_AU": 547.6394094215983
+  },
+  "10 Msun BH|lambda=0.001m": {
+   "r_s_m": 29538.451473764362,
+   "gain": 1166131322.6673167,
+   "gain_dB": 90.66747460798899,
+   "D_eq_for_1m_telescope_m": 34148.66502028032
+  },
+  "4e6 Msun BH|lambda=0.001m": {
+   "r_s_m": 11815380589.505743,
+   "gain": 466452529066926.6,
+   "gain_dB": 146.68807452126862,
+   "D_eq_for_1m_telescope_m": 21597512.103641164
+  },
+  "Sun|lambda=0.1m": {
+   "r_s_m": 2953.845147376436,
+   "gain": 1166131.3226673165,
+   "gain_dB": 60.66747460798899,
+   "D_eq_for_1m_telescope_m": 1079.8756051820583,
+   "focal_distance_AU": 547.6394094215983
+  },
+  "10 Msun BH|lambda=0.1m": {
+   "r_s_m": 29538.451473764362,
+   "gain": 11661313.226673167,
+   "gain_dB": 70.66747460798899,
+   "D_eq_for_1m_telescope_m": 3414.866502028032
+  },
+  "4e6 Msun BH|lambda=0.1m": {
+   "r_s_m": 11815380589.505743,
+   "gain": 4664525290669.266,
+   "gain_dB": 126.68807452126862,
+   "D_eq_for_1m_telescope_m": 2159751.2103641164
+  }
+ },
+ "D_classification": {
+  "delay": "YES (passive, fixed, lossy: 27.3 dB per half orbit; conventional free-space or cavity delay matches it)",
+  "memory": "NO addressable memory; a lossy delay line with fixed read-out schedule",
+  "communication": "YES (lens gain ~1e11 at 1 um for the Sun) \u2014 a genuine advantage over equal-cost apertures is plausible but unproven; needs 548+ AU and coronal-noise handling",
+  "computation": "NO new transformations: linear time-invariant passive filter (comb) + relative clock rate; reproducible by conventional optics; nonlinearity absent"
+ }
+}

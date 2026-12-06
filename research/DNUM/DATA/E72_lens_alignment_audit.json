@@ -1,0 +1,93 @@
+{
+ "experiment": "E72",
+ "python": "3.13.18",
+ "A_E64_reproduction": {
+  "M=10|z=10rs": {
+   "E64_alignment_s": 1.276743289312903e-14,
+   "recomputed_1um": 1.2767754088597127e-14,
+   "at_1mm": 1.2767754088597125e-11,
+   "at_1m": 1.2767754088597125e-08
+  },
+  "M=10|z=100rs": {
+   "E64_alignment_s": 1.276743289312903e-13,
+   "recomputed_1um": 1.276775408859713e-13,
+   "at_1mm": 1.2767754088597128e-10,
+   "at_1m": 1.276775408859713e-07
+  },
+  "M=4e+06|z=10rs": {
+   "E64_alignment_s": 1.2767432893129028e-14,
+   "recomputed_1um": 1.2767754088597129e-14,
+   "at_1mm": 1.2767754088597129e-11,
+   "at_1m": 1.2767754088597128e-08
+  },
+  "M=4e+06|z=100rs": {
+   "E64_alignment_s": 1.276743289312903e-13,
+   "recomputed_1um": 1.2767754088597128e-13,
+   "at_1mm": 1.2767754088597128e-10,
+   "at_1m": 1.276775408859713e-07
+  }
+ },
+ "B_geometric_window": {
+  "M=10|z=10rs": {
+   "weak_field_ok": false,
+   "einstein_radius_m": 93413.92673070362,
+   "orbital_speed_c": 0.22360679774997896,
+   "window_s_mu>=10": 0.0005595024997476908,
+   "window_s_mu>=100": 5.57419556476875e-05,
+   "ratio_to_E64": 43822630941.63548
+  },
+  "M=10|z=100rs": {
+   "weak_field_ok": true,
+   "einstein_radius_m": 295400.7736491099,
+   "orbital_speed_c": 0.07071067811865475,
+   "window_s_mu>=10": 0.005595024997476909,
+   "window_s_mu>=100": 0.000557419556476875,
+   "ratio_to_E64": 43822630941.63549
+  },
+  "M=4e+06|z=10rs": {
+   "weak_field_ok": false,
+   "einstein_radius_m": 37365570692.28145,
+   "orbital_speed_c": 0.22360679774997896,
+   "window_s_mu>=10": 223.80099989907634,
+   "window_s_mu>=100": 22.296782259074998,
+   "ratio_to_E64": 1.7529052376654196e+16
+  },
+  "M=4e+06|z=100rs": {
+   "weak_field_ok": true,
+   "einstein_radius_m": 118160309459.64395,
+   "orbital_speed_c": 0.07071067811865475,
+   "window_s_mu>=10": 2238.0099989907635,
+   "window_s_mu>=100": 222.96782259075002,
+   "ratio_to_E64": 1.7529052376654196e+16
+  }
+ },
+ "C_co_orbiting": "Same-radius circular orbits at phase difference pi: the line of sight passes through the lens centre at all times (Schwarzschild, unperturbed); alignment is permanent, limited by station keeping. E64-E applies only to nodes on different orbits and to the Airy core.",
+ "D_other_lenses": {
+  "Sun": {
+   "z_min_AU": 547.6170616422354,
+   "gain_1um": 116619551027.69826,
+   "gain_1mm": 116619551.02769825
+  },
+  "M dwarf 0.1 Msun": {
+   "z_min_AU": 123.21383886950296,
+   "gain_1um": 11661955102.769825,
+   "gain_1mm": 11661955.102769826
+  },
+  "white dwarf 0.6 Msun": {
+   "z_min_AU": 0.1448994745105355,
+   "gain_1um": 69971730616.61896,
+   "gain_1mm": 69971730.61661895
+  },
+  "neutron star 1.4 Msun": {
+   "z_min_AU": 1.1637707039198451e-07,
+   "gain_1um": 163267371438.7776,
+   "gain_1mm": 163267371.43877757
+  }
+ },
+ "E_multi_target": {
+  "array_mass_kg": 4762239175.349551,
+  "sgl_spacecraft_kg": 1000.0,
+  "crossover_N_targets": 4762239.175349551,
+  "note": "An equal-area array serves every direction at once; one SGL craft per target and per endpoint pair. SGL wins on mass below ~5e6 targets, ignoring launch \u0394v and time to 650 AU."
+ }
+}

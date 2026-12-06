@@ -1,0 +1,33 @@
+{
+ "experiment": "E110",
+ "python": "3.13.18",
+ "A_correction": {
+  "old": "CP20/CL-153: inheritance limited to (M, J, Q)",
+  "new": "(M, J, Q) are the stationary exterior's macroscopic descriptors. Exterior uniqueness does not bound the information crossing the horizon (infinite-dimensional ingoing data). In the E101 models (FMM, Hayward) transfer of that data into the core is obstructed by mass inflation (kappa_- > 0). No parent-child formation model exists in this programme."
+ },
+ "B_n2": "f = (r - r_-)^2 (r - r_+)/P: f does not change sign at r_-, so f < 0 for r < r_- too: no untrapped regular core. An inner-extremal regular black hole with an untrapped core needs odd multiplicity (n = 3).",
+ "B_scan": {
+  "n_samples": 20000,
+  "P_positive": 7244,
+  "positive_core_and_density": 0,
+  "plus_NEC": 0,
+  "example_all": null,
+  "example_density_ok": null
+ },
+ "C_blueshift": {
+  "example": {
+   "ok_P": true,
+   "a": 0.4768902556145041,
+   "b": 1.2396102577156651,
+   "c2": 11.674583098167082,
+   "core_density_positive": true,
+   "rho_nonnegative": false,
+   "NEC": false
+  },
+  "slope_inverse_f_numeric": 1.6379316061976146,
+  "slope_predicted": 1.5,
+  "energy_density_exponent": "-2p - 2 + 2n/(n-1) = 1 - 2p (n = 3): bounded for every Price exponent p = 2l + 3 >= 3",
+  "kappa_positive_case": "v^(-2p-2) e^(2 kappa_- v): diverges (mass inflation)"
+ },
+ "verdict": "CP20's statement is narrowed as PR06 requested (A). Degenerate inner horizons give power-law instead of exponential blueshift (1/|f| ~ v^1.5 for n = 3; numeric slope approaching 1.5), so for Price-law tails the linear energy density stays bounded and a linear transfer operator into the core can be finite. But an untrapped regular core needs a triple root (n = 2 excluded), and in the minimal quartic-denominator family no sample has non-negative energy density everywhere (0 of 7244 well-defined samples): in this family kappa_- = 0 is bought with negative energy density. Richer families, nonlinear stability, formation and quantum corrections are open; no nested-universe claim is made."
+}

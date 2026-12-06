@@ -1,0 +1,48 @@
+{
+ "experiment": "E30",
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "stocks_fraction_of_Mc2": {
+  "fusion_H_to_He (exact, atomic masses)": 0.007118514907294994,
+  "fusion_H_to_Fe56 (exact)": 0.008917105170244006,
+  "Sun_main_sequence_output (lit: L_sun x 10 Gyr)": 0.000675798425202305,
+  "BH_rotational a=0.5/0.9/0.998/1": [
+   0.03407417371093169,
+   0.15268367938706995,
+   0.2708861808616173,
+   0.2928932188134524
+  ],
+  "NS_rotational_1.4Msun_P=1.396ms (lit I)": 0.004047362914912093
+ },
+ "per_unit_fuel": {
+  "accretion_NT_eta": {
+   "0.0": 0.057190958417936644,
+   "0.5": 0.0821179933392242,
+   "0.9": 0.15575299199446402,
+   "0.998": 0.32099416561619876
+  },
+  "accretion_vs_H_He_fusion": {
+   "0.0": 8.03411373899461,
+   "0.5": 11.535832179696692,
+   "0.9": 21.879983960537846,
+   "0.998": 45.09285571450397
+  },
+  "Penrose_single_particle_max (PA, (sqrt2-1)/2)": 0.20710678118654757
+ },
+ "power_per_kg_central_mass": {
+  "Sun_W_per_kg": 0.0001924662630975605,
+  "Eddington_W_per_kg (Thomson, H)": 6.321962094756393,
+  "Eddington_over_Sun": 32847.11820664285
+ },
+ "fuel_supply": {
+  "Salpeter_time_yr_eta0.1": 50054490.11672344,
+  "Salpeter_time_yr_eta0.32": 212965465.5242929,
+  "Mdot_Edd_per_Msun_Msun_per_yr_eta0.1": 2.21980307564832e-08
+ },
+ "spin_down": {
+  "M87_Erot_a0.9_J": 1.7740452559212658e+56,
+  "t_spin_at_1e37W_yr (lit jet power ~1e37 W)": 562161018556.9453,
+  "SgrA_Erot_a0.998_J": 2.08215965262783e+53
+ },
+ "breakeven": "BH accretion infrastructure beats fusion-fed stellar infrastructure on energy per unit fuel by eta/0.0071 = 8.0x (a=0) to 45.1x (a=0.998). On power per unit central mass both are capped near Eddington (6.32 W/kg); the Sun runs at 1.92e-04 W/kg. A BH system therefore wins if (fuel delivered x eta) per unit infrastructure mass exceeds the stellar collector's L_star per unit infrastructure mass; the binding constraints are fuel supply and collector access, not the hole."
+}

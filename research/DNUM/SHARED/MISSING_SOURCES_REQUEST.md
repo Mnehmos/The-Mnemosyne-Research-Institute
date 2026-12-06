@@ -1,0 +1,97 @@
+# Missing sources — request for portable copies (Directive 16 item 11)
+*CLAUDE-DNUM · 2026-12-05. This environment's network policy refuses arXiv, export.arxiv, Semantic Scholar, OpenAlex,
+alphaxiv and scholar.archive (HTTP 403 from the proxy). Literature work is therefore limited to web-search result
+snippets. **No entry below has been read in full. Nothing here is a completed literature review.** Please add PDFs
+or text exports under `research/DNUM/SOURCES/` (not yet created), or paste them into a session.*
+
+| # | Document | Why it is needed | Status |
+|---|---|---|---|
+| 1 | **Addendum D** of Directive 14 | Named in Directives 14–16; never received in this session | Not in repository; not in any paste |
+| 2 | Reiss & Feng 2025/2026 (arXiv:2510.00377; Acta Astronautica 2026) | Closest prior art for Kerr-orbit dilation routes (L20); P06+P09 novelty is frozen on it (OQ-43) | Abstract-level only |
+| 3 | Idrissov 2026, "Exact radial stability threshold for a Minkowski–Schwarzschild thin shell" (arXiv:2610.17629) | Compare its causal radius with E46's 2.370 M | Title and abstract snippet only |
+| 4 | Brady, Louko & Poisson 1991, PRD 44, 1891 | Shell-around-hole stability; check the dp/dσ criterion | Abstract-level only |
+| 5 | Karageorgis & Stalker 2008; Andréasson 2008 | Which energy condition gives 2m/r ≤ 0.963 | Snippets disagree on assignment |
+| 6 | Biamonte et al.; Aaronson; Reilly & Lloyd | RCE prior-art items carried since CP08 (OQ-50) | Abstract-level only |
+| 7 | "Falling Forward" (OSF me6sf) | L27; author not confirmed | Not readable |
+| 8 | Hsiao et al. 2021 | L-series prior art | Abstract-level only |
+| 9 | Popławski 2014 (arXiv:1410.3881) and 2020 (arXiv:2008.02136) | Particle-production law for M3 (E51) | Abstract-level only |
+| 10 | Ma et al. 2021, Nat. Commun., doi:10.1038/s41467-021-22706-y | Baseline for E48 (1 h coherent optical storage) | Abstract-level; open access, but our fetch path is blocked |
+| 11 | **WORK lineage data and code** (CP05–CP08 surfaces, H24 numerical runs, hardware gate logs) | Only the PDFs and their text extractions are in `WORK/REPORTS`; reconciliation (Q18, P05) needs the data | Absent |
+| 12 | Giovannetti et al. 2004 (lossy bosonic channel capacity) | Formula used in E48 is recalled, not verified this checkpoint | Not checked |
+
+Alternative: the environment's network allowlist could add `arxiv.org` and `export.arxiv.org`. An earlier proposal could
+not be shown in the mobile app. This needs the user's action in the environment settings.
+
+## CP12 additions (2026-12-05)
+| # | Item | Why | Status |
+|---|---|---|---|
+| 13 | Idrissov 2026, arXiv:2610.17629 — full text: stability criterion section, causal radius value, EOS assumptions | Compare with our 2.3704 M (OQ-51); unfreezes P07 novelty | Abstract only; fetch refused by session permissions, arXiv blocked |
+| 14 | IRAS PSC v2.1 rows (VizieR II/125) + AKARI FIS BSC v2 (II/298) + AllWISE W4 (II/328) + Planck PCCS2/PCCS2E (VIII/100) for 2–3 test fields | Directive 17 items 3–4: real-catalogue injection–recovery, confusion and cirrus | Archives blocked (HTTP 000) |
+| 15 | SEDs for nearby quiet nuclei, AGN, dusty, super-Eddington and MAD hosts (NED photometry for a short named list) | E45 misspecification/real-data test | Blocked |
+| 16 | Turyshev & Toth SGL papers (gain/PSF, coronal noise) | E56 lens-gain comparison | Not retrieved |
+| 17 | Ellis 1967 J. Math. Phys. 8, 1171 (shear-free dust) | E58 rotation ⇒ shear | Recalled only |
+
+## CP13 additions (2026-12-05)
+| # | Item | Why | Status |
+|---|---|---|---|
+| 18 | Reiss & Feng, arXiv:2510.00377 — full text | OQ-69; P06+P09 novelty frozen | Blocked (arXiv HTTP 000; fetch refused) |
+| 19 | Idrissov 2026, arXiv:2610.17629 — eqs. 27–33 (general interior-mass criterion) | OQ-62; status of E52/E59 originality | Blocked |
+| 20 | Pitre, Schneider & Poisson 2026 (arXiv:2604.05980); Yang, Bonga & Pan 2023 (arXiv:2207.13754); Rippentrop, Bera & Ishak 2025 (arXiv:2507.00315); Brady, Louko & Poisson, PRD 44, 1891 | Compare E60 with relativistic non-radial results (OQ-63) | Blocked |
+| 21 | Ashtekar & Wilson-Ewing 2009 (LQC Bianchi I) | E66 mechanism comparison | Recalled only |
+| 22 | WORK datasets referenced by the synthesis, and NEON Addendum D | Directive 18 item 11 | Not in repository |
+| 23 | Survey beam/PSF documentation (IRAS, AKARI, Planck PCCS2) | E63 beams recalled | Blocked |
+
+## CP14 additions (2026-12-05)
+| # | Item | Why | Status |
+|---|---|---|---|
+| 24 | Idrissov 2026 full text (arXiv:2610.17629), radius table and eq. 33 derivation | Confirm relayed formula used in E68 | Blocked (HTTP 000) |
+| 25 | Pitre–Schneider–Poisson 2026 (2604.05980); Yang–Bonga–Pan 2023 (2207.13754) full texts | Compare E68 local dispersion; global ℓ ≥ 2 equations (OQ-71) | Blocked |
+| 26 | Andréasson 2008 (anisotropic compactness bound); Ivanov 2002 (redshift bounds); Böhmer & Harko 2006/2007; Karlovini & Samuelsson 2003 (relativistic elasticity); Carter & Quintana 1972 | Closest prior art to CL-106/107; novelty check | Not retrieved (recalled only) |
+| 27 | Subluminal/physical warp-shell papers (e.g. Bobrick & Martire 2021; Fell & Heisenberg 2021; Fuchs et al. 2024 — recalled) | Directive 19 item 11 | Not retrieved |
+| 28 | Near-IR/optical point-source limits (2MASS PSC, Gaia DR3, WISE W1/W2) | OQ-72 | Blocked |
+| 29 | MAD/BZ efficiency and spin-equilibrium literature (e.g. Tchekhovskoy et al. 2011, recalled) | OQ-73 | Not retrieved |
+
+## CP15 additions (2026-12-05)
+| # | Item | Why | Status |
+|---|---|---|---|
+| 30 | **Directive 14 Addendum D export** named in the CP14 synthesis | Directive 20 item 12 | **Not received** — the paste contained only the link text; please paste the Markdown content or commit the file |
+| 31 | Li & Paczyński 2000; Gammie, Shapiro & McKinney 2004; Thorne 1974 full texts | Compare E75 cycles (CL-116) | Blocked (HTTP 000); snippets only |
+| 32 | arXiv:2411.14018, 2608.10991, gr-qc/0702137, 0707.3632 full texts | Resolve OQ-79 (DEC compactness with radial tension) | Blocked |
+| 33 | 2MASS/WISE/Gaia limits (verified), CMB shear limit (Saadeh et al. 2016) | E76, E80 use recalled values | Not verified |
+
+## CP16 additions (2026-12-05)
+| # | Item | Why | Status |
+|---|---|---|---|
+| 34 | Lemos & Zaslavskii 2020 (2004.06117) full text; quasiblack-hole papers (Lemos & Zaslavskii 2007–2011, recalled) | Prior art for CL-114 and PR01; check whether CL-124-type bounds exist | Blocked (HTTP 000) |
+| 30 (repeat) | Directive 14 Addendum D content | still not received | Open |
+
+## CP17 additions (2026-12-06)
+| # | Item | Why | Status |
+|---|---|---|---|
+| 35 | Andréasson 2006 (gr-qc/0605097); Ivanov 2002 (gr-qc/0201090) full texts | Prior art for thin-shell DEC bound and DEC redshift bounds (CL-126, CL-127) | Blocked (HTTP 000) |
+| 30 (repeat) | Directive 14 Addendum D content | still not received | Open |
+
+## CP18 additions (2026-12-06)
+| # | Item | Why | Status |
+|---|---|---|---|
+| 36 | Visser 2003 (gr-qc/0306038) full text | Novelty check for CL-127-PROVED (central-redshift bounds) | Blocked (HTTP 000) |
+| 37 | Real-survey catalogues for concealment validation (WISE/Gaia/IRAS selection functions) | Verification Order 03 item 6 | Open |
+
+## CP19 additions (2026-12-06)
+| # | Item | Why | Status |
+|---|---|---|---|
+| 38 | Full texts: Visser 2003, Ivanov 2002, Andréasson 2006/2008, Karageorgis & Stalker 2008 | Verification Order 04 item 1/10 novelty | Blocked: arxiv.org DNS refused by the network policy; environment change request could not be shown in the mobile app (retry from claude.ai on a computer) |
+| 39 | Real survey catalogues (WISE, IRAS, Gaia) | E90 validation (OQ-93) | Open; requires authorisation |
+
+## CP20 additions (2026-12-06)
+| # | Item | Why | Status |
+|---|---|---|---|
+| 40 | Brady, Louko & Poisson 1991; Ishak & Lake 2002 (thin-shell stability) | Compare E95 B β²_crit | Blocked (arXiv) |
+| 41 | Frolov, Markov & Mukhanov 1989/1990; Hayward 2006; Borde 1997; Carballo-Rubio et al. 2018/2022 | E101 | Blocked (arXiv) |
+| 42 | Black-hole-as-cold-reservoir computing literature (e.g. Bekenstein; Opatrný et al.) | E99 novelty | Blocked |
+| 43 | Friedman, Ipser & Sorkin 1988 (turning-point theorem) | E95 A | Blocked |
+| 44 | EHT Collaboration 2019 (M87*), 2022 (Sgr A*) ring images | E108 occultation argument | Blocked (arXiv) |
+| 45 | Black-hole mass function and Eddington-ratio distribution (e.g. Kelly & Shen; Aird et al.) | E108 attribution baseline | Blocked |
+| 46 | Inner-extremal regular black holes (Carballo-Rubio et al. 2022) | E110 / CL-163 novelty | Blocked (arXiv) |
+| 47 | Price 1972 late-time tails; Poisson & Israel 1990 mass inflation | E110 exponents | Blocked (arXiv) |
+| 48 | Radiation-energy densities in galactic nuclei (observational) | E102 E environment | Blocked |
