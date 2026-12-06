@@ -315,3 +315,4 @@ recoil repayment, is not modelled.
 **OQ-100 · Calibrated attribution**: with a real black-hole mass function and Eddington-ratio distribution, what fraction of quiescent nuclei are naturally indistinguishable from enclosed sinks?
 
 - **OQ-89 (update, post-CP21)**: conjecture κ_DEC = 4/(5 ln 5) **proved for all finite towers of vacuum-separated DEC thin shells** (CL-164, E112). Open for configurations with continuous matter (envelopes, hybrids; E104).
+- **OQ-101 (VO07 E117)**: how would a 1e26 W load couple to a BZ circuit or jet (load impedance, current closure, placement) without being destroyed by the jet it taps? Flux and spin supply are not binding (CL-165).
