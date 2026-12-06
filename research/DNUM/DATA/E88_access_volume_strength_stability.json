@@ -1,0 +1,280 @@
+{
+ "experiment": "E88",
+ "python": "3.13.18",
+ "A_PR04_widget": {
+  "Mp_MJ": 5,
+  "t_rtt_s": 1.0,
+  "Rc_m": 1.0,
+  "lnD_mass_bound": 19.93449641080939,
+  "D_mass_bound": 454403628.59759486,
+  "D_latency_bound": 149896229.0,
+  "D_max": 149896229.0,
+  "binding": "latency"
+ },
+ "A_finite_volume": {
+  "rows": [
+   {
+    "volume_fraction": 1e-06,
+    "delta_min_m": 3.3333344440222845e-07,
+    "D_max_t1s": 449688537160773.06
+   },
+   {
+    "volume_fraction": 0.001,
+    "delta_min_m": 0.0003334445062139757,
+    "D_max_t1s": 449538757444.12366
+   },
+   {
+    "volume_fraction": 0.1,
+    "delta_min_m": 0.03451061539437028,
+    "D_max_t1s": 4343481774.725251
+   },
+   {
+    "volume_fraction": 0.5,
+    "delta_min_m": 0.2062994740159002,
+    "D_max_t1s": 726595303.8176286
+   },
+   {
+    "volume_fraction": 0.875,
+    "delta_min_m": 0.5000000000000001,
+    "D_max_t1s": 299792457.99999994
+   },
+   {
+    "volume_fraction": 1.0,
+    "delta_min_m": 1.0,
+    "D_max_t1s": 149896229.0
+   }
+  ],
+  "note": "Nodes hugging the wall (shell of thickness delta) evade the cavity crossing; only the envelope transit then binds (OQ-88, unproved). The PR04.1 latency bound is a central-node / volume-filling statement; the mass bound applies to the whole configuration.",
+  "sufficiency": "Both constraints are necessary only. Existence needs an explicit static solution (E74, E86 stiff family) and stability (part D), neither implied by the inequalities."
+ },
+ "A_round_trip_D1e10_min": 1.1118803173271734,
+ "B_volume": {
+  "Mp_min_kg": 1.0962418494291248e+28,
+  "rows": {
+   "water": {
+    "rho_max": 1000.0,
+    "V_min_m3": 1.0962418494291248e+25,
+    "equivalent_radius_m": 137807415.98181897
+   },
+   "iron": {
+    "rho_max": 7870.0,
+    "V_min_m3": 1.3929375469239196e+24,
+    "equivalent_radius_m": 69281031.52188466
+   },
+   "osmium": {
+    "rho_max": 22600.0,
+    "V_min_m3": 4.8506276523412604e+23,
+    "equivalent_radius_m": 48741973.54705471
+   },
+   "white dwarf (1e9)": {
+    "rho_max": 1000000000.0,
+    "V_min_m3": 1.096241849429125e+19,
+    "equivalent_radius_m": 1378074.15981819
+   },
+   "nuclear (2.3e17)": {
+    "rho_max": 2.3e+17,
+    "V_min_m3": 47662689105.61412,
+    "equivalent_radius_m": 2249.209853140278
+   }
+  },
+  "note": "Proper volume (Int sqrt(g_rr) dV_flat), not coordinate volume; necessary only."
+ },
+ "C_strength": {
+  "rows": [
+   {
+    "eps": 0.001,
+    "xmax_found": 0.007987938374432277,
+    "andreasson_type": 0.011892857566331516,
+    "coef_rigorous_given_xmax": 1.0050220753280055,
+    "note": "closed configurations (|z_end| < 1e-3 eps); search value is a lower estimate of the true sup"
+   },
+   {
+    "eps": 0.01,
+    "xmax_found": 0.07388066839442672,
+    "andreasson_type": 0.11000355998576017,
+    "coef_rigorous_given_xmax": 1.0495131849320858,
+    "note": "closed configurations (|z_end| < 1e-3 eps); search value is a lower estimate of the true sup"
+   },
+   {
+    "eps": 0.03,
+    "xmax_found": 0.19862680210647743,
+    "andreasson_type": 0.2818155702384372,
+    "coef_rigorous_given_xmax": 1.1505879412195938,
+    "note": "closed configurations (|z_end| < 1e-3 eps); search value is a lower estimate of the true sup"
+   },
+   {
+    "eps": 0.1,
+    "xmax_found": 0.4174813579610954,
+    "andreasson_type": 0.609375,
+    "coef_rigorous_given_xmax": 1.4412448583213344,
+    "note": "closed configurations (|z_end| < 1e-3 eps); search value is a lower estimate of the true sup"
+   },
+   {
+    "eps": 0.3,
+    "xmax_found": 0.5445878537860172,
+    "andreasson_type": 0.8724489795918366,
+    "coef_rigorous_given_xmax": 1.9263759498649833,
+    "note": "closed configurations (|z_end| < 1e-3 eps); search value is a lower estimate of the true sup"
+   },
+   {
+    "eps": 1.0,
+    "xmax_found": 0.860236845140467,
+    "andreasson_type": 0.9795918367346939,
+    "coef_rigorous_given_xmax": 5.349751977895333,
+    "note": "closed configurations (|z_end| < 1e-3 eps); search value is a lower estimate of the true sup"
+   }
+  ],
+  "lemma_i": "ln D <= (1+eps)/sqrt(1-x_max) Int dM_p/r (since (u+z)/(1-x) <= (1+eps) u/((1-x)) and 1/sqrt(1-x) <= 1/sqrt(1-x_max))",
+  "lemma_ii": "ln(R_out/R_c) >= 2(1-x_max) ln D/((1+eps) x_max) - 1",
+  "materials": {
+   "steel": 1.4137866023552967e-12,
+   "carbon nanotube (1e11 Pa, 1300 kg/m3)": 8.558846585027835e-10,
+   "nuclear matter (~0.1-0.3)": 0.2
+  }
+ },
+ "C_extent_D1e10": {
+  "nuclear eps=0.2": {
+   "eps": 0.2,
+   "x_max_assumed": 0.7933884297520661,
+   "log10_Rout_over_Rc_min": 3.9059832958745253,
+   "coef": 2.64
+  },
+  "eps=0.01": {
+   "eps": 0.01,
+   "x_max_assumed": 0.11000355998576017,
+   "log10_Rout_over_Rc_min": 159.7759012949558,
+   "coef": 1.0706000000000002
+  },
+  "CNT": {
+   "eps": 8.558846585027835e-10,
+   "x_max_assumed": 1.027061580227695e-08,
+   "log10_Rout_over_Rc_min": 1947302884.0759094,
+   "coef": 1.0000000059911927
+  }
+ },
+ "D_stability": {
+  "eos": "p = rho - rho_s",
+  "n_models": 400,
+  "first_mass_max": {
+   "pc": 2.0219220618983536,
+   "M": 0.08512793213466342,
+   "lnD": 1.4244550609201878,
+   "ratio_CL127": 0.6363907733480586,
+   "compactness": 0.7079241083285133
+  },
+  "n_extrema": 5,
+  "extrema_pc": [
+   2.0219220618983536,
+   136.56466567946097,
+   4889.034001561443,
+   185425.91299878503,
+   6638273.442923075
+  ],
+  "pulsation_checks": [
+   {
+    "pc": 0.20102873757128856,
+    "zero_mode_nodes": 0
+   },
+   {
+    "pc": 1.515134292476053,
+    "zero_mode_nodes": 0
+   },
+   {
+    "pc": 2.698222094696536,
+    "zero_mode_nodes": 0
+   },
+   {
+    "pc": 64.4946677103762,
+    "zero_mode_nodes": 1
+   },
+   {
+    "pc": 1000000.0,
+    "zero_mode_nodes": 4
+   }
+  ],
+  "family_sample": [
+   {
+    "pc": 0.01,
+    "M": 0.0012854077493759447,
+    "lnD": 0.02935737763678664
+   },
+   {
+    "pc": 0.042322022723792756,
+    "M": 0.00902619140930064,
+    "lnD": 0.11634958887427545
+   },
+   {
+    "pc": 0.1791153607433231,
+    "M": 0.03936498110355244,
+    "lnD": 0.3931075700633412
+   },
+   {
+    "pc": 0.7580524367559262,
+    "M": 0.07755202491990403,
+    "lnD": 0.9567922304339722
+   },
+   {
+    "pc": 3.2082312454210773,
+    "M": 0.08397842625005361,
+    "lnD": 1.643462009533991
+   },
+   {
+    "pc": 13.577883567189277,
+    "M": 0.07324605978807443,
+    "lnD": 2.2953912109665366
+   },
+   {
+    "pc": 57.46434968715974,
+    "M": 0.06499837011904464,
+    "lnD": 2.9375269329042624
+   },
+   {
+    "pc": 243.2007513267945,
+    "M": 0.06416085832233782,
+    "lnD": 3.6283111184155725
+   },
+   {
+    "pc": 1029.2747724096077,
+    "M": 0.066153841614352,
+    "lnD": 4.357123852670511
+   },
+   {
+    "pc": 4356.099030694608,
+    "M": 0.06693690750647734,
+    "lnD": 5.087093006908547
+   },
+   {
+    "pc": 18435.89221641486,
+    "M": 0.06670528818235903,
+    "lnD": 5.80909807137852
+   },
+   {
+    "pc": 78024.42493165044,
+    "M": 0.06645151275530921,
+    "lnD": 6.52859516502833
+   },
+   {
+    "pc": 330215.14849681756,
+    "M": 0.0664274635692278,
+    "lnD": 7.24921431114673
+   },
+   {
+    "pc": 1397537.3018422925,
+    "M": 0.06648013477694427,
+    "lnD": 7.970785024778701
+   },
+   {
+    "pc": 5914660.544591733,
+    "M": 0.06650154494980369,
+    "lnD": 8.692378860372093
+   },
+   {
+    "pc": 25032039.797173202,
+    "M": 0.06649387979978201,
+    "lnD": 9.413734882821027
+   }
+  ],
+  "verdict": "Radial stability (turning-point criterion, adiabatic perturbations obeying the same EOS) is lost at the first mass maximum; the stable branch reaches only the lnD and CL-127 ratio listed. Configurations approaching the sharp ratio (rho_c/rho_s -> inf) lie beyond many extrema and have many unstable radial modes.",
+  "limits": "Isotropic stiff fluid only. Non-radial modes, anisotropic/elastic/collisionless/tension matter (E74) need constitutive laws for perturbations and were not analysed; stability is NOT inferred from the DEC."
+ }
+}
