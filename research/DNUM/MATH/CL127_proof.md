@@ -82,7 +82,7 @@ independent of z (E86 B, exact). Since dx = u ds + O(ds) across the layer, Φ_ou
 
 ## 7 Sharpness
 
-The integrand Ġ vanishes only at x = ½, z = u = v = ½, the self-similar stiff state (p_r = p_t = ρ, 8πr²ρ = ½), on which L = 0. The causal isotropic equation of state p = ρ − ρ_s (sound speed c, DEC, finite surface) realises the approach: as ρ_c/ρ_s → ∞ the interior follows the stiff plateau over ~½ ln(ρ_c/ρ_s) e-folds and ln D/(2√2 K_p) → 1 (0.399, 0.761, 0.872, 0.913, 0.934, 0.947, 0.955, 0.961, 0.966 for ρ_c/ρ_s = 10⁻¹…10¹⁵; regular centre; E86 E). Hence **2√2 is the optimal constant** for the weighted-radius inequality. These near-sharp stars lie far beyond the first maximum of M(ρ_c) and are radially unstable (E88 D). The cavity-radius consequence is not sharp: the inf of M_p/(R_c ln D) is open (OQ-89, E87). The weak-field limit gives 0.904.
+The integrand Ġ vanishes only at x = ½, z = u = v = ½, the self-similar stiff state (p_r = p_t = ρ, 8πr²ρ = ½), on which L = 0. The causal isotropic equation of state p = ρ − ρ_s (sound speed c, DEC, finite surface) realises the approach: as ρ_c/ρ_s → ∞ the interior follows the stiff plateau over ~½ ln(ρ_c/ρ_s) e-folds and ln D/(2√2 K_p) → 1 (0.399, 0.761, 0.872, 0.913, 0.934, 0.947, 0.955, 0.961, 0.966 for ρ_c/ρ_s = 10⁻¹…10¹⁵; regular centre; E86 E). Hence **2√2 is the optimal constant** for the weighted-radius inequality. These near-sharp stars lie far beyond the first maximum of M(ρ_c) and are radially unstable (E88 D). The cavity-radius consequence is not sharp: κ := inf M_p/(R_c ln D) satisfies 0.354 ≤ κ ≤ 0.570 (smallest DEC-admissible full-GR configuration found, ln D = 1.56); the weak-field limit is 0.904; κ itself is open (OQ-89, E87).
 
 ## 8 Remarks and status
 
