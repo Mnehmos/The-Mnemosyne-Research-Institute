@@ -287,3 +287,15 @@ recoil repayment, is not modelled.
 **OQ-92 · Stable-branch constant**: what is sup ln D/(2√2K_p) over radially stable DEC configurations (≥ 0.636 from the stiff family)?
 
 **OQ-93 · Survey validation of attribution (E90)**: test the synthetic natural classes against real WISE/IRAS/Gaia catalogues (requires authorisation and network access).
+
+### Updates 2026-12-06 (CP20)
+- **OQ-88** (envelope transit): proved within the constant-compactness family (E96 D); general case open.
+- **OQ-89**: 0.354 ≤ κ_DEC ≤ 0.497 (single DEC shell, E94); κ_stable(single causal shells) = 0.652 (E95).
+- **OQ-91**: stiff-family modes resolved (E95 A2); collisionless orbit stability C < 2/3; non-radial, elastic, formation still open.
+- **OQ-92** (stable-branch constant): ≥ 0.636 (stiff family); single causal-stable shells reach weighted ratio 0.543.
+
+**OQ-94 · Multi-shell and hybrid κ_DEC**: does any configuration beat the single DEC shell (κ = 0.497 at D = 5), e.g. shells plus smooth matter or many-shell towers at large ln D?
+
+**OQ-95 · Starved supermassive sinks**: can a supermassive host be enclosed and starved while its energy source is maintained, and what is the residual "dark nucleus" signature against natural RIAF populations?
+
+**OQ-96 · Inner-extremal interiors**: do κ₋ = 0 regular interiors permit a finite perturbation transfer operator from parent to child core?

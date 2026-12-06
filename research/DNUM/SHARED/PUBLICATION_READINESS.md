@@ -101,3 +101,8 @@ user's authorisation (Directive 12, item 3).
 - Blocking items before any draft is considered submittable: full-text prior art (Visser 2003, Ivanov 2002, Andréasson 2006/2008, Karageorgis & Stalker 2008) — still blocked by the network policy; κ (OQ-89) can be stated only as bounds.
 - E89–E92: model-dependent / negative results; supporting material only.
 - **No submission without explicit authorisation.**
+
+### CP20 (2026-12-06)
+- P02 private draft v0.1 (`PREPRINTS/P02/P02_draft_v0.1_PRIVATE.md`): surface layers now exact via Israel conditions; κ bracket 0.354–0.497; stability-restricted shell class. Still blocked on full-text prior art and human proof check.
+- E97–E101: model-dependent or bounding results; the enclosure sink bound (CL-152) and NEC criterion (CL-153) may merit short notes after prior-art review.
+- **No submission without explicit authorisation.**

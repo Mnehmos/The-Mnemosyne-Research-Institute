@@ -96,3 +96,6 @@ re-checked (do not cite until checked) · ❌ not found.
 | L71 | Visser 2003 (gr-qc/0306038): bounds on central redshift of static stars; Buchdahl 1959; Ivanov 2002; Andréasson 2006 — no 2√2 proper-mass bound found | CL-127-PROVED novelty | E83 | ⚠️ search snippets; unread |
 | L72 | Dressed-metric LQC perturbations with massless scalar (V = 0): scalar Mukhanov–Sasaki potential reduces to a″/a form | CL-144 model assumption | E92 | ⚠️ snippet; unread |
 | L73 | Andréasson-type bound under |p| ≤ ερ: 2m/r ≤ 1 − 1/(1+6ε)²-type scaling | CL-140 comparison | E88 C | ⚠️ from memory of the form; unverified |
+| L74 | Brady–Louko–Poisson 1991 thin-shell stability (β² criteria) | CL-147 | E95 | ⚠️ from memory; unread |
+| L75 | Frolov–Markov–Mukhanov 1989/90 limiting-curvature interiors; Hayward 2006; Borde 1997; Carballo-Rubio et al. (mass inflation in regular BHs) | CL-153 | E101 | ⚠️ from memory; unread |
+| L76 | Black holes as cold reservoirs / Landauer at T_H | E91-SCOPE | E99 | ⚠️ likely prior art; unread |

@@ -100,3 +100,6 @@
 | 2026-12-06 | USER | DNUM Principal Research Checkpoint 04 + Verification Order 04 received; archived `PRINCIPAL/DNUM-Principal-Research-Checkpoint-04.md` |
 | 2026-12-06 | CLAUDE | E86–E92; standalone proof `MATH/CL127_proof.md`; OQ-90 closed; κ bounds 0.354–0.570; E85 latency erratum; collocation failure recorded; 13 tests (146/146); C19 audit; CL-134–144; OQ-92–93 opened |
 | 2026-12-06 | CLAUDE | CLAUDE-DNUM Checkpoint 19 published (no submission) |
+| 2026-12-06 | USER | DNUM Principal Research Checkpoint 05 + Verification Order 05 received; archived `PRINCIPAL/DNUM-Principal-Research-Checkpoint-05.md` |
+| 2026-12-06 | CLAUDE | E93–E101; CL-145–153; errata E88-LBL, E91-SCOPE; κ_DEC ≤ 0.497; enclosure sink bound; P02 draft v0.1; C20 audit; OQ-94–96 opened |
+| 2026-12-06 | CLAUDE | CLAUDE-DNUM Checkpoint 20 published (no submission) |

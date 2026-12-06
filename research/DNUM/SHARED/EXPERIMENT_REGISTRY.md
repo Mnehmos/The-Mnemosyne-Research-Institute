@@ -148,3 +148,13 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E91 | Relativistic computing beyond equilibrium baths | `CLAUDE/EXPERIMENTS/E91_relativistic_computing_nonequilibrium.py` | — | `DATA/E91_relativistic_computing_nonequilibrium.json` | complete |
 | E92 | Perturbation transfer through an effective LQC bounce | `CLAUDE/EXPERIMENTS/E92_bounce_perturbation_transfer.py` | — | `DATA/E92_bounce_perturbation_transfer.json` | complete |
 | T-CP19 | Regression tests for E86–E92 (13 new) | `TESTS/test_cp19_regressions.py` | — | — | 146/146 pass |
+| E93 | Israel-junction derivation of the CL-127 surface-layer jump; classification of proof ingredients | `CLAUDE/EXPERIMENTS/E93_israel_junction_certificate.py` | — | `DATA/E93_israel_junction_certificate.json` | complete |
+| E94 | κ_DEC from single shells and shell towers | `CLAUDE/EXPERIMENTS/E94_kappa_shell_towers.py` | — | `DATA/E94_kappa_shell_towers.json` | complete |
+| E95 | Stability-restricted classes: stiff-family zero modes and Sturm count, causal thin-shell stability, Einstein-cluster orbits | `CLAUDE/EXPERIMENTS/E95_stability_restricted_classes.py` | — | `DATA/E95_stability_restricted_classes.json` | complete |
+| E96 | Strength-limited structures: PR05.2, wall layer, general inequality, natural comparison, family transit | `CLAUDE/EXPERIMENTS/E96_strength_limited_structures.py` | — | `DATA/E96_strength_limited_structures.json` | complete |
+| E97 | Replacement-adjusted lifecycle optimizer (per-draw totals, copula, Weibull, repair, recycling energy) | `CLAUDE/EXPERIMENTS/E97_replacement_adjusted_lifecycle.py` | — | `DATA/E97_replacement_adjusted_lifecycle.json` | complete |
+| E98 | Continuous host mass 1–1e11 M☉: enclosure sink bound, ray-traced capture, engineering, observability | `CLAUDE/EXPERIMENTS/E98_host_mass_entropy_sinks.py` | — | `DATA/E98_host_mass_entropy_sinks.json` | complete |
+| E99 | Computing: E91 scope audit, horizon-terminated channels, leakage and depth limits | `CLAUDE/EXPERIMENTS/E99_horizon_channels_computing.py` | — | `DATA/E99_horizon_channels_computing.json` | complete |
+| E100 | Transfer operators (det T = 1) and identifiability across five bounce models | `CLAUDE/EXPERIMENTS/E100_transfer_operators_identifiability.py` | — | `DATA/E100_transfer_operators_identifiability.json` | complete |
+| E101 | Parent–child geometry: NEC criterion, FMM matching, Hayward inner horizon, inheritance count | `CLAUDE/EXPERIMENTS/E101_parent_child_geometry.py` | — | `DATA/E101_parent_child_geometry.json` | complete |
+| T-CP20 | Regression tests for E93–E101 (10 new) | `TESTS/test_cp20_regressions.py` | — | — | see CP20 |

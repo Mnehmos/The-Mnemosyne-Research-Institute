@@ -82,3 +82,11 @@ not be shown in the mobile app. This needs the user's action in the environment 
 |---|---|---|---|
 | 38 | Full texts: Visser 2003, Ivanov 2002, Andréasson 2006/2008, Karageorgis & Stalker 2008 | Verification Order 04 item 1/10 novelty | Blocked: arxiv.org DNS refused by the network policy; environment change request could not be shown in the mobile app (retry from claude.ai on a computer) |
 | 39 | Real survey catalogues (WISE, IRAS, Gaia) | E90 validation (OQ-93) | Open; requires authorisation |
+
+## CP20 additions (2026-12-06)
+| # | Item | Why | Status |
+|---|---|---|---|
+| 40 | Brady, Louko & Poisson 1991; Ishak & Lake 2002 (thin-shell stability) | Compare E95 B β²_crit | Blocked (arXiv) |
+| 41 | Frolov, Markov & Mukhanov 1989/1990; Hayward 2006; Borde 1997; Carballo-Rubio et al. 2018/2022 | E101 | Blocked (arXiv) |
+| 42 | Black-hole-as-cold-reservoir computing literature (e.g. Bekenstein; Opatrný et al.) | E99 novelty | Blocked |
+| 43 | Friedman, Ipser & Sorkin 1988 (turning-point theorem) | E95 A | Blocked |

@@ -83,3 +83,6 @@ value × tractability, ranked 1 (highest) to 3. "Result" cites the experiment th
 | OQ-89 | Bounds 0.354 ≤ κ ≤ 0.570 (E87); open |
 | OQ-90 | Closed (E86, CL-135) |
 | OQ-91 | Stiff-family radial stability (E88); rest open → OQ-92 |
+| OQ-88 | Family proof (E96 D) |
+| OQ-89 | 0.354–0.497 (E94) |
+| OQ-91 | Stiff modes resolved; shells; clusters (E95) |
