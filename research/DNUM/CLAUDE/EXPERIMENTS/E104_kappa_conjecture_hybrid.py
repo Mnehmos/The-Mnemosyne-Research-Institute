@@ -114,6 +114,8 @@ def evaluate(p, family="free", rtol=1e-8, detail=False):
             if cnt[0] > RHS_BUDGET:
                 raise _Budget()
             return [u - x, 2 * v - (u + z) * (x + z) / (2 * one), (x + z) / (2 * one), 0.5 * u * np.exp(s) / np.sqrt(one)]
+        # SEARCH RESTRICTION (PRS08 wording): x >= 0.9995 terminates the evaluation as UNRESOLVED, not inadmissible;
+        # the band 0.9995 <= x < 1 was never explored by runs 1-3.
         hit = lambda s, y: 0.9995 - y[0]; hit.terminal = True
         try:
             sol = solve_ivp(rhs, (0, S), [x1, z1, 0.0, 0.0], rtol=rtol, atol=1e-12, events=hit, max_step=S / 200)

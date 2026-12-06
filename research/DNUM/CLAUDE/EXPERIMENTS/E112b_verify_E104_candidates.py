@@ -11,6 +11,9 @@ only if ALL hold:
   (v)   kappa < 4/(5 ln 5) - 1e-6.
 Anything else is classified as a numerical artefact or as "no counterexample".
 Output: DATA/E112b_verify_E104_candidates.json
+Wording erratum (2026-12-06, PRS08): a configuration that exceeds the step budget or reaches x >= 0.9995 is UNRESOLVED, not
+inadmissible. The x >= 0.9995 event is a SEARCH RESTRICTION of E104/E112b (the band 0.9995 <= x < 1 was never explored).
+No row of the published output carries this verdict, so no result changes.
 """
 import json, os, platform
 import numpy as np
@@ -78,7 +81,7 @@ def check(p, family, k_e104, x_plus_claimed=None):
         if sol is None:
             r["verdict"] = "re-integration exceeded rhs budget (both integrators): unresolved"; return r
         if sol.status != 0:
-            r["verdict"] = "re-integration failed or near-horizon (x >= 0.9995): inadmissible"; return r
+            r["verdict"] = "re-integration failed or near-horizon (x >= 0.9995): UNRESOLVED (not shown inadmissible; PRS08)"; return r
         for s in np.linspace(0, S, 3201):
             x, z = sol.sol(s)[:2]; u, v = mats(s, x, z)
             grid_min["u_minus_absz"] = min(grid_min["u_minus_absz"], u - abs(z))

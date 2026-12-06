@@ -210,6 +210,11 @@ Hence 1/(2√2) ≤ κ ≤ 4/(5 ln 5). The conjecture κ = 4/(5 ln 5) (proposed 
 (numerical, triple-checked; `MATH/kappa_DEC_counterexample.md`): an inner pressure-dominated layer held by a thin anisotropic
 envelope with p_t ≈ ρ and a second layer gives κ = 0.494524 with every DEC margin ≥ 4×10⁻⁴ (0.494202 at saturation), so
 1/(2√2) ≤ κ ≤ 0.494202. The exact value is open.
+(CP23 update.) A closed-form constant-compactness envelope (principal's construction, independently verified) gives an
+interval-certified κ = 0.4950723 (`MATH/kappa_DEC_closed_form_counterexample.md`). A three-layer version gives an
+interval-certified 0.4941679 at saturation and 0.4943742 strictly inside, so 1/(2√2) ≤ κ ≤ 0.4941679. No barotropic causal fluid
+realises any of these profiles (dp_r/dρ up to 4); whether a causal anisotropic material can is open. Prior art on maximum
+redshift of anisotropic spheres (Bondi 1964 and successors) has not been read.
 
 *Shell towers (proved).* For a layer between two vacua the surface DEC is equivalent to q₋q₊ ≥ 1/5. For any finite tower of
 vacuum-separated DEC layers around the cavity, M_p ≥ (4/(5 ln 5)) R_c ln D, with equality only for the single saturated layer

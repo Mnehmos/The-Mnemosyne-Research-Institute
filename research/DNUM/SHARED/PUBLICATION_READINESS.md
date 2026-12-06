@@ -112,3 +112,4 @@ user's authorisation (Directive 12, item 3).
 - E102/E103 results (CL-154–157) are model-level; possible short note only after prior-art review (L76, L80).
 - **No submission without explicit authorisation. P01 and P02 private.**
 - (CP22, 2026-12-06) κ_DEC counterexample (CL-166) is numerical, triple-checked; before any write-up it needs an interval-validated certificate, a literature search on optimal DEC redshift bounds, and independent human review. P02 §10 updated. **No submission without explicit authorisation. P01 and P02 private.**
+- (CP23, 2026-12-06) Closed-form counterexample interval-verified (CL-167), but: Bondi-line prior art unread (L82, MS 51), causal-material question open (OQ-102, CL-169), stability untested (E113a), no independent human review. PRS08 §VIII's suggested title is not adopted. **No submission without explicit authorisation. P01 and P02 private.**

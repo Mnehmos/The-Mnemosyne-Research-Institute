@@ -97,3 +97,4 @@ not be shown in the mobile app. This needs the user's action in the environment 
 | 48 | Radiation-energy densities in galactic nuclei (observational) | E102 E environment | Blocked |
 | 49 | Semiclassical instability of inner-extremal regular black holes, incl. a 2026 paper on dynamical geometries (principal-supplied, PRS07 §I.09; citations not transmitted) | E110 / E120 / CL-163 | Requested: exact references |
 | 50 | GRMHD BZ/MAD coefficients: BZ k and f(w) (Tchekhovskoy, Narayan & McKinney 2010), phi_MAD ~ 50 and eta (Tchekhovskoy et al. 2011), MAD spin-down s(a) and a_eq (Narayan et al. 2022; Lowell et al.) | E117 | Blocked (arXiv); values recalled |
+| 51 | Bondi 1964 *Massive spheres in general relativity* (Proc. R. Soc. A); maximum surface redshift of anisotropic spheres (e.g. Ivanov 2002, PRD) and successors | CL-166/167/168 novelty; PRS08 §VIII | Requested (principal-flagged); citations from memory |

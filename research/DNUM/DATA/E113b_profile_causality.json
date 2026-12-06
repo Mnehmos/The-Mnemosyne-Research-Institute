@@ -1,0 +1,36 @@
+{
+ "experiment": "E113b-first-pass",
+ "rows": [
+  {
+   "case": "PRS08 closed form (x=0.889, z0=0.44, S=0.087, lam=0.99)",
+   "cr2_min": 1.5403083796053039,
+   "cr2_max": 3.9796515976043536,
+   "ct2_min": 0.99,
+   "ct2_max": 0.99,
+   "fraction_of_envelope_cr2_outside_0_1": 1.0,
+   "fraction_ct2_outside_0_1": 0.0,
+   "flag_non_causal_barotropic": true
+  },
+  {
+   "case": "E112e saturated optimum (lam=1)",
+   "cr2_min": 1.4940609681474792,
+   "cr2_max": 4.0126856204692665,
+   "ct2_min": 1.0,
+   "ct2_max": 1.0,
+   "fraction_of_envelope_cr2_outside_0_1": 1.0,
+   "fraction_ct2_outside_0_1": 0.0,
+   "flag_non_causal_barotropic": true
+  },
+  {
+   "case": "E112c strict-interior certificate (E104 free seed 3, backed off)",
+   "cr2_min": -211.0077426976505,
+   "cr2_max": 576.5710103731292,
+   "ct2_min": -5.406841286395499,
+   "ct2_max": 3.3358815465822533,
+   "fraction_of_envelope_cr2_outside_0_1": 0.6283429142714322,
+   "fraction_ct2_outside_0_1": 0.08872781804548863,
+   "flag_non_causal_barotropic": true
+  }
+ ],
+ "note": "profile-gradient speeds; equal to adiabatic speeds only for a barotropic single-component EOS (see docstring)"
+}

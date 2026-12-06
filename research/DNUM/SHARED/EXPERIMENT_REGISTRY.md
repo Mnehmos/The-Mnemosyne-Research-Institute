@@ -176,3 +176,9 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | T-CP22 | Regression tests for E107 v2, E112b, E117, E104 tension, κ certificate | `TESTS/test_cp22_regressions.py` | — | — | 5 pass; suite 172 |
 | E104 run 3 | Hybrid search with Filippov tension rule, eval budget, per-job saves | `CLAUDE/EXPERIMENTS/E104_kappa_conjecture_hybrid.py` | — | `DATA/E104_partial_run3.jsonl`, `DATA/E104_kappa_conjecture_hybrid.json` | complete: 4 verified counterexamples (free, pressure) |
 | E112c | Einstein-tensor (metric-level) re-check of E104 counterexamples + strict-interior certificate | `CLAUDE/EXPERIMENTS/E112c_einstein_tensor_check.py` | — | `DATA/E112c_einstein_tensor_check.json` | complete: confirmed |
+| E112d | Independent verification of principal's closed-form constant-compactness counterexample (sympy, Einstein tensor, interval arithmetic) | `CLAUDE/EXPERIMENTS/E112d_closed_form_counterexample.py` | — | `DATA/E112d_closed_form_counterexample.json` | complete: VERIFIED |
+| E112e/f | Optimisation of constant-compactness family, 1–3 layers, with interval certificates | `CLAUDE/EXPERIMENTS/E112ef_constant_compactness_layers.py` | — | `DATA/E112ef_constant_compactness_layers.json` | complete: n = 3 improves |
+| E112e-sat | Exact saturated one-layer optimum (40 digits, Hessian) | `CLAUDE/EXPERIMENTS/E112e_saturated_limit.py` | — | `DATA/E112e_saturated_limit.json` | complete |
+| E112f-ext | Seeds 4–11 for n = 3, 4 layers (convergence check) | `CLAUDE/EXPERIMENTS/E112f_extended_seeds.py` | — | `DATA/E112f_extended_seeds.json` | complete: multimodal, not converged |
+| E113b | Profile-gradient sound-speed (barotropic causality) diagnostic of counterexamples | `CLAUDE/EXPERIMENTS/E113b_profile_causality.py` | — | `DATA/E113b_profile_causality.json` | first pass: flagged |
+| T-CP23 | Regression tests E112d/e/f, E113b | `TESTS/test_cp23_regressions.py` | — | — | 5 pass; suite 177 |
