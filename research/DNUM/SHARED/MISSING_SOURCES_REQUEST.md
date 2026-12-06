@@ -64,3 +64,9 @@ not be shown in the mobile app. This needs the user's action in the environment 
 |---|---|---|---|
 | 34 | Lemos & Zaslavskii 2020 (2004.06117) full text; quasiblack-hole papers (Lemos & Zaslavskii 2007–2011, recalled) | Prior art for CL-114 and PR01; check whether CL-124-type bounds exist | Blocked (HTTP 000) |
 | 30 (repeat) | Directive 14 Addendum D content | still not received | Open |
+
+## CP17 additions (2026-12-06)
+| # | Item | Why | Status |
+|---|---|---|---|
+| 35 | Andréasson 2006 (gr-qc/0605097); Ivanov 2002 (gr-qc/0201090) full texts | Prior art for thin-shell DEC bound and DEC redshift bounds (CL-126, CL-127) | Blocked (HTTP 000) |
+| 30 (repeat) | Directive 14 Addendum D content | still not received | Open |

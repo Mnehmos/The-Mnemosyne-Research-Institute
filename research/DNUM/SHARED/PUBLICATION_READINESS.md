@@ -86,3 +86,7 @@ user's authorisation (Directive 12, item 3).
 ### CP16 (2026-12-05)
 - Mass–redshift paper: CL-114 is prior art (Lemos & Zaslavskii pits); any manuscript must centre on the matter-class map plus a proved proper-resource bound (OQ-83), not on the ADM-mass bound alone.
 - **No submission without explicit authorisation.**
+
+### CP17 (2026-12-06)
+- Resource-bound note: PR02.1 identity is standard structure; PR02.2/PR02.3 bounds are correct but not sharp. A publishable result needs a proof of CL-127 (OQ-87) or an equivalent C_max-free proper-mass bound.
+- **No submission without explicit authorisation.**

@@ -91,3 +91,6 @@
 | 2026-12-05 | USER | DNUM Principal Research Checkpoint 01 (new principal lineage) received; archived `PRINCIPAL/DNUM-Principal-Research-Checkpoint-01.md` |
 | 2026-12-05 | CLAUDE | E81 verification of PR01; 6 tests (119/119); C16 audit; CL-114 reclassified as related prior art (Lemos & Zaslavskii 2020); PR01 widget label and accretion fuel row corrected |
 | 2026-12-05 | CLAUDE | CLAUDE-DNUM Checkpoint 16 published (no submission) |
+| 2026-12-06 | USER | DNUM Principal Research Checkpoint 02 + Verification Order 02 received; archived `PRINCIPAL/DNUM-Principal-Research-Checkpoint-02.md` |
+| 2026-12-06 | CLAUDE | E82 verification of PR02; 7 tests (126/126); C17 audit; CL-126–129; CL-125 relabelled (0.304 escaping vs 0.321 binding); erratum CP16-MSG-ERR (signal time 1.536e-7 s, PDF correct) |
+| 2026-12-06 | CLAUDE | CLAUDE-DNUM Checkpoint 17 published (no submission) |

@@ -134,3 +134,5 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | T-CP15 | Regression tests for E74–E80 (18 new) | `TESTS/test_cp15_regressions.py` | — | — | 113/113 pass |
 | E81 | Verification of Principal Research Checkpoint 01: envelope identities, signal time, E74 proper mass, extent-free inequality, industry numbers | `CLAUDE/EXPERIMENTS/E81_principal_PR01_verification.py` | — | `DATA/E81_principal_PR01_verification.json` | complete |
 | T-CP16 | Regression tests for E81 (6 new) | `TESTS/test_cp16_regressions.py` | — | — | 119/119 pass |
+| E82 | Verification of Principal Research Checkpoint 02: exact redshift identity, thin shells, proper-mass and W bounds, CL-127 search, cavity access, corrections | `CLAUDE/EXPERIMENTS/E82_principal_PR02_verification.py` | — | `DATA/E82_principal_PR02_verification.json` | complete |
+| T-CP17 | Regression tests for E82 (7 new) | `TESTS/test_cp17_regressions.py` | — | — | 126/126 pass |

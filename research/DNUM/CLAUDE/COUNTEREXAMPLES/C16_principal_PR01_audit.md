@@ -33,3 +33,6 @@ Experiment: E81. Literature: one web search (snippet level); arXiv still HTTP 00
 | CL-114 (no ADM bound with tension) | reclassified: closely related prior art (string-fluid pits) |
 | Extent-free inequality ln D ≤ I₁ | conjecture with numerical support (OQ-83) |
 | Industrial comparison | verified arithmetic; accretion row corrected |
+
+## Erratum (2026-12-06, CP17)
+The CP16 chat summary stated 1.54×10⁻⁸ s for the D_env = 10, q = 10, R₁ = 1 m signal time. The correct value is 1.536×10⁻⁷ s, as in the CP16 PDF and E81 JSON (CP16-MSG-ERR). The accretion fuel row is relabelled, not replaced: 2.31×10¹⁷ kg/yr at η = 0.304 (escaping radiation) and 2.19×10¹⁷ at η = 0.321 (ISCO binding) (CL-125-RELABEL).

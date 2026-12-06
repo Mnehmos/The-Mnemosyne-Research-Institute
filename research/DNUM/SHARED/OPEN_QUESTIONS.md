@@ -267,3 +267,10 @@ recoil repayment, is not modelled.
 **OQ-84 · Accessibility cost**: combine signal delay and proper resources into a single access-cost functional for the resource vector 𝓡 (PR01 §6); is there a trade-off bound between ln D, M_proper and round-trip time?
 
 **OQ-85 · Formation cost**: proper mass is rest energy; what binding energy and assembly work does a deep-redshift envelope require (E_assembly vs M_ADM vs M_proper)?
+
+### CP17 updates (2026-12-06) — principal lineage PR02
+**OQ-86 · Meaning of W**: does W = ∫dm/(1−x) = ∫ρ√g_rr dV_proper relate to binding energy, assembly work or optical geometry? Not a conserved charge; no literature name found (snippet level).
+
+**OQ-87 · Prove CL-127**: ln D ≤ 2√2 ∫dM_p/r for static spherical DEC matter around a flat cavity; equality only asymptotically (stiff x = ½ plateau)? A proof settles OQ-83 in its strong form.
+
+**OQ-88 · Envelope transit bound**: is there a general lower bound on the light time across a deep-redshift envelope proportional to D R_c/c (observed 3–70 D R_c/c)?
