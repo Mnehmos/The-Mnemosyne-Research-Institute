@@ -95,3 +95,9 @@ user's authorisation (Directive 12, item 3).
 - CL-127 is now a theorem with an explicit calibration certificate (E83) — a publishable candidate (short note: C_max-free proper-mass bound for extreme redshift). Before any draft: read Visser 2003, Ivanov 2002, Andréasson 2006 in full (blocked); prove embedded thin shells directly (OQ-90).
 - E84/E85 are negative or model-dependent results; suitable only as supporting material.
 - **No submission without explicit authorisation.**
+
+### CP19 (2026-12-06)
+- CL-127 has a standalone proof (`MATH/CL127_proof.md`) verified independently (E86); embedded thin shells closed (OQ-90). Private outline `PREPRINTS/P02/P02_outline_PRIVATE.md`.
+- Blocking items before any draft is considered submittable: full-text prior art (Visser 2003, Ivanov 2002, Andréasson 2006/2008, Karageorgis & Stalker 2008) — still blocked by the network policy; κ (OQ-89) can be stated only as bounds.
+- E89–E92: model-dependent / negative results; supporting material only.
+- **No submission without explicit authorisation.**

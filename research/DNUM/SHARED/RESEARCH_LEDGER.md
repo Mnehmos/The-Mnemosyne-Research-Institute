@@ -97,3 +97,6 @@
 | 2026-12-06 | USER | DNUM Principal Research Checkpoint 03 + Verification Order 03 received; archived `PRINCIPAL/DNUM-Principal-Research-Checkpoint-03.md` |
 | 2026-12-06 | CLAUDE | E83 proves CL-127 (calibration certificate; HJB attempt failed and recorded); E84 matched-throughput audit (no advantage); E85 integrated industrial optimizer (5184 designs, 78 Pareto); 7 tests (133/133); C18 audit; OQ-83 and OQ-87 closed; OQ-89–91 opened |
 | 2026-12-06 | CLAUDE | CLAUDE-DNUM Checkpoint 18 published (no submission) |
+| 2026-12-06 | USER | DNUM Principal Research Checkpoint 04 + Verification Order 04 received; archived `PRINCIPAL/DNUM-Principal-Research-Checkpoint-04.md` |
+| 2026-12-06 | CLAUDE | E86–E92; standalone proof `MATH/CL127_proof.md`; OQ-90 closed; κ bounds 0.354–0.570; E85 latency erratum; collocation failure recorded; 13 tests (146/146); C19 audit; CL-134–144; OQ-92–93 opened |
+| 2026-12-06 | CLAUDE | CLAUDE-DNUM Checkpoint 19 published (no submission) |

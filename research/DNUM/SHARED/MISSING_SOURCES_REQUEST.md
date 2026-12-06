@@ -76,3 +76,9 @@ not be shown in the mobile app. This needs the user's action in the environment 
 |---|---|---|---|
 | 36 | Visser 2003 (gr-qc/0306038) full text | Novelty check for CL-127-PROVED (central-redshift bounds) | Blocked (HTTP 000) |
 | 37 | Real-survey catalogues for concealment validation (WISE/Gaia/IRAS selection functions) | Verification Order 03 item 6 | Open |
+
+## CP19 additions (2026-12-06)
+| # | Item | Why | Status |
+|---|---|---|---|
+| 38 | Full texts: Visser 2003, Ivanov 2002, Andréasson 2006/2008, Karageorgis & Stalker 2008 | Verification Order 04 item 1/10 novelty | Blocked: arxiv.org DNS refused by the network policy; environment change request could not be shown in the mobile app (retry from claude.ai on a computer) |
+| 39 | Real survey catalogues (WISE, IRAS, Gaia) | E90 validation (OQ-93) | Open; requires authorisation |

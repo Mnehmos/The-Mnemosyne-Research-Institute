@@ -80,3 +80,6 @@ value × tractability, ranked 1 (highest) to 3. "Result" cites the experiment th
 | OQ-66 | Still blocked; hot-end artefact found → OQ-72 |
 | OQ-67 | Multi-target crossover ~5e6 (E72) |
 | OQ-68 | Open (relativistic spin → shear); mechanism comparison E73 |
+| OQ-89 | Bounds 0.354 ≤ κ ≤ 0.570 (E87); open |
+| OQ-90 | Closed (E86, CL-135) |
+| OQ-91 | Stiff-family radial stability (E88); rest open → OQ-92 |

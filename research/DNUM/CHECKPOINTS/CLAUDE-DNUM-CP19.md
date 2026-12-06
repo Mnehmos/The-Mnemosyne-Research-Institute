@@ -1,0 +1,12 @@
+# CLAUDE-DNUM Checkpoint 19 · 2026-12-06
+- Input: DNUM Principal Research Checkpoint 04 (proper-resource theorem and industrial architecture) + Verification Order 04, archived in `PRINCIPAL/DNUM-Principal-Research-Checkpoint-04.md`
+- Report: `REPORTS/CLAUDE-DNUM-CP19.md` (sha256 9f9b5036722efa69eee01a7f68565a6c263407ac6ad825c48f9b9d79a7eaa3ce) · PDF `REPORTS/CLAUDE-DNUM_Checkpoint_19.pdf` (sha256 1357db7cf212b309e9e39e3b19227f5e54520d0afd6a171cec0cef103f4343c3), built by `REPORTS/build_cp19_pdf.py`
+- Standalone proof: `MATH/CL127_proof.md` (sha256 622dff6fa776a337ecdf4726b7fe8f13a2cdda3dbfdcb8d63747ce854223fca5)
+- Experiments: E86–E92 (`CLAUDE/EXPERIMENTS/E86_…` to `E92_…`); data `DATA/E86–E92*.json`; figure `FIGURES/CLAUDE-DNUM-CP19_overview.png` (`CLAUDE/EXPERIMENTS/make_figures_cp19.py`)
+- Tests: `TESTS/test_cp19_regressions.py` (13 new; 146/146 pass)
+- Audit: `CLAUDE/COUNTEREXAMPLES/C19_principal_PR04_audit.md`. CL-127 verified independently (interval arithmetic); OQ-90 closed (thin-layer coefficient ≥ 1); 0.354 ≤ κ ≤ 0.570, weak-field 0.904; causal stiff family sharp but radially unstable beyond ratio 0.636; strength bound x_max ≈ 8ε; E85 latency erratum (6.7 ns → 245–304 s); ADAF accretion efficiency 0.012; PR04 lifecycle figures superseded; capture needs ≥ 1e5 K radiators; single-temperature radiators SED-anomalous; no intrinsic deep-computing advantage; bounce transfer scale-selective
+- Failed methods recorded: coarse collocation for OQ-89 (CL-138); E92 first run (a″/a) discarded
+- Claims CL-134–CL-144, E85-LAT; OQ-90 closed; OQ-89, OQ-91 updated; OQ-92–93 opened; prior art L72–L73; missing sources 38–39
+- Not advanced: envelope transit (OQ-88), non-radial/anisotropic/elastic/collisionless stability, formation, real-survey validation, parent–child cosmology
+- Source caveat: arxiv.org refused by the network policy; environment change request could not be shown in the mobile app; novelty not established.
+- No submission made or authorised.

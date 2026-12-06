@@ -276,7 +276,14 @@ recoil repayment, is not modelled.
 **OQ-88 · Envelope transit bound**: is there a general lower bound on the light time across a deep-redshift envelope proportional to D R_c/c (observed 3–70 D R_c/c)?
 
 **OQ-89 · Optimal cavity-radius constant**: what is inf M_p/(R_c ln D) over DEC configurations (proved ≥ 1/(2√2) ≈ 0.354; observed ≥ 1.13)?
+  - *Update 2026-12-06 (E87):* 0.354 ≤ κ ≤ 0.570 (admissible configuration at ln D = 1.56); weak-field limit 0.904. Still open; dependence on ln D unresolved (search weak above ln D ≈ 3).
 
 **OQ-90 · Embedded thin shells**: prove the CL-127 certificate jump condition for DEC shells with matter on both sides directly (currently only as limits of continuous layers).
+  - **CLOSED 2026-12-06 (E86, CL-135):** layer coefficient c = 1 + (√2/2)(1−ν)/√(1−x) ≥ 1, margin ≥ Δx.
 
 **OQ-91 · Stability and formation**: do dynamical stability, causal material response or finite formation resources strengthen CL-127 or its cavity-radius form?
+  - *Update 2026-12-06 (E88):* for the causal stiff family the stable branch ends at ratio 0.636 (first mass maximum). Non-radial, anisotropic, elastic, collisionless, tension-supported stability and formation not advanced.
+
+**OQ-92 · Stable-branch constant**: what is sup ln D/(2√2K_p) over radially stable DEC configurations (≥ 0.636 from the stiff family)?
+
+**OQ-93 · Survey validation of attribution (E90)**: test the synthetic natural classes against real WISE/IRAS/Gaia catalogues (requires authorisation and network access).
