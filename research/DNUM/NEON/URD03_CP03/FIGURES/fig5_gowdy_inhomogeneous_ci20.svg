@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<rect width="960" height="400" fill="#ffffff"/>
+<text x="480.0" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Figure 5 — CI20: 1+1D Polarized Gowdy + Spin-Torsion PDE Inhomogeneous Destabilization (GEH-07)</text>
+<text x="265.0" y="55.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2937">A. Spatial B_reserve(x) Collapse Pockets vs Homogeneous Control</text>
+<rect x="65.0" y="65.0" width="400.0" height="275.0" fill="#f9fafb" stroke="#9ca3af" stroke-width="1"/>
+<line x1="65.0" y1="65.0" x2="65.0" y2="340.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="65.0" y="355.0" text-anchor="middle" font-size="10" fill="#374151">0.0</text>
+<line x1="145.0" y1="65.0" x2="145.0" y2="340.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="145.0" y="355.0" text-anchor="middle" font-size="10" fill="#374151">1.3</text>
+<line x1="225.0" y1="65.0" x2="225.0" y2="340.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="225.0" y="355.0" text-anchor="middle" font-size="10" fill="#374151">2.5</text>
+<line x1="305.0" y1="65.0" x2="305.0" y2="340.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="305.0" y="355.0" text-anchor="middle" font-size="10" fill="#374151">3.8</text>
+<line x1="385.0" y1="65.0" x2="385.0" y2="340.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="385.0" y="355.0" text-anchor="middle" font-size="10" fill="#374151">5.0</text>
+<line x1="465.0" y1="65.0" x2="465.0" y2="340.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="465.0" y="355.0" text-anchor="middle" font-size="10" fill="#374151">6.3</text>
+<line x1="65.0" y1="340.0" x2="465.0" y2="340.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="58.0" y="343.5" text-anchor="end" font-size="10" fill="#374151">-0.5</text>
+<line x1="65.0" y1="285.0" x2="465.0" y2="285.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="58.0" y="288.5" text-anchor="end" font-size="10" fill="#374151">-0.4</text>
+<line x1="65.0" y1="230.0" x2="465.0" y2="230.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="58.0" y="233.5" text-anchor="end" font-size="10" fill="#374151">-0.3</text>
+<line x1="65.0" y1="175.0" x2="465.0" y2="175.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="58.0" y="178.5" text-anchor="end" font-size="10" fill="#374151">-0.2</text>
+<line x1="65.0" y1="120.0" x2="465.0" y2="120.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="58.0" y="123.5" text-anchor="end" font-size="10" fill="#374151">-0.1</text>
+<line x1="65.0" y1="65.0" x2="465.0" y2="65.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="58.0" y="68.5" text-anchor="end" font-size="10" fill="#374151">0.1</text>
+<text x="265.0" y="374.0" text-anchor="middle" font-size="11" font-weight="600" fill="#374151">Spatial coordinate x in [0, 2 pi)</text>
+<text x="21.0" y="202.5" text-anchor="middle" font-size="11" font-weight="600" fill="#374151" transform="rotate(-90 21.0 202.5)">Final local B_reserve(x)</text>
+<line x1="65.0" y1="94.5" x2="465.0" y2="94.5" stroke="#111827" stroke-width="1.2" stroke-dasharray="4,3"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.0" points="65.00,80.96 71.25,80.96 77.50,80.96 83.75,80.96 90.00,80.96 96.25,80.96 102.50,80.96 108.75,80.96 115.00,80.96 121.25,80.96 127.50,80.96 133.75,80.96 140.00,80.96 146.25,80.96 152.50,80.96 158.75,80.96 165.00,80.96 171.25,80.96 177.50,80.96 183.75,80.96 190.00,80.96 196.25,80.96 202.50,80.96 208.75,80.96 215.00,80.96 221.25,80.96 227.50,80.96 233.75,80.96 240.00,80.96 246.25,80.96 252.50,80.96 258.75,80.96 265.00,80.96 271.25,80.96 277.50,80.96 283.75,80.96 290.00,80.96 296.25,80.96 302.50,80.96 308.75,80.96 315.00,80.96 321.25,80.96 327.50,80.96 333.75,80.96 340.00,80.96 346.25,80.96 352.50,80.96 358.75,80.96 365.00,80.96 371.25,80.96 377.50,80.96 383.75,80.96 390.00,80.96 396.25,80.96 402.50,80.96 408.75,80.96 415.00,80.96 421.25,80.96 427.50,80.96 433.75,80.96 440.00,80.96 446.25,80.96 452.50,80.96 458.75,80.96"/>
+<line x1="80" y1="278" x2="98" y2="278" stroke="#059669" stroke-width="2.2"/>
+<text x="103" y="281" font-size="9" fill="#1f2937">delta=0.00 (Homog. Bounce)</text>
+<polyline fill="none" stroke="#d97706" stroke-width="2.0" points="65.00,86.37 71.25,88.79 77.50,88.45 83.75,96.40 90.00,101.95 96.25,98.46 102.50,98.14 108.75,89.16 115.00,79.96 121.25,79.14 127.50,78.52 133.75,76.46 140.00,79.99 146.25,83.47 152.50,79.06 158.75,87.62 165.00,110.12 171.25,83.44 177.50,107.11 183.75,172.46 190.00,86.48 196.25,131.37 202.50,195.16 208.75,84.89 215.00,128.75 221.25,150.70 227.50,82.59 233.75,110.31 240.00,118.67 246.25,80.89 252.50,108.31 258.75,143.93 265.00,76.10 271.25,112.36 277.50,207.56 283.75,89.85 290.00,94.21 296.25,115.52 302.50,82.02 308.75,87.26 315.00,99.94 321.25,78.81 327.50,85.70 333.75,94.34 340.00,76.80 346.25,85.48 352.50,90.43 358.75,75.32 365.00,84.76 371.25,87.28 377.50,75.48 383.75,84.33 390.00,86.27 396.25,77.25 402.50,85.65 408.75,87.47 415.00,79.37 421.25,86.58 427.50,87.10 433.75,79.66 440.00,84.12 446.25,84.65 452.50,81.08 458.75,82.70"/>
+<line x1="80" y1="292" x2="98" y2="292" stroke="#d97706" stroke-width="2.2"/>
+<text x="103" y="295" font-size="9" fill="#1f2937">delta=0.15 (Spike Blowup)</text>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.0" points="65.00,70.47 71.25,70.94 77.50,71.72 83.75,72.40 90.00,73.95 96.25,75.85 102.50,77.48 108.75,80.37 115.00,83.31 121.25,85.75 127.50,89.23 133.75,91.97 140.00,93.70 146.25,95.25 152.50,94.69 158.75,92.79 165.00,91.03 171.25,89.53 177.50,89.27 183.75,89.14 190.00,88.53 196.25,91.46 202.50,98.58 208.75,105.42 215.00,103.12 221.25,100.69 227.50,99.02 233.75,94.74 240.00,92.44 246.25,90.66 252.50,87.85 258.75,86.53 265.00,85.68 271.25,84.54 277.50,84.21 283.75,84.33 290.00,84.41 296.25,84.73 302.50,85.38 308.75,85.85 315.00,86.14 321.25,86.49 327.50,86.42 333.75,86.06 340.00,85.68 346.25,84.93 352.50,84.24 358.75,83.59 365.00,82.62 371.25,81.93 377.50,81.08 383.75,79.80 390.00,78.91 396.25,77.73 402.50,76.22 408.75,75.31 415.00,74.14 421.25,72.88 427.50,72.28 433.75,71.50 440.00,70.82 446.25,70.60 452.50,70.37 458.75,70.36"/>
+<line x1="80" y1="306" x2="98" y2="306" stroke="#dc2626" stroke-width="2.2"/>
+<text x="103" y="309" font-size="9" fill="#1f2937">delta=0.30 (6% Bounce / Pockets)</text>
+<polyline fill="none" stroke="#7f1d1d" stroke-width="2.0" points="65.00,82.88 71.25,81.08 77.50,78.28 83.75,75.44 90.00,73.47 96.25,72.98 102.50,74.30 108.75,77.30 115.00,81.69 121.25,87.13 127.50,93.09 133.75,99.19 140.00,105.03 146.25,110.17 152.50,114.52 158.75,118.27 165.00,122.37 171.25,128.39 177.50,136.63 183.75,144.95 190.00,150.01 196.25,150.36 202.50,146.53 208.75,139.59 215.00,131.02 221.25,121.94 227.50,113.05 233.75,105.01 240.00,98.06 246.25,92.28 252.50,87.78 258.75,84.44 265.00,82.16 271.25,80.88 277.50,80.50 283.75,80.93 290.00,82.10 296.25,83.98 302.50,86.47 308.75,89.42 315.00,92.67 321.25,95.88 327.50,98.67 333.75,100.62 340.00,101.30 346.25,100.49 352.50,98.22 358.75,94.78 365.00,90.67 371.25,86.41 377.50,82.38 383.75,78.84 390.00,75.90 396.25,73.57 402.50,71.88 408.75,70.81 415.00,70.44 421.25,70.80 427.50,71.96 433.75,73.92 440.00,76.51 446.25,79.34 452.50,81.78 458.75,83.12"/>
+<line x1="80" y1="320" x2="98" y2="320" stroke="#7f1d1d" stroke-width="2.2"/>
+<text x="103" y="323" font-size="9" fill="#1f2937">delta=0.65 (0% Bounce)</text>
+<text x="730.0" y="55.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2937">B. Critical Destabilization Threshold (Nx=64 vs Nx=128)</text>
+<rect x="545.0" y="65.0" width="370.0" height="275.0" fill="#f9fafb" stroke="#9ca3af" stroke-width="1"/>
+<line x1="545.0" y1="65.0" x2="545.0" y2="340.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="545.0" y="355.0" text-anchor="middle" font-size="10" fill="#374151">0.0</text>
+<line x1="619.0" y1="65.0" x2="619.0" y2="340.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="619.0" y="355.0" text-anchor="middle" font-size="10" fill="#374151">0.1</text>
+<line x1="693.0" y1="65.0" x2="693.0" y2="340.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="693.0" y="355.0" text-anchor="middle" font-size="10" fill="#374151">0.3</text>
+<line x1="767.0" y1="65.0" x2="767.0" y2="340.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="767.0" y="355.0" text-anchor="middle" font-size="10" fill="#374151">0.4</text>
+<line x1="841.0" y1="65.0" x2="841.0" y2="340.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="841.0" y="355.0" text-anchor="middle" font-size="10" fill="#374151">0.6</text>
+<line x1="915.0" y1="65.0" x2="915.0" y2="340.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="915.0" y="355.0" text-anchor="middle" font-size="10" fill="#374151">0.7</text>
+<line x1="545.0" y1="340.0" x2="915.0" y2="340.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="538.0" y="343.5" text-anchor="end" font-size="10" fill="#374151">0.0</text>
+<line x1="545.0" y1="285.0" x2="915.0" y2="285.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="538.0" y="288.5" text-anchor="end" font-size="10" fill="#374151">0.2</text>
+<line x1="545.0" y1="230.0" x2="915.0" y2="230.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="538.0" y="233.5" text-anchor="end" font-size="10" fill="#374151">0.4</text>
+<line x1="545.0" y1="175.0" x2="915.0" y2="175.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="538.0" y="178.5" text-anchor="end" font-size="10" fill="#374151">0.6</text>
+<line x1="545.0" y1="120.0" x2="915.0" y2="120.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="538.0" y="123.5" text-anchor="end" font-size="10" fill="#374151">0.8</text>
+<line x1="545.0" y1="65.0" x2="915.0" y2="65.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="538.0" y="68.5" text-anchor="end" font-size="10" fill="#374151">1.1</text>
+<text x="730.0" y="374.0" text-anchor="middle" font-size="11" font-weight="600" fill="#374151">Inhomogeneity amplitude delta</text>
+<text x="501.0" y="202.5" text-anchor="middle" font-size="11" font-weight="600" fill="#374151" transform="rotate(-90 501.0 202.5)">Bounced Grid Fraction f_bounce</text>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="2.2" points="545.00,78.10 571.43,78.10 597.86,78.10 624.29,78.10 661.29,176.31 703.57,323.63 782.86,340.00 888.57,340.00"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="5,3" points="545.00,78.10 571.43,78.10 597.86,78.10 624.29,78.10 661.29,176.31 703.57,325.67 782.86,340.00 888.57,340.00"/>
+<circle cx="545.0" cy="78.1" r="4" fill="#1d4ed8"/>
+<circle cx="571.4" cy="78.1" r="4" fill="#1d4ed8"/>
+<circle cx="597.9" cy="78.1" r="4" fill="#1d4ed8"/>
+<circle cx="624.3" cy="78.1" r="4" fill="#1d4ed8"/>
+<circle cx="661.3" cy="176.3" r="4" fill="#1d4ed8"/>
+<circle cx="703.6" cy="323.6" r="4" fill="#1d4ed8"/>
+<circle cx="782.9" cy="340.0" r="4" fill="#1d4ed8"/>
+<circle cx="888.6" cy="340.0" r="4" fill="#1d4ed8"/>
+<circle cx="545.0" cy="78.1" r="2.8" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+<circle cx="571.4" cy="78.1" r="2.8" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+<circle cx="597.9" cy="78.1" r="2.8" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+<circle cx="624.3" cy="78.1" r="2.8" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+<circle cx="661.3" cy="176.3" r="2.8" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+<circle cx="703.6" cy="325.7" r="2.8" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+<circle cx="782.9" cy="340.0" r="2.8" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+<circle cx="888.6" cy="340.0" r="2.8" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+<rect x="608.4" y="65" width="52.9" height="275" fill="#fef3c7" opacity="0.55"/>
+<text x="634.9" y="82" text-anchor="middle" font-size="9.5" font-weight="700" fill="#92400e">delta_crit ~ 0.12-0.15</text>
+<text x="782.9" y="109.5" font-size="9.5" font-weight="600" fill="#1d4ed8">Blue solid: Nx = 64</text>
+<text x="782.9" y="130.5" font-size="9.5" font-weight="600" fill="#dc2626">Red dashed: Nx = 128</text>
+</svg>

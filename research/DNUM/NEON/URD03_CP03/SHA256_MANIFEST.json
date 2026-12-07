@@ -1,0 +1,85 @@
+{
+  "root": "research/DNUM/NEON/URD03_CP03",
+  "files": {
+    "DATA/CI15_CI18_engine_and_ignition.json": {
+      "bytes": 1071395,
+      "sha256": "28569123f6289355faf1c152123ab309777141d30c89d4f7c51d5c745f406954"
+    },
+    "DATA/CI20_CI22_inhomog_envelope_obs.json": {
+      "bytes": 100894,
+      "sha256": "98254b8d3faf50ff49fe5f6e57a838b875383ee4af81da439d32dd1b3878ba22"
+    },
+    "DATA/P0_CP02_verify_and_CI19.json": {
+      "bytes": 37283,
+      "sha256": "6b53731895a415111ce14279e2d115aada4d76397d2749d14a9a14fcc6f25d08"
+    },
+    "FIGURES/fig1_hysteresis_and_kination_ceiling.svg": {
+      "bytes": 23484,
+      "sha256": "ae109c0e58ea899bea4ebbb40dd5eb61503db06f8202ef41382757f7ac6d17a0"
+    },
+    "FIGURES/fig2_bianchi_ix_and_stingley_ecem.svg": {
+      "bytes": 11718,
+      "sha256": "40f922e64c78afc272e2246a3aa152825eb24ed944ddf26ebadcfb106b8db4e5"
+    },
+    "FIGURES/fig3_covariant_regulation_ci17.svg": {
+      "bytes": 36564,
+      "sha256": "3a5fd86d53ac93bc612e42c7e9cc20d5565c0b509edb19eaea691f96af98d5b8"
+    },
+    "FIGURES/fig4_gih_ignition_and_basin_ci18.svg": {
+      "bytes": 36551,
+      "sha256": "74d8fb2f156fa487ab7fca547ce2add6fcccc6f38d4e895b79f16f88b4d839cc"
+    },
+    "FIGURES/fig5_gowdy_inhomogeneous_ci20.svg": {
+      "bytes": 12087,
+      "sha256": "79ff81142f39f195dab1aedba23921b7077d6e032c29a424489b70b18a2817d9"
+    },
+    "FIGURES/fig6_operating_envelope_and_ms_spectrum_ci21_ci22.svg": {
+      "bytes": 23733,
+      "sha256": "6294c96c1b1ff87ce9bf793bdaaa592664967a10215ce8f140d8ad600cd90907"
+    },
+    "LEDGER_URD03_CP03.json": {
+      "bytes": 5564,
+      "sha256": "6456a265a724e69692700bc72bf940273851c94d4005eb17678588f115acc14e"
+    },
+    "NEON-DNUM_URD03_CP03_REPORT.html": {
+      "bytes": 217588,
+      "sha256": "4a2f94d1ad8374a77bd76d2cc41aebe67f6278c7643066aca6340af5f6010249"
+    },
+    "NEON-DNUM_URD03_CP03_REPORT.md": {
+      "bytes": 48434,
+      "sha256": "b3e92a16384bb995c16106a600880705f520883304690a6bc749da1e979aefcc"
+    },
+    "NEON-DNUM_URD03_CP03_REPORT.pdf": {
+      "bytes": 1170116,
+      "sha256": "a9a2fe1957c621e84dd69295c8a9501ade22022b2c8ac15e80745a9ec287aebe"
+    },
+    "PROTOCOL_REGISTRY_URD03.json": {
+      "bytes": 5766,
+      "sha256": "af92f8580e04714c761fe722f476f18d5719f837a0d99826f58d2e1f63014b77"
+    },
+    "src/build_cp03_pdf_and_manifest.py": {
+      "bytes": 14936,
+      "sha256": "efdffcd336613f884544b1f41c36cdc0ff478f86d3ea173ffab4766a1f1f5226"
+    },
+    "src/ec_integrator.py": {
+      "bytes": 9963,
+      "sha256": "595484c37e3d6b754264d7b5b92a59ff38a8749dc514343b6ac74dc4ad466b53"
+    },
+    "src/exp_ci15_ci18_engine_ignition.py": {
+      "bytes": 21866,
+      "sha256": "c59486fdb3dfc485c57f958572615f29547f0b19e82287df710ae6f35ebfc808"
+    },
+    "src/exp_ci20_ci22_inhomog_envelope.py": {
+      "bytes": 21616,
+      "sha256": "a78958dce9b3e3142739f52d553f5edf7f27d8c1b8cf44141cdbb51a50412b90"
+    },
+    "src/exp_p0_cp02_verify_and_ci19.py": {
+      "bytes": 32066,
+      "sha256": "81bbbf8ef78aac67ee5901a13be2607248487584d8aaed585b575c0e4bcd6234"
+    },
+    "src/generate_cp03_figures_and_pdf.py": {
+      "bytes": 35344,
+      "sha256": "ef9d6885305ec0555fdb46d58a9cacef0c8222eb0d6f17721e94ccfb4b982f39"
+    }
+  }
+}

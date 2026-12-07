@@ -1,0 +1,66 @@
+{
+  "directive": "NEON-DNUM Universal Research Directive 03 (URD-03) \u2014 Checkpoint 03",
+  "branch": "neon/dnum-urd03-cp03",
+  "base_lineage": "origin/claude/dnum-verification-suite-rgbam4",
+  "cp02_provenance_disclosure": "The cosmological-engine CP02 PDF/scripts referenced in PRS12 were absent from the repository (which held only earlier thermal-era NEON CP01-CP06). Every CP02 claim was reconstructed and audited from first principles.",
+  "literature_controls": [
+    "Stingley, J. (2026). Gen. Relativ. Gravit. 58:46. DOI: 10.1007/s10714-026-03547-w; arXiv:2512.11885",
+    "Sahni, V. & Toporensky, A. (2012). Phys. Rev. D 85, 123542; arXiv:1203.0395"
+  ],
+  "hypothesis_verdicts": {
+    "GEH-01_self_destructive_hysteresis": {
+      "verdict": "STRONGLY SUPPORTED (exact theorem + numerical proof)",
+      "evidence": "SymPy exact proof of d/dt[(1/2) phidot^2 a^6] = -a^6 dV/dt & Hdot|_b = V + rho_m/2 + rho_r/3 - 2k/a_b^2. Unregulated ~11.08x engine (W1=+31.39, max_C=1.67e-8, RK4 diff=9.5e-11) suffers kination singular collapse immediately after Cycle 1 expansion; 12/25 CI16 grid points kination-collapse."
+    },
+    "GEH-02_covariant_self_regulation": {
+      "verdict": "PARTIALLY REFUTED FOR GROWING ENGINES / SUPPORTED ONLY FOR DAMPED OSCILLATORS",
+      "evidence": "Fundamental Growth-vs-Survival Trade-Off discovered in CI17: perturbative radiation decay (Gamma>=0.80 -> 12b, G1=0.959), fermion Yukawa decay (Gamma>=1.20 -> 12b, G1=0.972), and potential softening (12b, G1=0.966) rescue bounces ONLY by suppressing G1 -> 1. Narrow Yukawa window (Gamma=0.50) sustains mild 6-bounce growth (G1=1.008). Causal Israel-Stewart bulk viscosity AMPLIFIES growth to 31.48x and ACCELERATES kination death."
+    },
+    "GEH-03_anisotropic_collapse_dominance": {
+      "verdict": "SUPPORTED WITH PRIOR SENSITIVITY & MIXMASTER WALL-EXCHANGE DISCOVERY",
+      "evidence": "Bianchi IX MC yields 89.75% collapse / 9.75% bounce (broad sig=0.25, N=400) and 53.5% collapse / 46.0% bounce (moderate sig=0.10, N=200), bracketing CP02's 74.5%/23.4%. Mixmaster wall reflections break B_shear=const, collapsing >50-90% of initially sub-critical R<0.5 states."
+    },
+    "GEH-04_floquet_resonance_limitation": {
+      "verdict": "RECONCILED (DUST WEAK vs MASSIVE SCALAR STRONG)",
+      "evidence": "Pure massless dust bounce has weak Floquet instability (N_back = 43,826 at b=1e-3; 72.2 at b=1e-4; 81.7 at b=1e-5; det_err<7.6e-10), confirming Claude E130. Massive scalar parametric coupling (m_eff=6, b=1e-4) drives max ln|lambda|=3.331 -> N_back(1e-5)=3.46 cycles, explaining CP02's <5-cycle backreaction."
+    },
+    "GEH-05_gravitational_ignition_hypothesis": {
+      "verdict": "DEMONSTRATED IN HOMOGENEOUS COVARIANT COSMOLOGY; BLOCKED FOR GLOBAL CHILD UNIVERSES",
+      "evidence": "CI18 proves sub-threshold closed contracting interiors (V_tot0=0.406 < Claude's 4/9=0.4444, Hdot0=-0.105) undergo 1 torsion bounce and ignite >=55 e-folds sustained vacuum expansion via BOTH covariant decay (max_C=9.01e-10, RK4 diff=1.47e-10) and pure hysteresis lift (max_C=1.14e-09). 56/256 (21.88%) of the (V_Lambda x Gamma_rad) scan achieves sub-threshold GIH. CRITICAL DISTINCTION: homogeneous cosmological ignition does NOT overcome Claude's E128b/E137 global inner-horizon blueshift obstruction (N_survive=0) for black-hole child-universe formation."
+    },
+    "GEH-06_stingley_ecem_control": {
+      "verdict": "INDEPENDENTLY REPRODUCED (18/30 = 60.0% BOUNCE BASIN)",
+      "evidence": "CI19 reproduces Stingley (2026) ekpyrotic contraction (w_ek > 2) + rising-wall kinetic braking + Weyssenhoff torsion bounce (max_C=2.79e-11), confirming smooth single-bounce dynamics without guaranteeing multi-cycle engine growth."
+    },
+    "GEH-07_inhomogeneous_destabilization": {
+      "verdict": "STRONGLY SUPPORTED (CRITICAL THRESHOLD delta_crit ~ 0.12-0.15)",
+      "evidence": "CI20 1+1D polarized Gowdy + spin-torsion PDE (Nx=64 vs Nx=128 converged to 2e-5..9e-3) proves coherent global bounce survives only for delta <= 0.10. At delta=0.15 asynchronous bounce (dt=0.100) triggers gradient spike blowup (max|d_x beta|=25.0, min B_res=-0.230); for delta>=0.22 space fragments into local collapse pockets (f_bounce drops 0.62 -> 0.06 -> 0.00)."
+    },
+    "GEH-08_observable_inheritance": {
+      "verdict": "CONDITIONALLY SUPPORTED (HIGHLY MODEL-DEPENDENT)",
+      "evidence": "CI22 exact proper-time mode evolution (max Wronskian error 3.27e-09) across the verified GIH bounce yields strong low-k modulation/amplification for k <= k_bounce=1.873 and convergence to a scale-invariant plateau (1.275 +/- 0.064) for k >> k_bounce. Visibility in the CMB requires low-scale reheating (N ~ 35-37 e-folds) or fine-tuned inflation duration; GUT-scale inflation shifts the window to N ~ 54-56 e-folds."
+    }
+  },
+  "max_demonstrated_cycles_only": {
+    "failed_initial_bounce": 0,
+    "stable_periodic": 10,
+    "growing_engine": 6,
+    "damped_engine": 12,
+    "kination_failure": 9,
+    "resonant_failure": 2,
+    "planck_quantum_failure": 6,
+    "gih_ignition": 1
+  },
+  "verification_summary": {
+    "sympy_ci16_exact_residuals": [
+      "0",
+      "0"
+    ],
+    "ec_integrator_dopri5_vs_rk4_self_test": 1.021e-13,
+    "ci15_hysteresis_rk4_cross_check": 9.459766303621109e-11,
+    "ci18_gih_hero_rk4_cross_check": 1.4664447434142858e-10,
+    "ci18_gih_hero_max_rel_C": 9.011650156257417e-10,
+    "ci19_stingley_max_rel_C": 2.7895236720578666e-11,
+    "ci22_max_wronskian_error": 3.2747654032938556e-09
+  }
+}

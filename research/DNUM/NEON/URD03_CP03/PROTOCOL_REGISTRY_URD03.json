@@ -1,0 +1,60 @@
+{
+  "directive": "NEON-DNUM Universal Research Directive 03 — Gravitational Engines, Ignition and Self-Regulation (Checkpoint 03)",
+  "registered_utc": "2026-12-07T03:35:00Z",
+  "repo": "Mnehmos/The-Mnemosyne-Research-Institute",
+  "branch": "neon/dnum-urd03-cp03",
+  "parent_branch": "claude/dnum-verification-suite-rgbam4",
+  "provenance_audit_priority0": {
+    "cp01_cp02_thermal_era_present": true,
+    "cp02_gravitational_engine_files_present": false,
+    "disclosure": "The repository contains NEON CP01-CP06 from the earlier thermal/radiator era and Claude CP01-CP26 (E120-E137). The cosmological-engine CP02 PDF, scripts, and raw outputs referenced in Principal Research Synthesis 12 (11.2x hysteresis, cycle-3 kination kill, 74.5%/23.4% Bianchi IX, Floquet 5-cycle backreaction, 35.4-37.2 e-fold window) are NOT in the repository. Priority 0 therefore executes a full independent first-principles reconstruction and discrepancy audit using dual integrators before building CI15-CI22."
+  },
+  "claude_coordination": {
+    "claude_cp26_results_incorporated": [
+      "E127b: Exact convergent bounce-period series with leading C = B(-5/6, -1/2)/(3*pi) = 0.8246010787299046 (70 digits)",
+      "E129 / E134a: Closed FRW turnaround sign rule sign(w_j - w_i) and exact vacuum escape threshold Lambda > 4/(9 A^2) (rho_Lambda > (4/27) rho_0)",
+      "E128b / E137: N_survive = 0 under inner-horizon kappa_- != 0 blueshift; global child-universe formation remains unestablished",
+      "E130: Symplectic Floquet bands for test scalar in periodic dust interior"
+    ],
+    "non_duplication": "NEON does not duplicate Claude's global spacetime matching (E128/E128b) or dust-only period series (E127b), focusing instead on Einstein-Cartan scalar hysteresis, kination ceiling, covariant regulation, gravitational ignition (GIH), Stingley (2026) reproduction, 1+1D inhomogeneous Gowdy stability, operating envelope, and conditional observational inheritance."
+  },
+  "competing_hypotheses_and_rejection_criteria": {
+    "GEH-01": {
+      "statement": "Gravitational cycles with asymmetric scalar pressure can produce net cosmological expansion growth (a_max(n+1) > a_max(n))",
+      "rejection_criterion": "Rejected if no constraint-preserving (|C|/rho < 1e-8) Einstein-Cartan + scalar trajectory yields a_max(1)/a_max(0) > 1.5 with verified negative hysteresis integral oint p dV < 0."
+    },
+    "GEH-02": {
+      "statement": "Unregulated growing gravitational hysteresis engines destroy their own torsion bounce via kination (B_reserve < 0) within a finite analytical lifetime ceiling",
+      "rejection_criterion": "Rejected if an unregulated growing hysteresis trajectory (G > 1.5, constant B_spin) executes > 10 bounces without hitting B_reserve <= 0 or contradicting N_kill <= 1 + floor(ln(B_res0/B_kin0)/(6 ln G))."
+    },
+    "GEH-03": {
+      "statement": "Covariant energy redistribution (scalar decay to radiation/fermions, potential softening, or causal Israel-Stewart dissipation) preserves subsequent bounces beyond undamped control",
+      "rejection_criterion": "Rejected if none of the 4 covariant mechanisms increases demonstrated bounce count by >= 2x over matched undamped control while conserving nabla_mu T^{mu nu} = 0 to < 1e-8 and dS/dt >= 0."
+    },
+    "GEH-04": {
+      "statement": "A gravitational engine can become self-regulating (quasi-stable multi-cycle operation without immediate kination death or total damping)",
+      "rejection_criterion": "Rejected if no parameter region sustains >= 8 non-singular bounces under covariant dissipation without either kination collapse or amplitude collapse (< 5% of initial a_max)."
+    },
+    "GEH-05_GIH": {
+      "statement": "Gravitational Ignition Hypothesis: 1-3 hysteresis cycles plus scalar softening/decay can lift a closed collapsing interior above Claude's exact Lambda > 4/(9 A^2) threshold into sustained vacuum/inflationary expansion and reheating",
+      "rejection_criterion": "Rejected if no constraint-preserving trajectory transitions from >=1 nonsingular bounce into >= 50 e-folds of vacuum-dominated expansion without recollapse, OR if viable basin measure < 1e-4 of scanned (V_Lambda, Gamma_phi) domain (flagged as extreme fine-tuning)."
+    },
+    "GEH-06": {
+      "statement": "Floquet/parametric resonance imposes a maximum useful engine lifetime via perturbation backreaction",
+      "rejection_criterion": "Rejected if max Floquet growth exponent ln|lambda| across all k satisfies N_backreaction > 50 cycles in the cyclic hysteresis regime."
+    },
+    "GEH-07": {
+      "statement": "Inhomogeneous collapse (1+1D polarized Gowdy with spin-torsion) eliminates viable bounce configurations above a critical spatial perturbation threshold",
+      "rejection_criterion": "Rejected if all tested inhomogeneity amplitudes delta in [0.01, 0.60] bounce globally without curvature spikes or local B_reserve(x) < 0 collapse pockets (confirmed across N_x = 64 and N_x = 128 grid convergence)."
+    },
+    "GEH-08": {
+      "statement": "Gravitational engine cycles preceding ignition leave distinctive oscillatory/low-k signatures in primordial curvature perturbations P_R(k)",
+      "rejection_criterion": "Rejected if Mukhanov-Sasaki integration through a verified GIH background shows < 1% spectral deviation from single-stage slow-roll inflation across observable bounce-scale modes."
+    }
+  },
+  "numerical_verification_standards": {
+    "primary_integrator": "Adaptive Dormand-Prince RK5(4)7M (dopri5) in log-scale variable alpha = ln(a), rtol=1e-11, atol=1e-13",
+    "independent_verifier": "Fixed-step classical RK4 with Richardson step-halving (h vs h/2) + 50-digit mpmath analytical constraint & integral checks",
+    "max_allowed_hamiltonian_residual": 1e-8
+  }
+}
