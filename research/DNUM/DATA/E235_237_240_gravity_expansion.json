@@ -1,0 +1,107 @@
+{
+ "experiment": "E235_237_240",
+ "E235": {
+  "ratio": "96*pi*G*sigma**2/(Delta_m2*T**2)",
+  "table": [
+   {
+    "m_over_MP": 1e-16,
+    "lam": 0.05,
+    "sigma": 6.66542175306508e-48,
+    "Rc": 1.2071099032222953e+19,
+    "Rg": 2.387770031486879e+46,
+    "Rc_over_Rg": 5.055385934593628e-28
+   },
+   {
+    "m_over_MP": 0.001,
+    "lam": 0.05,
+    "sigma": 6.665421753065081e-09,
+    "Rc": 1207109.9032222952,
+    "Rg": 23877700.314868785,
+    "Rc_over_Rg": 0.050553859345936286
+   },
+   {
+    "m_over_MP": 0.1,
+    "lam": 0.05,
+    "sigma": 0.006665421753065082,
+    "Rc": 12071.09903222295,
+    "Rg": 23.877700314868786,
+    "Rc_over_Rg": 505.5385934593628
+   }
+  ],
+  "note": "G = 1/M_P\u00b2; T = m; gravity negligible for selection at R_c unless m approaches M_P\u00b7\u221a\u03bb"
+ },
+ "E236": {
+  "R_over_Rc_scaling": "\u221d 1/a",
+  "Rc_over_dH": "48\u00b71.66\u00b7\u221ag\u00b7\u03c3/(\u0394m\u00b2\u00b7M_P) (T-independent)",
+  "N_delta_formula": "30 \u0394m\u00b2/(96 \u03c0\u00b2 g m\u00b2)",
+  "N_delta_example": {
+   "dm2_over_m2": 0.26504649103869155,
+   "g": 1,
+   "value": 0.008392132560090157,
+   "volume_factor": 1.0254959996860988
+  },
+  "Rc_over_dH_examples": [
+   {
+    "m_over_MP": 1e-16,
+    "value": 2.0038024393490098e-13
+   },
+   {
+    "m_over_MP": 0.001,
+    "value": 2.0038024393490095
+   },
+   {
+    "m_over_MP": 0.1,
+    "value": 200.38024393490096
+   }
+  ],
+  "note": "free-field equilibrium; no wall friction from a plasma; walls superhorizon are conformally stretched (frozen)"
+ },
+ "E237": {
+  "coarsening": {
+   "RICH": {
+    "alpha": 0.5977872702174772,
+    "n400": 23.3125,
+    "corr_length_400": 85.79088471849866,
+    "t_single_domain_extrapolated": 77591.06277288748
+   },
+   "SINK": {
+    "alpha": 0.7044521918077394,
+    "n400": 16.3125,
+    "corr_length_400": 122.60536398467433,
+    "t_single_domain_extrapolated": 21051.580571261824
+   },
+   "DAMP": {
+    "alpha": 0.04280530880880301,
+    "n400": 54.5,
+    "corr_length_400": 36.69724770642202,
+    "t_single_domain_extrapolated": 1.4690620655506144e+43
+   }
+  },
+  "quench2D_runs_99pct_one_phase": 5,
+  "quench2D_n_runs": 12,
+  "min_kinks_any_1D_run": 8,
+  "any_2D_quench_single_domain": false,
+  "sink_energy_removed_400": [
+   1711.9805561846833,
+   19.117263690323302
+  ],
+  "note": "selection biases composition (~0.77\u20130.87 lighter) but leaves a domain network; with exactly degenerate vacua this is the standard domain-wall problem (ZKO 1974, recalled) in an expanding universe"
+ },
+ "E240": {
+  "perm_errors_max": 0.0,
+  "particle_number": "conserved by construction (fixed-m sectors, hopping only)",
+  "hamma": "Hamma et al. 2010 (arXiv:0911.5075) NOT read (host unreachable); not reproduced; recalled outline only",
+  "qgc107_109": "not supplied in the handoff (QGC CP10 ledger ends at QGC100)",
+  "design": "next: Hamma-type link/boson exchange term with conserved (links + bosons) number, compared with E239 on the same basis; falsifiable outcome: fragmentation vs particle number at fixed total charge"
+ },
+ "verdict": {
+  "E235a": true,
+  "E235b_reported": true,
+  "E236a": true,
+  "E236b": true,
+  "E236c_reported": true,
+  "E237a": true,
+  "E237b_reported": true,
+  "E240a": true
+ }
+}

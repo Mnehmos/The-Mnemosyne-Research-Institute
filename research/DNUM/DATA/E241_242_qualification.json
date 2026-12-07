@@ -1,0 +1,905 @@
+{
+ "experiment": "E241_242",
+ "mechanisms": [
+  {
+   "mechanism": "Gravitational collapse (black-hole interior bounce)",
+   "established": "L0",
+   "claimed": "L3",
+   "separate_spacetime_established": false,
+   "dnum": [
+    "E154\u2013E210",
+    "E220 (qOS ordering proof)",
+    "E221/E231 (near-Nariai access)"
+   ],
+   "obstructions": [
+    "inner-horizon instability",
+    "junction obstruction",
+    "no controlled formation route"
+   ]
+  },
+  {
+   "mechanism": "Quantum geometric bounces (effective LQC)",
+   "established": "L0",
+   "claimed": "L0",
+   "separate_spacetime_established": false,
+   "dnum": [
+    "E198",
+    "E209"
+   ],
+   "obstructions": [
+    "perturbation-scheme dependence"
+   ]
+  },
+  {
+   "mechanism": "Vacuum transitions (CDL / Hawking\u2013Moss bubbles)",
+   "established": "L2",
+   "claimed": "L2",
+   "separate_spacetime_established": false,
+   "dnum": [
+    "E199",
+    "E212\u2013E215",
+    "E222/E231d (expected vs almost-sure growth)"
+   ],
+   "obstructions": [
+    "exponentially small rates",
+    "bubble interior lies in the parent's causal future"
+   ]
+  },
+  {
+   "mechanism": "Quantum tunnelling between geometries (FGG / baby universes)",
+   "established": "L1",
+   "claimed": "L3",
+   "separate_spacetime_established": false,
+   "dnum": [
+    "E157\u2013E160",
+    "E185/E200/E210"
+   ],
+   "obstructions": [
+    "initial singularity under NEC (recalled)",
+    "disputed amplitude"
+   ]
+  },
+  {
+   "mechanism": "Relational geometry formation (graphity / emergent geometry)",
+   "established": "n/a (no spacetime in the model)",
+   "claimed": "L4",
+   "separate_spacetime_established": false,
+   "dnum": [
+    "E216",
+    "E226",
+    "E238"
+   ],
+   "obstructions": [
+    "no continuum limit",
+    "classical annealing is not quantum emergence",
+    "degree-only energy has disconnected ground states"
+   ]
+  },
+  {
+   "mechanism": "Geometric fragmentation (QGC switch-graph / matter-dependent)",
+   "established": "n/a (graph components, no spacetime)",
+   "claimed": "L3",
+   "separate_spacetime_established": false,
+   "dnum": [
+    "E238",
+    "E239",
+    "E240"
+   ],
+   "obstructions": [
+    "finite-coupling corrections O(J\u00b2) reduce fragmentation (E238d)",
+    "result depends on particle statistics and number (E239)",
+    "residual couplings reconnect (QGC94)"
+   ]
+  },
+  {
+   "mechanism": "Coupled environmental selection (degenerate inequivalent vacua; radiation / thermal pressure; curvature)",
+   "established": "L2 (ordinary domains)",
+   "claimed": "L2",
+   "separate_spacetime_established": false,
+   "dnum": [
+    "E223\u2013E225",
+    "E229\u2013E237"
+   ],
+   "obstructions": [
+    "domains share one spacetime",
+    "domain-wall problem (ZKO, recalled)",
+    "1D mechanism not radiation pressure alone (E232)",
+    "no gravitating simulation (E235 analytic only)"
+   ]
+  }
+ ],
+ "matrix": {
+  "counting_rule": "one row per listed claim; no percentages CP31 rows appended; earlier rows unchanged. CP32 rows appended; earlier rows unchanged. CP33 rows appended; earlier rows unchanged. CP34 rows appended; earlier rows unchanged. CP35 rows appended; earlier rows unchanged.",
+  "rows": [
+   {
+    "claim": "P01: Class I Killing-power capture bound 108 pi sigma T^4 r_g^2",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "capture cross-section 27 pi r_g^2 and transfer invariants (Lindquist 1966; Cunningham 1975)",
+    "access": "verified citations (P01 refs 2, 4)",
+    "difference": "the bound equals the isotropic-bath limit 4 sigma T^4 x 27 pi r_g^2; new only as an application to emitter classes"
+   },
+   {
+    "claim": "P01: Class II bounds 4 pi and 32 pi arsinh(1/sqrt2)",
+    "category": 4,
+    "category_name": "potentially original extension",
+    "closest": "same as above; no published channel-count bound known to us",
+    "access": "verified citations; no systematic search",
+    "difference": "sums peak occupancy per inner channel; not found in cited works"
+   },
+   {
+    "claim": "P01: single static shell <= 0.925 pi (DEC 0.68 pi)",
+    "category": 4,
+    "category_name": "potentially original extension",
+    "closest": "none identified",
+    "access": "no search",
+    "difference": "numerical optimum, no closed form"
+   },
+   {
+    "claim": "P01: captured-photon blueshift transition a_* = 0.95097918...",
+    "category": 4,
+    "category_name": "potentially original extension",
+    "closest": "Gates\u2013Hadar\u2013Lupsasca 2020/2021; Su et al. 2024",
+    "access": "verified citations (P01 refs 6, 12, 13)",
+    "difference": "they treat photons reaching infinity; P01 treats the supremum over the captured set"
+   },
+   {
+    "claim": "P01: fourth/third-power frequency weights on a Killing screen",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "Lindquist 1966 (I/nu^3 invariance)",
+    "access": "verified citation",
+    "difference": "independent reproduction applied to capture"
+   },
+   {
+    "claim": "P02: ln D <= 2 sqrt2 (G/c^2) int dM_p / r",
+    "category": 5,
+    "category_name": "potentially original theorem",
+    "closest": "Buchdahl 1959; Ivanov 2002; Andr\u00e9asson 2008; Karageorgis\u2013Stalker 2008",
+    "access": "unread (P02 \u00a712)",
+    "difference": "central redshift vs 1/r-weighted proper mass without a compactness assumption; comparison not yet made"
+   },
+   {
+    "claim": "P02: constant 2 sqrt2 optimal (explicit stiff-fluid family)",
+    "category": 5,
+    "category_name": "potentially original theorem",
+    "closest": "as above",
+    "access": "unread",
+    "difference": "part of the P02 theorem"
+   },
+   {
+    "claim": "P02: cavity constant kappa in [1/(2 sqrt2), 4/(5 ln5)]",
+    "category": 4,
+    "category_name": "potentially original extension",
+    "closest": "maximal redshift of anisotropic spheres (Bondi 1964 and successors, L82)",
+    "access": "unread",
+    "difference": "cavity resource bound; interval not closed"
+   },
+   {
+    "claim": "Shell towers: kappa = 4/(5 ln 5) for vacuum-separated thin shells",
+    "category": 5,
+    "category_name": "potentially original theorem",
+    "closest": "thin-shell stability (Brady\u2013Louko\u2013Poisson 1991)",
+    "access": "verified citation (abstract)",
+    "difference": "restricted theorem for shell towers"
+   },
+   {
+    "claim": "PR06.1 conjecture kappa_DEC = 4/(5 ln 5)",
+    "category": 7,
+    "category_name": "falsified or withdrawn",
+    "closest": "\u2014",
+    "access": "\u2014",
+    "difference": "falsified by the E112 counterexample and the PRS08 closed form"
+   },
+   {
+    "claim": "P03 candidate: exact Mellin\u2013Barnes period series of effective dust collapse",
+    "category": 4,
+    "category_name": "potentially original extension",
+    "closest": "qOS / effective-LQG collapse literature (L89)",
+    "access": "unread",
+    "difference": "theorem proved here; the integral may already be evaluated there \u2014 novelty unverified"
+   },
+   {
+    "claim": "CP27: branch-wise convergence of the period series at z = 1",
+    "category": 7,
+    "category_name": "falsified or withdrawn",
+    "closest": "\u2014",
+    "access": "\u2014",
+    "difference": "withdrawn (E-CP28-1): only the paired series converges"
+   },
+   {
+    "claim": "DTR identity d ln q/dv = -(1/2) d_r f",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "Dray\u2013't Hooft\u2013Redmount / Ori-type analyses (L90, L93)",
+    "access": "recalled; unread",
+    "difference": "independent reproduction"
+   },
+   {
+    "claim": "CL-178 mass-inflation criterion",
+    "category": 7,
+    "category_name": "falsified or withdrawn",
+    "closest": "\u2014",
+    "access": "\u2014",
+    "difference": "withdrawn (E-CP27-1)"
+   },
+   {
+    "claim": "E151 budget B <= 45\u201361",
+    "category": 7,
+    "category_name": "falsified or withdrawn",
+    "closest": "\u2014",
+    "access": "\u2014",
+    "difference": "withdrawn (dimension error, E-CP28-2)"
+   },
+   {
+    "claim": "Corrected s-wave budget B_max = (1/2) ln(12 rho_P/rho_c)",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "Polyakov s-wave flux (standard); Carballo-Rubio et al. 2024",
+    "access": "principal summary only",
+    "difference": "closed form of a standard estimate in this model; conditional"
+   },
+   {
+    "claim": "M_crit = sqrt(8/(9 pi rho_c)) and generalised criterion (E156, E161)",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "mass gap for horizon formation in effective collapse models (recalled)",
+    "access": "unread",
+    "difference": "closed-form family statement and plateau bound"
+   },
+   {
+    "claim": "Planck-density label in CP25\u2013CP28",
+    "category": 7,
+    "category_name": "falsified or withdrawn",
+    "closest": "\u2014",
+    "access": "\u2014",
+    "difference": "corrected: 2.11355e96 = 0.41 rho_P (E-CP29-1)"
+   },
+   {
+    "claim": "Lemma W (any positive-energy wall, any surface EOS)",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "Blau\u2013Guendelman\u2013Guth 1987; Farhi\u2013Guth 1987",
+    "access": "recalled; unread",
+    "difference": "extends the conservative thin-wall sign analysis to arbitrary surface EOS"
+   },
+   {
+    "claim": "Lemma E / E' (untrapping needs Delta m >= m - R/2)",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "trapped-surface kinematics (Hayward)",
+    "access": "recalled; unread",
+    "difference": "explicit fractional form 1 - 1/C_i; kinematic, any m(u, v)"
+   },
+   {
+    "claim": "Corollary T (thick walls relocate the deficit)",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "Hayward PRD 53, 1938 (1996)",
+    "access": "principal summary",
+    "difference": "reproduction of monotonicity plus an application to thick walls"
+   },
+   {
+    "claim": "No local trigger inside homogeneous matter (E165)",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "elementary consequence of homogeneity",
+    "access": "\u2014",
+    "difference": "application"
+   },
+   {
+    "claim": "Karlhede invariant detects horizons in vacuum",
+    "category": 1,
+    "category_name": "established prior art",
+    "closest": "Karlhede, Lindstr\u00f6m & \u00c5man 1982",
+    "access": "recalled; unread",
+    "difference": "reproduced (sign convention corrected)"
+   },
+   {
+    "claim": "Mass inflation without Cauchy horizons (E166)",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "Carballo-Rubio et al., PRL 133, 181402 (2024)",
+    "access": "principal summary",
+    "difference": "independent reproduction in a Hayward-type prescribed geometry"
+   },
+   {
+    "claim": "CP29: v_req > 1 iff the boundary is trapped (CL-201 part)",
+    "category": 7,
+    "category_name": "falsified or withdrawn",
+    "closest": "\u2014",
+    "access": "\u2014",
+    "difference": "withdrawn (E171: comoving light-travel criterion; window-dependent)"
+   },
+   {
+    "claim": "Proposition H (spin-tied fluid well-posedness)",
+    "category": 4,
+    "category_name": "potentially original extension",
+    "closest": "effective spin-fluid cosmology (Pop\u0142awski; EC literature)",
+    "access": "unread",
+    "difference": "sound-speed obstruction for inhomogeneous spin-tied bounces; novelty unverified"
+   },
+   {
+    "claim": "Lemma W_c (cosmological exterior)",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "bubble junctions in FRW backgrounds (recalled); Easson 2026",
+    "access": "unread / principal summary",
+    "difference": "background-subtracted form of the thin-shell obstruction"
+   },
+   {
+    "claim": "Child event horizon cuts off late parent inflow (E176)",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "standard inflationary event-horizon reasoning",
+    "access": "\u2014",
+    "difference": "applied to the E167 child"
+   },
+   {
+    "claim": "Original DNUM accretion-driven child expansion",
+    "category": 6,
+    "category_name": "unverified or speculative",
+    "closest": "Pop\u0142awski EC cosmogenesis (L35)",
+    "access": "verified citation (L35 row)",
+    "difference": "no consistent geometry found; E176 limits late inflow to a finite window"
+   },
+   {
+    "claim": "Relativistic (Malament\u2013Hogarth) computation",
+    "category": 1,
+    "category_name": "established prior art",
+    "closest": "Pitowsky 1990; Hogarth 1992/94; Etesi\u2013N\u00e9meti 2002",
+    "access": "verified citations (L1\u2013L6)",
+    "difference": "prior art; DNUM adds no new result"
+   },
+   {
+    "claim": "Black-hole cold-sink energy (CMB, Dyson spheres)",
+    "category": 1,
+    "category_name": "established prior art",
+    "closest": "Opatrn\u00fd et al. 2017; Hsiao et al. 2021",
+    "access": "verified citations (L28, L29)",
+    "difference": "prior art; P01 bounds the rate instead"
+   },
+   {
+    "claim": "Thorne spin-up limit 0.998 / efficiency 0.30",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "Thorne 1974",
+    "access": "verified (L25)",
+    "difference": "reproduced (E35-B: 0.304)"
+   },
+   {
+    "claim": "CL-110 spin-equilibrium efficiencies 0.97 / 0.65",
+    "category": 7,
+    "category_name": "falsified or withdrawn",
+    "closest": "\u2014",
+    "access": "\u2014",
+    "difference": "withdrawn (CL-110-ERR)"
+   },
+   {
+    "claim": "Proposition H+ (principal): enthalpy sign fixed for a single isentropic barotropic fluid with integrable c_s^2",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "phantom-divide crossing results: Vikman 2005; Kunz\u2013Sapone 2006; Caldwell\u2013Doran 2005; Fang\u2013Hu\u2013Lewis 2008",
+    "access": "UNREAD (recalled)",
+    "difference": "same mechanism in the number-density variable; E181 adds: only a lower bound on c_s^2 (integrability) is needed; k-essence crosses where n -> 0, outside the hypothesis",
+    "added": "CP31"
+   },
+   {
+    "claim": "E182: averaged tied-spin fluid = k -> 0 limit of a self-interacting spinor; field is well posed but the bounce sign has a finite-rate Compton-scale instability (1+1 toy)",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "modulational / Jeans-type instabilities of self-interacting fields; Soler / Gross\u2013Neveu models",
+    "access": "UNREAD (recalled)",
+    "difference": "applies the comparison to the DNUM spin-fluid question; toy only",
+    "added": "CP31"
+   },
+   {
+    "claim": "E184: permanence of child isolation depends on the full post-inflation history (re-contact unless late acceleration begins early)",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "cosmological event-horizon theory (Rindler 1956; standard texts)",
+    "access": "recalled",
+    "difference": "application to the E167 child; corrects CL-208",
+    "added": "CP31"
+   },
+   {
+    "claim": "E185: faster-parent branch of Lemma W_c is a vacuum-decay-type bubble (beta_o > 0, H_sh > H_o), not a co-moving child",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "Blau\u2013Guendelman\u2013Guth 1987; Berezin\u2013Kuzmin\u2013Tkachev; Coleman\u2013De Luccia 1980",
+    "access": "UNREAD (recalled)",
+    "difference": "reproduction of known thin-shell dynamics in the CP30 parametrisation",
+    "added": "CP31"
+   },
+   {
+    "claim": "E186: L_req \u221d M^(4/3) rho_c^(2/3)/B; M_*/M_ext = 2.5\u201338",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "E154/E174 budget (internal)",
+    "access": "internal",
+    "difference": "conditional extrapolation; depends on the s-wave budget",
+    "added": "CP31"
+   },
+   {
+    "claim": "E187: no controlled mass window once a heuristic quantum-inequality criterion is imposed; with only L <= L_P a window exists at sub-Planckian rho_c",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "Ford\u2013Roman quantum inequalities (recalled)",
+    "access": "UNREAD (recalled)",
+    "difference": "conditional negative result; the QI criterion is applied outside its derived domain",
+    "added": "CP31"
+   },
+   {
+    "claim": "E188: subluminal distributed quench suppresses domain walls (1+1)",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "Kibble\u2013Zurek; inhomogeneous quench (Kibble\u2013Volovik, Dziarmaga, Zurek)",
+    "access": "UNREAD (recalled)",
+    "difference": "reproduction in the DNUM field",
+    "added": "CP31"
+   },
+   {
+    "claim": "E191: E154 budget is the Unruh/in-vacuum value; Hartle\u2013Hawking shift negligible; Hawking lifetime never limits the window where an inner horizon exists",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "Hiscock 1980s; Ori; Hollands\u2013Wald\u2013Zahn 2020; Zilberman et al. 2022",
+    "access": "UNREAD (recalled)",
+    "difference": "application to the E154 core model",
+    "added": "CP31"
+   },
+   {
+    "claim": "CL-208 'permanent isolation' (CP30)",
+    "category": 7,
+    "category_name": "falsified or withdrawn",
+    "closest": "\u2014",
+    "access": "\u2014",
+    "difference": "withdrawn by E184",
+    "added": "CP31"
+   },
+   {
+    "claim": "C30 'shell co-moves with a faster parent'",
+    "category": 7,
+    "category_name": "falsified or withdrawn",
+    "closest": "\u2014",
+    "access": "\u2014",
+    "difference": "withdrawn by E185 (E-CP31-2)",
+    "added": "CP31"
+   },
+   {
+    "claim": "C30 'Unruh-type, regular on the past horizon'",
+    "category": 7,
+    "category_name": "falsified or withdrawn",
+    "closest": "\u2014",
+    "access": "\u2014",
+    "difference": "withdrawn by E191 (E-CP31-1)",
+    "added": "CP31"
+   },
+   {
+    "claim": "E187 'no controlled mass window' (CP31, CL-215) as a physical exclusion",
+    "category": 7,
+    "category_name": "falsified or withdrawn",
+    "closest": "\u2014",
+    "access": "\u2014",
+    "difference": "withdrawn by E193: the criteria imply M <= m_P/f, incompatible with M >= 10 m_P (principal's correction)",
+    "added": "CP32"
+   },
+   {
+    "claim": "CP31 'Types III/IV need sub-Planck holes'",
+    "category": 7,
+    "category_name": "falsified or withdrawn",
+    "closest": "\u2014",
+    "access": "\u2014",
+    "difference": "withdrawn by E201 (2.98 g = 1.37e5 m_P; 0.189 mg = 8.67 m_P)",
+    "added": "CP32"
+   },
+   {
+    "claim": "E194: exact extremality of the E154 quartic, M_ext = sqrt(8/(9 pi rho_c)), r_ext = 3M/2, kappa_\u00b1 \u221d (mu-1)^{1/2}",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "extremal Reissner\u2013Nordstr\u00f6m / Hayward analogues",
+    "access": "recalled; search snippet (Hayward M_ext = 3 sqrt3 l/4)",
+    "difference": "elementary; the quartic is the O(l^2) truncation of Hayward (core density rho_c); model bracket 0.84",
+    "added": "CP32"
+   },
+   {
+    "claim": "E195: exact s-wave survival budget; Hartle\u2013Hawking budget shift positive, diverging at extremality",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "Hiscock; Ori; Hollands\u2013Wald\u2013Zahn 2020",
+    "access": "UNREAD (recalled)",
+    "difference": "application to the E154 model",
+    "added": "CP32"
+   },
+   {
+    "claim": "E196: evaporation approaches extremality as mu - 1 \u221d 1/t; inner e-folds \u221d t^{1/2}; window always shorter than the evaporation time",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "Carballo-Rubio et al. 2018 (JHEP07(2018)023)",
+    "access": "search snippet (abstract-level)",
+    "difference": "reproduces the abstract-level claim (finite instability timescale, infinite evaporation time) for the quartic model",
+    "added": "CP32"
+   },
+   {
+    "claim": "E197: integrated amplification of the 1+1 spinor instability through a bounce ln A \u221d gamma^{-1/2}, O(1) for EC-range gamma; scalar channel UV-flat (m sqrt(x-1)) beyond the enthalpy zero",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "Soler / Gross\u2013Neveu stability; NJL",
+    "access": "UNREAD (recalled)",
+    "difference": "toy proxy (1+1 rates in 3+1 FLRW, Fermi pressure and Jeans growth omitted)",
+    "added": "CP32"
+   },
+   {
+    "claim": "E198: effective-LQC bounce with NEC matter; deformed-algebra Euclidean phase gives k-unbounded growth (C_E = 1.424)",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "Ashtekar\u2013Pawlowski\u2013Singh; Cailleteau\u2013Mielczarek\u2013Barrau\u2013Grain 2012",
+    "access": "search snippet (abstract-level)",
+    "difference": "reproduction",
+    "added": "CP32"
+   },
+   {
+    "claim": "E198e: R + alpha R^2 admits no flat-FLRW bounce with rho >= 0",
+    "category": 1,
+    "category_name": "established prior art",
+    "closest": "f(R) cosmology reviews",
+    "access": "recalled",
+    "difference": "elementary",
+    "added": "CP32"
+   },
+   {
+    "claim": "E199: relativistic critical front speed v_c ~ c (z = 1) for density-triggered re-entry",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "Kibble\u2013Volovik 1997; Dziarmaga\u2013Rams 2010",
+    "access": "search snippet (abstract-level)",
+    "difference": "reproduction in the DNUM field",
+    "added": "CP32"
+   },
+   {
+    "claim": "E200: thin-shell parent\u2013child classes (A permanent disconnection / B accessible bubble / D no static exterior)",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "Blau\u2013Guendelman\u2013Guth 1987; Farhi\u2013Guth\u2013Guven 1990",
+    "access": "UNREAD (recalled)",
+    "difference": "reproduction for the E185 parametrisation",
+    "added": "CP32"
+   },
+   {
+    "claim": "E202: Hawking populations: M_tot = 3 P tau/c^2 for any individual mass; super-Eddington below ~4e10 kg",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "Hawking 1974; Page 1976",
+    "access": "UNREAD (recalled)",
+    "difference": "elementary identities applied to civilisation-scale power",
+    "added": "CP32"
+   },
+   {
+    "claim": "CL-221 (CP32): heuristic Q < 1 window 'only at rho_P'",
+    "category": 7,
+    "category_name": "falsified or withdrawn",
+    "closest": "\u2014",
+    "access": "\u2014",
+    "difference": "withdrawn by E205: coarse grid; continuous windows exist down to rho_min = 0.403 rho_P (f = 1/2), the principal's correction",
+    "added": "CP33"
+   },
+   {
+    "claim": "E205: rho_min of the heuristic window at M = m_P/f exactly; window edges per (rho, f)",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "\u2014",
+    "access": "internal",
+    "difference": "heuristic index Q, not physical feasibility; application of the E193 identity",
+    "added": "CP33"
+   },
+   {
+    "claim": "E206: qOS dust collapse (effective LQC) crosses the inner horizon before the bounce; quartic vs Hayward exterior differ by -delta^2/(1+delta); effective stress NEC-satisfying, DEC-violating",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "Lewandowski\u2013Ma\u2013Yang 2023 (qOS); Hayward 2006",
+    "access": "recalled",
+    "difference": "reproduction/consistency for the E154 quartic",
+    "added": "CP33"
+   },
+   {
+    "claim": "E207: blueshift divergence iff evaporation exponent q >= 3; every 4-D greybody law has q >= 4",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "Hiscock; Carballo-Rubio et al. 2018; Page 1976",
+    "access": "UNREAD (recalled)",
+    "difference": "elementary ODE asymptotics",
+    "added": "CP33"
+   },
+   {
+    "claim": "E208: time-dependent spinor perturbation through the bounce: finite amplification (sigma_max 6\u201317); survives one bounce in the 1+1 proxy",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "Soler / Gross\u2013Neveu",
+    "access": "UNREAD (recalled)",
+    "difference": "toy proxy; NOT a stability claim",
+    "added": "CP33"
+   },
+   {
+    "claim": "E209: DA / dressed / hybrid perturbation schemes through the LQC bounce; weighted DA coefficients 1.3398/1.3599/1.3806 reproduced",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "Cailleteau et al. 2012; Agullo\u2013Ashtekar\u2013Nelson; Fern\u00e1ndez-M\u00e9ndez\u2013Mena Marug\u00e1n\u2013Olmedo",
+    "access": "search snippet (abstract-level)",
+    "difference": "reproduction of the principal's coefficients; scheme dependence recalled",
+    "added": "CP33"
+   },
+   {
+    "claim": "E210: class D thin-shell rows reclassified D_p (finite-band, finite-duration bidirectional access); E203 zero is conditional on class A",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "Blau\u2013Guendelman\u2013Guth 1987",
+    "access": "UNREAD (recalled)",
+    "difference": "causal-structure computation",
+    "added": "CP33"
+   },
+   {
+    "claim": "E211: cosmogenesis taxonomy (8 mechanisms, evidence levels L0\u2013L4; none above L2 under established physics)",
+    "category": 6,
+    "category_name": "unverified or speculative",
+    "closest": "\u2014",
+    "access": "internal",
+    "difference": "classification scheme; not a physical result",
+    "added": "CP33"
+   },
+   {
+    "claim": "E212: CDL origin\u2013reproduction asymmetry (detailed balance exact; Minkowski/AdS quenching)",
+    "category": 1,
+    "category_name": "established prior art",
+    "closest": "Coleman\u2013De Luccia 1980; Parke 1983; Lee\u2013Weinberg 1987",
+    "access": "recalled",
+    "difference": "textbook results recomputed",
+    "added": "CP33"
+   },
+   {
+    "claim": "E213: two-field vacuum structure; dimensionless observables unit-invariant; thin-wall vs string-method action",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "Coleman 1977; string method (E\u2013Ren\u2013Vanden-Eijnden)",
+    "access": "recalled",
+    "difference": "benchmark model computation",
+    "added": "CP33"
+   },
+   {
+    "claim": "E214: Kibble\u2013Zurek kink-density exponent depends on counting time (coarsening)",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "Kibble 1976; Zurek 1985; Laguna\u2013Zurek 1997",
+    "access": "UNREAD (recalled)",
+    "difference": "reproduction; post-hoc formation-time correction",
+    "added": "CP33"
+   },
+   {
+    "claim": "E215: fertility criteria for a vacuum landscape (eternal vs sterile vs absorbing)",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "Guth\u2013Weinberg 1983; Garriga\u2013Vilenkin et al.",
+    "access": "recalled",
+    "difference": "Markov-chain reproduction",
+    "added": "CP33"
+   },
+   {
+    "claim": "E216: emergent-geometry controls (free-fermion c/3 ln l, RT geodesic, MI locality)",
+    "category": 1,
+    "category_name": "established prior art",
+    "closest": "Calabrese\u2013Cardy 2004; Ryu\u2013Takayanagi 2006",
+    "access": "recalled",
+    "difference": "controls only; no emergent-spacetime claim",
+    "added": "CP33"
+   },
+   {
+    "claim": "E217: observational identifiability of origin mechanisms; BH-origin non-identifiable (no derived mapping)",
+    "category": 6,
+    "category_name": "unverified or speculative",
+    "closest": "\u2014",
+    "access": "recalled",
+    "difference": "structure depends on recalled prediction ranges; BH-origin is untested, not 'consistent'",
+    "added": "CP33"
+   },
+   {
+    "claim": "CP33 E214d / CL-235: lighter-vacuum selection 'with no energy bias'",
+    "category": 7,
+    "category_name": "falsified or withdrawn",
+    "closest": "\u2014",
+    "access": "\u2014",
+    "difference": "withdrawn by E219: the committed potential carried an instantaneous bias favouring the lighter vacuum during the quench (principal's discovery)",
+    "added": "CP34"
+   },
+   {
+    "claim": "E219: instantaneous E214 bias V(s) - V(-s) = (eta lam/2)(s^2 - v^2)^2 tanh^3(s/v) favours the lighter vacuum",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "principal PRS21 \u00a72",
+    "access": "internal",
+    "difference": "reproduction of the principal's audit",
+    "added": "CP34"
+   },
+   {
+    "claim": "E220: qOS ordering r_b < r_- <= 4^{1/3} r_b and monotone Kretschmann (principal's proof, verified)",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "qOS (Lewandowski\u2013Ma\u2013Yang); nonsingular collapse models",
+    "access": "recalled",
+    "difference": "elementary proof within the effective exterior; principal-derived",
+    "added": "CP34"
+   },
+   {
+    "claim": "E221: near-Nariai T_inf ~ pi/(sqrt3 H sqrt delta); band proper width -> pi/(sqrt3 H); comoving proper time ~ ln(1/delta)/sqrt3",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "Nariai / Ginsparg\u2013Perry; Bousso\u2013Hawking near-Nariai",
+    "access": "recalled",
+    "difference": "principal-derived scaling verified; proper-width reading is Claude's",
+    "added": "CP34"
+   },
+   {
+    "claim": "E222: per-trajectory absorption (probability 1) coexists with eternal global production (gamma = 3 H_1)",
+    "category": 1,
+    "category_name": "established prior art",
+    "closest": "Garriga\u2013Schwartz-Perlov\u2013Vilenkin\u2013Winitzki; Linde",
+    "access": "recalled",
+    "difference": "textbook eternal-inflation bookkeeping",
+    "added": "CP34"
+   },
+   {
+    "claim": "E223: selection of the lighter vacuum persists with exactly degenerate vacua (0.865) and late asymmetry (0.875); freezes when radiation is damped (0.469)",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "Roma\u0144czukiewicz 2017 (principal-reported)",
+    "access": "UNREAD (recalled)",
+    "difference": "reproduction of the principal's 34-A result plus radiation-removal test",
+    "added": "CP34"
+   },
+   {
+    "claim": "E224: static-wall radiation force toward the heavier vacuum from both sides; equal-T bath pressure positive",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "Roma\u0144czukiewicz 2017 (principal-reported)",
+    "access": "UNREAD (recalled)",
+    "difference": "reproduction of the established 'negative radiation pressure' mechanism",
+    "added": "CP34"
+   },
+   {
+    "claim": "E225: direct wall acceleration matches the static scattering impulse to 5 %",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "same",
+    "access": "UNREAD (recalled)",
+    "difference": "numerical confirmation in the DNUM model",
+    "added": "CP34"
+   },
+   {
+    "claim": "E226: degree-only graphity annealing gives a single ring in 53/100 seeds (QGC66 reproduced for seed 11; 47 disconnected)",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "Konopka\u2013Markopoulou\u2013Severini 2008",
+    "access": "recalled",
+    "difference": "QGC lineage check",
+    "added": "CP34"
+   },
+   {
+    "claim": "E227: QGC44 integrals = E209 G_w; QGC35 M_min = E194 M_ext; QGC unit conventions consistent",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "\u2014",
+    "access": "internal",
+    "difference": "cross-lineage agreement",
+    "added": "CP34"
+   },
+   {
+    "claim": "C34 \u00a73 written near-Nariai derivation (F \u2248 -\u03b4 + 3H\u00b2x\u00b2; T\u221e = \u222bdr/\u221a(-F); 'proper radial width')",
+    "category": 7,
+    "category_name": "falsified or withdrawn",
+    "closest": "\u2014",
+    "access": "\u2014",
+    "difference": "withdrawn by E231 (principal's correction): F = -\u03b4 - 3H\u00b2x\u00b2; null range \u222bdr/(-F); W is the proper length of the null range on r = r_N; numbers unchanged",
+    "added": "CP35"
+   },
+   {
+    "claim": "CL-239 'environmental selection is radiation-driven' (H34-1)",
+    "category": 7,
+    "category_name": "falsified or withdrawn",
+    "closest": "\u2014",
+    "access": "\u2014",
+    "difference": "falsified-as-registered by E232: removing bulk radiation without damping walls leaves selection (0.471 \u2192 0.771); CP34 DAMP freeze was arrested coarsening",
+    "added": "CP35"
+   },
+   {
+    "claim": "E229: F_L/k_L + F_R/k_R = k_L - k_R (R cancels); classical 1D equal-T bath \u0394P/T = (m_H - m_L)/2 = free-energy difference",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "classical statistical field theory; Roma\u0144czukiewicz 2017 (principal-reported)",
+    "access": "UNREAD (recalled)",
+    "difference": "principal-derived identity verified; wall-structure independence of the equilibrium force",
+    "added": "CP35"
+   },
+   {
+    "claim": "E230: free-field thermal pressure differences in d = 1, 2, 3; \u0394P \u2248 \u0394m\u00b2T\u00b2/24 - \u0394m\u00b3T/(12\u03c0) + log term (3D); Boltzmann suppression; CW vacuum difference scheme dependent",
+    "category": 1,
+    "category_name": "established prior art",
+    "closest": "finite-temperature QFT (Dolan\u2013Jackiw; Kapusta)",
+    "access": "recalled",
+    "difference": "textbook; numbers in the DNUM model",
+    "added": "CP35"
+   },
+   {
+    "claim": "E231d: positive volume-growth eigenvalue does not imply almost-sure non-extinction (Galton\u2013Watson extinction \u2248 p^20 > 0)",
+    "category": 1,
+    "category_name": "established prior art",
+    "closest": "branching processes; eternal-inflation measure literature",
+    "access": "recalled",
+    "difference": "textbook qualification",
+    "added": "CP35"
+   },
+   {
+    "claim": "E232: 1D selection survives radiation-only (bulk) removal with walls undamped (0.471 \u2192 0.771; coarsening continues)",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "Roma\u0144czukiewicz 2017 (principal-reported)",
+    "access": "UNREAD (recalled)",
+    "difference": "numerical finding in the DNUM model; mechanism open (wall-localised emission candidate, OQ-145); not claimed original",
+    "added": "CP35"
+   },
+   {
+    "claim": "E238: cycle-partition reduction of the degree-penalty switch Hamiltonian; formula = explicit enumeration N \u2264 20; N = 40 fragmentation 0.69865 / 0.70057; finite-J corrections O(J\u00b2)",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "Principal QGC CP10-A; Konopka\u2013Markopoulou\u2013Severini 2008",
+    "access": "recalled",
+    "difference": "QGC lineage reproduction; originality audit belongs to QGC",
+    "added": "CP35"
+   },
+   {
+    "claim": "E239: projected hard-core-boson model reproduced; dominant geometry follows the fixed-graph hopping minimum; particle statistics changes the outcome (N=6, m=3: fermions connected)",
+    "category": 2,
+    "category_name": "independent reproduction",
+    "closest": "Principal QGC CP10-A; Hamma et al. 2010 (unread)",
+    "access": "UNREAD (recalled)",
+    "difference": "QGC lineage reproduction and extension (statistics, N = 7, 8)",
+    "added": "CP35"
+   },
+   {
+    "claim": "E235\u2013E236: gravity negligible at R_c unless m ~ \u221a\u03bb M_P; R_c/d_H time-independent in radiation era; differential expansion \u2264 0.03 e-folds",
+    "category": 3,
+    "category_name": "new application of established physics",
+    "closest": "domain-wall gravity (Vilenkin; Ipser\u2013Sikivie); ZKO",
+    "access": "recalled",
+    "difference": "order-of-magnitude analysis within established physics",
+    "added": "CP35"
+   },
+   {
+    "claim": "E233\u2013E234: 2D thermal walls drift toward the heavier vacuum at u \u2248 \u0394P/(\u03b3\u03c3); critical radius R_c = \u03c3/\u0394P separates growing and shrinking light domains (confirmed)",
+    "category": 1,
+    "category_name": "established prior art",
+    "closest": "thermal nucleation / critical bubble (Langer; Linde); domain-wall dynamics",
+    "access": "recalled",
+    "difference": "established thermodynamics checked in the DNUM lattice model",
+    "added": "CP35"
+   }
+  ],
+  "counts": {
+   "established prior art": 10,
+   "independent reproduction": 24,
+   "new application of established physics": 27,
+   "potentially original extension": 6,
+   "potentially original theorem": 3,
+   "unverified or speculative": 3,
+   "falsified or withdrawn": 16
+  }
+ },
+ "QGC": "CP09\u2013CP10 + Principal CP09A/CP10A imported (sha256-verified); lineage separate; QGC switch-graph, symmetry-reduction and many-body reconstruction originality audits belong to QGC (not performed here)",
+ "readiness": [
+  "P02 > P03 > P01 unchanged; nothing submitted; no novelty claimed; radiation-pressure selection not claimed"
+ ],
+ "verdict": {
+  "E241a": true,
+  "E241b": true,
+  "E241c": true,
+  "E242a": true,
+  "E242b": true,
+  "E242c": true
+ }
+}
