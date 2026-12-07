@@ -1,0 +1,153 @@
+{
+ "experiment": "E211",
+ "levels": {
+  "L0": "ordinary expansion",
+  "L1": "re-expansion into the parent",
+  "L2": "vacuum transition",
+  "L3": "distinct spacetime region",
+  "L4": "no-parent origin"
+ },
+ "table": [
+  {
+   "mechanism": "1. Gravitational collapse with interior bounce (black-hole cosmogenesis; Pop\u0142awski EC, Smolin CNS, qOS)",
+   "new_environment": "expanding region beyond a trapped surface, causally separated from the parent exterior",
+   "established_level": 0,
+   "claimed_level": 3,
+   "no_prior_spacetime": false,
+   "dnum": [
+    "E154\u2013E210 (CP28\u2013CP33)",
+    "E205 (heuristic Planckian windows only)",
+    "E206 (qOS reading)",
+    "E200/E210 (causal classes)"
+   ],
+   "obstructions": [
+    "EC spin-fluid ill-posed (averaged) / finite-rate unstable (microscopic proxy, E197/E208)",
+    "inner-horizon instability budget (E195\u2013E207)",
+    "junction obstruction X30; classes A/B/D_p (E200/E210)",
+    "no controlled formation route; windows heuristic and Planckian (E205)"
+   ],
+   "observable": "none identified (no mapping to n_s, r, f_NL derived; E217)"
+  },
+  {
+   "mechanism": "2. Quantum-geometric bounce (effective LQC; other bouncing cosmologies)",
+   "new_environment": "none by itself: the same universe continued through a bounce (temporal succession)",
+   "established_level": 0,
+   "claimed_level": 0,
+   "no_prior_spacetime": false,
+   "dnum": [
+    "E198",
+    "E209"
+   ],
+   "obstructions": [
+    "perturbation-scheme dependence (DA signature change vs DM/HY, E209)",
+    "trans-Planckian modes"
+   ],
+   "observable": "large-scale power modifications if the bounce is near the onset of inflation (E217)"
+  },
+  {
+   "mechanism": "3. Vacuum bubble nucleation (Coleman\u2013De Luccia; Hawking\u2013Moss)",
+   "new_environment": "open-FRW interior of a different vacuum",
+   "established_level": 2,
+   "claimed_level": 2,
+   "no_prior_spacetime": false,
+   "dnum": [
+    "E199",
+    "E212",
+    "E213",
+    "E214",
+    "E215"
+   ],
+   "obstructions": [
+    "rate exponentially small; gravitational quenching (E212d)"
+   ],
+   "observable": "spatial curvature Omega_k > 0; bubble-collision signatures (E217)"
+  },
+  {
+   "mechanism": "4. Quantum tunnelling between geometries (Farhi\u2013Guth\u2013Guven; Fischler\u2013Morgan\u2013Polchinski baby universes)",
+   "new_environment": "inflating region that pinches off behind a horizon",
+   "established_level": 1,
+   "claimed_level": 3,
+   "no_prior_spacetime": false,
+   "dnum": [
+    "E157\u2013E160 (FGG-type shells)",
+    "E185/E200/E210"
+   ],
+   "obstructions": [
+    "classically requires an initial singularity under NEC (Farhi\u2013Guth 1987, recalled)",
+    "semiclassical tunnelling amplitude and its interpretation disputed (recalled)"
+   ],
+   "observable": "none for the parent; child observables as for inflation"
+  },
+  {
+   "mechanism": "5. Cyclic cosmologies (ekpyrotic/cyclic; conformal cyclic cosmology)",
+   "new_environment": "successive eras of one spacetime (L0); CCC identifies conformally rescaled eras",
+   "established_level": 0,
+   "claimed_level": 3,
+   "no_prior_spacetime": false,
+   "dnum": [
+    "not computed"
+   ],
+   "obstructions": [
+    "entropy growth across cycles (recalled Tolman problem)",
+    "bounce/transition physics not established",
+    "CCC 'Hawking point' claims disputed (recalled)"
+   ],
+   "observable": "r \u2248 0, possibly |f_NL| = O(1\u201310) (ekpyrotic, recalled); concentric low-variance circles (CCC, disputed)"
+  },
+  {
+   "mechanism": "6. Emergent spacetime / no-parent origin (Hartle\u2013Hawking no-boundary; Vilenkin tunnelling; string gas; GFT condensates)",
+   "new_environment": "a classical spacetime emerging where none existed",
+   "established_level": 0,
+   "claimed_level": 4,
+   "no_prior_spacetime": true,
+   "dnum": [
+    "E216 (controlled emergent-geometry models only)"
+   ],
+   "obstructions": [
+    "the measure/interpretation of the wavefunction of the universe is unsettled (recalled)",
+    "no controlled model of 3+1 cosmological emergence"
+   ],
+   "observable": "string gas: blue tensor tilt n_t > 0 (recalled); no-boundary: preference for few e-folds without volume weighting (recalled)"
+  },
+  {
+   "mechanism": "7. Eternal inflation pockets (Guth, Vilenkin, Linde)",
+   "new_environment": "pocket universes separated by inflating regions (event-horizon separated)",
+   "established_level": 2,
+   "claimed_level": 3,
+   "no_prior_spacetime": false,
+   "dnum": [
+    "E212",
+    "E215 (eternal-inflation criterion f < f_c)"
+   ],
+   "obstructions": [
+    "measure problem (recalled)",
+    "past incompleteness (Borde\u2013Guth\u2013Vilenkin, recalled)"
+   ],
+   "observable": "Omega_k (if pocket is a CDL bubble); bubble collisions"
+  },
+  {
+   "mechanism": "8. Euclidean wormholes / baby universes fixing constants (Coleman 1988 alpha-parameters)",
+   "new_environment": "baby universes affecting the parent's effective constants (no expanding child required)",
+   "established_level": 0,
+   "claimed_level": 2,
+   "no_prior_spacetime": false,
+   "dnum": [
+    "not computed"
+   ],
+   "obstructions": [
+    "status of Euclidean wormholes in quantum gravity unsettled (recalled)"
+   ],
+   "observable": "effective constants (no time variation predicted)"
+  }
+ ],
+ "verdict": {
+  "E211a": true,
+  "E211b": true,
+  "E211c": true
+ },
+ "summary": {
+  "established_max_level": 2,
+  "reaching_L3_established": []
+ },
+ "reading": "Under established physics no mechanism in the table reaches L3 (a causally distinct new spacetime region); vacuum transitions (L2) are established in principle (CDL) but are regions of the parent's spacetime. Inability to exclude L3/L4 mechanisms is not evidence for them (VO16)."
+}
