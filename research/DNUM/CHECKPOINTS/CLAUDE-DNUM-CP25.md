@@ -1,0 +1,12 @@
+# CLAUDE-DNUM Checkpoint 25 · 2026-12-07
+- Input: DNUM Principal Research Synthesis 11 / Verification Order 08A, archived in `PRINCIPAL/DNUM-Principal-Research-Checkpoint-11.md` (sha256 6871a4fe0a90cddc2b47f0f5b93dada8f7fe2fb66377fb7360601309d83085fc). PRS10 never received.
+- Report: `REPORTS/CLAUDE-DNUM-CP25.md` (sha256 19bb15faea6292f75d972b5eb075569b27cd5508ec83814286ec5a86f15f2897) · PDF `REPORTS/CLAUDE-DNUM_Checkpoint_25.pdf` (sha256 860da51db2ce03b27fab49f955c09ed760b346e5dfbd9c110364bc053cacaeb1); figure `FIGURES/CLAUDE-DNUM-CP25_overview.png` (`CLAUDE/EXPERIMENTS/make_figures_cp25.py`; panel b = causal diagram)
+- Intake memo: `CLAUDE/COUNTEREXAMPLES/C25_principal_PRS11_intake.md` (sha256 996d73c5afaee153b0446f41dd5380decf5c66bde51b44f9d0992be0ae31f5fe) · PDF (sha256 818a3446c07220506dae102664928d27e1d6097aaed19bcf7ac5750980e8033b)
+- Experiments complete: E127, E128, E129 + E134a, E133 part 1; E136 computed-regime table. Unfinished: E130, E131 (sign argument only), E132, E133 p2, E134b, E135, E128b
+- Data sha256: E127 b350dd7f97820816… · E128 aa7bf6f2b3c6459b… · E129 016842d2ab32f345… · E133 0a67c37b87f2ab7a…
+- **Result: interior period exact, T = π√(R₀³/2M)(1 + 0.86 ε^(5/6)) ∝ M (PRS11 4.05 d → 4.0045 d); shell-free matching forces an RN-type tower — cycles never return to the parent; cycle growth ⇔ energy to lower w, escape ⇔ ρ_Λ > (4/27)ρ₀ (interior false vacuum); PRS11 shear estimate confirmed and tensor/test spectrum survives the ekpyrotic phase (×2.2498).**
+- Failed method kept: pre-registered ε^(1/2) bounce correction (coefficient analytically zero). Erratum E-CP25-1 (E128 verdict string, double-precision rounding; numbers unchanged).
+- Tests: `TESTS/test_cp25_regressions.py` (4); full suite 185 pass
+- Claims CL-172-QUAL, CL-173–176; OQ-105–107; MISSING_SOURCES 54–56; PRIOR_ART L85–L88; hypotheses H17–H22
+- E122–E126 preserved, untouched. NEON causal-inheritance scope not duplicated.
+- No submission made or authorised. P01 and P02 private. No novelty claimed.

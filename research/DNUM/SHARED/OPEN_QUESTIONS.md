@@ -321,3 +321,6 @@ recoil repayment, is not modelled.
 - **OQ-102 (VO07A E113b)**: under DEC plus a causal material model (characteristic speeds ≤ 1; e.g. an elastic solid with p_t ≈ ρ), is κ < 4/(5 ln 5) still achievable? Barotropic fluids are excluded for every candidate so far (CL-169).
 - **OQ-103 (E119)**: does an ekpyrotic (w > 1) contraction joined to a bounce leave ANY information-carrying observable (phases, cross-correlations, non-Gaussianity from a specified coupling) that identifies pre-bounce data while keeping isotropy (ν_in ≤ 1/2)?
 - **OQ-104 (E120)**: what rate of rest-mass or vacuum-energy creation at an effective bounce gives a child that grows ≥ 1e10 R₀, and what mechanism separates it causally from the parent exterior? Without both, no parent–child formation pathway exists in the tested models.
+- **OQ-105 (E128)**: does ρ_c regularisation cut off mass inflation at the inner horizon r₋ of the effective exterior, or does the periodic interior end at its first Cauchy-horizon crossing?
+- **OQ-106 (E129)**: does bulk-viscous entropy production in E129 (negative viscous pressure ⇒ lower w_eff) reproduce Tolman/Barrow–Dabrowski cycle growth, and at what entropy cost per cycle?
+- **OQ-107 (E133)**: in a two-field ekpyrotic model, does the matter-phase scale-invariant ζ survive the ekpyrotic phase and E120's bounce, and what is the tensor-to-scalar ratio?

@@ -107,3 +107,7 @@ re-checked (do not cite until checked) · ❌ not found.
 | L82 | Bondi 1964 massive spheres; anisotropic-sphere maximum-redshift bounds (Ivanov 2002 and successors) | CL-166–168 | E112d/e/f | ⚠️ principal-flagged; from memory; unread. Different objective (proper mass per ln-redshift from a flat cavity, with shells), but overlap likely. Blocks any novelty claim |
 | L83 | EC spin-fluid and LQC-type effective bounces of collapsing matter; black-to-white-hole transitions; white-hole instability | CL-172 | E120 | ⚠️ recalled; unread |
 | L84 | Matter bounce (scale-invariant from matter contraction; Wands duality) and its anisotropy instability; ekpyrotic w > 1 isotropisation | CL-170, CL-171 | E119 | ⚠️ recalled; unread — CL-171 likely known |
+| L85 | Effective-LQG black-hole exterior with the ρ/ρ_c term; RN-like inner horizon | CL-174 | E128 | ⚠️ recalled; unread — form likely known |
+| L86 | False-vacuum bubbles in black holes, Farhi–Guth singularity constraint | CL-175 | E129/E134 | ⚠️ recalled; unread |
+| L87 | RN charged-dust oscillation through successive universes (Novikov; de la Cruz–Israel); matter-bounce + ekpyrotic (Cai et al.) | CL-174, CL-176 | E128, E133 | ⚠️ recalled; unread — CL-174 structure likely known |
+| L88 | Tolman cyclic models, entropy growth; Barrow–Dabrowski | CL-175 | E129 | ⚠️ recalled; unread |

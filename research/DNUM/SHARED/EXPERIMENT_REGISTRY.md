@@ -185,3 +185,10 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E119 p1 | Backreaction (sub-Hubble energy ratio) and anisotropy growth of the E109 bounce transfer; amplification-vs-isotropy map | `CLAUDE/EXPERIMENTS/E119_bounce_backreaction.py` | — | `DATA/E119_bounce_backreaction.json` | complete (part 1) |
 | E120 p1 | Effective (EC/LQC-type) bounce of an OS dust star: roots + quadrature, ODE cross-check, conversion test, criteria C1–C4 | `CLAUDE/EXPERIMENTS/E120_effective_bounce_collapse.py` | — | `DATA/E120_effective_bounce_collapse.json` | complete (part 1): rejected |
 | T-CP24 | Regression tests E119, E120 | `TESTS/test_cp24_regressions.py` | — | — | 4 pass; suite 181 |
+| E127 | Analytic period of the effective interior (beta-function closed form, ε scan, w dependence) | `CLAUDE/EXPERIMENTS/E127_analytic_periodicity.py` | — | `DATA/E127_analytic_periodicity.json` | complete |
+| E128 | Shell-free junction, horizons, causal structure of the periodic interior | `CLAUDE/EXPERIMENTS/E128_global_matching.py` | — | `DATA/E128_global_matching.json` | complete (static effective exterior); E128b mass inflation unfinished |
+| E129 / E134a | Bounce-to-bounce map, sign rule, Λ threshold | `CLAUDE/EXPERIMENTS/E129_cycle_map.py` | — | `DATA/E129_cycle_map.json` | complete; E134b unfinished |
+| E133 p1 | Matter → ekpyrotic contraction: shear, test/tensor spectrum | `CLAUDE/EXPERIMENTS/E133_multistage_contraction.py` | — | `DATA/E133_multistage_contraction.json` | part 1 complete; ζ/entropy unfinished |
+| E130, E131, E132, E135 | Floquet operators, thermodynamics, accretion, cross-cycle anisotropy | — | — | — | registered, not run (E131 sign argument only) |
+| E136 | Phase diagram (computed regimes only) | `REPORTS/CLAUDE-DNUM-CP25.md` §6 | — | — | table only |
+| T-CP25 | Regression tests E127–E129, E133 | `TESTS/test_cp25_regressions.py` | — | — | 4 pass; suite 185 |
