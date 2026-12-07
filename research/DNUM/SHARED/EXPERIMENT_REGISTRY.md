@@ -232,3 +232,13 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E177 | Phantom constraint recheck; thick-wall literature | `CLAUDE/EXPERIMENTS/E177_phantom_recheck.py` | — | `DATA/E177_phantom_recheck.json` | complete (Ulvestad–Albrecht unread) |
 | E178–E180 | X29 audit → X30; semiclassical set-up; originality matrix | `CLAUDE/EXPERIMENTS/E178_180_audits.py` | — | `DATA/E178_180_audits.json` | complete |
 | T-CP30 | Regression tests E171–E180 | `TESTS/test_cp30_regressions.py` | — | — | 8 pass |
+| E181 | Proposition H+ enthalpy barrier | `CLAUDE/EXPERIMENTS/E181_enthalpy_barrier.py` | — | `DATA/E181_enthalpy_barrier.json` | complete |
+| E182 / E183 | Einstein–Cartan–Dirac structure, 1+1 spinor toy; Fermi-bounce control | `CLAUDE/EXPERIMENTS/E182_183_einstein_cartan_dirac.py` | — | `DATA/E182_183_einstein_cartan_dirac.json` | complete (toy); sources unread |
+| E184 | Full-history causal inheritance | `CLAUDE/EXPERIMENTS/E184_full_history_inheritance.py` | — | `DATA/E184_full_history_inheritance.json` | complete; E184d failed as registered |
+| E185 | SdS-parent shell trajectories | `CLAUDE/EXPERIMENTS/E185_parent_shell_dynamics.py` | — | `DATA/E185_parent_shell_dynamics.json` | complete; E185e (+ post-hoc 1) failed |
+| E186 / E187 | Synthetic BH mass atlas; minimum viable mass | `CLAUDE/EXPERIMENTS/E186_187_mass_atlas.py` | — | `DATA/E186_187_mass_atlas.json` | complete (conditional); E186b failed as registered |
+| E188 | Vacuum transitions, domain walls, bubble control, E172d | `CLAUDE/EXPERIMENTS/E188_vacuum_transitions.py` | — | `DATA/E188_vacuum_transitions.json` | complete; E188c/d registered runs invalid |
+| E189 / E190 | Civilization longevity; succession controls | `CLAUDE/EXPERIMENTS/E189_190_civilization_succession.py` | — | `DATA/E189_190_civilization_succession.json` | complete |
+| E191 | Unruh state and budget audit | `CLAUDE/EXPERIMENTS/E191_unruh_state_audit.py` | — | `DATA/E191_unruh_state_audit.json` | complete |
+| E192 | Publication qualification, P02 re-verification, matrix | `CLAUDE/EXPERIMENTS/E192_publication_qualification.py` | — | `DATA/E192_publication_qualification.json` | complete |
+| T-CP31 | Regression tests E181–E192 | `TESTS/test_cp31_regressions.py` | — | — | 8 pass |

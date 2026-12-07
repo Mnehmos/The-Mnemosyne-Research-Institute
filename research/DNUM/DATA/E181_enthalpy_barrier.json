@@ -1,0 +1,123 @@
+{
+ "experiment": "E181",
+ "identities": {
+  "p": "n*Derivative(e(n), n) - e(n)",
+  "cs2": "n*Derivative(e(n), (n, 2))/Derivative(e(n), n)",
+  "dlog_eps_prime": "n*Derivative(e(n), (n, 2))/Derivative(e(n), n)",
+  "ok": true
+ },
+ "random_integral_form": {
+  "samples": 2000,
+  "sign_changes": 0
+ },
+ "crossings": [
+  {
+   "family": "tied spin dust (E167/CI18): A n - alpha n^2",
+   "n_star": 1.666666666666667,
+   "abs_cs2_near": [
+    9999999.016365789,
+    10000000.994161328
+   ],
+   "diverges": true,
+   "sides": [
+    -1.0,
+    1.0
+   ]
+  },
+  {
+   "family": "polytrope minus quadratic: n + n^2/2 - n^3/3",
+   "n_star": 1.618033988749895,
+   "abs_cs2_near": [
+    9999998.29142321,
+    10000001.719068699
+   ],
+   "diverges": true,
+   "sides": [
+    -1.0,
+    1.0
+   ]
+  },
+  {
+   "family": "radiation-like minus quartic: n^(4/3) - n^2/4",
+   "n_star": 4.35464843161454,
+   "abs_cs2_near": [
+    9999998.887938196,
+    10000001.12628678
+   ],
+   "diverges": true,
+   "sides": [
+    -1.0,
+    1.0
+   ]
+  },
+  {
+   "family": "cubic-zero enthalpy: eps' = (n-1)^3 + 0",
+   "n_star": 0.9999999999999997,
+   "abs_cs2_near": [
+    29999996.915870603,
+    30000003.11571075
+   ],
+   "diverges": true,
+   "sides": [
+    -1.0,
+    1.0
+   ]
+  },
+  {
+   "family": "stiff minus stronger stiff with switch: n^2 - n^3/3",
+   "n_star": 2.0,
+   "abs_cs2_near": [
+    9999998.004464282,
+    10000001.994960608
+   ],
+   "diverges": true,
+   "sides": [
+    -1.0,
+    1.0
+   ]
+  },
+  {
+   "family": "log model: n log(2/n)",
+   "n_star": 0.7357588823428847,
+   "abs_cs2_near": [
+    9999999.505663222,
+    10000000.493761715
+   ],
+   "diverges": true,
+   "sides": [
+    -1.0,
+    1.0
+   ]
+  }
+ ],
+ "H_vs_Hplus": {
+  "samples": 3000,
+  "causal_members": 446,
+  "one_sign": 446,
+  "all_exotic": 0,
+  "crossing_while_causal": 0
+ },
+ "alternatives": {
+  "two_component": {
+   "total_h_changes_sign": true,
+   "component2_cs2": 1.0,
+   "component2_h_sign": "negative throughout (ghost-like)",
+   "component1_h_sign": "positive"
+  },
+  "non_isentropic": "barrier holds on each isentrope (s/n fixed); paths with entropy production move between isentropes; no physical NEC-crossing example constructed or claimed",
+  "canonical_scalar": "h = phi_dot^2 >= 0 (homogeneous) \u2014 never negative",
+  "k_essence": {
+   "P": "-X**2/(2*c) + X",
+   "cs2": "(X - c)/(3*X - c)",
+   "cs2_at_crossing": "0",
+   "note": "h = 2 X P_X crosses zero at X = c where c_s^2 -> 0 (and turns negative beyond): gradient instability on the phantom side (Vikman 2005-type, recalled, unread)"
+  }
+ },
+ "verdict": {
+  "E181a": true,
+  "E181b": true,
+  "E181c": true,
+  "E181d": true,
+  "E181e": true
+ }
+}

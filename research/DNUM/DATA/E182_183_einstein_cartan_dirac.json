@@ -1,0 +1,80 @@
+{
+ "experiment": "E182_E183",
+ "literature": "ALL VO14 \u00a75 sources UNREAD (DNS failure); Hehl\u2013Datta 1971, Kerlick 1975 recalled",
+ "torsion": {
+  "S": "-J*c2*kappa/c1",
+  "L_eff": "-J**2*c2**2*kappa/(2*c1)",
+  "ok": true
+ },
+ "fierz": {
+  "samples": 1000,
+  "worst_relative": 1.0217488385466967e-13
+ },
+ "symbol": {
+  "det": "(k0**2 - k1**2 - k2**2 - k3**2)**2",
+  "alpha_hermitian": true,
+  "ok": true
+ },
+ "toy": [
+  {
+   "g": 1.0,
+   "g_n_over_m": 0.19999999999999998,
+   "fluid_cs2": -0.24999999999999997,
+   "max_rate": 0.1787567131859028,
+   "k_at_max": 0.5478901179593945,
+   "max_rate_k_gt_50": 0.0,
+   "field_rate_k_small": 0.0004999993896478734,
+   "fluid_rate_k_small": 0.0004999999999999999,
+   "fluid_rate_k_200": 99.99999999999999
+  },
+  {
+   "g": -1.0,
+   "g_n_over_m": -0.19999999999999998,
+   "fluid_cs2": 0.16666666666666666,
+   "max_rate": 3.9989267986544576e-17,
+   "k_at_max": 0.04102658105827194,
+   "max_rate_k_gt_50": 0.0,
+   "field_rate_k_small": 0.0,
+   "fluid_rate_k_small": 0.0,
+   "fluid_rate_k_200": 0.0
+  },
+  {
+   "g": 1.0,
+   "g_n_over_m": 0.5000000000000001,
+   "fluid_cs2": -1.0000000000000004,
+   "max_rate": 0.35341749416689605,
+   "k_at_max": 0.6010276782070382,
+   "max_rate_k_gt_50": 0.0,
+   "field_rate_k_small": 0.0009999979999280183,
+   "fluid_rate_k_small": 0.0010000000000000002,
+   "fluid_rate_k_200": 200.00000000000006
+  },
+  {
+   "g": -1.0,
+   "g_n_over_m": -0.5000000000000001,
+   "fluid_cs2": 0.3333333333333334,
+   "max_rate": 1.0751383036814615e-16,
+   "k_at_max": 0.47686116977144694,
+   "max_rate_k_gt_50": 2.7912382589989366e-20,
+   "field_rate_k_small": 0.0,
+   "fluid_rate_k_small": 0.0,
+   "fluid_rate_k_200": 0.0
+  }
+ ],
+ "fermi_bounce": {
+  "friedmann_residual": "0",
+  "ode_max_err": 3.5326569059905012e-12,
+  "enthalpy_at_bounce": "-rho0**2/xi",
+  "cs2": "2*n*xi/(2*n*xi - rho0)",
+  "enthalpy_zero_at": "[rho0/(2*xi)]"
+ },
+ "verdict": {
+  "E182a": true,
+  "E182b": true,
+  "E182c": true,
+  "E182d": true,
+  "E182e": true,
+  "E183a": true,
+  "E183b": true
+ }
+}

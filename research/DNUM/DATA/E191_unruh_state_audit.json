@@ -1,0 +1,156 @@
+{
+ "experiment": "E191",
+ "erratum": "E-CP31-1: Unruh state is regular on the FUTURE horizon, singular on the past horizon of the eternal extension; C30-9 wording withdrawn; E154/E179 numbers unaffected",
+ "polyakov": {
+  "ok": true,
+  "T_vv": "(2*f(r)*Derivative(f(r), (r, 2)) - Derivative(f(r), r)**2)/(192*pi)"
+ },
+ "regularity": {
+  "Schwarzschild": {
+   "Boulware_Tuu_at_h": "-1/(768*pi*M**2)",
+   "HH_Tuu_order": "1/(128*pi*M**2)",
+   "Unruh_Tvv_at_h": "-1/(768*pi*M**2)"
+  }
+ },
+ "states_at_r_minus": {
+  "Unruh": "-kappa_-^2/(48 pi)",
+  "HartleHawking": "(kappa_+^2 - kappa_-^2)/(48 pi)",
+  "tuned_inner_thermal": "0 at leading order (ingoing temperature kappa_-/2pi; fine-tuned)"
+ },
+ "mass_table": [
+  {
+   "M_msun": 1e-30,
+   "rho_c": 1e+70,
+   "horizon_exists": false,
+   "M_extremal_kg": 85374.12859472199,
+   "kappa_minus_per_m": 3.378948199418238e+20,
+   "kappa_plus_per_m": 1.692708910093317e+26,
+   "kp_over_km": 500957.3424016251,
+   "B_max": 31.99612287863131,
+   "dB_HH": 13.12427623153304,
+   "dv_star_s": 3.1585240897069e-28,
+   "t_evap_s": 6.61732258869653e-16,
+   "dv_over_tevap": 4.773114877461431e-13
+  },
+  {
+   "M_msun": 1e-30,
+   "rho_c": 5.155e+96,
+   "horizon_exists": true,
+   "M_extremal_kg": 3.7602086929795186e-09,
+   "kappa_minus_per_m": 2.1723709188578096e+38,
+   "kappa_plus_per_m": 1.692708910093317e+26,
+   "kp_over_km": 7.791988446352939e-13,
+   "B_max": 1.242533110974255,
+   "dB_HH": 0.0,
+   "dv_star_s": 1.907841808832917e-47,
+   "t_evap_s": 6.61732258869653e-16,
+   "dv_over_tevap": 2.8831023170788483e-32
+  },
+  {
+   "M_msun": 1.0,
+   "rho_c": 1e+70,
+   "horizon_exists": true,
+   "M_extremal_kg": 85374.12859472199,
+   "kappa_minus_per_m": 3.378948199418246e+30,
+   "kappa_plus_per_m": 0.00016927089100933168,
+   "kp_over_km": 5.009573424016239e-35,
+   "B_max": 31.99612287863131,
+   "dB_HH": 0.0,
+   "dv_star_s": 3.158524089706893e-38,
+   "t_evap_s": 6.617322588696529e+74,
+   "dv_over_tevap": 4.7731148774614216e-113
+  },
+  {
+   "M_msun": 1.0,
+   "rho_c": 5.155e+96,
+   "horizon_exists": true,
+   "M_extremal_kg": 3.7602086929795186e-09,
+   "kappa_minus_per_m": 2.1723709188578156e+48,
+   "kappa_plus_per_m": 0.00016927089100933168,
+   "kp_over_km": 7.791988446352916e-53,
+   "B_max": 1.242533110974255,
+   "dB_HH": 0.0,
+   "dv_star_s": 1.9078418088329117e-57,
+   "t_evap_s": 6.617322588696529e+74,
+   "dv_over_tevap": 2.883102317078841e-132
+  },
+  {
+   "M_msun": 10.0,
+   "rho_c": 1e+70,
+   "horizon_exists": true,
+   "M_extremal_kg": 85374.12859472199,
+   "kappa_minus_per_m": 7.279723216647442e+30,
+   "kappa_plus_per_m": 1.6927089100933167e-05,
+   "kp_over_km": 2.3252380066077106e-36,
+   "B_max": 31.99612287863131,
+   "dB_HH": 0.0,
+   "dv_star_s": 1.4660570145480478e-38,
+   "t_evap_s": 6.617322588696527e+77,
+   "dv_over_tevap": 2.2154836716775965e-116
+  },
+  {
+   "M_msun": 10.0,
+   "rho_c": 5.155e+96,
+   "horizon_exists": true,
+   "M_extremal_kg": 3.7602086929795186e-09,
+   "kappa_minus_per_m": 4.680231267203716e+48,
+   "kappa_plus_per_m": 1.6927089100933167e-05,
+   "kp_over_km": 3.616720656423148e-54,
+   "B_max": 1.242533110974255,
+   "dB_HH": 0.0,
+   "dv_star_s": 8.855417236178452e-58,
+   "t_evap_s": 6.617322588696527e+77,
+   "dv_over_tevap": 1.3382175521116286e-135
+  },
+  {
+   "M_msun": 1000000000.0,
+   "rho_c": 1e+70,
+   "horizon_exists": true,
+   "M_extremal_kg": 85374.12859472199,
+   "kappa_minus_per_m": 3.37894819941825e+33,
+   "kappa_plus_per_m": 1.692708910093317e-13,
+   "kp_over_km": 5.009573424016233e-47,
+   "B_max": 31.99612287863131,
+   "dB_HH": 0.0,
+   "dv_star_s": 3.158524089706889e-41,
+   "t_evap_s": 6.617322588696529e+101,
+   "dv_over_tevap": 4.773114877461416e-143
+  },
+  {
+   "M_msun": 1000000000.0,
+   "rho_c": 5.155e+96,
+   "horizon_exists": true,
+   "M_extremal_kg": 3.7602086929795186e-09,
+   "kappa_minus_per_m": 2.172370918857817e+51,
+   "kappa_plus_per_m": 1.692708910093317e-13,
+   "kp_over_km": 7.791988446352912e-65,
+   "B_max": 1.242533110974255,
+   "dB_HH": 0.0,
+   "dv_star_s": 1.9078418088329107e-60,
+   "t_evap_s": 6.617322588696529e+101,
+   "dv_over_tevap": 2.8831023170788397e-162
+  }
+ ],
+ "crossover": {
+  "1e+70": {
+   "M_kg": 0.0004001984011186872,
+   "M_over_mP": 18391.47063964555,
+   "M_extremal_kg": 85374.12859472199,
+   "crossover_below_extremal": true
+  },
+  "5.155e+96": {
+   "M_kg": 6.864245373373991e-10,
+   "M_over_mP": 0.03154524528204959,
+   "M_extremal_kg": 3.7602086929795186e-09,
+   "crossover_below_extremal": true
+  }
+ },
+ "note": "rows with horizon_exists = False are outside the model (no inner horizon; the M = 1e-30 Msun, rho_c = 1e70 row). The lifetime crossover masses lie below the extremal mass for both rho_c: Hawking evaporation never limits the blueshift window where an inner horizon exists in this model.",
+ "verdict": {
+  "E191a": true,
+  "E191b": true,
+  "E191c": true,
+  "E191d": true,
+  "posthoc_crossovers_below_extremal": true
+ }
+}

@@ -350,3 +350,7 @@ recoil repayment, is not modelled.
 - **OQ-127 (E172)**: distributed transitions with gravity on a dynamical spherical background; domain walls on re-entry into the Z₂-broken phase after the bounce.
 - **OQ-128 (E175)**: McVittie / Schwarzschild–de Sitter / contracting-FRW collapse numerics (treated analytically only).
 - **OQ-129 (E175)**: the Lemma W_c branch H_ext² ≥ H_in² + κ², thick-wall analogue in an LTB parent, and non-spherical extensions.
+- **OQ-126 UPDATED (CP31)**: single-fluid replacements excluded by H+ (E181); microscopic ECD is hyperbolic but the 1+1 toy shows a finite-rate instability for the bounce sign → OQ-130.
+- **OQ-130 (E182)**: 3+1 Einstein–Cartan–Dirac perturbations around a bounce; ensemble/correlation assumption behind ⟨J_A²⟩ ∝ −n²; constraint propagation; sign conventions (non-minimal couplings).
+- **OQ-131 (E187)**: does any quantum inequality apply to negative-energy fluxes inside trapped regions near an inner horizon? (decides whether the L ≤ L_P window survives).
+- **OQ-132 (E184/E185)**: can parent disturbances reach the child boundary under any admissible matching once inflation ends?

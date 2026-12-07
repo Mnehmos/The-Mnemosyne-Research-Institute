@@ -117,3 +117,4 @@ not be shown in the mobile app. This needs the user's action in the environment 
 | 68 | NEON URD04 (inhomogeneous constraint-preserving equations, scalar dynamics, spin-density evolution, global matching) | VO12 §14 | Not found on any fetched branch |
 | 69 | Ulvestad & Albrecht, PRD 85, 103527 (2012), arXiv:1202.5936; Easson (2026); Carballo-Rubio et al. (2024); Popławski Einstein–Cartan cosmology papers | E175–E178 / CL-207–CL-210 | Not read (arxiv.org, doi.org, journals.aps.org unreachable); principal summaries only |
 | 70 | NEON URD04 / CP04 artifacts (CI33–CI37 lineage) | VO13 §1 | Not found; not reconstructed |
+| 71 | E183 sources (PRD 90 123510; arXiv:1512.06074; PRD 102 083509; Luz–Mena 2025; GRG 2026 10.1007/s10714-026-03547-w; Popławski) and H+ prior art (Vikman 2005; Kunz–Sapone 2006; Caldwell–Doran 2005); Living Rev. numerical-relativity cosmology review | E181–E183, E188 / CL-212, CL-213 | Not read (arxiv.org, doi.org DNS failure incl. web-fetch) |
