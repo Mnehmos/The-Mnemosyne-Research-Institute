@@ -215,3 +215,12 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E158 | Walls beyond the conservative thin wall (any surface EOS); Lemma W | `CLAUDE/EXPERIMENTS/E158_dynamical_walls.py` | — | `DATA/E158_dynamical_walls.json` | complete (thin); E158b failed as registered; thick walls unfinished |
 | E159 / E160 | Semiclassical control window; nucleation feasibility and missing theory | `CLAUDE/EXPERIMENTS/E159_160_backreaction_nucleation.py` | — | `DATA/E159_160_backreaction_nucleation.json` | complete as scoped; no tunnelling calculation possible |
 | T-CP28 | Regression tests E153–E160 | `TESTS/test_cp28_regressions.py` | — | — | 7 pass |
+| E161 | Compactness/density audit; generalised M_crit; Planck convention | `CLAUDE/EXPERIMENTS/E161_compactness_audit.py` | — | `DATA/E161_compactness_audit.json` | complete; E161c failed as registered |
+| E162 | Defocusing budget; Lemma E; required negative-energy power | `CLAUDE/EXPERIMENTS/E162_defocusing_budget.py` | — | `DATA/E162_defocusing_budget.json` | complete |
+| E163 / E164 | Finite-thickness boundary IVP; Misner–Sharp monotonicity, Corollary T | `CLAUDE/EXPERIMENTS/E163_164_thick_boundary.py` | — | `DATA/E163_164_thick_boundary.json` | complete (initial data only); E163c failed, E163d vacuous |
+| E165 | Compactness triggers (H49) | `CLAUDE/EXPERIMENTS/E165_compactness_triggers.py` | — | `DATA/E165_compactness_triggers.json` | complete; E165a failed (sign) |
+| E166 | Dynamical horizon classification; computed causal diagram | `CLAUDE/EXPERIMENTS/E166_dynamical_horizons.py` | — | `DATA/E166_dynamical_horizons.json` | complete (m(v) prescribed) |
+| E167 | Phase-transition engine (symmetron + EC) | `CLAUDE/EXPERIMENTS/E167_phase_transition_engine.py` | — | `DATA/E167_phase_transition_engine.json` | complete (homogeneous); E167a/c/d failed as registered |
+| E168 | Thick-wall literature (PRD 85 103527) | `CLAUDE/EXPERIMENTS/E168_170_literature_topology_map.py` | — | `DATA/E168_170_literature_topology_map.json` | BLOCKED (unread) |
+| E169 / E170 | Topological/causal theorem map; integrated viability map | `CLAUDE/EXPERIMENTS/E168_170_literature_topology_map.py` | — | `DATA/E168_170_literature_topology_map.json` | complete (recalled theorems flagged) |
+| T-CP29 | Regression tests E161–E170 | `TESTS/test_cp29_regressions.py` | — | — | 8 pass |

@@ -119,3 +119,4 @@ re-checked (do not cite until checked) · ❌ not found.
 | L94 | Carballo-Rubio, Di Filippo, Liberati, Visser, PRD 114, 104008 (2026), doi 10.1103/6jvv-wyyy; McMaken, PRD 107, 125023 (2023), doi 10.1103/PhysRevD.107.125023 | CL-185, CL-187 | E147–E149 | ⚠️ unread (403); abstract-level via principal |
 | L95 | Blau–Guendelman–Guth 1987; Farhi–Guth 1987; Ford–Roman quantum inequalities; Mellin–Barnes asymptotics (standard) | CL-182, CL-186, CL-187 | E144, E150, E151 | ⚠️ recalled; unread |
 | L96 | Farhi–Guth–Guven 1990; Fischler–Morgan–Polchinski 1990; Israel junction conditions; Misner–Sharp mass (standard) | CL-191–CL-193 | E157–E160 | ⚠️ recalled; FGG/FMP unread |
+| L97 | Hayward PRD 53, 1938 (1996); Hayward PRL 96, 031103 (2006); Borde PRD 55, 7615 (1997); Penrose 1965; Geroch 1967; Gannon 1975; Karlhede–Lindström–Åman 1982; thick-wall universe creation PRD 85, 103527 (2012) | CL-198–CL-203 | E163–E169 | ⚠️ recalled; unread (network) |

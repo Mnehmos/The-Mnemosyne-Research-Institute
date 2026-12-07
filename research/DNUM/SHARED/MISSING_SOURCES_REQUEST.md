@@ -113,3 +113,5 @@ not be shown in the mobile app. This needs the user's action in the environment 
 | 64 | PRS14 (Principal Research Synthesis 14) — referenced by sequence, never received | CP28 intake | Not received |
 | 65 | Farhi–Guth–Guven, Nucl. Phys. B 339 (1990) 417; Fischler–Morgan–Polchinski, PRD 41/42 (1990): tunnelling action and its interpretation | E160 / CL-193 | Not attempted (network); recalled only |
 | 66 | Thick-wall / inhomogeneous bubble embedding literature (e.g. Blau–Guendelman–Guth 1987 full text) | E157, E158 / CL-191, CL-192 | Recalled; unread |
+| 67 | "Creating universes with thick walls", PRD 85, 103527 (2012); Hayward PRD 53, 1938 (1996); Hayward PRL 96, 031103 (2006); Borde PRD 55, 7615 (1997) | E163–E169 / CL-198–CL-203 | Not read (DNS failure for arxiv.org, doi.org, journals.aps.org) |
+| 68 | NEON URD04 (inhomogeneous constraint-preserving equations, scalar dynamics, spin-density evolution, global matching) | VO12 §14 | Not found on any fetched branch |

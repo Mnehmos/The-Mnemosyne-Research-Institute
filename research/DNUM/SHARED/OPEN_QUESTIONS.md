@@ -339,3 +339,8 @@ recoil repayment, is not modelled.
 - **OQ-118 (E157/H50)**: can a black-to-white transition inside a χ_b > 0.81 CI18 ball complete within Δv ≤ B_max/κ₋?
 - **OQ-119 (E158/H51)**: is there any microscopic source for a σ < 0 wall consistent with quantum inequalities?
 - **OQ-120 (E159)**: 4-D RSET on a dynamical bounce background through ε ~ 1 (supersedes the CP27 part of OQ-112 for the decision question).
+- **OQ-121 (E161)**: does a LOCAL-density trigger (pressure-coupled shells) change M_crit relative to the mean-density LTB result?
+- **OQ-122 (E168)**: does PRD 85 103527 evade Corollary T, and through which assumption?
+- **OQ-123 (E163)**: global 5-point constraint residual for the 12 phantom solutions (not yet checked); dynamical evolution of thick layers through formation.
+- **OQ-124 (E167)**: inhomogeneous engine with a causal (v ≤ 1) transition front: does the trapped outer region ever join the expanding core?
+- **OQ-125 (E165)**: is a scalar sourced by the Karlhede invariant well-posed (hyperbolicity, Ostrogradsky)?

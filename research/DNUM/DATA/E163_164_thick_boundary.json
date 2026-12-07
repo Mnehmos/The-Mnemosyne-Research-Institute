@@ -1,0 +1,457 @@
+{
+ "experiment": "E163_E164",
+ "sympy": {
+  "E164a": true
+ },
+ "runs": [
+  {
+   "Rw": 0.5,
+   "w": 0.05,
+   "v": 0.05,
+   "necks_in_scan": 25,
+   "outcome": "no R-monotone time-symmetric-outside solution (neck in every shot or no sign change)"
+  },
+  {
+   "Rw": 0.5,
+   "w": 0.05,
+   "v": 0.3,
+   "necks_in_scan": 0,
+   "outcome": "R-monotone solution",
+   "beta": 0.13262911924323595,
+   "M": 0.26349645476806066,
+   "R_m": 0.0,
+   "kappa_end": -1.5730320307225525e-13,
+   "DEC": true,
+   "max_ham_res": 709044316590.5969,
+   "deficit": 0.0,
+   "mass_change_outside": 0.26349645473027156,
+   "max_C": 0.9513356068058927,
+   "min_Rs2": 0.05225512035803794
+  },
+  {
+   "Rw": 0.5,
+   "w": 0.3,
+   "v": 0.05,
+   "necks_in_scan": 20,
+   "outcome": "no R-monotone time-symmetric-outside solution (neck in every shot or no sign change)"
+  },
+  {
+   "Rw": 0.5,
+   "w": 0.3,
+   "v": 0.3,
+   "necks_in_scan": 0,
+   "outcome": "R-monotone solution",
+   "beta": 0.7985553693796705,
+   "M": 0.2542141406133763,
+   "R_m": 0.0,
+   "kappa_end": 5.1000416620164255e-14,
+   "DEC": true,
+   "max_ham_res": 673840623107.2028,
+   "deficit": 0.0,
+   "mass_change_outside": 0.2542141405401417,
+   "max_C": 0.5775584028066992,
+   "min_Rs2": 0.4244928609482125
+  },
+  {
+   "Rw": 0.5,
+   "w": 1.0,
+   "v": 0.05,
+   "necks_in_scan": 16,
+   "outcome": "no R-monotone time-symmetric-outside solution (neck in every shot or no sign change)"
+  },
+  {
+   "Rw": 0.5,
+   "w": 1.0,
+   "v": 0.3,
+   "necks_in_scan": 26,
+   "outcome": "no R-monotone time-symmetric-outside solution (neck in every shot or no sign change)"
+  },
+  {
+   "Rw": 1.5,
+   "w": 0.05,
+   "v": 0.05,
+   "necks_in_scan": 28,
+   "outcome": "no R-monotone time-symmetric-outside solution (neck in every shot or no sign change)"
+  },
+  {
+   "Rw": 1.5,
+   "w": 0.05,
+   "v": 0.3,
+   "necks_in_scan": 42,
+   "outcome": "no R-monotone time-symmetric-outside solution (neck in every shot or no sign change)"
+  },
+  {
+   "Rw": 1.5,
+   "w": 0.3,
+   "v": 0.05,
+   "necks_in_scan": 23,
+   "outcome": "no R-monotone time-symmetric-outside solution (neck in every shot or no sign change)"
+  },
+  {
+   "Rw": 1.5,
+   "w": 0.3,
+   "v": 0.3,
+   "necks_in_scan": 33,
+   "outcome": "no R-monotone time-symmetric-outside solution (neck in every shot or no sign change)"
+  },
+  {
+   "Rw": 1.5,
+   "w": 1.0,
+   "v": 0.05,
+   "necks_in_scan": 18,
+   "outcome": "no R-monotone time-symmetric-outside solution (neck in every shot or no sign change)"
+  },
+  {
+   "Rw": 1.5,
+   "w": 1.0,
+   "v": 0.3,
+   "necks_in_scan": 28,
+   "outcome": "no R-monotone time-symmetric-outside solution (neck in every shot or no sign change)"
+  },
+  {
+   "Rw": 3.0,
+   "w": 0.05,
+   "v": 0.05,
+   "necks_in_scan": 29,
+   "outcome": "no R-monotone time-symmetric-outside solution (neck in every shot or no sign change)"
+  },
+  {
+   "Rw": 3.0,
+   "w": 0.05,
+   "v": 0.3,
+   "necks_in_scan": 43,
+   "outcome": "no R-monotone time-symmetric-outside solution (neck in every shot or no sign change)"
+  },
+  {
+   "Rw": 3.0,
+   "w": 0.3,
+   "v": 0.05,
+   "necks_in_scan": 24,
+   "outcome": "no R-monotone time-symmetric-outside solution (neck in every shot or no sign change)"
+  },
+  {
+   "Rw": 3.0,
+   "w": 0.3,
+   "v": 0.3,
+   "necks_in_scan": 34,
+   "outcome": "no R-monotone time-symmetric-outside solution (neck in every shot or no sign change)"
+  },
+  {
+   "Rw": 3.0,
+   "w": 1.0,
+   "v": 0.05,
+   "necks_in_scan": 19,
+   "outcome": "no R-monotone time-symmetric-outside solution (neck in every shot or no sign change)"
+  },
+  {
+   "Rw": 3.0,
+   "w": 1.0,
+   "v": 0.3,
+   "necks_in_scan": 29,
+   "outcome": "no R-monotone time-symmetric-outside solution (neck in every shot or no sign change)"
+  },
+  {
+   "Rw": 6.0,
+   "w": 0.05,
+   "v": 0.05,
+   "necks_in_scan": 31,
+   "outcome": "no R-monotone time-symmetric-outside solution (neck in every shot or no sign change)"
+  },
+  {
+   "Rw": 6.0,
+   "w": 0.05,
+   "v": 0.3,
+   "necks_in_scan": 43,
+   "outcome": "no R-monotone time-symmetric-outside solution (neck in every shot or no sign change)"
+  },
+  {
+   "Rw": 6.0,
+   "w": 0.3,
+   "v": 0.05,
+   "necks_in_scan": 24,
+   "outcome": "no R-monotone time-symmetric-outside solution (neck in every shot or no sign change)"
+  },
+  {
+   "Rw": 6.0,
+   "w": 0.3,
+   "v": 0.3,
+   "necks_in_scan": 35,
+   "outcome": "no R-monotone time-symmetric-outside solution (neck in every shot or no sign change)"
+  },
+  {
+   "Rw": 6.0,
+   "w": 1.0,
+   "v": 0.05,
+   "necks_in_scan": 20,
+   "outcome": "no R-monotone time-symmetric-outside solution (neck in every shot or no sign change)"
+  },
+  {
+   "Rw": 6.0,
+   "w": 1.0,
+   "v": 0.3,
+   "necks_in_scan": 30,
+   "outcome": "no R-monotone time-symmetric-outside solution (neck in every shot or no sign change)"
+  }
+ ],
+ "phantom": [
+  {
+   "Rw": 1.5,
+   "w": 0.3,
+   "v": 0.3,
+   "phantom": true,
+   "necks_in_scan": 0,
+   "outcome": "none"
+  },
+  {
+   "Rw": 1.5,
+   "w": 1.0,
+   "v": 0.3,
+   "phantom": true,
+   "necks_in_scan": 0,
+   "outcome": "none"
+  },
+  {
+   "Rw": 3.0,
+   "w": 0.3,
+   "v": 0.3,
+   "phantom": true,
+   "necks_in_scan": 0,
+   "outcome": "none"
+  },
+  {
+   "Rw": 3.0,
+   "w": 1.0,
+   "v": 0.3,
+   "phantom": true,
+   "necks_in_scan": 0,
+   "outcome": "none"
+  }
+ ],
+ "verdict": {
+  "E164a": true,
+  "E163a": true,
+  "E163b": true,
+  "E163c": false,
+  "E163d": true,
+  "n_solutions": 2,
+  "n_phantom_solutions": 0,
+  "n_phantom_Rm_gt_2M": 0,
+  "posthoc_E163c": true,
+  "posthoc_phantom_solutions": 12,
+  "posthoc_phantom_Rm_gt_2M": 12,
+  "posthoc_E163d_budget_identity": false,
+  "posthoc_E163d_inequality": true,
+  "posthoc_E163d_identity_grid": true,
+  "phantom_all_negative_ADM_mass": true,
+  "E163c_note": "FAILED as registered (normalisation floor 1e-30 in vacuum + coarse gradient); post-hoc global-scale 5-point check",
+  "E163d_note": "vacuous as registered (no phantom solutions: beta sign wrong); post-hoc signed shooting"
+ },
+ "posthoc_hamiltonian": [
+  {
+   "Rw": 0.5,
+   "w": 0.05,
+   "v": 0.3,
+   "ham_res_global": 2.039680598972581e-08
+  },
+  {
+   "Rw": 0.5,
+   "w": 0.3,
+   "v": 0.3,
+   "ham_res_global": 1.1095332375978044e-07
+  }
+ ],
+ "posthoc_phantom_signed": [
+  {
+   "Rw": 0.5,
+   "w": 0.3,
+   "v": 0.3,
+   "outcome": "solution",
+   "beta": -0.798555369380009,
+   "M": -0.32756626871005584,
+   "R_m": 0.0,
+   "kappa_end": 2.3033470253670085e-15,
+   "DEC": false,
+   "max_ham_res": 595312603875477.2,
+   "deficit": 0.33309883272103985,
+   "mass_change_outside": -0.32756626877908535,
+   "max_C": 0.03922064804824998,
+   "min_Rs2": 1.0
+  },
+  {
+   "Rw": 0.5,
+   "w": 0.3,
+   "v": 1.0,
+   "outcome": "solution",
+   "beta": -0.07186998324418871,
+   "M": -189.87457532940647,
+   "R_m": 0.0,
+   "kappa_end": 2.879168969917154e-13,
+   "DEC": false,
+   "max_ham_res": 4871475817489.004,
+   "deficit": 189.87488011855555,
+   "mass_change_outside": -189.87457532987816,
+   "max_C": 0.004940740248400143,
+   "min_Rs2": 1.0
+  },
+  {
+   "Rw": 0.5,
+   "w": 1.0,
+   "v": 0.3,
+   "outcome": "solution",
+   "beta": -3.2274965581233612,
+   "M": -1.026509133448335,
+   "R_m": 0.0,
+   "kappa_end": -5.742268467922288e-14,
+   "DEC": false,
+   "max_ham_res": 183243618669.1028,
+   "deficit": 1.0265169384967456,
+   "mass_change_outside": -1.0265091334884273,
+   "max_C": 0.00022435433031079032,
+   "min_Rs2": 1.0
+  },
+  {
+   "Rw": 0.5,
+   "w": 1.0,
+   "v": 1.0,
+   "outcome": "solution",
+   "beta": -0.29047469023102646,
+   "M": -2.9898243866064393,
+   "R_m": 0.0,
+   "kappa_end": 3.25726091359447e-13,
+   "DEC": false,
+   "max_ham_res": 7606223254.799438,
+   "deficit": 2.9898267744563802,
+   "mass_change_outside": -2.989824386639341,
+   "max_C": 9.29379924420889e-05,
+   "min_Rs2": 1.0
+  },
+  {
+   "Rw": 1.5,
+   "w": 0.3,
+   "v": 0.3,
+   "outcome": "solution",
+   "beta": -0.7957747203856036,
+   "M": -5.635643323279267,
+   "R_m": 1.3175077012835472,
+   "kappa_end": -8.322158384269578e-15,
+   "DEC": false,
+   "max_ham_res": 94763927210150.58,
+   "deficit": 6.297888961750114,
+   "mass_change_outside": -6.297888961750114,
+   "max_C": 1.253347966801644,
+   "min_Rs2": 1.0
+  },
+  {
+   "Rw": 1.5,
+   "w": 0.3,
+   "v": 1.0,
+   "outcome": "solution",
+   "beta": -0.07161972483474273,
+   "M": -737095869.4447861,
+   "R_m": 1.1084247374562426,
+   "kappa_end": 1.9656948221192774e-13,
+   "DEC": false,
+   "max_ham_res": 1.2559114725154265e+19,
+   "deficit": 737095870.000933,
+   "mass_change_outside": -737095870.000933,
+   "max_C": 1.014130513167538,
+   "min_Rs2": 1.0
+  },
+  {
+   "Rw": 1.5,
+   "w": 1.0,
+   "v": 0.3,
+   "outcome": "solution",
+   "beta": -2.67003573582607,
+   "M": -3.509172113059415,
+   "R_m": 0.0,
+   "kappa_end": -8.302538192835748e-14,
+   "DEC": false,
+   "max_ham_res": 123895834100.15688,
+   "deficit": 3.7435091589094127,
+   "mass_change_outside": -3.5091721133145204,
+   "max_C": 0.4695350403026558,
+   "min_Rs2": 1.0
+  },
+  {
+   "Rw": 1.5,
+   "w": 1.0,
+   "v": 1.0,
+   "outcome": "solution",
+   "beta": -0.24030321622429077,
+   "M": -246.09580684029876,
+   "R_m": 0.0,
+   "kappa_end": 2.2281906182667298e-13,
+   "DEC": false,
+   "max_ham_res": 553051843584.5648,
+   "deficit": 246.24904001535253,
+   "mass_change_outside": -246.09580684112814,
+   "max_C": 0.35720274080172865,
+   "min_Rs2": 1.0
+  },
+  {
+   "Rw": 3.0,
+   "w": 0.3,
+   "v": 0.3,
+   "outcome": "solution",
+   "beta": -0.7957747154587699,
+   "M": -85.39950363285107,
+   "R_m": 2.9258644107351226,
+   "kappa_end": 5.836779269025981e-15,
+   "DEC": false,
+   "max_ham_res": 2774227059833817.0,
+   "deficit": 86.973473801855,
+   "mass_change_outside": -86.973473801855,
+   "max_C": 6.613283611100384,
+   "min_Rs2": 1.0
+  },
+  {
+   "Rw": 3.0,
+   "w": 0.3,
+   "v": 1.0,
+   "outcome": "solution",
+   "beta": -0.07161972439136993,
+   "M": -2.0150501197161492e+18,
+   "R_m": 2.7263327387897984,
+   "kappa_end": 1.143096521833537e-13,
+   "DEC": false,
+   "max_ham_res": 7.194534826383583e+28,
+   "deficit": 2.0150501197214676e+18,
+   "mass_change_outside": -2.0150501197214676e+18,
+   "max_C": 6.177425486708188,
+   "min_Rs2": 1.0
+  },
+  {
+   "Rw": 3.0,
+   "w": 1.0,
+   "v": 0.3,
+   "outcome": "solution",
+   "beta": -2.6526309775159542,
+   "M": -16.966726709488135,
+   "R_m": 2.842560210035006,
+   "kappa_end": 8.156276122949835e-14,
+   "DEC": false,
+   "max_ham_res": 231146048910.66214,
+   "deficit": 18.43200043684851,
+   "mass_change_outside": -18.43200043684851,
+   "max_C": 3.8748717838784716,
+   "min_Rs2": 1.0
+  },
+  {
+   "Rw": 3.0,
+   "w": 1.0,
+   "v": 1.0,
+   "outcome": "solution",
+   "beta": -0.23873678797658776,
+   "M": -266653.77594502195,
+   "R_m": 2.5170075012502084,
+   "kappa_end": 2.1007634185066827e-13,
+   "DEC": false,
+   "max_ham_res": 1265645.2345224305,
+   "deficit": 266655.04471765144,
+   "mass_change_outside": -266655.04471765144,
+   "max_C": 3.5661565457503013,
+   "min_Rs2": 1.0
+  }
+ ]
+}
