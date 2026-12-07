@@ -595,6 +595,97 @@
   "E207b": true,
   "E207c": false,
   "E207d_reported": true,
-  "E207e_recalled": true
+  "E207e_recalled": true,
+  "E207a_note": "FAILED as registered: float exponents in the sympy check, and for q = 3/2 the residual used eps^q instead of eps^{q/2} (two code defects; the first post-hoc run repeated the second, disclosed)",
+  "E207c_note": "FAILED as registered: slopes all within 3 % (q = 4, 6, 8: -1.00001, -0.50000, -0.33333; q = 2.5: -4.02) and q = 2 exponential (R^2 = 1 - 5e-12), but the last-decade-of-t convergence criterion is mis-specified for q = 2",
+  "posthoc_P1": true,
+  "posthoc_P2": true,
+  "E207d_note": "registered comparison used arbitrary luminosity normalisation; superseded by post-hoc P3",
+  "posthoc_P3_reported": true
+ },
+ "posthoc": {
+  "P1_rational_symbolic": {
+   "5/2": true,
+   "3": true,
+   "4": true,
+   "6": true,
+   "8": true,
+   "3/2": true
+  },
+  "P2_convergence_in_eps": {
+   "2.0": {
+    "N_1e10": 0.52925389916231,
+    "N_1e14": 0.529254821439544,
+    "rel": 1.7425958095559348e-06
+   },
+   "2.5": {
+    "N_1e10": 1.487375366386576,
+    "N_1e14": 1.4879757960180582,
+    "rel": 0.0004035211010077582
+   },
+   "3.0": {
+    "N_1e10": 5.021851825569501,
+    "N_1e14": 5.572733009334855,
+    "rel": 0.0988529654735973
+   },
+   "4.0": {
+    "N_1e10": 15302.433768482942,
+    "N_1e14": 1547828.1884536066,
+    "rel": 0.9901136095836508
+   }
+  },
+  "P3_physical_1p1_normalisation": [
+   {
+    "rho_over_rhoP": 1.0,
+    "M_ext_over_mP": 0.5319230405352435,
+    "a": 0.7697885390232189,
+    "a_prime": 0.7698122427288848,
+    "eps0": 0.01,
+    "N_inf": 11.085636721404589,
+    "B_min_over_eps": 5.282921957201631,
+    "B_exceeds_N_inf": false
+   },
+   {
+    "rho_over_rhoP": 0.41,
+    "M_ext_over_mP": 0.8307242227561449,
+    "a": 0.7697885390232189,
+    "a_prime": 0.7698122427288848,
+    "eps0": 0.01,
+    "N_inf": 27.038138344889244,
+    "B_min_over_eps": 5.728721016843523,
+    "B_exceeds_N_inf": false
+   },
+   {
+    "rho_over_rhoP": 1e-20,
+    "M_ext_over_mP": 5319230405.352436,
+    "a": 0.7697885390232189,
+    "a_prime": 0.7698122427288848,
+    "eps0": 0.01,
+    "N_inf": 1.1085636721404589e+21,
+    "B_min_over_eps": 28.308772887142087,
+    "B_exceeds_N_inf": false
+   }
+  ],
+  "P3_crossing": [
+   {
+    "rho_over_rhoP": 1.0,
+    "B_slope_per_ln_inv_eps": 0.5000968807765586,
+    "eps_cross": 0.003007311032617294,
+    "B_at_cross": 6.0792473807461676
+   },
+   {
+    "rho_over_rhoP": 0.41,
+    "B_slope_per_ln_inv_eps": 0.5000968807765593,
+    "eps_cross": 0.0007173628856887114,
+    "B_at_cross": 7.241795184104227
+   },
+   {
+    "rho_over_rhoP": 1e-20,
+    "B_slope_per_ln_inv_eps": 0.5000968807765578,
+    "eps_cross": 4.298890457448884e-41,
+    "B_at_cross": 72.68400204715194
+   }
+  ],
+  "P3_reading": "For the reduced-dimensional q = 2 law, the remaining blueshift falls as eps^{1/2} while B grows logarithmically, so below eps_cross the toy window survives evaporation; eps_cross is Planckian-small at macroscopic M_ext and lies where semiclassical near-extremal thermodynamics is not trusted (recalled: Preskill et al. 1991; Iliesiu\u2013Turiaci 2020). For every 4-D species law (q >= 4) the blueshift diverges and no crossing exists."
  }
 }
