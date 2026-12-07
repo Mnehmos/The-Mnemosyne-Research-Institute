@@ -36,7 +36,7 @@
 | E185 | Shell rate H_sh² − H_o² = (H_o² − H_i² − κ²)²/4κ²; faster parent: β_o > 0 everywhere (6/6), so a bubble; otherwise β_o < 0 at large R (15/15); M_cr table | identity + numerical | a–d T; **e F**, post-hoc 1 **F**, post-hoc 2 T |
 | E186 | Exponents 4/3 and 2/3; M_*/M_ext = 2.5–38; M_QI/M_ext < 1 for ρ_c < ρ_P | conditional | a, c T; **b F** (rounded ρ_P), post-hoc T |
 | E187 | 0 of 23,700 grid points satisfy horizon + M ≥ 10 m_P + ρ_c ≤ 0.1 ρ_P + L ≤ L_P + Q ≤ 1 | conditional negative | a T |
-| E188 | E172d energy closed (< 10⁻³); bubble R² − t² = R_c² to 0.2%; walls from uncorrelated seeds | numerical (1+1) | a, b, e T; **c, d F** (invalid runs); post hoc below |
+| E188 | E172d energy closed (< 10⁻³); bubble R² − t² = R_c² to 0.2%; walls from uncorrelated seeds | numerical (1+1) | a, b, e T; **c, d F** (invalid runs); post hoc: kinks 115 → 50 for τ_Q 2 → 32 (exponent 0.28); V ≤ 0.5 gives 0 walls, V = 10 gives 86 against 95 homogeneous: T |
 | E189 | Controls: T_H, t_ev, ISCO 0.057–0.42, Penrose 29%, dt/dτ up to 145; Hawking Type II ↔ 968 kg, 76 ns | control | a–d T |
 | E190 | Succession table: no parent → child channel; no entropy reset; clock ratios undefined | classification | a T |
 | E191 | Unruh/HH/Boulware regularity; ΔB_HH < 10⁻⁶; evaporation crossover below extremality | identity + estimate | a–d T; post-hoc T |

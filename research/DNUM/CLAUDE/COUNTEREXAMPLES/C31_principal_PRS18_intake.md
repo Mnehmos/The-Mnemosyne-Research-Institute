@@ -41,7 +41,7 @@ Labels: **identity**, **theorem** (proved here under stated hypotheses), **numer
    - The CP30 energy-bookkeeping obligation (E172d) is met.
    - Thin-wall bubbles follow R² − t² = R_c² to 0.2%.
    - Re-entry into a broken Z₂ phase from uncorrelated seeds makes domain walls.
-   - [E188 post-hoc quench results: see C31-8.]
+   - E188 post hoc: walls fall monotonically with τ_Q (exponent ≈ 0.28); a subluminal transition locus (V ≤ 0.5) leaves none (C31-8).
 7. **Semiclassical state (E191).**
    - C30 called the state "regular on the past horizon"; it is in fact regular on the **future** horizon (erratum E-CP31-1).
    - The E154 budget is the Unruh/in-vacuum value. The Hartle–Hawking value differs negligibly, and Hawking evaporation never limits the window wherever an inner horizon exists.
@@ -300,7 +300,20 @@ A region in a different vacuum is a field configuration inside one spacetime. It
 
 **E188b T.** Uncorrelated seeds produce kinks at every τ_Q. A correlated seed gives 0.
 
-**E188c, d F as registered.** The registered runs were invalid: they went NaN for τ_Q = 2 and V ≤ 2 because the uncapped n made m_eff·dt ≫ 2. Post hoc (n capped at e⁴ n_t, L = 2000, 3 seeds): [filled in below from data].
+**E188c, d F as registered.** The registered runs were invalid: they went NaN for τ_Q = 2 and V ≤ 2 because the uncapped n made m_eff·dt ≫ 2. Post hoc (n capped at e⁴ n_t, L = 2000, 3 seeds):
+
+| τ_Q | 2 | 4 | 8 | 16 | 32 |
+|---|---|---|---|---|---|
+| kinks (mean of 3) | 115.3 | 101.3 | 95.3 | 76.0 | 49.7 |
+
+- Monotone decrease (T). Fitted exponent N ∝ τ_Q^−0.28, between the mean-field 1/4 and 1/3. The range spans only 1.2 decades, with the slow-quench end steepening, so this is not a Kibble–Zurek measurement. The registered "fit_exponent" 1.78 comes from the invalid runs and is void.
+- Distributed quench (τ_Q = 8, locus moving at speed V):
+
+| V | 0.2 | 0.5 | 1 | 2 | 10 | homogeneous |
+|---|---|---|---|---|---|---|
+| kinks | 0 | 0 | 0.7 | 41.3 | 86.0 | 95.3 |
+
+- Post-hoc E188d T: subluminal sweeps leave no walls, and fast sweeps approach the homogeneous count. The crossover sits near V ≈ 1 in these units. This reproduces the known inhomogeneous-quench result (Kibble–Volovik, Dziarmaga, Zurek; recalled, unread). It is 1+1, without gravity, and with an imposed n(t, x).
 
 **Comparison (recalled, unread).**
 - Coleman–De Luccia: quantum nucleation, with an action.
@@ -390,7 +403,7 @@ Potentially original entries are still 9. **No submission without explicit autho
 | A controlled mass window exists for engineered cosmogenesis | **not established**: the window exists only if L ≤ L_P is the sole limit, and QI closes it (conditional) |
 | Evaporation removes the inner-horizon instability for small holes | **refuted** wherever an inner horizon exists (E191) |
 | Cosmogenesis gives a migration / heat-death escape | **not supported**: no causal channel (E190) |
-| Distributed density-triggered transitions avoid domain walls | see C31-8 (post hoc) |
+| Distributed density-triggered transitions avoid domain walls | **supported** only for subluminal loci (post hoc, 1+1, no gravity) |
 
 ---
 

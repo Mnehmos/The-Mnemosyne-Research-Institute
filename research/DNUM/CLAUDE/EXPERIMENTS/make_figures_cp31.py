@@ -10,6 +10,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import matplotlib.ticker
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 sys.path.insert(0, os.path.dirname(__file__))
 D = lambda f: json.load(open(os.path.join(ROOT, "DATA", f)))
@@ -34,7 +35,7 @@ b.bar(range(len(H)), vals, color=cols)
 for cb in (0.05, 0.3, 0.8, 1.3):
     b.axhline(cb, c="k", ls=":", lw=0.7); b.text(len(H) - 0.4, cb, f"chi_b={cb}", fontsize=6, va="bottom", ha="right")
 b.set_xticks(range(len(H))); b.set_xticklabels(labs, fontsize=7); b.set_yscale("log"); b.set_ylabel("total conformal time after bounce (closed chi units)")
-b.text(1, 9, "B: flat radiation = infinite", fontsize=6.5)
+b.text(1.45, 10.5, "<- B: flat radiation = infinite (clipped)", fontsize=6.5)
 b.set_title("(b) E184: E176's tail 1/(aH) (A) assumed eternal inflation; decelerating exits reconnect\nevery chi_b (C, D, H); late Lambda leaves a finite event horizon (E, F, I)", fontsize=8)
 
 c = ax[1, 0]
@@ -62,7 +63,7 @@ e188, e185 = D("E188_vacuum_transitions.json"), D("E185_parent_shell_dynamics.js
 fig, ax = plt.subplots(1, 3, figsize=(13, 3.9))
 ph = e188["posthoc_B"]
 ax[0].errorbar([r["tau_Q"] for r in ph], [r["mean"] for r in ph], yerr=[np.std(r["kinks"]) for r in ph], fmt="o-", c="#1f77b4")
-ax[0].set_xscale("log"); ax[0].set_yscale("log"); ax[0].set_xlabel("quench time tau_Q"); ax[0].set_ylabel("kinks in L = 2000 (mean of 3)")
+ax[0].set_xscale("log"); ax[0].set_yscale("log"); ax[0].set_xticks([2, 4, 8, 16, 32]); ax[0].set_xticklabels(["2", "4", "8", "16", "32"]); ax[0].xaxis.set_minor_formatter(matplotlib.ticker.NullFormatter()); ax[0].set_xlabel("quench time tau_Q"); ax[0].set_ylabel("kinks in L = 2000 (mean of 3)")
 ax[0].set_title(f"E188 (post hoc, capped n): homogeneous quench\nfitted exponent {e188['posthoc_fit_exponent']:.2f} (mean-field 1/3 or 1/4)", fontsize=8)
 pd = e188["posthoc_B_distributed"]
 h8 = [r["mean"] for r in ph if r["tau_Q"] == 8][0]
