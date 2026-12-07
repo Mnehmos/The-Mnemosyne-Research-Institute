@@ -29,7 +29,21 @@ def dV(s):
     return LAM * s * q * (1 + ETA * th**3) + (LAM / 4) * q * q * ETA * 3 * th**2 * (1 - th * th) / VEV
 
 
-ss = np.linspace(-VEV, VEV, 400001)[1:-1]; S0 = float(ss[np.argmax(V(ss))])
+ss = np.linspace(-VEV, VEV, 400001)[1:-1]; S0 = float(ss[np.argmax(V(ss))]); S0_ = S0
+
+def kink_table(Y=25.0, n=200001):
+    """Exact kink from the first integral: s = v tanh(y), x(y) = ∫ v sech^2(y) / sqrt(2 V(v tanh y)) dy (finite integrand),
+    centred at the potential maximum s0. Avoids the overshoot of integrating s' = sqrt(2V) past the vacuum (defect of the first
+    implementation, which produced |s| ~ 1e104)."""
+    y = np.linspace(-Y, Y, n); sv = VEV * np.tanh(y)
+    # exact: s^2 - v^2 = -v^2 sech^2 y, so v sech^2 / sqrt(2V) = 1 / (v sqrt(lam/2) sqrt(1 + eta tanh^3(tanh y))) — bounded
+    # (third defect, disclosed: the first table evaluated V(v tanh y) directly, which underflows to 0 where tanh y rounds to 1,
+    #  giving x ~ 1e134 and a STEP profile instead of the kink)
+    g = 1.0 / (VEV * np.sqrt(LAM / 2) * np.sqrt(1 + ETA * np.tanh(np.tanh(y))**3))
+    xc = np.concatenate([[0.0], np.cumsum((g[1:] + g[:-1]) / 2 * np.diff(y))])
+    xc -= np.interp(S0_, sv, xc)
+    return xc, sv
+
 
 
 def kink(x):
@@ -42,7 +56,7 @@ def kink(x):
 def run(args):
     side, w2, A = args
     dx = 0.1; x = np.arange(-700, 700 + dx / 2, dx); dt = 0.25 * dx
-    s = kink(x); v = np.zeros_like(x)
+    _xc, _sv = kink_table(); s = np.interp(x, _xc, _sv); v = np.zeros_like(x)
     mL2 = E224["mL2"]; mR2 = E224["mR2"]
     if side in ("L", "R"):
         w = math.sqrt(w2); k = math.sqrt(w2 - (mL2 if side == "L" else mR2)); sig = 40.0; x0 = -200.0 if side == "L" else 200.0
