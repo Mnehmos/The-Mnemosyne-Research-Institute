@@ -106,3 +106,7 @@ not be shown in the mobile app. This needs the user's action in the environment 
 | 57 | Lewandowski–Ma–Yang–Zhang? quantum Oppenheimer–Snyder, PRL 130, 101501 (2023); qOS inner-horizon instability, EPJC DOI 10.1140/epjc/s10052-024-12832-4 (2024) — KEY: how is the influx modelled (M in both terms?) | E128b / CL-178 | Blocked (network policy: arxiv.org, doi.org, journals.aps.org, inspirehep.net); host request could not be shown on the principal's app |
 | 58 | Cai–Easson–Brandenberger 2012; Cai–McDonough–Duplessis–Brandenberger 2013 (two-field matter bounce); PRD 84, 083520 (2011) curvature/anisotropy near a bounce | E133 p2 | Blocked (as 57) |
 | 59 | Farhi–Guth 1987; Farhi–Guth–Guven 1990; Carballo-Rubio et al. 2018 (regular-BH mass inflation); Hollands–Wald–Zahn 2020 (quantum Cauchy-horizon instability); Barrow–Dabrowski 1995 | E134b, E128b, E137, E131 | Blocked (as 57) |
+| 60 | Cao et al. EPJC 2024 (doi 10.1140/epjc/s10052-024-12832-4), eqs 3.19–3.24, and the side from which the outgoing flux approaches the Cauchy horizon | E145 / CL-183, OQ-111 | Blocked (403) |
+| 61 | Carballo-Rubio, Di Filippo, Liberati, Visser, PRD 114, 104008 (2026): metrics, quantum state, growth laws near inner-extremal horizons | E147–E149 / CL-185 | Blocked (403) |
+| 62 | McMaken, PRD 107, 125023 (2023): RSET control values for inner-extremal regular black holes | E149 / CL-185 | Blocked (403) |
+| 63 | NEON engine research from CP02 on (hysteresis 11.2×, kination vs torsion bounce, Floquet limits, anisotropic basin), with parameters and code | E152 | Not in repository |

@@ -115,3 +115,6 @@ re-checked (do not cite until checked) · ❌ not found.
 | L90 | Mass inflation (Poisson–Israel 1990; Ori 1991; DTR relation); regular-BH mass inflation (Carballo-Rubio et al. 2018) | CL-178, CL-179 | E128b, E137 | ⚠️ recalled; unread — method is standard |
 | L91 | Penrose blueshift (1968); quantum instability of Cauchy horizons (Hollands–Wald–Zahn 2020); trace-anomaly inner-horizon instability | CL-179 | E137 | ⚠️ recalled; unread |
 | L92 | Matter-bounce + ekpyrotic models with ζ/entropy perturbations (2012–2013); anisotropy near bounce (PRD 84, 083520) | CL-176 | E133 | ⚠️ recalled via PRS12; unread |
+| L93 | Cao et al., "The instability of the inner horizon of the quantum-corrected black hole", EPJC (2024), doi 10.1140/epjc/s10052-024-12832-4 | CL-178-ERR, CL-183 | E145 | ⚠️ unread (403); principal's summary only. Consistent with E145 |
+| L94 | Carballo-Rubio, Di Filippo, Liberati, Visser, PRD 114, 104008 (2026), doi 10.1103/6jvv-wyyy; McMaken, PRD 107, 125023 (2023), doi 10.1103/PhysRevD.107.125023 | CL-185, CL-187 | E147–E149 | ⚠️ unread (403); abstract-level via principal |
+| L95 | Blau–Guendelman–Guth 1987; Farhi–Guth 1987; Ford–Roman quantum inequalities; Mellin–Barnes asymptotics (standard) | CL-182, CL-186, CL-187 | E144, E150, E151 | ⚠️ recalled; unread |

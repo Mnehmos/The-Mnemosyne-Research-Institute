@@ -327,3 +327,9 @@ recoil repayment, is not modelled.
 - **OQ-108 (E128b)**: in a dynamical effective (qOS-type) exterior, does classical influx enter through M in both terms (no DTR mass inflation, CL-178) or obey the effective NEC at r₋ (inflation)? Does the backreaction of the divergent test-field blueshift remain destructive in the first case?
 - **OQ-109 (E137)**: does the semiclassical renormalised stress tensor diverge at the inner horizon of the effective exterior (as for RN-type Cauchy horizons), independently fixing N_survive = 0?
 - **OQ-110 (C26-7)**: does an exterior with a degenerate inner horizon (κ₋ = 0, E110) admit a shell-free periodic interior, and does it avoid T3?
+- **OQ-108 update (2026-12-07, CP27)**: moot for mass inflation. Both variants inflate (CL-178-ERR, CL-183). The physical influx sign remains relevant only to the direction of ṙ₋ (E146).
+- **OQ-111 (E145)**: do Cao et al.'s eqs 3.19–3.24 approach the Cauchy horizon from the static-core side (as E145 predicts for M-in-both-terms influx)? Needs the paper (MS 60).
+- **OQ-112 (E149)**: 4-D RSET (or a trace-anomaly approximation) in the dynamical effective exterior. Does it reproduce the 2-D e^(2B) scaling?
+- **OQ-113 (E150)**: quantum nucleation rate of a false-vacuum bubble in the static core (r < r₋). Where does the nucleated bubble emerge, given the E128 tower?
+- **OQ-114 (E147)**: why is the static inner-extremal exponent V^(3.1–3.4) rather than the triple-root approach value 3/2? Why does ∫κ_eff dv underestimate the moving case at large V?
+- **OQ-115 (E152/C27-9)**: is there an effective interior whose shell-free exterior is inner-extremal (m′(r₋) = 1/2) and stays quasi-static under accretion?

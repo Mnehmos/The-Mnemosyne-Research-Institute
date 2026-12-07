@@ -199,3 +199,11 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E138 | Cosmogenesis transition number | — | — | — | undefined (no derived mechanism) |
 | E131, E133 p2, E134b, E135 | (carried from VO08A) | — | — | — | not run; reassessed in C26-7 |
 | T-CP26 | Regression tests E127b, E128b, E137, E130 | `TESTS/test_cp26_regressions.py` | — | — | 4 pass |
+| E139–E143 | (IDs skipped by PRS13; never used) | — | — | — | n/a |
+| E144 | Mellin–Barnes proof checks for the period series (M1–M6) | `CLAUDE/EXPERIMENTS/E144_mellin_proof.py` | — | `DATA/E144_mellin_proof.json` | complete; proof `MATH/period_series_mellin_proof.md` |
+| E145 | qOS contradiction: regular DTR integration through overtaking, both sides, RN/A/B | `CLAUDE/EXPERIMENTS/E145_qos_contradiction.py` | — | `DATA/E145_qos_contradiction.json` | complete: all variants inflate (E-CP27-1) |
+| E146 | Dynamical effective exterior: Einstein tensor, effective flux sign at r₋, horizon velocity | `CLAUDE/EXPERIMENTS/E146_dynamical_exterior.py` | — | `DATA/E146_dynamical_exterior.json` | complete |
+| E147–E149 | Compact trapped regions: ray focusing, budget B, 2-D Polyakov estimate (ordinary vs inner-extremal) | `CLAUDE/EXPERIMENTS/E147_149_transient_regions.py` | — | `DATA/E147_149_transient_regions.json` | toy complete; literature reproduction INCOMPLETE |
+| E150 / E151 | Thin-wall false vacuum in the effective exterior; timescale table | `CLAUDE/EXPERIMENTS/E150_151_ignition_timescales.py` | — | `DATA/E150_151_ignition_timescales.json` | complete (classical); quantum nucleation not run |
+| E152 | NEON coordination | — | — | — | blocked: NEON engine results not in repository |
+| T-CP27 | Regression tests E144–E151 | `TESTS/test_cp27_regressions.py` | — | — | 5 pass |

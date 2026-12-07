@@ -1,0 +1,101 @@
+{
+ "experiment": "E146",
+ "einstein": {
+  "G_ll": "-Derivative(F(v, r), v)/r",
+  "residual": "0",
+  "H146a": true
+ },
+ "physical": [
+  {
+   "M_msun": 10,
+   "rho_c": 1e+70,
+   "r_minus_m": 7.800884870410913e-14,
+   "r_minus_over_M": 5.282915344390697e-18,
+   "dmeff_dv_over_mdot_at_r_minus": -1.0,
+   "closed_form": -1.0,
+   "rel_err": 1.0800005623654998e-89,
+   "r_flip_over_r_minus": 1.2599210498948732,
+   "kappa_minus_per_m": 7.279536616270004e+30,
+   "rdot_over_kappa_per_mdot": 2.419071260013633e-49,
+   "closed_rdot_over_kappa": 2.419071260013633e-49,
+   "rdot_rel": 1.7609717814635655e-18
+  },
+  {
+   "M_msun": 10,
+   "rho_c": 2.11355e+96,
+   "r_minus_m": 1.3096030955310667e-22,
+   "r_minus_over_M": 8.86889423876114e-27,
+   "dmeff_dv_over_mdot_at_r_minus": -1.0,
+   "closed_form": -1.0,
+   "rel_err": 1.8163645821601588e-89,
+   "r_flip_over_r_minus": 1.2599210498948732,
+   "kappa_minus_per_m": 2.582926724562876e+48,
+   "rdot_over_kappa_per_mdot": 1.1445535994008342e-75,
+   "closed_rdot_over_kappa": 1.1445535994008342e-75,
+   "rdot_rel": 2.9562980795870464e-27
+  },
+  {
+   "M_msun": 4300000.0,
+   "rho_c": 1e+70,
+   "r_minus_m": 5.887984891377323e-12,
+   "r_minus_over_M": 9.273165576556097e-22,
+   "dmeff_dv_over_mdot_at_r_minus": -1.0,
+   "closed_form": -1.0,
+   "rel_err": 9.572732257330567e-90,
+   "r_flip_over_r_minus": 1.2599210498948732,
+   "kappa_minus_per_m": 5.494479450068853e+32,
+   "rdot_over_kappa_per_mdot": 5.625747116310774e-55,
+   "closed_rdot_over_kappa": 5.625747116310774e-55,
+   "rdot_rel": 3.0910551921853654e-22
+  },
+  {
+   "M_msun": 4300000.0,
+   "rho_c": 2.11355e+96,
+   "r_minus_m": 9.88467765937138e-21,
+   "r_minus_over_M": 1.5567677957270376e-30,
+   "dmeff_dv_over_mdot_at_r_minus": -1.0,
+   "closed_form": -1.0,
+   "rel_err": 1.742728180180693e-89,
+   "r_flip_over_r_minus": 1.2599210498948732,
+   "kappa_minus_per_m": 1.949552362635988e+50,
+   "rdot_over_kappa_per_mdot": 2.6617525567461257e-81,
+   "closed_rdot_over_kappa": 2.6617525567461257e-81,
+   "rdot_rel": 5.189225985756792e-31
+  },
+  {
+   "M_msun": 1000000000.0,
+   "rho_c": 1e+70,
+   "r_minus_m": 3.620850010679816e-11,
+   "r_minus_over_M": 2.4521120871445465e-23,
+   "dmeff_dv_over_mdot_at_r_minus": -1.0,
+   "closed_form": -1.0,
+   "rel_err": 8.836368237535908e-90,
+   "r_flip_over_r_minus": 1.2599210498948732,
+   "kappa_minus_per_m": 3.3788615871954203e+33,
+   "rdot_over_kappa_per_mdot": 2.419071260013633e-57,
+   "closed_rdot_over_kappa": 2.419071260013633e-57,
+   "rdot_rel": 8.173706957148489e-24
+  },
+  {
+   "M_msun": 1000000000.0,
+   "rho_c": 2.11355e+96,
+   "r_minus_m": 6.078639104681729e-20,
+   "r_minus_over_M": 4.116576046512641e-32,
+   "dmeff_dv_over_mdot_at_r_minus": -1.0,
+   "closed_form": -1.0,
+   "rel_err": 1.6200008435482498e-89,
+   "r_flip_over_r_minus": 1.2599210498948732,
+   "kappa_minus_per_m": 1.1988883842771075e+51,
+   "rdot_over_kappa_per_mdot": 1.1445535994008342e-83,
+   "closed_rdot_over_kappa": 1.1445535994008342e-83,
+   "rdot_rel": 1.3721920155042137e-32
+  }
+ ],
+ "verdict": {
+  "H146a": true,
+  "H146b": true,
+  "H146b_variant_B": "d_v m_eff = m' identically (beta fixed): positive ingoing null energy at every r (analytic)",
+  "H146c": true,
+  "reading": "Variant A: raising the asymptotic mass deposits NEGATIVE effective ingoing null energy at r_- (G(l,l) < 0 for r < r_flip ~ 2^(1/3) x the rho_bar = rho_c radius); the inner apparent horizon moves outward at rdot_- = kappa_- r_-^3 m'/(9 m^2). E145: this sign does NOT prevent DTR mass inflation; it only selects the side (static core, f > 0) from which outgoing rays approach the Cauchy horizon."
+ }
+}
