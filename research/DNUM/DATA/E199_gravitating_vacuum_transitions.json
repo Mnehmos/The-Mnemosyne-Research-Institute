@@ -1,0 +1,400 @@
+{
+ "experiment": "E199",
+ "A": [
+  {
+   "tau_Q": 4,
+   "kinks": [
+    115,
+    107,
+    99,
+    112,
+    95
+   ],
+   "mean": 105.6,
+   "sem": 3.7894590642992827
+  },
+  {
+   "tau_Q": 8,
+   "kinks": [
+    88,
+    96,
+    89,
+    101,
+    100
+   ],
+   "mean": 94.8,
+   "sem": 2.709243436828813
+  },
+  {
+   "tau_Q": 16,
+   "kinks": [
+    73,
+    78,
+    96,
+    70,
+    66
+   ],
+   "mean": 76.6,
+   "sem": 5.2306787322488075
+  },
+  {
+   "tau_Q": 32,
+   "kinks": [
+    46,
+    44,
+    52,
+    45,
+    52
+   ],
+   "mean": 47.8,
+   "sem": 1.7435595774162693
+  },
+  {
+   "tau_Q": 64,
+   "kinks": [
+    27,
+    36,
+    24,
+    24,
+    25
+   ],
+   "mean": 27.2,
+   "sem": 2.2671568097509267
+  },
+  {
+   "tau_Q": 128,
+   "kinks": [
+    15,
+    21,
+    26,
+    16,
+    18
+   ],
+   "mean": 19.2,
+   "sem": 1.9849433241279208
+  }
+ ],
+ "A_fit_exponent_16_128": 0.6802118210341825,
+ "A_fit_exponent_all": 0.5251809454306977,
+ "B_resolution": {
+  "dx01": [
+   71,
+   81,
+   74
+  ],
+  "dx005": [
+   81,
+   75,
+   84
+  ]
+ },
+ "C_critical_speed": [
+  {
+   "tau_Q": 8,
+   "homogeneous": [
+    41,
+    39
+   ],
+   "by_V": {
+    "0.5": [
+     0,
+     0
+    ],
+    "0.8": [
+     1,
+     0
+    ],
+    "1.25": [
+     18,
+     15
+    ],
+    "2.0": [
+     26,
+     31
+    ],
+    "4.0": [
+     39,
+     39
+    ]
+   }
+  },
+  {
+   "tau_Q": 32,
+   "homogeneous": [
+    27,
+    17
+   ],
+   "by_V": {
+    "0.5": [
+     0,
+     0
+    ],
+    "0.8": [
+     0,
+     0
+    ],
+    "1.25": [
+     7,
+     4
+    ],
+    "2.0": [
+     16,
+     17
+    ],
+    "4.0": [
+     21,
+     22
+    ]
+   }
+  }
+ ],
+ "D_inequivalent": {
+  "eta03": [
+   [
+    0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    0,
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  ],
+  "bias": [
+   [
+    38,
+    [
+     0.0,
+     0.32938353082345884
+    ]
+   ],
+   [
+    37,
+    [
+     0.0,
+     0.3719314034298285
+    ]
+   ],
+   [
+    34,
+    [
+     0.0,
+     0.30678466076696165
+    ]
+   ]
+  ]
+ },
+ "E_frw": [
+  {
+   "Hc": 0.08333333333333333,
+   "H_at_crossing": 0.08330762444852638,
+   "tau_eff": 4.001234407293553,
+   "kinks": 264,
+   "a_final": 18.798199765989516,
+   "max_field_to_dust_energy": 0.13282070077682331,
+   "prescribed_mean_at_tau_eff": 105.59492849885928,
+   "ratio": 2.5001200697138777
+  },
+  {
+   "Hc": 0.08333333333333333,
+   "H_at_crossing": 0.08330762444852638,
+   "tau_eff": 4.001234407293553,
+   "kinks": 275,
+   "a_final": 18.798941245521345,
+   "max_field_to_dust_energy": 0.1329524896800565,
+   "prescribed_mean_at_tau_eff": 105.59492849885928,
+   "ratio": 2.6042917392852893
+  },
+  {
+   "Hc": 0.041666666666666664,
+   "H_at_crossing": 0.042241808241794784,
+   "tau_eff": 7.89107633426373,
+   "kinks": 225,
+   "a_final": 14.109245634893336,
+   "max_field_to_dust_energy": 0.2000787713813409,
+   "prescribed_mean_at_tau_eff": 95.00250187941354,
+   "ratio": 2.3683586805491923
+  },
+  {
+   "Hc": 0.041666666666666664,
+   "H_at_crossing": 0.04224180824179479,
+   "tau_eff": 7.891076334263728,
+   "kinks": 192,
+   "a_final": 14.110231249009743,
+   "max_field_to_dust_energy": 0.1991936387468218,
+   "prescribed_mean_at_tau_eff": 95.00250187941354,
+   "ratio": 2.0209994074019773
+  },
+  {
+   "Hc": 0.020833333333333332,
+   "H_at_crossing": 0.021959414300194477,
+   "tau_eff": 15.179518395915563,
+   "kinks": 191,
+   "a_final": 11.688282420302368,
+   "max_field_to_dust_energy": 0.46296307109615426,
+   "prescribed_mean_at_tau_eff": 77.85021332525315,
+   "ratio": 2.453429372145897
+  },
+  {
+   "Hc": 0.020833333333333332,
+   "H_at_crossing": 0.02195941430019448,
+   "tau_eff": 15.17951839591556,
+   "kinks": 218,
+   "a_final": 11.69070461404742,
+   "max_field_to_dust_energy": 0.46033095577750766,
+   "prescribed_mean_at_tau_eff": 77.85021332525315,
+   "ratio": 2.8002492310356315
+  }
+ ],
+ "F_junction": [
+  {
+   "H_out": 1.0,
+   "H_in": 0.5,
+   "kappa": 0.5,
+   "separate_region_possible": false,
+   "kind": "ordinary bubble expanding into parent"
+  },
+  {
+   "H_out": 1.0,
+   "H_in": 0.5,
+   "kappa": 1.0,
+   "separate_region_possible": true,
+   "kind": "obstructed: beta_o < 0 at large R"
+  },
+  {
+   "H_out": 0.5,
+   "H_in": 1.0,
+   "kappa": 0.2,
+   "separate_region_possible": true,
+   "kind": "obstructed: beta_o < 0 at large R"
+  },
+  {
+   "H_out": 1.0,
+   "H_in": 0.0,
+   "kappa": 0.5,
+   "separate_region_possible": false,
+   "kind": "ordinary bubble expanding into parent"
+  }
+ ],
+ "verdict": {
+  "E199a": false,
+  "E199b": true,
+  "E199c": true,
+  "E199d_bias": false,
+  "E199e": false,
+  "E199f": true,
+  "E199a_note": "FAILED: fitted exponent on [16,128] = 0.680 (outside [0.20, 0.45]); cause not established (candidates: zero-temperature seeded spinodal growth rather than thermal KZ; coarsening during the fixed settle time)",
+  "E199d_note": "FAILED as run: fraction sampling times did not match the registration (code bug)",
+  "E199e_note": "FAILED as registered: comoving counts compared with physical Minkowski counts (mis-specified)",
+  "posthoc_P1_physical_within_2": true,
+  "posthoc_P2_bias_decreases": false
+ },
+ "runtime_s": 273.6697270870209,
+ "posthoc": {
+  "P1_frw_physical": [
+   {
+    "tau_eff": 4.001234407293553,
+    "kinks": 264,
+    "kinks_over_ac": 69.58964446255187,
+    "prescribed": 105.59492849885928,
+    "ratio": 0.6590244953222696
+   },
+   {
+    "tau_eff": 4.001234407293553,
+    "kinks": 275,
+    "kinks_over_ac": 72.48921298182486,
+    "prescribed": 105.59492849885928,
+    "ratio": 0.6864838492940307
+   },
+   {
+    "tau_eff": 7.89107633426373,
+    "kinks": 225,
+    "kinks_over_ac": 59.309356076038526,
+    "prescribed": 95.00250187941354,
+    "ratio": 0.6242925702243058
+   },
+   {
+    "tau_eff": 7.891076334263728,
+    "kinks": 192,
+    "kinks_over_ac": 50.61065051821954,
+    "prescribed": 95.00250187941354,
+    "ratio": 0.532729659924741
+   },
+   {
+    "tau_eff": 15.179518395915563,
+    "kinks": 191,
+    "kinks_over_ac": 50.347053380103816,
+    "prescribed": 77.85021332525315,
+    "ratio": 0.6467169610667229
+   },
+   {
+    "tau_eff": 15.17951839591556,
+    "kinks": 218,
+    "kinks_over_ac": 57.46417610922844,
+    "prescribed": 77.85021332525315,
+    "ratio": 0.7381376833117571
+   }
+  ],
+  "P2_bias": [
+   [
+    32,
+    [
+     0.0,
+     0.3739313034348283
+    ]
+   ],
+   [
+    35,
+    [
+     0.0,
+     0.3829808509574521
+    ]
+   ],
+   [
+    45,
+    [
+     0.0,
+     0.3591820408979551
+    ]
+   ]
+  ],
+  "P3_tanh3": [
+   [
+    35,
+    [
+     0.39323033848307587,
+     0.16459177041147943
+    ]
+   ],
+   [
+    26,
+    [
+     0.3813809309534523,
+     0.20218989050547473
+    ]
+   ],
+   [
+    29,
+    [
+     0.38483075846207687,
+     0.15664216789160543
+    ]
+   ]
+  ],
+  "m_plus2": 2.265046491038692,
+  "m_minus2": 1.7349535089613088,
+  "hilltop_slope_tanh": 0.3354101966249685
+ }
+}

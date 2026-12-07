@@ -242,3 +242,11 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E191 | Unruh state and budget audit | `CLAUDE/EXPERIMENTS/E191_unruh_state_audit.py` | — | `DATA/E191_unruh_state_audit.json` | complete |
 | E192 | Publication qualification, P02 re-verification, matrix | `CLAUDE/EXPERIMENTS/E192_publication_qualification.py` | — | `DATA/E192_publication_qualification.json` | complete |
 | T-CP31 | Regression tests E181–E192 | `TESTS/test_cp31_regressions.py` | — | — | 8 pass |
+| E193–E196 | E187 audit; exact extremality; exact survival atlas; near-extremal evaporation | `CLAUDE/EXPERIMENTS/E193_196_exact_extremality.py` | — | `DATA/E193_196_exact_extremality.json` | complete (E193d, E195b, E195c F kept) |
+| E197 | Spinor amplification through a bounce | `CLAUDE/EXPERIMENTS/E197_spinor_amplification.py` | — | `DATA/E197_spinor_amplification.json` | complete (E197b F kept) |
+| E198 | Geometry-driven bounces (LQC, f(R)) | `CLAUDE/EXPERIMENTS/E198_geometric_bounces.py` | — | `DATA/E198_geometric_bounces.json` | complete (E198d F kept) |
+| E199 | Gravitating vacuum transitions (1+1) + post hoc | `CLAUDE/EXPERIMENTS/E199_gravitating_vacuum_transitions.py`, `E199_posthoc.py` | — | `DATA/E199_gravitating_vacuum_transitions.json` | complete (E199a, d, e F kept; P2 F) |
+| E200 | Causal inheritance classes | `CLAUDE/EXPERIMENTS/E200_causal_inheritance.py` | — | `DATA/E200_causal_inheritance.json` | complete (E200c F kept) |
+| E201–E203 | Hawking classification; distributed holes; survival accounting | `CLAUDE/EXPERIMENTS/E201_203_hawking_civilizations.py` | — | `DATA/E201_203_hawking_civilizations.json` | complete |
+| E204 | Publication qualification | `CLAUDE/EXPERIMENTS/E204_publication_qualification.py` | — | `DATA/E204_publication_qualification.json` | complete |
+| T-CP32 | Regression tests E193–E204 | `TESTS/test_cp32_regressions.py` | — | — | 8 pass; full suite 233 pass |

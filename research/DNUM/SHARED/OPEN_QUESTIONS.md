@@ -354,3 +354,8 @@ recoil repayment, is not modelled.
 - **OQ-130 (E182)**: 3+1 Einstein–Cartan–Dirac perturbations around a bounce; ensemble/correlation assumption behind ⟨J_A²⟩ ∝ −n²; constraint propagation; sign conventions (non-minimal couplings).
 - **OQ-131 (E187)**: does any quantum inequality apply to negative-energy fluxes inside trapped regions near an inner horizon? (decides whether the L ≤ L_P window survives).
 - **OQ-132 (E184/E185)**: can parent disturbances reach the child boundary under any admissible matching once inflation ends?
+- **OQ-131 UPDATED (CP32)**: E193 shows E187 was a criteria incompatibility; Fewster–Roman 2003 (snippet) — no QI for null-averaged energy in 4-D Minkowski. Needs smeared null energy inequalities near an inner horizon (QGC coordination requested; QGC unavailable).
+- **OQ-133 (E197)**: 3+1 Einstein–Cartan–Dirac perturbations with Fermi pressure and Jeans growth; axial vs scalar channel assignment; is the scalar rate bounded by m√(x−1)? (H32-1)
+- **OQ-134 (E198)**: is the LQC Euclidean-phase k-unbounded growth physical or a perturbation-scheme artefact? (H32-3)
+- **OQ-135 (E199)**: gravitating inhomogeneous vacuum transition with back-reacting metric; cause of the 0.68 kink exponent (H32-4); vacuum selection with inequivalent vacua (P2/P3 inconclusive).
+- **OQ-136 (E200)**: full SdS causal analysis of class D shells (no static exterior) (H32-5).

@@ -1,0 +1,94 @@
+{
+ "experiment": "E198",
+ "E198a": {
+  "ok": true,
+  "H": "sin(2*b*lambda)/(2*gamma*lambda)",
+  "rho_c": "3/(8*pi*G*gamma**2*lambda**2)"
+ },
+ "E198b": [
+  {
+   "w": 0.0,
+   "max_rel_residual": 1.921129921811371e-12,
+   "Hdot_at_bounce": 12.566370614359172,
+   "NEC_matter": true
+  },
+  {
+   "w": 0.3333333333333333,
+   "max_rel_residual": 3.1734614935885475e-12,
+   "Hdot_at_bounce": 16.755160819145562,
+   "NEC_matter": true
+  },
+  {
+   "w": 1.0,
+   "max_rel_residual": 5.24824628200804e-12,
+   "Hdot_at_bounce": 25.132741228718345,
+   "NEC_matter": true
+  }
+ ],
+ "E198d": {
+  "C_E": 1.4239173195565287,
+  "note": "ln A_k = C_E k_phys t_E (scale factor ~ constant across the short Euclidean phase); t_E = 1/sqrt(6 pi G (1+w)^2 rho_c). For rho_c ~ 0.41 rho_P (LQC) and w = 0: t_E \u2248 0.36 t_P"
+ },
+ "E198e": {
+  "at_H0": "Eq(R**2*alpha/2 + rho, 0)",
+  "FR_minus_f_is_alpha_R2": true
+ },
+ "E198f": {
+  "f_minus_RF": "(-R*alpha + 1)*exp(R*alpha)/alpha",
+  "at_R_half_over_alpha": 0.8243606353500641,
+  "F_pos": true,
+  "fpp_pos": true,
+  "ok": true
+ },
+ "comparison": [
+  {
+   "theory": "Einstein\u2013Cartan (+ Dirac)",
+   "action": "yes (EC + Dirac)",
+   "extra_dof": "none (torsion algebraic)",
+   "flat_bounce_with_NEC_matter": "no: the bounce comes from the effective -n^2 contact term, i.e. matter-like (E182)",
+   "perturbations": "matter-side instabilities (E182, E197); H+ applies to the averaged fluid",
+   "classification": "matter-driven in effect"
+  },
+  {
+   "theory": "effective LQC (holonomy)",
+   "action": "effective Hamiltonian (from LQC; recalled)",
+   "extra_dof": "none at background level",
+   "flat_bounce_with_NEC_matter": "yes (E198a\u2013c)",
+   "perturbations": "scheme-dependent: deformed algebra -> Euclidean phase with k-unbounded growth (E198d); dressed-metric / hybrid -> hyperbolic (recalled)",
+   "classification": "geometry-driven"
+  },
+  {
+   "theory": "f(R) (scalar-tensor)",
+   "action": "yes",
+   "extra_dof": "1 (scalaron)",
+   "flat_bounce_with_NEC_matter": "not for R + alpha R^2 (E198e); possible when f > R F at the bounce, e.g. exponential f (E198f)",
+   "perturbations": "ghost/tachyon-free iff F > 0, f'' > 0; bounce perturbations not computed here",
+   "classification": "geometry-driven (extra dof)"
+  },
+  {
+   "theory": "Wheeler\u2013DeWitt minisuperspace",
+   "action": "yes (quantised GR)",
+   "extra_dof": "none (quantum)",
+   "flat_bounce_with_NEC_matter": "depends on boundary conditions / interpretation (e.g. de Broglie\u2013Bohm trajectories; recalled)",
+   "perturbations": "not addressed here",
+   "classification": "geometry-driven (interpretation-dependent)"
+  },
+  {
+   "theory": "limiting curvature / mimetic",
+   "action": "yes (Lagrange-multiplier constructions)",
+   "extra_dof": "mimetic scalar",
+   "flat_bounce_with_NEC_matter": "reproduces LQC-like H^2 (recalled)",
+   "perturbations": "gradient instabilities reported (recalled)",
+   "classification": "geometry-driven"
+  }
+ ],
+ "verdict": {
+  "E198a": true,
+  "E198b": true,
+  "E198c": true,
+  "E198d": false,
+  "E198e": true,
+  "E198f": true,
+  "E198d_note": "FAILED as registered: my pre-computed estimate 1.198 was wrong; C_E = 1.4239 (quad). The structural claim (growth exponent linear in k, unbounded) is unaffected"
+ }
+}

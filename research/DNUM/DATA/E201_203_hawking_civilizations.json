@@ -1,0 +1,277 @@
+{
+ "experiment": "E201_E203",
+ "E201": [
+  {
+   "type": "I",
+   "P_W": 1e+16,
+   "M_kg": 188747853.98900098,
+   "M_over_mP": 8671923257898028.0,
+   "lifetime_s": 565488822.2148522,
+   "T_H_K": 650116644793919.8,
+   "T_H_GeV": 56.022717882051936,
+   "T_H_over_T_P": 4.588225078760458e-18,
+   "M_species_bracket_kg": 1378957770.7723925,
+   "lifetime_species_bracket_s": 4131359319.844448,
+   "semiclassical_mass_ok": true,
+   "note": ""
+  },
+  {
+   "type": "II",
+   "P_W": 3.8e+26,
+   "M_kg": 968.2560609762226,
+   "M_over_mP": 44486027667.7357,
+   "lifetime_s": 7.633938025507485e-08,
+   "T_H_K": 1.267310647388711e+20,
+   "T_H_GeV": 10920838.196672237,
+   "T_H_over_T_P": 8.944097250074621e-13,
+   "M_species_bracket_kg": 7073.904106260385,
+   "lifetime_species_bracket_s": 5.577217403744276e-07,
+   "semiclassical_mass_ok": true,
+   "note": ""
+  },
+  {
+   "type": "III",
+   "P_W": 4e+37,
+   "M_kg": 0.0029843656103707046,
+   "M_over_mP": 137115.14594572762,
+   "lifetime_s": 2.2352908369561944e-24,
+   "T_H_K": 4.111698684670868e+25,
+   "T_H_GeV": 3543187784406.569,
+   "T_H_over_T_P": 2.9018483332777007e-07,
+   "M_species_bracket_kg": 0.02180323676414563,
+   "lifetime_species_bracket_s": 1.6330631604090658e-23,
+   "semiclassical_mass_ok": true,
+   "note": ""
+  },
+  {
+   "type": "IV",
+   "P_W": 1e+46,
+   "M_kg": 1.88747853989001e-07,
+   "M_over_mP": 8.67192325789803,
+   "lifetime_s": 5.654888222148524e-37,
+   "T_H_K": 6.501166447939196e+29,
+   "T_H_GeV": 5.602271788205192e+16,
+   "T_H_over_T_P": 0.004588225078760457,
+   "M_species_bracket_kg": 1.3789577707723926e-06,
+   "lifetime_species_bracket_s": 4.131359319844449e-36,
+   "semiclassical_mass_ok": false,
+   "note": "near the Planck regime"
+  }
+ ],
+ "E202_symbolic": {
+  "Ptot": true,
+  "P_tau": true,
+  "Mtot": true
+ },
+ "E202_principal": {
+  "P_i": 356257523854532.4,
+  "N": 1.122783304818928e+23,
+  "M_tot_Msun": 56.449638251328714,
+  "tau_yr": 2664.654846547778,
+  "via_population": {
+   "P_W": 4e+37,
+   "tau_yr": 2664.654846547778,
+   "m_kg": 999999999.9999988,
+   "N": 1.1227833048189255e+23,
+   "M_tot_kg": 1.1227833048189243e+32,
+   "M_tot_Msun": 56.44963825132852,
+   "T_H_GeV": 10.574167774868547,
+   "L_H_over_L_Edd": 56237.794837037094
+  }
+ },
+ "E202_table": [
+  {
+   "P_W": 3.8e+26,
+   "tau_yr": 1.0,
+   "m_kg": 72130622.30853513,
+   "N": 5549564581.719739,
+   "M_tot_kg": 4.0029354682085024e+17,
+   "M_tot_Msun": 2.0125366858765725e-13,
+   "T_H_GeV": 146.59748434774428,
+   "L_H_over_L_Edd": 149854312.57167044
+  },
+  {
+   "P_W": 3.8e+26,
+   "tau_yr": 1000.0,
+   "m_kg": 721306223.0853512,
+   "N": 554956458171.9736,
+   "M_tot_kg": 4.0029354682085e+20,
+   "M_tot_Msun": 2.0125366858765713e-10,
+   "T_H_GeV": 14.659748434774432,
+   "L_H_over_L_Edd": 149854.3125716705
+  },
+  {
+   "P_W": 3.8e+26,
+   "tau_yr": 1000000.0,
+   "m_kg": 7213062230.853512,
+   "N": 55495645817197.37,
+   "M_tot_kg": 4.0029354682085e+23,
+   "M_tot_Msun": 2.0125366858765714e-07,
+   "T_H_GeV": 1.4659748434774433,
+   "L_H_over_L_Edd": 149.8543125716705
+  },
+  {
+   "P_W": 3.8e+26,
+   "tau_yr": 10000000000.0,
+   "m_kg": 155400714915.0957,
+   "N": 2.575879699392329e+16,
+   "M_tot_kg": 4.002935468208497e+27,
+   "M_tot_Msun": 0.0020125366858765696,
+   "T_H_GeV": 0.06804452463842144,
+   "L_H_over_L_Edd": 0.014985431257167064
+  },
+  {
+   "P_W": 4e+37,
+   "tau_yr": 1.0,
+   "m_kg": 72130622.30853513,
+   "N": 5.8416469281260405e+20,
+   "M_tot_kg": 4.213616282324739e+28,
+   "M_tot_Msun": 0.021184596693437602,
+   "T_H_GeV": 146.59748434774428,
+   "L_H_over_L_Edd": 149854312.57167044
+  },
+  {
+   "P_W": 4e+37,
+   "tau_yr": 1000.0,
+   "m_kg": 721306223.0853512,
+   "N": 5.841646928126038e+22,
+   "M_tot_kg": 4.213616282324737e+31,
+   "M_tot_Msun": 21.18459669343759,
+   "T_H_GeV": 14.659748434774432,
+   "L_H_over_L_Edd": 149854.3125716705
+  },
+  {
+   "P_W": 4e+37,
+   "tau_yr": 1000000.0,
+   "m_kg": 7213062230.853512,
+   "N": 5.841646928126038e+24,
+   "M_tot_kg": 4.213616282324737e+34,
+   "M_tot_Msun": 21184.59669343759,
+   "T_H_GeV": 1.4659748434774433,
+   "L_H_over_L_Edd": 149.8543125716705
+  },
+  {
+   "P_W": 4e+37,
+   "tau_yr": 10000000000.0,
+   "m_kg": 155400714915.0957,
+   "N": 2.7114523151498196e+27,
+   "M_tot_kg": 4.213616282324734e+38,
+   "M_tot_Msun": 211845966.93437576,
+   "T_H_GeV": 0.06804452463842144,
+   "L_H_over_L_Edd": 0.014985431257167064
+  },
+  {
+   "P_W": 1e+46,
+   "tau_yr": 1.0,
+   "m_kg": 72130622.30853513,
+   "N": 1.46041173203151e+29,
+   "M_tot_kg": 1.0534040705811847e+37,
+   "M_tot_Msun": 5296149.173359401,
+   "T_H_GeV": 146.59748434774428,
+   "L_H_over_L_Edd": 149854312.57167044
+  },
+  {
+   "P_W": 1e+46,
+   "tau_yr": 1000.0,
+   "m_kg": 721306223.0853512,
+   "N": 1.4604117320315096e+31,
+   "M_tot_kg": 1.0534040705811843e+40,
+   "M_tot_Msun": 5296149173.359398,
+   "T_H_GeV": 14.659748434774432,
+   "L_H_over_L_Edd": 149854.3125716705
+  },
+  {
+   "P_W": 1e+46,
+   "tau_yr": 1000000.0,
+   "m_kg": 7213062230.853512,
+   "N": 1.4604117320315095e+33,
+   "M_tot_kg": 1.0534040705811841e+43,
+   "M_tot_Msun": 5296149173359.397,
+   "T_H_GeV": 1.4659748434774433,
+   "L_H_over_L_Edd": 149.8543125716705
+  },
+  {
+   "P_W": 1e+46,
+   "tau_yr": 10000000000.0,
+   "m_kg": 155400714915.0957,
+   "N": 6.77863078787455e+35,
+   "M_tot_kg": 1.0534040705811835e+47,
+   "M_tot_Msun": 5.2961491733593944e+16,
+   "T_H_GeV": 0.06804452463842144,
+   "L_H_over_L_Edd": 0.014985431257167064
+  }
+ ],
+ "E202_unequal": {
+  "trials": 10000,
+  "counterexamples": 0,
+  "best_over_equal": 1.0
+ },
+ "E202_M_Edd_kg": 38312700180.25462,
+ "E202_assumptions": {
+  "construction": "not modelled; no known process forms holes of 1e9 kg (formation energy, compression, assembly unknown)",
+  "collection": "neutrinos and gravitons escape most collectors; at T_H ~ GeV the spectrum is gamma rays, leptons, hadron jets",
+  "feeding": "below ~4e10 kg each hole is super-Eddington from its own Hawking flux (E202e); feeding needs neutral or collimated injection (not modelled); the capture cross-section ~ 27 pi (GM/c^2)^2 ~ 1e-35 m^2 at 1e9 kg",
+  "thermal": "waste heat must be radiated at the collector temperature; Landauer cost per bit \u221d T",
+  "replacement": "without feeding, M_tot = 3 P tau/c^2 must be rebuilt every tau",
+  "interactions": "N ~ 1e23 holes of 1e9 kg: mutual capture / mergers not modelled"
+ },
+ "E203_per_kg": [
+  {
+   "strategy": "stellar fusion (H -> He)",
+   "efficiency": 0.007,
+   "J_per_kg": 629160280000000.0,
+   "bits_at_CMB": 2.412604017626072e+37,
+   "bits_at_T_dS": 2.98833906728684e+67
+  },
+  {
+   "strategy": "accretion, Schwarzschild ISCO",
+   "efficiency": 0.0572,
+   "J_per_kg": 5141138288000000.0,
+   "bits_at_CMB": 1.9714421401173045e+38,
+   "bits_at_T_dS": 2.441899923554389e+68
+  },
+  {
+   "strategy": "accretion, a = 0.998",
+   "efficiency": 0.321,
+   "J_per_kg": 2.885149284e+16,
+   "bits_at_CMB": 1.1063512709399559e+39,
+   "bits_at_T_dS": 1.3703669151415366e+69
+  },
+  {
+   "strategy": "rotational (Penrose) extraction, extremal Kerr",
+   "efficiency": 0.2929,
+   "J_per_kg": 2.6325863716e+16,
+   "bits_at_CMB": 1.0095024525181093e+39,
+   "bits_at_T_dS": 1.250406446869022e+69
+  },
+  {
+   "strategy": "Hawking conversion (idealised, all species)",
+   "efficiency": 1.0,
+   "J_per_kg": 8.988004e+16,
+   "bits_at_CMB": 3.446577168037246e+39,
+   "bits_at_T_dS": 4.269055810409771e+69
+  },
+  {
+   "strategy": "cosmogenesis (energy accessible to the parent)",
+   "efficiency": 0.0,
+   "J_per_kg": 0.0,
+   "bits_at_CMB": 0.0,
+   "bits_at_T_dS": 0.0
+  }
+ ],
+ "E203_accessible_baryons_kg": 6.692055681157686e+51,
+ "E203_notes": {
+  "time dilation": "changes subjective rate, not the free-energy budget (E189)",
+  "entropy": "every strategy produces entropy >= E/T_emit; none resets the parent's entropy; cosmogenesis does not either (E190)",
+  "cosmogenesis": "E200: a child is either an ordinary bubble inside the parent (accessible, not a new universe) or causally disconnected (no energy or information returns): zero accessible free energy; migration not established",
+  "QGC coordination": "QGC CP01\u2013CP03 not available in this repository; quantum-information inheritance not addressed"
+ },
+ "verdict": {
+  "E201a": true,
+  "E202a": true,
+  "E202b": true,
+  "E202c": true,
+  "E202d": true,
+  "E202e_reported": true
+ }
+}
