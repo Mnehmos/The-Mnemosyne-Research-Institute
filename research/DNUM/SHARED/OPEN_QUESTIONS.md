@@ -359,3 +359,9 @@ recoil repayment, is not modelled.
 - **OQ-134 (E198)**: is the LQC Euclidean-phase k-unbounded growth physical or a perturbation-scheme artefact? (H32-3)
 - **OQ-135 (E199)**: gravitating inhomogeneous vacuum transition with back-reacting metric; cause of the 0.68 kink exponent (H32-4); vacuum selection with inequivalent vacua (P2/P3 inconclusive).
 - **OQ-136 (E200)**: full SdS causal analysis of class D shells (no static exterior) (H32-5).
+- **OQ-131 UPDATED (CP33)**: needs smeared NEI near a qOS inner horizon (E206: the star crosses r₋ before bouncing); QGC still unavailable (MS 74).
+- **OQ-134 NARROWED (CP33)**: E209 — DA elliptic/ill-posed; DM and HY UV-bounded. Open as H33-3 (does any anomaly-free, well-posed scheme give k-unbounded growth?).
+- **OQ-135 PARTLY RESOLVED (CP33)**: E214 — the 0.62–0.68 exponent is a counting-time artefact (0.30 with KZ-proportional counting) but not robust (fixed delay 0.13, P1 F); larger runs H33-4. Inequivalent vacua: lighter-mass vacuum selected; mechanism H33-5.
+- **OQ-136 RESOLVED (CP33)**: E210 — class D is D_p (finite-band, finite-duration bidirectional access).
+- **OQ-137 (E217)**: derive a mapping from BH-origin (bounce) parameters to (n_s, r, f_NL, Ω_k); until then the hypothesis is untested (H33-6).
+- **OQ-138 (E210)**: compute the returned energy through the D_p access band (H33-7).

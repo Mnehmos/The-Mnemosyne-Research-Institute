@@ -250,3 +250,18 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E201–E203 | Hawking classification; distributed holes; survival accounting | `CLAUDE/EXPERIMENTS/E201_203_hawking_civilizations.py` | — | `DATA/E201_203_hawking_civilizations.json` | complete |
 | E204 | Publication qualification | `CLAUDE/EXPERIMENTS/E204_publication_qualification.py` | — | `DATA/E204_publication_qualification.json` | complete |
 | T-CP32 | Regression tests E193–E204 | `TESTS/test_cp32_regressions.py` | — | — | 8 pass; full suite 233 pass |
+| E205 | Heuristic mass-window refinement (principal's windows) | `CLAUDE/EXPERIMENTS/E205_mass_window_refinement.py` | — | `DATA/E205_mass_window_refinement.json` | complete (E205b F kept) |
+| E206 | qOS vs Hayward exterior | `CLAUDE/EXPERIMENTS/E206_qos_vs_hayward.py` | — | `DATA/E206_qos_vs_hayward.json` | complete |
+| E207 | Evaporation q-law asymptotics + post hocs | `CLAUDE/EXPERIMENTS/E207_evaporation_asymptotics.py`, `E207_posthoc.py`, `E207_posthoc_P3.py` | — | `DATA/E207_evaporation_asymptotics.json` | complete (E207a, c F kept) |
+| E208 | Spinor bounce survival + post hoc | `CLAUDE/EXPERIMENTS/E208_spinor_bounce_survival.py`, `E208_posthoc.py` | — | `DATA/E208_spinor_bounce_survival.json` | complete |
+| E209 | LQC perturbation schemes (DA / DM / HY) | `CLAUDE/EXPERIMENTS/E209_lqc_perturbation_schemes.py` | — | `DATA/E209_lqc_perturbation_schemes.json` | complete |
+| E210 | Class D causal structure + post hoc | `CLAUDE/EXPERIMENTS/E210_class_D_causal.py`, `E210_posthoc.py` | — | `DATA/E210_class_D_causal.json` | complete (E210c F kept) |
+| E211 | Cosmogenesis taxonomy | `CLAUDE/EXPERIMENTS/E211_cosmogenesis_taxonomy.py` | — | `DATA/E211_cosmogenesis_taxonomy.json` | complete |
+| E212 | Origin–reproduction asymmetry (CDL) + post hoc | `CLAUDE/EXPERIMENTS/E212_origin_reproduction_asymmetry.py`, `E212_posthoc.py` | — | `DATA/E212_origin_reproduction_asymmetry.json` | complete (E212a, b F kept) |
+| E213 | Two-field environments + post hoc | `CLAUDE/EXPERIMENTS/E213_two_field_environments.py`, `E213_posthoc.py` | — | `DATA/E213_two_field_environments.json` | complete (E213c F kept) |
+| E214 | Vacuum ecology (KZ exponent, inequivalent vacua) + post hoc | `CLAUDE/EXPERIMENTS/E214_vacuum_ecology.py`, `E214_posthoc.py` | — | `DATA/E214_vacuum_ecology.json`, `DATA/E214_posthoc.json` | complete (E214c F, posthoc P1 F kept; E214a pass defective) |
+| E215 | Cosmological fertility | `CLAUDE/EXPERIMENTS/E215_cosmological_fertility.py` | — | `DATA/E215_cosmological_fertility.json` | complete |
+| E216 | Emergent-geometry controls + post hoc | `CLAUDE/EXPERIMENTS/E216_emergent_geometry_controls.py`, `E216_posthoc.py` | — | `DATA/E216_emergent_geometry_controls.json` | complete (E216b, c F kept) |
+| E217 | Observational identifiability + post hoc | `CLAUDE/EXPERIMENTS/E217_origin_identifiability.py`, `E217_posthoc.py` | — | `DATA/E217_origin_identifiability.json`, `DATA/E217_posthoc.json` | complete (E217b, c F kept) |
+| E218 | Publication qualification | `CLAUDE/EXPERIMENTS/E218_publication_qualification.py` | — | `DATA/E218_publication_qualification.json` | complete |
+| T-CP33 | Regression tests E205–E218 | `TESTS/test_cp33_regressions.py` | — | — | 12 pass; full suite 245 pass |
