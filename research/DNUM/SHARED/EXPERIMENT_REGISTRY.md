@@ -207,3 +207,11 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E150 / E151 | Thin-wall false vacuum in the effective exterior; timescale table | `CLAUDE/EXPERIMENTS/E150_151_ignition_timescales.py` | — | `DATA/E150_151_ignition_timescales.json` | complete (classical); quantum nucleation not run |
 | E152 | NEON coordination | — | — | — | blocked: NEON engine results not in repository |
 | T-CP27 | Regression tests E144–E151 | `TESTS/test_cp27_regressions.py` | — | — | 5 pass |
+| E153 | Endpoint correction: excess, tail constants, principal's table, paired sum | `CLAUDE/EXPERIMENTS/E153_endpoint_correction.py` | — | `DATA/E153_endpoint_correction.json` | complete; E153d failed as registered (post-hoc Richardson passes) |
+| E154 | Dimensionally consistent semiclassical budget; clocks and onset audit | `CLAUDE/EXPERIMENTS/E154_dimensional_budget.py` | — | `DATA/E154_dimensional_budget.json` | complete |
+| E155 | Degenerate focusing p = 1, 3, 5, 7: κ_eff, budget V^(1/p), perturbations, ramps | `CLAUDE/EXPERIMENTS/E155_degenerate_focusing.py` | — | `DATA/E155_degenerate_focusing.json` | complete (toy) |
+| E156 | Horizon-avoiding cosmogenesis: effective homogeneous collapse, M_crit, regular-centre lemma | `CLAUDE/EXPERIMENTS/E156_horizon_avoiding.py` | — | `DATA/E156_horizon_avoiding.json` | complete; E156a failed as registered (post-hoc event max passes) |
+| E157 | NEON CI18 reproduction; boundary pressure, Misner–Sharp, trapping, junctions | `CLAUDE/EXPERIMENTS/E157_ci18_junction.py` | — | `DATA/E157_ci18_junction.json` | complete (homogeneous + thin shell); E157b, E157f failed as registered; finite-thickness layer unfinished |
+| E158 | Walls beyond the conservative thin wall (any surface EOS); Lemma W | `CLAUDE/EXPERIMENTS/E158_dynamical_walls.py` | — | `DATA/E158_dynamical_walls.json` | complete (thin); E158b failed as registered; thick walls unfinished |
+| E159 / E160 | Semiclassical control window; nucleation feasibility and missing theory | `CLAUDE/EXPERIMENTS/E159_160_backreaction_nucleation.py` | — | `DATA/E159_160_backreaction_nucleation.json` | complete as scoped; no tunnelling calculation possible |
+| T-CP28 | Regression tests E153–E160 | `TESTS/test_cp28_regressions.py` | — | — | 7 pass |

@@ -118,3 +118,4 @@ re-checked (do not cite until checked) · ❌ not found.
 | L93 | Cao et al., "The instability of the inner horizon of the quantum-corrected black hole", EPJC (2024), doi 10.1140/epjc/s10052-024-12832-4 | CL-178-ERR, CL-183 | E145 | ⚠️ unread (403); principal's summary only. Consistent with E145 |
 | L94 | Carballo-Rubio, Di Filippo, Liberati, Visser, PRD 114, 104008 (2026), doi 10.1103/6jvv-wyyy; McMaken, PRD 107, 125023 (2023), doi 10.1103/PhysRevD.107.125023 | CL-185, CL-187 | E147–E149 | ⚠️ unread (403); abstract-level via principal |
 | L95 | Blau–Guendelman–Guth 1987; Farhi–Guth 1987; Ford–Roman quantum inequalities; Mellin–Barnes asymptotics (standard) | CL-182, CL-186, CL-187 | E144, E150, E151 | ⚠️ recalled; unread |
+| L96 | Farhi–Guth–Guven 1990; Fischler–Morgan–Polchinski 1990; Israel junction conditions; Misner–Sharp mass (standard) | CL-191–CL-193 | E157–E160 | ⚠️ recalled; FGG/FMP unread |

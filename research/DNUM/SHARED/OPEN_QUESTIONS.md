@@ -333,3 +333,9 @@ recoil repayment, is not modelled.
 - **OQ-113 (E150)**: quantum nucleation rate of a false-vacuum bubble in the static core (r < r₋). Where does the nucleated bubble emerge, given the E128 tower?
 - **OQ-114 (E147)**: why is the static inner-extremal exponent V^(3.1–3.4) rather than the triple-root approach value 3/2? Why does ∫κ_eff dv underestimate the moving case at large V?
 - **OQ-115 (E152/C27-9)**: is there an effective interior whose shell-free exterior is inner-extremal (m′(r₋) = 1/2) and stays quasi-static under accretion?
+- **OQ-114 RESOLVED (2026-12-07, CP28 E155)**: √V was pre-asymptotic; V^(3.1–3.4) was the remnant order-4 root of the toy; asymptotic law V^(1/p) (CL-185-ERR, CL-189).
+- **OQ-116 (E157)**: a finite-thickness / inhomogeneous boundary layer (LTB or scalar gradient) taking p from −ρ_V to 0: can it embed CI18 ignition without negative energy or trapping?
+- **OQ-117 (E156/H49)**: is there a causal, local-in-geometry trigger (e.g. compactness-triggered) that avoids trapping for M ≫ M_crit without violating energy conditions beyond the bounce?
+- **OQ-118 (E157/H50)**: can a black-to-white transition inside a χ_b > 0.81 CI18 ball complete within Δv ≤ B_max/κ₋?
+- **OQ-119 (E158/H51)**: is there any microscopic source for a σ < 0 wall consistent with quantum inequalities?
+- **OQ-120 (E159)**: 4-D RSET on a dynamical bounce background through ε ~ 1 (supersedes the CP27 part of OQ-112 for the decision question).

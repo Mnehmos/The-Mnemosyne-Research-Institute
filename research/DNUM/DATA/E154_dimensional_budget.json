@@ -1,0 +1,104 @@
+{
+ "experiment": "E154",
+ "units": {
+  "E151_argument_units": "m**(-2)",
+  "principal_argument_units": "1"
+ },
+ "cases": [
+  {
+   "M_msun": 10,
+   "rho_c": 1e+70,
+   "kappa_per_m": 7.279723216647391e+30,
+   "r_minus_m": 7.801570868772103e-14,
+   "kappa_r_minus": 5.6793276579720237e+17,
+   "B_E151": 60.91247695021239,
+   "B_swave": 31.996122878631322,
+   "B_closed": 31.99612287863131,
+   "dv_allowed_s": 1.4660570145480585e-38,
+   "unamplified_swave_over_rho_c": 1.6162955715655126e-28,
+   "thermal4D_bracket_over_rho_c": 20853292.01104239,
+   "B_thermal_bracket": -8.426511191981799
+  },
+  {
+   "M_msun": 10,
+   "rho_c": 2.11355e+96,
+   "kappa_per_m": 2.5829929341483014e+48,
+   "r_minus_m": 1.309718260104353e-22,
+   "kappa_r_minus": 3.3829930115745506e+26,
+   "B_E151": 50.809880047540666,
+   "B_swave": 1.688332170616166,
+   "B_closed": 1.688332170616147,
+   "dv_allowed_s": 2.1802337047740592e-57,
+   "unamplified_swave_over_rho_c": 0.03416121505282241,
+   "thermal4D_bracket_over_rho_c": 1.563851467500613e+51,
+   "B_thermal_bracket": -58.93949570534039
+  },
+  {
+   "M_msun": 4300000.0,
+   "rho_c": 1e+70,
+   "kappa_per_m": 5.49462029309129e+32,
+   "r_minus_m": 5.888502672123135e-12,
+   "kappa_r_minus": 3.2355086278170064e+21,
+   "B_E151": 56.58863012098914,
+   "B_swave": 31.996122878631322,
+   "B_closed": 31.99612287863131,
+   "dv_allowed_s": 1.942352467768048e-40,
+   "unamplified_swave_over_rho_c": 1.6162955715655167e-28,
+   "thermal4D_bracket_over_rho_c": 676808647282508.8,
+   "B_thermal_bracket": -17.0742048504283
+  },
+  {
+   "M_msun": 4300000.0,
+   "rho_c": 2.11355e+96,
+   "kappa_per_m": 1.9496023365870393e+50,
+   "r_minus_m": 9.885546903410733e-21,
+   "kappa_r_minus": 1.9272885341330334e+30,
+   "B_E151": 46.48603321831742,
+   "B_swave": 1.6883321706161647,
+   "B_closed": 1.688332170616147,
+   "dv_allowed_s": 2.8885522696294463e-59,
+   "unamplified_swave_over_rho_c": 0.0341612150528225,
+   "thermal4D_bracket_over_rho_c": 5.075592840254621e+58,
+   "B_thermal_bracket": -67.58718936378689
+  },
+  {
+   "M_msun": 1000000000.0,
+   "rho_c": 1e+70,
+   "kappa_per_m": 3.3789481994182326e+33,
+   "r_minus_m": 3.6211684229131324e-11,
+   "kappa_r_minus": 1.223574052239249e+23,
+   "B_E151": 54.77225003556159,
+   "B_swave": 31.99612287863132,
+   "B_closed": 31.99612287863131,
+   "dv_allowed_s": 3.158524089706906e-41,
+   "unamplified_swave_over_rho_c": 1.6162955715655234e-28,
+   "thermal4D_bracket_over_rho_c": 9.679240734252201e+17,
+   "B_thermal_bracket": -20.70696502128338
+  },
+  {
+   "M_msun": 1000000000.0,
+   "rho_c": 2.11355e+96,
+   "kappa_per_m": 1.1989191160443487e+51,
+   "r_minus_m": 6.079173651279119e-20,
+   "kappa_r_minus": 7.288437500271657e+31,
+   "B_E151": 44.66965313288988,
+   "B_swave": 1.6883321706161638,
+   "B_closed": 1.688332170616147,
+   "dv_allowed_s": 4.697171125941951e-60,
+   "unamplified_swave_over_rho_c": 0.03416121505282257,
+   "thermal4D_bracket_over_rho_c": 7.25875550897986e+61,
+   "B_thermal_bracket": -71.21994953464197
+  }
+ ],
+ "clock_and_onset_audit": [
+  "B is accumulated from the moment the outgoing boundary is within the near-horizon tracking region of r_- (after the bounce for the star surface); earlier exposure only increases B.",
+  "Delta v is advanced time at r_-; along the outgoing core-side boundary dv/dtau = (E + Rdot)/f >= 1/E >= 1 (E <= 1), so the bound also holds (more strongly) in the boundary's proper time.",
+  "The threshold 'observer energy <= rho_c' is a stated choice; B_max depends on it logarithmically.",
+  "s-wave normalisation assumes the 2-D Polyakov field represents one 4-D s-wave mode with flux spread over 4 pi r^2; higher multipoles, the 4-D anomaly and state dependence are not included."
+ ],
+ "verdict": {
+  "E154a": true,
+  "E154b": true,
+  "E154c": true
+ }
+}

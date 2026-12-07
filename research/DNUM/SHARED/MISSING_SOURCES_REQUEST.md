@@ -110,3 +110,6 @@ not be shown in the mobile app. This needs the user's action in the environment 
 | 61 | Carballo-Rubio, Di Filippo, Liberati, Visser, PRD 114, 104008 (2026): metrics, quantum state, growth laws near inner-extremal horizons | E147–E149 / CL-185 | Blocked (403) |
 | 62 | McMaken, PRD 107, 125023 (2023): RSET control values for inner-extremal regular black holes | E149 / CL-185 | Blocked (403) |
 | 63 | NEON engine research from CP02 on (hysteresis 11.2×, kination vs torsion bounce, Floquet limits, anisotropic basin), with parameters and code | E152 | Not in repository |
+| 64 | PRS14 (Principal Research Synthesis 14) — referenced by sequence, never received | CP28 intake | Not received |
+| 65 | Farhi–Guth–Guven, Nucl. Phys. B 339 (1990) 417; Fischler–Morgan–Polchinski, PRD 41/42 (1990): tunnelling action and its interpretation | E160 / CL-193 | Not attempted (network); recalled only |
+| 66 | Thick-wall / inhomogeneous bubble embedding literature (e.g. Blau–Guendelman–Guth 1987 full text) | E157, E158 / CL-191, CL-192 | Recalled; unread |
