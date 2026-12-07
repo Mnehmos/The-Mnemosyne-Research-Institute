@@ -111,3 +111,7 @@ re-checked (do not cite until checked) · ❌ not found.
 | L86 | False-vacuum bubbles in black holes, Farhi–Guth singularity constraint | CL-175 | E129/E134 | ⚠️ recalled; unread |
 | L87 | RN charged-dust oscillation through successive universes (Novikov; de la Cruz–Israel); matter-bounce + ekpyrotic (Cai et al.) | CL-174, CL-176 | E128, E133 | ⚠️ recalled; unread — CL-174 structure likely known |
 | L88 | Tolman cyclic models, entropy growth; Barrow–Dabrowski | CL-175 | E129 | ⚠️ recalled; unread |
+| L89 | Quantum Oppenheimer–Snyder model and exterior (PRL 2023); qOS inner-horizon instability (EPJC 2024); bounce inside r₋ | CL-174, CL-177, CL-178 | E127b, E128b | ⚠️ recalled via PRS12; unread (network blocked) — exterior and multi-region extension are prior art; E128b may conflict |
+| L90 | Mass inflation (Poisson–Israel 1990; Ori 1991; DTR relation); regular-BH mass inflation (Carballo-Rubio et al. 2018) | CL-178, CL-179 | E128b, E137 | ⚠️ recalled; unread — method is standard |
+| L91 | Penrose blueshift (1968); quantum instability of Cauchy horizons (Hollands–Wald–Zahn 2020); trace-anomaly inner-horizon instability | CL-179 | E137 | ⚠️ recalled; unread |
+| L92 | Matter-bounce + ekpyrotic models with ζ/entropy perturbations (2012–2013); anisotropy near bounce (PRD 84, 083520) | CL-176 | E133 | ⚠️ recalled via PRS12; unread |

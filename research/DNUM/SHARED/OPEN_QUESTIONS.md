@@ -324,3 +324,6 @@ recoil repayment, is not modelled.
 - **OQ-105 (E128)**: does ρ_c regularisation cut off mass inflation at the inner horizon r₋ of the effective exterior, or does the periodic interior end at its first Cauchy-horizon crossing?
 - **OQ-106 (E129)**: does bulk-viscous entropy production in E129 (negative viscous pressure ⇒ lower w_eff) reproduce Tolman/Barrow–Dabrowski cycle growth, and at what entropy cost per cycle?
 - **OQ-107 (E133)**: in a two-field ekpyrotic model, does the matter-phase scale-invariant ζ survive the ekpyrotic phase and E120's bounce, and what is the tensor-to-scalar ratio?
+- **OQ-108 (E128b)**: in a dynamical effective (qOS-type) exterior, does classical influx enter through M in both terms (no DTR mass inflation, CL-178) or obey the effective NEC at r₋ (inflation)? Does the backreaction of the divergent test-field blueshift remain destructive in the first case?
+- **OQ-109 (E137)**: does the semiclassical renormalised stress tensor diverge at the inner horizon of the effective exterior (as for RN-type Cauchy horizons), independently fixing N_survive = 0?
+- **OQ-110 (C26-7)**: does an exterior with a degenerate inner horizon (κ₋ = 0, E110) admit a shell-free periodic interior, and does it avoid T3?

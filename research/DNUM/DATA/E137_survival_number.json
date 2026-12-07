@@ -1,0 +1,71 @@
+{
+ "experiment": "E137 + E134c",
+ "T3_timescales": [
+  {
+   "M_msun": 10.0,
+   "rho_c": 1e+70,
+   "one_over_kappa_minus_s": 4.582626712157163e-40,
+   "parent_time_to_1e20_amplification_s": 6.26137271308242e-38
+  },
+  {
+   "M_msun": 10.0,
+   "rho_c": 2.11355e+96,
+   "one_over_kappa_minus_s": 1.2915348558906834e-57,
+   "parent_time_to_1e20_amplification_s": 2.2865749071228616e-55
+  },
+  {
+   "M_msun": 4300000.0,
+   "rho_c": 1e+70,
+   "one_over_kappa_minus_s": 6.071439388025566e-42,
+   "parent_time_to_1e20_amplification_s": 8.558099393046031e-40
+  },
+  {
+   "M_msun": 4300000.0,
+   "rho_c": 2.11355e+96,
+   "one_over_kappa_minus_s": 1.7111312108970424e-59,
+   "parent_time_to_1e20_amplification_s": 3.103428501153975e-57
+  },
+  {
+   "M_msun": 1000000000.0,
+   "rho_c": 1e+70,
+   "one_over_kappa_minus_s": 9.872969960138147e-43,
+   "parent_time_to_1e20_amplification_s": 1.4095941339051607e-40
+  },
+  {
+   "M_msun": 1000000000.0,
+   "rho_c": 2.11355e+96,
+   "one_over_kappa_minus_s": 2.782527496916218e-60,
+   "parent_time_to_1e20_amplification_s": 5.097129803535134e-58
+  }
+ ],
+ "T3": "CROSSED in every model: int L(v) e^{kappa_- v} dv diverges for any power law or steady accretion; for the physical kappa_- the deposited energy exceeds 1e20 x the flux scale within 5e-58 to 7e-38 s of parent time (table) after the boundary's entry. Not a numerical artefact (closed form).",
+ "T1": {
+  "RN_control": "CROSSED (m2/m > 1e3)",
+  "variant_B": "CROSSED (m2/m > 1e8)",
+  "variant_A": "NOT crossed in the DTR model (m2 bounded, f2 -> 0)",
+  "source": "E128b"
+ },
+ "T2": "not evaluated beyond T1/T3 (follows T1 in variant B; undetermined in variant A because the test-field approximation fails once T3 is crossed)",
+ "T4": "not crossed for a single cycle with an ekpyrotic phase (E133 A); crossed for matter-only contraction (E119: x4e6) \u2014 model input",
+ "N_survive": {
+  "classical_RN_analogue": 0,
+  "effective_B": 0,
+  "effective_A": "0 under T3 (pre-registered); 'first crossing not excluded' under T1 alone",
+  "semiclassical": "not computed; recalled prior art (L90) indicates generic divergence of the renormalised stress tensor at Cauchy horizons \u2014 would also give 0 if confirmed"
+ },
+ "sensitivity": "N_survive is insensitive to perturbation amplitude: T3 is crossed for any nonzero late-time flux; the amplitude only shifts the parent time of breakdown logarithmically (t ~ (1/kappa_-) ln(kappa/L0^2)).",
+ "E134c": {
+  "normalisation": "x = a/A, A = classical dust turnaround (8 pi/3) rho_d a^3 (rho_d a^3 conserved, dust only); lambda = Lambda A^2/3 = rho_Lambda / rho_d(a = A) (vacuum density constant, w = -1 exactly); closed (k = +1) FRW, homogeneous, no bounce term at turnaround",
+  "derivation": "a_dot^2 = A/a + (Lambda/3) a^2 - 1 = 0; multiply by a/A with x = a/A: 1 - x + lambda x^3 = 0; double root where also -1 + 3 lambda x^2 = 0: x = 3/2, lambda = 4/27",
+  "roots_at_lambda_crit": [
+   "-3.0",
+   "(1.5 + 1.58294564521699e-26j)",
+   "(1.5 - 1.58294564521699e-26j)"
+  ],
+  "g_at_1p5": "0.0",
+  "dg_at_1p5": "0.0",
+  "holds": true,
+  "principal_widget_12p8pct": "lambda = 0.128 < 4/27 = 0.1481: recollapse (consistent)",
+  "equals_E129": true
+ }
+}

@@ -1,0 +1,12 @@
+# CLAUDE-DNUM Checkpoint 26 · 2026-12-07
+- Input: DNUM Principal Research Synthesis 12 / Verification Order 09, archived in `PRINCIPAL/DNUM-Principal-Research-Checkpoint-12.md` (sha256 f7663b8cb3b2d1d9f4379f305ac5a74b82881de35f0aecb9c63200e883f92fbc). PRS10 still not received.
+- Report: `REPORTS/CLAUDE-DNUM-CP26.md` (sha256 2b3db578f474013101ef83b83ad7a6e563a6c9c06777efb8443d0b1ec480e27a) · PDF `REPORTS/CLAUDE-DNUM_Checkpoint_26.pdf` (sha256 2315363066f6583822a0f17ede841e6b837a6159321e100030399d9d28907069); figure `FIGURES/CLAUDE-DNUM-CP26_overview.png` (`CLAUDE/EXPERIMENTS/make_figures_cp26.py`)
+- Intake memo: `CLAUDE/COUNTEREXAMPLES/C26_principal_PRS12_intake.md` (sha256 61ab7dd61fc37aa1a8f24eea1656e3a2e3982e20c080acefa088ead8b97cc22b) · PDF (sha256 6d0b0b1f6f8082aa7ae7b6786dc607e84b51fe98dbaf10ac5b5b03d53845c541)
+- Experiments complete: E127b, E128b, E137 (+E134c), E130 (single cycle, test scalar); E132 causal argument; E136 update. Unfinished: literature (network blocked), semiclassical, dynamical variant-A exterior, E131, E133 p2, E134b, E135, E138 (undefined)
+- Data sha256: E127b c32a34135a2822f7… · E128b a0155fc8b8985935… · E130 5b75c4059a9d709b… · E137 580ee3af0cdd4644…
+- **Result: principal's C = B(−5/6,−1/2)/(3π) confirmed as the first term of an exact convergent series (70 digits); N_survive = 0 under pre-registered thresholds (unbounded blueshift at the first v = ∞ crossing, all models); DTR mass inflation depends on the sign of ∂_M f(r₋), which is +2/r₋ for the effective exterior (no inflation if influx raises M; inflation if it obeys the effective NEC); narrow Floquet resonance bands. Periodic cosmogenesis through a κ₋ ≠ 0 inner horizon not viable under the stated criteria.**
+- Errata E-CP26-1 (2.2498 is a power ratio), E-CP26-2 ("exact clock" wording), E-CP26-3 (CP25 fit superseded); CP25 files left unchanged so their hashes stay valid. Failed pre-registered check kept: E130 pure ε^(−1/6) kick scaling.
+- Tests: `TESTS/test_cp26_regressions.py` (4); full suite 189 pass
+- Claims CL-176-ERR, CL-177–181; OQ-108–110; MISSING_SOURCES 57–59; PRIOR_ART L89–L92; hypotheses H23–H34 status in C26-8
+- E122–E126 preserved, untouched. No NEON results newer than CP14-era in the repository.
+- No submission made or authorised. P01 and P02 private. No novelty claimed.

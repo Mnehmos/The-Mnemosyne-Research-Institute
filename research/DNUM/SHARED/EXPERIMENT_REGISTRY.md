@@ -192,3 +192,10 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E130, E131, E132, E135 | Floquet operators, thermodynamics, accretion, cross-cycle anisotropy | — | — | — | registered, not run (E131 sign argument only) |
 | E136 | Phase diagram (computed regimes only) | `REPORTS/CLAUDE-DNUM-CP25.md` §6 | — | — | table only |
 | T-CP25 | Regression tests E127–E129, E133 | `TESTS/test_cp25_regressions.py` | — | — | 4 pass; suite 185 |
+| E127b | Exact dual series for the bounce-corrected period; principal's C; conventions | `CLAUDE/EXPERIMENTS/E127b_period_series.py` | — | `DATA/E127b_period_series.json` | complete |
+| E128b | Inner-horizon response: generalised DTR / Ori model, RN control, variants A/B | `CLAUDE/EXPERIMENTS/E128b_inner_horizon.py` | — | `DATA/E128b_inner_horizon.json` | complete (toy κ); dynamical exterior unfinished |
+| E130 | Floquet monodromy, test scalar on S³, four ε | `CLAUDE/EXPERIMENTS/E130_floquet.py` | — | `DATA/E130_floquet.json` | single-cycle scan complete; tensors / physical ε unfinished |
+| E137 (+E134c) | Survival number with pre-registered thresholds; cubic threshold check | `CLAUDE/EXPERIMENTS/E137_survival_number.py` | — | `DATA/E137_survival_number.json` | complete: N_survive = 0 |
+| E138 | Cosmogenesis transition number | — | — | — | undefined (no derived mechanism) |
+| E131, E133 p2, E134b, E135 | (carried from VO08A) | — | — | — | not run; reassessed in C26-7 |
+| T-CP26 | Regression tests E127b, E128b, E137, E130 | `TESTS/test_cp26_regressions.py` | — | — | 4 pass |
