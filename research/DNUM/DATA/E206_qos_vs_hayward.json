@@ -1,0 +1,132 @@
+{
+ "experiment": "E206",
+ "E206a": {
+  "geodesic_E1": true,
+  "alpha_qOS_equals_quartic": true,
+  "rho_c_gamma_0p2375": 0.4093738164783104
+ },
+ "E206b": {
+  "K_thth_continuous": true,
+  "K_tautau_continuous": true,
+  "caveat": "Israel conditions are imposed, not derived: the interior obeys effective LQC, not GR; marginally bound (E = 1) dust only \u2014 other E give different exteriors"
+ },
+ "E206c": {
+  "F_at_Rb_equals_1": true,
+  "rows": [
+   {
+    "mu": 1.0,
+    "x_b": 0.9449407874211548,
+    "x_minus": 1.5,
+    "x_plus": 1.5,
+    "x_b_below_x_minus": true,
+    "delta_at_x_minus": 0.24999999999999997,
+    "delta_at_x_plus": 0.24999999999999997
+   },
+   {
+    "mu": 1.000001,
+    "x_b": 0.9449401574611549,
+    "x_minus": 1.4991336416641179,
+    "x_plus": 1.5008656916697587,
+    "x_b_below_x_minus": true,
+    "delta_at_x_minus": 0.25043317916794106,
+    "delta_at_x_plus": 0.24956715416512062
+   },
+   {
+    "mu": 1.01,
+    "x_b": 0.9386932164826267,
+    "x_minus": 1.4104890534744412,
+    "x_plus": 1.5828981349548945,
+    "x_b_below_x_minus": true,
+    "delta_at_x_minus": 0.2947554732627794,
+    "delta_at_x_plus": 0.20855093252255275
+   },
+   {
+    "mu": 1.5,
+    "x_b": 0.7211247851537042,
+    "x_minus": 0.873085472487519,
+    "x_plus": 1.8886759763856071,
+    "x_b_below_x_minus": true,
+    "delta_at_x_minus": 0.5634572637562405,
+    "delta_at_x_plus": 0.055662011807196446
+   },
+   {
+    "mu": 2.0,
+    "x_b": 0.5952753944880749,
+    "x_minus": 0.6844825718713795,
+    "x_plus": 1.942437066305084,
+    "x_b_below_x_minus": true,
+    "delta_at_x_minus": 0.6577587140643106,
+    "delta_at_x_plus": 0.028781466847457974
+   },
+   {
+    "mu": 2.37,
+    "x_b": 0.5315845677589901,
+    "x_minus": 0.598479391927154,
+    "x_plus": 1.9601059186107845,
+    "x_b_below_x_minus": true,
+    "delta_at_x_minus": 0.700760304036423,
+    "delta_at_x_plus": 0.01994704069460772
+   },
+   {
+    "mu": 10,
+    "x_b": 0.203581321244618,
+    "x_minus": 0.21130131404181896,
+    "x_plus": 1.9978839153829089,
+    "x_b_below_x_minus": true,
+    "delta_at_x_minus": 0.8943493429790907,
+    "delta_at_x_plus": 0.0010580423085456126
+   },
+   {
+    "mu": 1000.0,
+    "x_b": 0.00944940787421155,
+    "x_minus": 0.009464360505217378,
+    "x_plus": 1.9999997890624333,
+    "x_b_below_x_minus": true,
+    "delta_at_x_minus": 0.9952678197473921,
+    "delta_at_x_plus": 1.0546878337098932e-07
+   },
+   {
+    "mu": 1000000.0,
+    "x_b": 9.449407874211554e-05,
+    "x_minus": 9.449556700091852e-05,
+    "x_plus": 1.999999999999789,
+    "x_b_below_x_minus": true,
+    "delta_at_x_minus": 0.999952752216501,
+    "delta_at_x_plus": 1.0546875000003354e-13
+   }
+  ]
+ },
+ "E206d": {
+  "K_at_Rb_over_rho_c2": "2560*pi**2",
+  "K_at_Rb_over_rho_c2_num": 25266.18726678876,
+  "K_max_at_Rb": true,
+  "quartic_extrapolated_K_r8_limit": "oo"
+ },
+ "E206e": {
+  "m_of_r_ok": true,
+  "rho_eff": "9*M**2/(16*pi**2*r**6*rho_c)",
+  "p_t_over_rho": "2",
+  "NEC_radial": "0",
+  "NEC_tangential_over_rho": "3",
+  "DEC_violated": true
+ },
+ "E206f": {
+  "relative_difference_in_delta": "-delta**2/(delta + 1)",
+  "series": "delta**3 - delta**2",
+  "leading_order": "((2,), -1)",
+  "rel_diff_at_delta_0p25": -0.05
+ },
+ "domains": {
+  "Hayward-truncation reading": "quartic = O(l^2) truncation of a regular metric with a de Sitter core; trustworthy only where delta(r) = rho_avg(r)/rho_c << 1; near-extremal horizons have delta = O(0.25) (truncation error O(delta^2) relative; M_ext differs by 0.84); r -> 0 lies outside its domain.",
+  "qOS reading": "quartic is the EXACT exterior of an effective-LQC dust ball (marginally bound), valid for r >= R(tau) >= R_b with F(R_b) = 1; the interior (r < R) is the homogeneous dust region with rho <= rho_c: no curvature singularity in the matched spacetime. The ball crosses r_+ and r_- before bouncing (x_b < x_-), so the inner horizon and its Cauchy-horizon instability (E154/E195) remain part of the qOS spacetime; post-bounce white-hole/re-expansion phase and its stability (recalled: shell-crossing / shock-formation debates) NOT computed here.",
+  "same expression, different physics": "the two readings agree on r >> R_b but assign different spacetimes to r <~ R_b; any statement about r = 0 is reading-dependent. CP32's 'singular at r = 0' holds only for the vacuum quartic extrapolated to r = 0 (principal's qualification accepted)."
+ },
+ "verdict": {
+  "E206a": true,
+  "E206b": true,
+  "E206c": true,
+  "E206d": true,
+  "E206e": true,
+  "E206f_reported": true
+ }
+}

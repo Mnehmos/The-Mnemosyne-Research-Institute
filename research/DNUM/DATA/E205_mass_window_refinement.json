@@ -1,0 +1,384 @@
+{
+ "experiment": "E205",
+ "windows": {
+  "1.0": {
+   "L": {
+    "roots": [
+     2.2090474992955658
+    ],
+    "ok_at_lo": true,
+    "ok_at_hi": false,
+    "sign_changes": 1
+   },
+   "Q": {
+    "roots": [
+     1.1903648548791113,
+     71.03656592610471
+    ],
+    "ok_at_lo": false,
+    "ok_at_hi": false,
+    "sign_changes": 2
+   },
+   "both": {
+    "mu": [
+     1.1903648548791113,
+     2.2090474992955658
+    ],
+    "M_over_mP": [
+     0.6331824929535907,
+     1.1750432625120735
+    ],
+    "contiguous": true
+   }
+  },
+  "0.8": {
+   "L": {
+    "roots": [
+     2.252984925383023
+    ],
+    "ok_at_lo": true,
+    "ok_at_hi": false,
+    "sign_changes": 1
+   },
+   "Q": {
+    "roots": [
+     1.2727279619799459,
+     42.04880572922551
+    ],
+    "ok_at_lo": false,
+    "ok_at_hi": false,
+    "sign_changes": 2
+   },
+   "both": {
+    "mu": [
+     1.2727279619799459,
+     2.252984925383023
+    ],
+    "M_over_mP": [
+     0.7569015500901295,
+     1.3398682462348344
+    ],
+    "contiguous": true
+   }
+  },
+  "0.6": {
+   "L": {
+    "roots": [
+     2.3095150723056883
+    ],
+    "ok_at_lo": true,
+    "ok_at_hi": false,
+    "sign_changes": 1
+   },
+   "Q": {
+    "roots": [
+     1.4573431550881821,
+     20.715040279977
+    ],
+    "ok_at_lo": false,
+    "ok_at_hi": false,
+    "sign_changes": 2
+   },
+   "both": {
+    "mu": [
+     1.4573431550881821,
+     2.3095150723056883
+    ],
+    "M_over_mP": [
+     1.000771669876702,
+     1.5859663850940597
+    ],
+    "contiguous": true
+   }
+  },
+  "0.5": {
+   "L": {
+    "roots": [
+     2.34525850619755
+    ],
+    "ok_at_lo": true,
+    "ok_at_hi": false,
+    "sign_changes": 1
+   },
+   "Q": {
+    "roots": [
+     1.6801676623856896,
+     12.612024115097302
+    ],
+    "ok_at_lo": false,
+    "ok_at_hi": false,
+    "sign_changes": 2
+   },
+   "both": {
+    "mu": [
+     1.6801676623856896,
+     2.34525850619755
+    ],
+    "M_over_mP": [
+     1.263910791642386,
+     1.7642272265645718
+    ],
+    "contiguous": true
+   }
+  },
+  "0.45": {
+   "L": {
+    "roots": [
+     2.3658805227412856
+    ],
+    "ok_at_lo": true,
+    "ok_at_hi": false,
+    "sign_changes": 1
+   },
+   "Q": {
+    "roots": [
+     1.906249633285861,
+     9.086209937156625
+    ],
+    "ok_at_lo": false,
+    "ok_at_hi": false,
+    "sign_changes": 2
+   },
+   "both": {
+    "mu": [
+     1.906249633285861,
+     2.3658805227412856
+    ],
+    "M_over_mP": [
+     1.5115493076234139,
+     1.87601088735949
+    ],
+    "contiguous": true
+   }
+  },
+  "0.42": {
+   "L": {
+    "roots": [
+     2.379370175897675
+    ],
+    "ok_at_lo": true,
+    "ok_at_hi": false,
+    "sign_changes": 1
+   },
+   "Q": {
+    "roots": [
+     2.1519855258052134,
+     7.0607255904678885
+    ],
+    "ok_at_lo": false,
+    "ok_at_hi": false,
+    "sign_changes": 2
+   },
+   "both": {
+    "mu": [
+     2.1519855258052134,
+     2.379370175897675
+    ],
+    "M_over_mP": [
+     1.7662960722303904,
+     1.9529277245011547
+    ],
+    "contiguous": true
+   }
+  },
+  "0.41": {
+   "L": {
+    "roots": [
+     2.384079054156998
+    ],
+    "ok_at_lo": true,
+    "ok_at_hi": false,
+    "sign_changes": 1
+   },
+   "Q": {
+    "roots": [
+     2.2772968132874145,
+     6.375146890853118
+    ],
+    "ok_at_lo": false,
+    "ok_at_hi": false,
+    "sign_changes": 2
+   },
+   "both": {
+    "mu": [
+     2.2772968132874145,
+     2.384079054156998
+    ],
+    "M_over_mP": [
+     1.891805625203233,
+     1.980512219253777
+    ],
+    "contiguous": true
+   }
+  },
+  "0.4": {
+   "L": {
+    "roots": [
+     2.388902718235711
+    ],
+    "ok_at_lo": true,
+    "ok_at_hi": false,
+    "sign_changes": 1
+   },
+   "Q": {
+    "roots": [
+     2.448161440204829,
+     5.660410446616584
+    ],
+    "ok_at_lo": false,
+    "ok_at_hi": false,
+    "sign_changes": 2
+   },
+   "both": null
+  },
+  "0.38": {
+   "L": {
+    "roots": [
+     2.3989178794399626
+    ],
+    "ok_at_lo": true,
+    "ok_at_hi": false,
+    "sign_changes": 1
+   },
+   "Q": {
+    "roots": [],
+    "ok_at_lo": false,
+    "ok_at_hi": false,
+    "sign_changes": 0
+   },
+   "both": null
+  },
+  "0.35": {
+   "L": {
+    "roots": [
+     2.414960976770087
+    ],
+    "ok_at_lo": true,
+    "ok_at_hi": false,
+    "sign_changes": 1
+   },
+   "Q": {
+    "roots": [],
+    "ok_at_lo": false,
+    "ok_at_hi": false,
+    "sign_changes": 0
+   },
+   "both": null
+  },
+  "0.3": {
+   "L": {
+    "roots": [
+     2.44498426080518
+    ],
+    "ok_at_lo": true,
+    "ok_at_hi": false,
+    "sign_changes": 1
+   },
+   "Q": {
+    "roots": [],
+    "ok_at_lo": false,
+    "ok_at_hi": false,
+    "sign_changes": 0
+   },
+   "both": null
+  },
+  "0.2": {
+   "L": {
+    "roots": [
+     2.523631358658584
+    ],
+    "ok_at_lo": true,
+    "ok_at_hi": false,
+    "sign_changes": 1
+   },
+   "Q": {
+    "roots": [],
+    "ok_at_lo": false,
+    "ok_at_hi": false,
+    "sign_changes": 0
+   },
+   "both": null
+  },
+  "0.1": {
+   "L": {
+    "roots": [
+     2.6568873666966963
+    ],
+    "ok_at_lo": true,
+    "ok_at_hi": false,
+    "sign_changes": 1
+   },
+   "Q": {
+    "roots": [],
+    "ok_at_lo": false,
+    "ok_at_hi": false,
+    "sign_changes": 0
+   },
+   "both": null
+  }
+ },
+ "principal_point": {
+  "rho_over_rhoP": 0.41,
+  "mu": 2.37,
+  "M_over_mP": 1.9688164079320634,
+  "L_over_LP": 0.9858934292578431,
+  "Q": 0.9829252161312332
+ },
+ "rho_min": {
+  "f": 0.5,
+  "rho_min_over_rhoP": 0.40315846454233983,
+  "mu_at_threshold": 2.387366432361132,
+  "M_over_mP_at_threshold": 1.999999993927613
+ },
+ "f_dependence": [
+  {
+   "f": 0.1,
+   "rho_min_over_rhoP": 0.0981919704034299,
+   "window_at_rhoP_M_over_mP": [
+    0.5433787489320545,
+    2.46488588636937
+   ],
+   "identity_cap_M_over_mP": 10.0
+  },
+  {
+   "f": 0.25,
+   "rho_min_over_rhoP": 0.2139212543401853,
+   "window_at_rhoP_M_over_mP": [
+    0.5720883059724535,
+    1.5722567355917692
+   ],
+   "identity_cap_M_over_mP": 4.0
+  },
+  {
+   "f": 0.5,
+   "rho_min_over_rhoP": 0.40315846454233983,
+   "window_at_rhoP_M_over_mP": [
+    0.6331824929535907,
+    1.1750432625120735
+   ],
+   "identity_cap_M_over_mP": 2.0
+  },
+  {
+   "f": 1.0,
+   "rho_min_over_rhoP": 0.8634324940531932,
+   "window_at_rhoP_M_over_mP": [
+    0.816655984356429,
+    0.9204780244538124
+   ],
+   "identity_cap_M_over_mP": 1.0
+  }
+ ],
+ "verdict": {
+  "E205a": true,
+  "E205b": false,
+  "E205c": true,
+  "E205d_reported": true,
+  "E205e": true,
+  "CL221_withdrawn": true,
+  "E205b_note": "FAILED as registered: the registration required at most one sign change per criterion, but Q <= 1 holds on a bounded mu-interval (two sign changes, already visible in CP32 E195: Q_ok mu \u2208 [1.41, 63.8] at rho_P). Registration error. Post hoc: the admissible set (both criteria) is a single contiguous interval in every scanned row.",
+  "posthoc_E205b_both_contiguous": true
+ },
+ "identity_max_err": 4.440892098500626e-16,
+ "threshold_identity": "At rho_min both criteria are saturated simultaneously (L/L_P = Q = 1), so the identity (L/L_P)Q = f^2(M/m_P)^2 forces M = m_P/f there exactly (numerical 1.99999999 m_P for f = 0.5). The admissible region is bounded above by M < m_P/f for all rho_c.",
+ "scope": "rho_c scanned in [0.1, 1] rho_P (densities above rho_P not scanned: no meaning assigned); f = 0.5 unless stated"
+}
