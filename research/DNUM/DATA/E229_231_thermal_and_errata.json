@@ -1,0 +1,443 @@
+{
+ "experiment": "E229_231",
+ "E229": {
+  "identity": "0",
+  "max_rel_identity_E224": 4.147795129269431e-09,
+  "max_rel_below": 1.5718686262813884e-16,
+  "mL": 1.3171763393567728,
+  "mH": 1.5050071398630278,
+  "full_P_over_T": 0.0939154002531275,
+  "cutoff_P_over_T": 0.07042762610856233,
+  "cutoff_omega": 3.686499551909934,
+  "E224_truncated": 0.06972084127585815,
+  "rel_diff_E224_vs_exact_cutoff": -0.010035619142049387,
+  "below_threshold_exact": 0.020040663542084742,
+  "above_threshold_exact": 0.050386962566477594,
+  "free_energy_difference": 0.0939154002531234,
+  "P_L_E224": 0.046982998713129304,
+  "P_R_E224": 0.022737842562728837,
+  "cutoff_fraction_of_full": 0.7499049774450277,
+  "note": "total equilibrium force is wall-structure independent (R cancels); the split P_L/P_R depends on R(w). Equilibrium pressure: equal-T baths both sides (thermodynamic, = free-energy difference). Nonequilibrium: E225 packets / post-quench radiation, not thermal; E229 does not describe the quench."
+ },
+ "E230": {
+  "table": {
+   "1": [
+    {
+     "T": 0.05,
+     "dP": 1.8341881822099524e-14,
+     "classical": 0.004695770012656375
+    },
+    {
+     "T": 0.1,
+     "dP": 2.3715877635776034e-08,
+     "classical": 0.00939154002531275
+    },
+    {
+     "T": 0.15,
+     "dP": 2.9608014019438183e-06,
+     "classical": 0.014087310037969125
+    },
+    {
+     "T": 0.2,
+     "dP": 3.486213387845733e-05,
+     "classical": 0.0187830800506255
+    },
+    {
+     "T": 0.25,
+     "dP": 0.00015761704050589232,
+     "classical": 0.023478850063281875
+    },
+    {
+     "T": 0.5,
+     "dP": 0.003780542506287775,
+     "classical": 0.04695770012656375
+    },
+    {
+     "T": 1,
+     "dP": 0.024810843569558233,
+     "classical": 0.0939154002531275
+    },
+    {
+     "T": 2,
+     "dP": 0.09041217208836949,
+     "classical": 0.187830800506255
+    },
+    {
+     "T": 5,
+     "dP": 0.33377323688702987,
+     "classical": 0.4695770012656375
+    },
+    {
+     "T": 10,
+     "dP": 0.7741493615744801,
+     "classical": 0.939154002531275
+    },
+    {
+     "T": 100,
+     "dP": 9.129417091574396,
+     "classical": 9.39154002531275
+    }
+   ],
+   "2": [
+    {
+     "T": 0.05,
+     "dP": 1.9188822136170043e-15,
+     "log_form": -0.007040158327792353
+    },
+    {
+     "T": 0.1,
+     "dP": 3.55033628057911e-09,
+     "log_form": -0.011156382074650901
+    },
+    {
+     "T": 0.15,
+     "dP": 5.467860804662043e-07,
+     "log_form": -0.014168984985364194
+    },
+    {
+     "T": 0.2,
+     "dP": 7.4747122499258e-06,
+     "log_form": -0.01646489498743419
+    },
+    {
+     "T": 0.25,
+     "dP": 3.794451542211673e-05,
+     "log_form": -0.018227877011254494
+    },
+    {
+     "T": 0.5,
+     "dP": 0.0012960815201068874,
+     "log_form": -0.02183608111783997
+    },
+    {
+     "T": 1,
+     "dP": 0.011790522040767443,
+     "log_form": -0.01443281642634189
+    },
+    {
+     "T": 2,
+     "dP": 0.05741944979501201,
+     "log_form": 0.029613058765992312
+    },
+    {
+     "T": 5,
+     "dP": 0.29577397641371306,
+     "log_form": 0.2672942104224359
+    },
+    {
+     "T": 10,
+     "dP": 0.8551888042276232,
+     "log_form": 0.8269818789382524
+    },
+    {
+     "T": 100,
+     "dP": 18.000211226637475,
+     "log_form": 17.982919221399236
+    }
+   ],
+   "3": [
+    {
+     "T": 0.05,
+     "dP": 2.0259735560768853e-16,
+     "lead": 5.521801896639407e-05,
+     "two_term": -0.0014350975008320089
+    },
+    {
+     "T": 0.1,
+     "dP": 5.410177789537009e-10,
+     "lead": 0.00022087207586557627,
+     "two_term": -0.0027597589637312295
+    },
+    {
+     "T": 0.15,
+     "dP": 1.0362948451345222e-07,
+     "lead": 0.0004969621706975466,
+     "two_term": -0.0039739843886976624
+    },
+    {
+     "T": 0.2,
+     "dP": 1.6578328001770767e-06,
+     "lead": 0.0008834883034623051,
+     "two_term": -0.005077773775731307
+    },
+    {
+     "T": 0.25,
+     "dP": 9.523457995764621e-06,
+     "lead": 0.0013804504741598514,
+     "two_term": -0.006071127124832164
+    },
+    {
+     "T": 0.5,
+     "dP": 0.0004814364724994636,
+     "lead": 0.005521801896639406,
+     "two_term": -0.009381353301344625
+    },
+    {
+     "T": 1,
+     "dP": 0.006519015888915292,
+     "lead": 0.022087207586557623,
+     "two_term": -0.0077191028094104365
+    },
+    {
+     "T": 2,
+     "dP": 0.04755287060312763,
+     "lead": 0.08834883034623049,
+     "two_term": 0.028736209554294373
+    },
+    {
+     "T": 5,
+     "dP": 0.428095552692767,
+     "lead": 0.5521801896639406,
+     "two_term": 0.40314863768410025
+    },
+    {
+     "T": 10,
+     "dP": 1.9402550751992749,
+     "lead": 2.2087207586557622,
+     "two_term": 1.9106576546960816
+    },
+    {
+     "T": 100,
+     "dP": 217.93650073558092,
+     "lead": 220.87207586557622,
+     "two_term": 217.89144482597942
+    }
+   ]
+  },
+  "principal_check": [
+   {
+    "T": 0.1,
+    "principal_formula": 5.410177776421815e-10,
+    "ours": 5.410177789537009e-10,
+    "lead": 0.00022087207586557627
+   },
+   {
+    "T": 0.25,
+    "principal_formula": 9.523457995748597e-06,
+    "ours": 9.523457995764621e-06,
+    "lead": 0.0013804504741598514
+   },
+   {
+    "T": 0.5,
+    "principal_formula": 0.00048143647249999813,
+    "ours": 0.0004814364724994636,
+    "lead": 0.005521801896639406
+   },
+   {
+    "T": 1,
+    "principal_formula": 0.00651901588891618,
+    "ours": 0.006519015888915292,
+    "lead": 0.022087207586557623
+   },
+   {
+    "T": 2,
+    "principal_formula": 0.047552870602660446,
+    "ours": 0.04755287060312763,
+    "lead": 0.08834883034623049
+   },
+   {
+    "T": 5,
+    "principal_formula": 0.42809555269964505,
+    "ours": 0.428095552692767,
+    "lead": 0.5521801896639406
+   },
+   {
+    "T": 10,
+    "principal_formula": 1.9402550752236039,
+    "ours": 1.9402550751992749,
+    "lead": 2.2087207586557622
+   },
+   {
+    "T": 100,
+    "principal_formula": 217.93671428784728,
+    "ours": 217.93650073558092,
+    "lead": 220.87207586557622
+   }
+  ],
+  "lowT_fit": {
+   "T": [
+    0.04,
+    0.05834352678713546,
+    0.07668705357427091,
+    0.09503058036140638,
+    0.11337410714854182,
+    0.1317176339356773
+   ],
+   "coef": [
+    -3.427997149481341,
+    -1.3448732040156637,
+    1.9387715434569477
+   ],
+   "expected_slope": -1.3171763393567728
+  },
+  "species": "free fields: \u0394P scales linearly with the number of species of each mass spectrum; mixed spectra add",
+  "CW_vacuum_difference_mu1": -0.0010202167327533415,
+  "CW_note": "one-loop MS-bar zero-T effective potential differs between the vacua (\u221d m\u2074 ln m\u00b2); exact degeneracy must be imposed on the renormalised potential (retuning); the sign/size depend on \u03bc and scheme",
+  "T_thermal_equals_CW": 0.5964497840760975,
+  "hard_thermal_mass_shift": {
+   "Vpppp_light": 0.052447268317628915,
+   "Vpppp_heavy": 0.5475527316823711,
+   "dm2_light_per_T2": 0.0021853028465678714,
+   "dm2_heavy_per_T2": 0.022814697153432126,
+   "note": "leading one-loop thermal mass V''''T\u00b2/24 differs between vacua (\u03b7 breaks s\u2192-s), so interactions shift both masses; high-T ordering of effective masses can change \u2014 not resummed here"
+  }
+ },
+ "E231": {
+  "F_rN": "-3*H**(2/3)*M**(2/3) + 1",
+  "F1_rN": "0",
+  "F2_rN": "-6*H**2",
+  "table": [
+   {
+    "delta": 0.01,
+    "null_range": 16.53552852960935,
+    "null_sqrt_delta": 1.6535528529609351,
+    "proper_time": 3.117181854581844,
+    "T_remaining_sqrt_delta": 1.019833947383839
+   },
+   {
+    "delta": 0.001,
+    "null_range": 55.72214439888223,
+    "null_sqrt_delta": 1.7620889240926185,
+    "proper_time": 4.4352981078214215,
+    "T_remaining_sqrt_delta": 0.9563642442666113
+   },
+   {
+    "delta": 0.0001,
+    "null_range": 179.7369345926586,
+    "null_sqrt_delta": 1.797369345926586,
+    "proper_time": 5.763458529691954,
+    "T_remaining_sqrt_delta": 0.9269435423970527
+   },
+   {
+    "delta": 1e-05,
+    "null_range": 571.9285279037122,
+    "null_sqrt_delta": 1.8085968070028966,
+    "proper_time": 7.092722808101262,
+    "T_remaining_sqrt_delta": 0.914636281956268
+   },
+   {
+    "delta": 1e-06,
+    "null_range": 1812.1535051595706,
+    "null_sqrt_delta": 1.8121535051595707,
+    "proper_time": 8.42210654878651,
+    "T_remaining_sqrt_delta": 0.9097890210606512
+   },
+   {
+    "delta": 1e-07,
+    "null_range": 5734.091141307646,
+    "null_sqrt_delta": 1.8132788317526574,
+    "proper_time": 9.751503133797314,
+    "T_remaining_sqrt_delta": 0.9079534694767692
+   },
+   {
+    "delta": 1e-08,
+    "null_range": 18136.34753561095,
+    "null_sqrt_delta": 1.8136347535610948,
+    "proper_time": 11.080901094796499,
+    "T_remaining_sqrt_delta": 0.9072772301836196
+   }
+  ],
+  "proper_time_slope": 0.5773481069405539,
+  "errata": [
+   "C34 \u00a73 wrote F \u2248 -\u03b4 + 3H\u00b2(r - r_N)\u00b2: sign error; correct -\u03b4 - 3H\u00b2x\u00b2 (r_N is a MAXIMUM of F, F < 0 throughout)",
+   "C34 \u00a73 wrote T\u221e = \u222bdr/\u221a(-F): wrong integrand; the radial null coordinate range is \u222bdr/(-F); \u222bdr/\u221a(-F) is comoving proper time",
+   "C34 'proper radial width W': W = \u221a\u03b4\u00b7T\u221e is the proper length, on the constant-r slice r = r_N, of the null coordinate range (sum of the two orientation access-band lengths, P34-A3), not an invariant shell communication duration",
+   "numerical results (E221, E221_posthoc) unaffected: code used 1/(-F) and 1/\u221a(-F) correctly"
+  ]
+ },
+ "E231d": {
+  "H1": 0.057735026918962574,
+  "p_decay_per_hubble_volume_time": 6.071684381494755e-32,
+  "daughters": 20,
+  "ln_extinction_q": -1437.5817383279866,
+  "log10_extinction_q": -624.333816240729,
+  "note": "extinction probability of the vacuum-1 lineage from ONE Hubble volume is > 0 (\u2248 p^20) though exponentially small; the rate-equation eigenvalue \u03b3 > 0 is a statement about expected volume, not almost-sure non-extinction"
+ },
+ "verdict": {
+  "E229a": true,
+  "E229b": true,
+  "E229c": true,
+  "E229d": true,
+  "E229e_reported": true,
+  "E230a": false,
+  "E230b": false,
+  "E230c": true,
+  "E230d_reported": true,
+  "E231a": true,
+  "E231b": true,
+  "E231c": false,
+  "E231d": true,
+  "posthoc_P1": true,
+  "posthoc_P2": true,
+  "posthoc_P3": true,
+  "posthoc_first_run_P1": false
+ },
+ "posthoc": {
+  "P1_3D_three_term": [
+   {
+    "T": 2,
+    "dP": 0.04755287060271951,
+    "three_term": 0.047527309199580696,
+    "rel": 0.0005375364896972696
+   },
+   {
+    "T": 5,
+    "dP": 0.42809555269883504,
+    "three_term": 0.42809144395776255,
+    "rel": 9.597719589893335e-06
+   },
+   {
+    "T": 10,
+    "dP": 1.9402550752429306,
+    "three_term": 1.9402540473880734,
+    "rel": 5.297524383997018e-07
+   },
+   {
+    "T": 20,
+    "dP": 8.273007062642137,
+    "three_term": 8.273006805814008,
+    "rel": 3.104410845987775e-08
+   },
+   {
+    "T": 100,
+    "dP": 217.93649992346764,
+    "three_term": 217.93650009813643,
+    "rel": -8.014664757731824e-10
+   }
+  ],
+  "P2_1D": [
+   {
+    "T": 100,
+    "dP_over_T": 0.09129417091572577,
+    "residual": 0.0026212293374017342,
+    "scaled": 0.05691927185182451
+   },
+   {
+    "T": 1000,
+    "dP_over_T": 0.09355614644230809,
+    "residual": 0.00035925381081941543,
+    "scaled": 0.05200731588052896
+   },
+   {
+    "T": 10000,
+    "dP_over_T": 0.09386976177170872,
+    "residual": 4.563848141878046e-05,
+    "scaled": 0.049551351606551115
+   }
+  ],
+  "P3_errors": [
+   0.12452784744955582,
+   0.054542484824815426,
+   0.022101518696260248,
+   0.008530822087287986,
+   0.0031859520964846472,
+   0.0011619668420219526,
+   0.0004163063169559453
+  ],
+  "verdict": {
+   "P1": true,
+   "P2": true,
+   "P3": true
+  }
+ }
+}

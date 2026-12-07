@@ -1,0 +1,16 @@
+# QGC Checkpoint 10 — Claims Ledger (QGC-CL-085 to QGC-CL-094)
+
+*Note: CP01–CP09 archives are preserved unchanged.*
+
+| Claim ID | Tract | Statement | Source / Script | Status | Originality Classification |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **QGC-CL-085** | QGC89 | Exact 6-vertex, 15-edge (`32,768`-dim) quantum graph Hamiltonian reproduces 60 connected + 10 disconnected classical ground states and conditional connected probabilities (`0.764791691` at `J=0.05` to `0.838296546` at `J=0.30`). | `qgc89_91_verification.py` | Verified | Independent reproduction (PRS08) |
+| **QGC-CL-086** | QGC90 | 4th-order perturbation over all 24 edge-flip orderings yields `-2.5 J^4 A_switch + const`, reduced matrix `[[9, sqrt(54)], [sqrt(54), 0]]`, and weak-coupling limit `(1 + 9/sqrt(297))/2 = 0.76111648`. | `qgc89_91_verification.py` | Verified | Perturbative switch-graph derivation |
+| **QGC-CL-087** | QGC91 | Nested-commutator + Mobius inversion recovers all 15 nonempty Pauli-string subset weights `J^2(S)` on 4 qubits to `2.89e-15` max error, with `O(dt)` finite-time scaling. | `qgc89_91_verification.py` | Verified | Mathematical extension (signs/phases unrecovered) |
+| **QGC-CL-088** | QGC92 | 4th-order switch-graph scaling (`N=4..8`) shows quantum weak-coupling fragmentation enhancement persists at `N=7` (`29.00%` vs `22.58%`) and `N=8` (`31.44%` vs `28.14%`), but relative enhancement narrows (`+67.2% -> +28.4% -> +11.7%`). | `qgc92_95_dynamics.py` | Verified | Scaling test of H-Q51 / H-Q52 |
+| **QGC-CL-089** | QGC93 | On `K_4`, fixed-Hamiltonian unitary evolution from `|K_4>` reaches at most `0.638%` 2-regular weight, whereas adiabatic ramp (`T=20`: `94.22%`) and Lindblad bath cooling (`T=20`: `93.75%`) prepare the organized phase. | `qgc92_95_dynamics.py` | Verified | Dynamical preparation control |
+| **QGC-CL-090** | QGC94 | Starting from `|C_3 U C_3>` on `K_6`, `J=0.10` retains `>=88.57%` disconnected weight (`0.23%` reconnection), whereas `J=0.30` reconnects into `C_6` up to `45.99%`—permanent isolation fails when `J` persists. | `qgc92_95_dynamics.py` | Verified | Falsification of permanent separation (H-Q54) |
+| **QGC-CL-091** | QGC95 | Dynamical Gaussian bond ramp (`J_res=0`) preserves `I(A:B)=0.8626` bits with `1.31e-9` signalling; residual `J_res=0.05` restores `0.3988` post-separation signalling. | `qgc92_95_dynamics.py` | Verified | Control / H-Q54 |
+| **QGC-CL-092** | QGC96 | Conserved matter-geometry Hamiltonian (`[H, N_m]=0`) on `K_4` (`N_m=2`) shifts 2-regular ground-state weight from `92.76%` (`t_hop=0`) to `93.95%` (`g_fb=+1.5`) and `89.03%` (`g_fb=-1.5`). | `qgc96_100_environments.py` | Verified | Toy coupled model (H-Q55) |
+| **QGC-CL-093** | QGC97–98 | `C_6` vs `C_3 U C_3` exhibit distinct Laplacian gaps (`1.0` vs `3.0`) and zero modes (`1` vs `2`); adiabatic edge dilution grows graph diameter `1 -> 3` without reproducing FLRW dynamics. | `qgc96_100_environments.py` | Verified | Spectral & expansion qualification |
+| **QGC-CL-094** | QGC99–100 | 6-pathway cosmogenesis scorecard updated: no tested mechanism establishes complete relativistic cosmogenesis; FGG junction BVP, collapse, and continuum GR remain open. | `qgc96_100_environments.py` | Verified (Open) | Collective synthesis (H-Q56 / H-Q57) |
