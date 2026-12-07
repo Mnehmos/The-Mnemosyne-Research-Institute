@@ -125,3 +125,6 @@ not be shown in the mobile app. This needs the user's action in the environment 
 | 74 (update) | QGC CP01–CP08 handoff | VO17 | **Supplied** 2026-12-07 (`QGC/handoff_CP01-CP08/`, 17/17 checksums OK); CP07 source package still missing (only report + claims ledger) |
 | 76 | Principal Checkpoint 34-A package (code, data for degenerate/late-asymmetry runs, wall-force and Nariai calculations) | VO17 / 34-A | Not supplied; summary numbers only; reproduced independently (E221, E223, E224) |
 | 77 | Full texts of L102 sources (Romańczukiewicz 2017; Nariai/SdS literature; KZ; eternal-inflation volume weighting) | E219–E228 / CL-238–241 | Not read; hosts unreachable |
+| 76 (resolved) | Principal Checkpoint 34-A package | VO17 | **Supplied** 2026-12-07 in `QGC/handoff_CP34_CP10/DNUM_Principal_P34A_Reproducibility.zip` (checksums OK) |
+| 77 (update) | Full texts of L102–L103 (Romańczukiewicz 2017; Hamma et al. 2010; finite-T QFT; domain-wall gravity; ZKO) | E229–E242 | Not read; hosts unreachable (re-checked 2026-12-07: HTTP 000) |
+| 78 | QGC CP10 original source package; QGC107–QGC109 | VO18 E238–E240 | Not supplied (COORDINATION.md: CP10 source not available; CP10 ledger ends at QGC100) |

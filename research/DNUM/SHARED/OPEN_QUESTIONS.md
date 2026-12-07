@@ -371,3 +371,9 @@ recoil repayment, is not modelled.
 - **OQ-140 (E221, H34-4)**: what physical process, if any, drives an SdS black hole to δ ≪ 1 (near-Nariai access)?
 - **OQ-141 (principal §5, H34-5)**: charged/rotating/superradiant evaporation laws in the q-classification; does any physical law give q < 3?
 - **OQ-142 (E223 DAMP)**: damp radiation modes only (not wall motion) to separate radiation pressure from arrested coarsening.
+- **OQ-142 RESOLVED (CP35)**: E232 — selection persists when only bulk radiation is removed (walls undamped); DAMP freeze was arrested coarsening.
+- **OQ-139 UPDATED (CP35)**: 2D done (E233/E234: drift ∝ ΔP, critical radius σ/ΔP); 3D and gravitating open.
+- **OQ-145 (E232, H35-1b)**: mechanism of radiation-free selection — wall-localised excitations (shape mode ω = 1.219 < m_L; one-sided band m_L < ω < m_H)? Test: remove wall-localised modes, keep translation.
+- **OQ-146 (E235)**: Einstein–scalar (spherical or 3+1) simulation with constraint monitoring and Israel matching of competing domains.
+- **OQ-147 (E230/E234)**: 3D lattice selection; quantum vs classical (cutoff-dependent) ΔP; interacting thermal masses; σ(T).
+- **OQ-148 (E240)**: Hamma-type link–boson exchange model with conserved total charge (needs source text and QGC107–109).

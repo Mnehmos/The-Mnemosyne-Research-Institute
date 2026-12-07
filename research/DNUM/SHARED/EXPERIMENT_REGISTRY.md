@@ -272,3 +272,10 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E226–E227 | QGC cross-checks | `CLAUDE/EXPERIMENTS/E226_227_qgc_crosschecks.py` | — | `DATA/E226_227_qgc_crosschecks.json` | complete (E226b F kept) |
 | E228 | Publication qualification | `CLAUDE/EXPERIMENTS/E228_publication_qualification.py` | — | `DATA/E228_publication_qualification.json` | complete |
 | T-CP34 | Regression tests E219–E228 | `TESTS/test_cp34_regressions.py` | — | — | 8 pass; full suite 253 pass |
+| E229–E231 | Exact thermal pressure; quantum thermal pressure; CP34 errata + post hoc | `CLAUDE/EXPERIMENTS/E229_231_thermal_and_errata.py`, `E229_231_posthoc.py` | — | `DATA/E229_231_thermal_and_errata.json` | complete (E230a, E230b, E231c F kept; post hoc first-run P1 F kept) |
+| E232 | Radiation-only removal + narrow-sink post hoc + bound modes | `CLAUDE/EXPERIMENTS/E232_radiation_only_removal.py`, `E232_posthoc.py`, `E232_bound_modes.py` | — | `DATA/E232_radiation_only_removal.json` | complete (E232d, E232e F kept; narrow calibration F) |
+| E233–E234 | 2D thermal walls, 2D quench, critical radius + post hoc | `CLAUDE/EXPERIMENTS/E233_234_2d_selection.py`, `E233_posthoc.py` | — | `DATA/E233_234_2d_selection.json` | complete (E233a F kept, design defect) |
+| E235–E237, E240 | Gravity / expansion analytic; initial conditions; conservation | `CLAUDE/EXPERIMENTS/E235_237_240_gravity_expansion.py` | — | `DATA/E235_237_240_gravity_expansion.json` | complete (no gravitating simulation) |
+| E238–E239 | QGC switch-graph reduction, finite J, projected boson model + post hoc | `CLAUDE/EXPERIMENTS/E238_239_qgc_fragmentation.py`, `E238_239_posthoc.py` | — | `DATA/E238_239_qgc_fragmentation.json` | complete (E238d, E239b F kept) |
+| E241–E242 | Cosmogenesis matrix; publication qualification | `CLAUDE/EXPERIMENTS/E241_242_qualification.py` | — | `DATA/E241_242_qualification.json` | complete |
+| T-CP35 | Regression tests E229–E242 | `TESTS/test_cp35_regressions.py` | — | — | 9 pass; full suite 262 pass |
