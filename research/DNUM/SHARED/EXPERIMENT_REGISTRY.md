@@ -224,3 +224,11 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E168 | Thick-wall literature (PRD 85 103527) | `CLAUDE/EXPERIMENTS/E168_170_literature_topology_map.py` | — | `DATA/E168_170_literature_topology_map.json` | BLOCKED (unread) |
 | E169 / E170 | Topological/causal theorem map; integrated viability map | `CLAUDE/EXPERIMENTS/E168_170_literature_topology_map.py` | — | `DATA/E168_170_literature_topology_map.json` | complete (recalled theorems flagged) |
 | T-CP29 | Regression tests E161–E170 | `TESTS/test_cp29_regressions.py` | — | — | 8 pass |
+| E171 | Corrected causal-front criterion (χ_b/∫dt/a) | `CLAUDE/EXPERIMENTS/E171_causal_front_correction.py` | — | `DATA/E171_causal_front_correction.json` | complete; CP29 claim withdrawn |
+| E172 | Distributed local transitions (1+1 Minkowski) | `CLAUDE/EXPERIMENTS/E172_distributed_transitions.py` | — | `DATA/E172_distributed_transitions.json` | complete (post-hoc); E172b/c failed as registered; E172d not run |
+| E173 | Well-posedness gate for inhomogeneous collapse-to-ignition | `CLAUDE/EXPERIMENTS/E173_wellposedness_gate.py` | — | `DATA/E173_wellposedness_gate.json` | gate complete; evolution STOPPED (model ill-posed) |
+| E174 | Defocusing budget audit (window, M/2, Lemma E′) | `CLAUDE/EXPERIMENTS/E174_defocusing_audit.py` | — | `DATA/E174_defocusing_audit.json` | complete; E174c failed as registered |
+| E175 / E176 | Cosmological parents (Lemma W_c, LTB-in-EdS); causal inheritance | `CLAUDE/EXPERIMENTS/E175_176_cosmological_parent.py` | — | `DATA/E175_176_cosmological_parent.json` | complete; E175b vacuous, post-hoc 1 failed |
+| E177 | Phantom constraint recheck; thick-wall literature | `CLAUDE/EXPERIMENTS/E177_phantom_recheck.py` | — | `DATA/E177_phantom_recheck.json` | complete (Ulvestad–Albrecht unread) |
+| E178–E180 | X29 audit → X30; semiclassical set-up; originality matrix | `CLAUDE/EXPERIMENTS/E178_180_audits.py` | — | `DATA/E178_180_audits.json` | complete |
+| T-CP30 | Regression tests E171–E180 | `TESTS/test_cp30_regressions.py` | — | — | 8 pass |

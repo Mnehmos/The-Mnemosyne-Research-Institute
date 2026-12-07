@@ -1,0 +1,63 @@
+{
+ "experiment": "E173",
+ "status": "STOPPED at the well-posedness gate (VO13 \u00a75)",
+ "cs2": "2*alpha*n/(-A + 2*alpha*n)",
+ "e167_trajectory": {
+  "n_samples": 235,
+  "frac_negative": 0.7361702127659574,
+  "frac_superluminal": 0.26382978723404255,
+  "frac_ok": 0.0,
+  "cs2_start": -0.02957885480287032,
+  "cs2_bounce": 1.023386556974698,
+  "n_switch": 66.76629882457809,
+  "ok": true
+ },
+ "hadamard": [
+  {
+   "N": 64,
+   "log10_rms": 27.65448623665977
+  },
+  {
+   "N": 128,
+   "log10_rms": 66.11850462346928
+  },
+  {
+   "N": 256,
+   "log10_rms": 144.77983621422882
+  },
+  {
+   "N": 512,
+   "log10_rms": 300.5131134597663
+  }
+ ],
+ "control": [
+  {
+   "N": 64,
+   "log10_rms": -10.167328526010758
+  },
+  {
+   "N": 128,
+   "log10_rms": -10.102788459165183
+  },
+  {
+   "N": 256,
+   "log10_rms": -10.15281603912728
+  },
+  {
+   "N": 512,
+   "log10_rms": -10.180025980855708
+  }
+ ],
+ "prop_H": {
+  "points_with_decreasing_eps_and_causal": 1561,
+  "violations": 0,
+  "ok": true
+ },
+ "verdict": {
+  "E173a": true,
+  "E173b": true,
+  "E173c": true,
+  "E173d": true,
+  "E173e": true
+ }
+}

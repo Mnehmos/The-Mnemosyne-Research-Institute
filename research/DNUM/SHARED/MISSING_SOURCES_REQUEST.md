@@ -115,3 +115,5 @@ not be shown in the mobile app. This needs the user's action in the environment 
 | 66 | Thick-wall / inhomogeneous bubble embedding literature (e.g. Blau–Guendelman–Guth 1987 full text) | E157, E158 / CL-191, CL-192 | Recalled; unread |
 | 67 | "Creating universes with thick walls", PRD 85, 103527 (2012); Hayward PRD 53, 1938 (1996); Hayward PRL 96, 031103 (2006); Borde PRD 55, 7615 (1997) | E163–E169 / CL-198–CL-203 | Not read (DNS failure for arxiv.org, doi.org, journals.aps.org) |
 | 68 | NEON URD04 (inhomogeneous constraint-preserving equations, scalar dynamics, spin-density evolution, global matching) | VO12 §14 | Not found on any fetched branch |
+| 69 | Ulvestad & Albrecht, PRD 85, 103527 (2012), arXiv:1202.5936; Easson (2026); Carballo-Rubio et al. (2024); Popławski Einstein–Cartan cosmology papers | E175–E178 / CL-207–CL-210 | Not read (arxiv.org, doi.org, journals.aps.org unreachable); principal summaries only |
+| 70 | NEON URD04 / CP04 artifacts (CI33–CI37 lineage) | VO13 §1 | Not found; not reconstructed |

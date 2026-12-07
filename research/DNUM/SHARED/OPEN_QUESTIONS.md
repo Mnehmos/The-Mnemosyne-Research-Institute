@@ -344,3 +344,9 @@ recoil repayment, is not modelled.
 - **OQ-123 (E163)**: global 5-point constraint residual for the 12 phantom solutions (not yet checked); dynamical evolution of thick layers through formation.
 - **OQ-124 (E167)**: inhomogeneous engine with a causal (v ≤ 1) transition front: does the trapped outer region ever join the expanding core?
 - **OQ-125 (E165)**: is a scalar sourced by the Karlhede invariant well-posed (hyperbolicity, Ostrogradsky)?
+- **OQ-123 RESOLVED (CP30, E177)**: all 12 phantom solutions satisfy the constraint (max residual 2.5e-7). Dynamical evolution of thick layers remains open.
+- **OQ-124 UPDATED (CP30)**: the causal-front premise is withdrawn (E171); the inhomogeneous engine is blocked by E173 (ill-posed matter) → OQ-126.
+- **OQ-126 (E173)**: a well-posed, causal matter model for the spin–torsion bounce (Einstein–Cartan–Dirac spinors, independent spin fluid, or stiff bare matter per Prop H), with characteristic analysis first; then the smooth inhomogeneous collapse-to-ignition evolution.
+- **OQ-127 (E172)**: distributed transitions with gravity on a dynamical spherical background; domain walls on re-entry into the Z₂-broken phase after the bounce.
+- **OQ-128 (E175)**: McVittie / Schwarzschild–de Sitter / contracting-FRW collapse numerics (treated analytically only).
+- **OQ-129 (E175)**: the Lemma W_c branch H_ext² ≥ H_in² + κ², thick-wall analogue in an LTB parent, and non-spherical extensions.

@@ -1,0 +1,132 @@
+{
+ "experiment": "E172",
+ "params": {
+  "mu": 1.0,
+  "lam": 0.05,
+  "Mc2": 20.0,
+  "n_t": 20.0,
+  "tau": 2.0,
+  "L": 20.0
+ },
+ "principal_symbol": "-k_t**2 + k_x**2",
+ "lag_hom": 1.1985778054792942,
+ "local_response": {
+  "max_dev": 1.194577805482849,
+  "tol": 0.16985778054792944,
+  "n_points": 1600
+ },
+ "apparent_front": {
+  "max_speed_within_2L": 1000000000000.0,
+  "fraction_superluminal": 0.471875,
+  "superluminal_x_extent": [
+   -21.050000000002214,
+   21.049999999995393
+  ]
+ },
+ "causality": {
+  "max_inside": 0.00022427414286241287,
+  "max_outside": 8.608234125517811e-10
+ },
+ "verdict": {
+  "E172a": true,
+  "E172b": false,
+  "E172c": false,
+  "E172d": null,
+  "E172d_note": "registered but NOT executed (energy bookkeeping with an external n(t,x) not implemented); recorded as not run",
+  "posthoc_E172b_V_ge_3": true,
+  "posthoc_all_transitions_finite_capped": true,
+  "posthoc_E172c_leak_decreases_with_dx": true
+ },
+ "posthoc_lag_vs_front_speed": [
+  {
+   "V_range": [
+    10,
+    1000000000.0
+   ],
+   "lag_mean": 1.2611708860760502,
+   "lag_min": 1.247437499999851,
+   "lag_max": 1.274000000000127,
+   "n": 79
+  },
+  {
+   "V_range": [
+    3,
+    10
+   ],
+   "lag_mean": 1.2362707219252902,
+   "lag_min": 1.2009999999991319,
+   "lag_max": 1.2677500000005022,
+   "n": 187
+  },
+  {
+   "V_range": [
+    1.5,
+    3
+   ],
+   "lag_mean": 1.13080733082749,
+   "lag_min": 1.0277499999983863,
+   "lag_max": 1.2109375000013891,
+   "n": 266
+  },
+  {
+   "V_range": [
+    1.1,
+    1.5
+   ],
+   "lag_mean": 0.9259838917533778,
+   "lag_min": 0.7894374999978275,
+   "lag_max": 1.0444375000029353,
+   "n": 194
+  },
+  {
+   "V_range": [
+    0.9,
+    1.1
+   ],
+   "lag_mean": 0.6487839506183297,
+   "lag_min": 0.47899999999738796,
+   "lag_max": 0.7984375000040416,
+   "n": 162
+  },
+  {
+   "V_range": [
+    0.6,
+    0.9
+   ],
+   "lag_mean": 0.6339664977493248,
+   "lag_min": 0.003999999996445069,
+   "lag_max": 1.5924375000066675,
+   "n": 444
+  },
+  {
+   "V_range": [
+    0.4,
+    0.6
+   ],
+   "lag_mean": 1.3786279069793124,
+   "lag_min": 0.024437499996118106,
+   "lag_max": 2.447437500009876,
+   "n": 430
+  }
+ ],
+ "posthoc_causality_convergence": [
+  {
+   "dx": 0.1,
+   "max_inside": 0.00023709496828328014,
+   "max_outside": 1.6569323690873716e-08,
+   "ratio": 6.988475466538266e-05
+  },
+  {
+   "dx": 0.05,
+   "max_inside": 0.00022427414286241287,
+   "max_outside": 8.608234125517811e-10,
+   "ratio": 3.8382641956182925e-06
+  },
+  {
+   "dx": 0.025,
+   "max_inside": 0.00021143441904314386,
+   "max_outside": 1.3088197192701045e-11,
+   "ratio": 6.190192330999031e-08
+  }
+ ]
+}

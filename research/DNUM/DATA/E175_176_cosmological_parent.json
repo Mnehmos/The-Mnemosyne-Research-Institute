@@ -1,0 +1,369 @@
+{
+ "experiment": "E175_E176",
+ "identities": {
+  "flat_frw": true,
+  "lemma_wc": true,
+  "beta_out": "(-R**3*kappa**2 + R**3*(H_ext**2 - H_in**2) + 2*dM)/(2*R**2*kappa)"
+ },
+ "ltb": {
+  "t_turn_centre": 13.15947253478581,
+  "rows": [
+   {
+    "t": 2.0,
+    "n_future_trapped": 0,
+    "n_past_trapped": 1625,
+    "untrapped_band": false,
+    "R_bh_AH": null,
+    "R_cosmo_AH": 2.719725764457003,
+    "one_over_Hbg": 3.0,
+    "dM_outer": 4.656612873077393e-10
+   },
+   {
+    "t": 4.0,
+    "n_future_trapped": 0,
+    "n_past_trapped": 1544,
+    "untrapped_band": false,
+    "R_bh_AH": null,
+    "R_cosmo_AH": 5.3114049643036925,
+    "one_over_Hbg": 6.0,
+    "dM_outer": 3.4924596548080444e-10
+   },
+   {
+    "t": 6.0,
+    "n_future_trapped": 0,
+    "n_past_trapped": 1496,
+    "untrapped_band": false,
+    "R_bh_AH": null,
+    "R_cosmo_AH": 7.90859928778682,
+    "one_over_Hbg": 9.0,
+    "dM_outer": 6.984919309616089e-10
+   },
+   {
+    "t": 8.0,
+    "n_future_trapped": 0,
+    "n_past_trapped": 1461,
+    "untrapped_band": false,
+    "R_bh_AH": null,
+    "R_cosmo_AH": 10.561594034925529,
+    "one_over_Hbg": 12.0,
+    "dM_outer": 6.984919309616089e-10
+   }
+  ]
+ },
+ "lemma_wc_table": [
+  {
+   "H_in": 1.0,
+   "H_ext": 0.0,
+   "kappa": 0.1,
+   "dM": 1.0,
+   "R_star": 1.2557490953424235,
+   "regime": "obstructed beyond R_*"
+  },
+  {
+   "H_in": 1.0,
+   "H_ext": 0.0,
+   "kappa": 1.0,
+   "dM": 1.0,
+   "R_star": 1.0,
+   "regime": "obstructed beyond R_*"
+  },
+  {
+   "H_in": 1.0,
+   "H_ext": 0.5,
+   "kappa": 0.1,
+   "dM": 1.0,
+   "R_star": 1.3806135595834634,
+   "regime": "obstructed beyond R_*"
+  },
+  {
+   "H_in": 1.0,
+   "H_ext": 0.5,
+   "kappa": 1.0,
+   "dM": 1.0,
+   "R_star": 1.0455159171494204,
+   "regime": "obstructed beyond R_*"
+  },
+  {
+   "H_in": 1.0,
+   "H_ext": 1.0,
+   "kappa": 0.1,
+   "dM": 1.0,
+   "R_star": 5.84803547642573,
+   "regime": "obstructed beyond R_*"
+  },
+  {
+   "H_in": 1.0,
+   "H_ext": 1.0,
+   "kappa": 1.0,
+   "dM": 1.0,
+   "R_star": 1.2599210498948732,
+   "regime": "obstructed beyond R_*"
+  },
+  {
+   "H_in": 1.0,
+   "H_ext": 1.5,
+   "kappa": 0.1,
+   "dM": 1.0,
+   "R_star": null,
+   "regime": "no obstruction: shell co-moves with a faster parent"
+  },
+  {
+   "H_in": 1.0,
+   "H_ext": 1.5,
+   "kappa": 1.0,
+   "dM": 1.0,
+   "R_star": null,
+   "regime": "no obstruction: shell co-moves with a faster parent"
+  },
+  {
+   "H_in": 1.0,
+   "H_ext": 3.0,
+   "kappa": 0.1,
+   "dM": 1.0,
+   "R_star": null,
+   "regime": "no obstruction: shell co-moves with a faster parent"
+  },
+  {
+   "H_in": 1.0,
+   "H_ext": 3.0,
+   "kappa": 1.0,
+   "dM": 1.0,
+   "R_star": null,
+   "regime": "no obstruction: shell co-moves with a faster parent"
+  },
+  {
+   "H_in": 2.0,
+   "H_ext": 0.0,
+   "kappa": 0.1,
+   "dM": 1.0,
+   "R_star": 0.7930402091019292,
+   "regime": "obstructed beyond R_*"
+  },
+  {
+   "H_in": 2.0,
+   "H_ext": 0.0,
+   "kappa": 1.0,
+   "dM": 1.0,
+   "R_star": 0.7368062997280773,
+   "regime": "obstructed beyond R_*"
+  },
+  {
+   "H_in": 2.0,
+   "H_ext": 0.5,
+   "kappa": 0.1,
+   "dM": 1.0,
+   "R_star": 0.810240691371996,
+   "regime": "obstructed beyond R_*"
+  },
+  {
+   "H_in": 2.0,
+   "H_ext": 0.5,
+   "kappa": 1.0,
+   "dM": 1.0,
+   "R_star": 0.7495123535686309,
+   "regime": "obstructed beyond R_*"
+  },
+  {
+   "H_in": 2.0,
+   "H_ext": 1.0,
+   "kappa": 0.1,
+   "dM": 1.0,
+   "R_star": 0.8726119711875785,
+   "regime": "obstructed beyond R_*"
+  },
+  {
+   "H_in": 2.0,
+   "H_ext": 1.0,
+   "kappa": 1.0,
+   "dM": 1.0,
+   "R_star": 0.7937005259840998,
+   "regime": "obstructed beyond R_*"
+  },
+  {
+   "H_in": 2.0,
+   "H_ext": 1.5,
+   "kappa": 0.1,
+   "dM": 1.0,
+   "R_star": 1.043532011211616,
+   "regime": "obstructed beyond R_*"
+  },
+  {
+   "H_in": 2.0,
+   "H_ext": 1.5,
+   "kappa": 1.0,
+   "dM": 1.0,
+   "R_star": 0.8992886260452183,
+   "regime": "obstructed beyond R_*"
+  },
+  {
+   "H_in": 2.0,
+   "H_ext": 3.0,
+   "kappa": 0.1,
+   "dM": 1.0,
+   "R_star": null,
+   "regime": "no obstruction: shell co-moves with a faster parent"
+  },
+  {
+   "H_in": 2.0,
+   "H_ext": 3.0,
+   "kappa": 1.0,
+   "dM": 1.0,
+   "R_star": null,
+   "regime": "no obstruction: shell co-moves with a faster parent"
+  }
+ ],
+ "e176_e166": {
+  "all_outgoing_escape": true,
+  "ingoing_reach_regular_centre": true,
+  "classification": "two-way contact; re-expansion into the original universe (no isolation)",
+  "sample": [
+   {
+    "v": 0.0,
+    "F_at_r_small": 0.9999999900004043
+   },
+   {
+    "v": 1.836734693877551,
+    "F_at_r_small": 0.9999999900000103
+   },
+   {
+    "v": 3.673469387755102,
+    "F_at_r_small": 0.9999999900000003
+   },
+   {
+    "v": 5.510204081632653,
+    "F_at_r_small": 0.9999999900000001
+   },
+   {
+    "v": 7.346938775510204,
+    "F_at_r_small": 0.99999999
+   }
+  ],
+  "note": "ingoing radial null rays are exactly v = const with r affine in this chart, so they reach r = 0; the check implemented is regularity F(v, 1e-4) = 1 (not a numerical ray integration as worded at registration)"
+ },
+ "e176_e167": {
+  "t_bounce": 1.8846690372183676,
+  "t_end": 7.662233508977464,
+  "conformal_after_bounce": 0.7246608843489716,
+  "tail_bound": 3.799369872945574e-13,
+  "boundaries": [
+   {
+    "chi_b": 0.05,
+    "t_iso": 2.2047664525258694,
+    "efolds_after_bounce_at_t_iso": 3.5081882314915322
+   },
+   {
+    "chi_b": 0.3,
+    "t_iso": 1.964431420047663,
+    "efolds_after_bounce_at_t_iso": 1.5852373663946673
+   },
+   {
+    "chi_b": 0.8,
+    "t_iso": 1.8846690372183676,
+    "efolds_after_bounce_at_t_iso": 0.0,
+    "note": "isolated from the bounce on"
+   },
+   {
+    "chi_b": 1.3,
+    "t_iso": 1.8846690372183676,
+    "efolds_after_bounce_at_t_iso": 0.0,
+    "note": "isolated from the bounce on"
+   }
+  ],
+  "ok": true
+ },
+ "verdict": {
+  "E175a": true,
+  "E175b": true,
+  "E175c": true,
+  "E176a": true,
+  "E176b": true,
+  "E175b_note": "vacuous as registered (sampled times precede the central turnaround)",
+  "posthoc_E175b_after_turnaround": false,
+  "posthoc_E175b_after_turnaround_note": "FAILED: sampled times 15-24 precede shell trapping (weak overdensity)",
+  "posthoc2_E175b_after_central_crunch": true
+ },
+ "ltb_posthoc": [
+  {
+   "t": 15.0,
+   "n_future_trapped": 0,
+   "n_past_trapped": 1381,
+   "untrapped_band": false,
+   "R_bh_AH": null,
+   "R_cosmo_AH": 20.386271857771636,
+   "one_over_Hbg": 22.5,
+   "dM_outer": 8.149072527885437e-10
+  },
+  {
+   "t": 18.0,
+   "n_future_trapped": 0,
+   "n_past_trapped": 1358,
+   "untrapped_band": false,
+   "R_bh_AH": null,
+   "R_cosmo_AH": 24.726855543085243,
+   "one_over_Hbg": 27.0,
+   "dM_outer": 5.820766091346741e-10
+  },
+  {
+   "t": 21.0,
+   "n_future_trapped": 0,
+   "n_past_trapped": 1337,
+   "untrapped_band": false,
+   "R_bh_AH": null,
+   "R_cosmo_AH": 29.282316787038624,
+   "one_over_Hbg": 31.5,
+   "dM_outer": 9.313225746154785e-10
+  },
+  {
+   "t": 24.0,
+   "n_future_trapped": 0,
+   "n_past_trapped": 1320,
+   "untrapped_band": false,
+   "R_bh_AH": null,
+   "R_cosmo_AH": 33.76755960735141,
+   "one_over_Hbg": 36.0,
+   "dM_outer": 2.3283064365386963e-10
+  }
+ ],
+ "ltb_posthoc2": [
+  {
+   "t": 27.0,
+   "n_future_trapped": 3,
+   "n_past_trapped": 1305,
+   "untrapped_band": true,
+   "R_bh_AH": 0.015081830472994764,
+   "R_cosmo_AH": 38.28932651188808,
+   "one_over_Hbg": 40.5,
+   "dM_outer": 8.149072527885437e-10
+  },
+  {
+   "t": 29.0,
+   "n_future_trapped": 6,
+   "n_past_trapped": 1295,
+   "untrapped_band": true,
+   "R_bh_AH": 0.139033709940819,
+   "R_cosmo_AH": 41.44250696399335,
+   "one_over_Hbg": 43.5,
+   "dM_outer": 8.149072527885437e-10
+  },
+  {
+   "t": 31.0,
+   "n_future_trapped": 7,
+   "n_past_trapped": 1287,
+   "untrapped_band": true,
+   "R_bh_AH": 0.2939704843630077,
+   "R_cosmo_AH": 44.41822522464525,
+   "one_over_Hbg": 46.49999999999999,
+   "dM_outer": 8.149072527885437e-10
+  },
+  {
+   "t": 33.0,
+   "n_future_trapped": 8,
+   "n_past_trapped": 1279,
+   "untrapped_band": true,
+   "R_bh_AH": 0.49840228409562654,
+   "R_cosmo_AH": 47.4753305489464,
+   "one_over_Hbg": 49.49999999999999,
+   "dM_outer": 5.820766091346741e-10
+  }
+ ]
+}
