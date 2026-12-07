@@ -365,3 +365,9 @@ recoil repayment, is not modelled.
 - **OQ-136 RESOLVED (CP33)**: E210 — class D is D_p (finite-band, finite-duration bidirectional access).
 - **OQ-137 (E217)**: derive a mapping from BH-origin (bounce) parameters to (n_s, r, f_NL, Ω_k); until then the hypothesis is untested (H33-6).
 - **OQ-138 (E210)**: compute the returned energy through the D_p access band (H33-7).
+- **OQ-135 NARROWED (CP34)**: E223–E225 — selection between degenerate inequivalent vacua is radiation-driven in 1+1 (H34-1); 3+1/gravitating version → OQ-139.
+- **OQ-137 unchanged (CP34).**
+- **OQ-139 (E223, H34-2/H34-3)**: 3+1 and gravitating environmental selection; geometric-ecology design registered (per-domain FRW from the domain's own vacuum energy; no added coupling), not run.
+- **OQ-140 (E221, H34-4)**: what physical process, if any, drives an SdS black hole to δ ≪ 1 (near-Nariai access)?
+- **OQ-141 (principal §5, H34-5)**: charged/rotating/superradiant evaporation laws in the q-classification; does any physical law give q < 3?
+- **OQ-142 (E223 DAMP)**: damp radiation modes only (not wall motion) to separate radiation pressure from arrested coarsening.

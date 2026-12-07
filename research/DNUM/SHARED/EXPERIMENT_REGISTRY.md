@@ -265,3 +265,10 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E217 | Observational identifiability + post hoc | `CLAUDE/EXPERIMENTS/E217_origin_identifiability.py`, `E217_posthoc.py` | — | `DATA/E217_origin_identifiability.json`, `DATA/E217_posthoc.json` | complete (E217b, c F kept) |
 | E218 | Publication qualification | `CLAUDE/EXPERIMENTS/E218_publication_qualification.py` | — | `DATA/E218_publication_qualification.json` | complete |
 | T-CP33 | Regression tests E205–E218 | `TESTS/test_cp33_regressions.py` | — | — | 12 pass; full suite 245 pass |
+| E219–E222 | Principal audits (bias, qOS ordering, near-Nariai, production) + E221 post hoc | `CLAUDE/EXPERIMENTS/E219_222_principal_audits.py`, `E221_posthoc.py` | — | `DATA/E219_222_principal_audits.json` | complete (E221a F kept; post hoc P1 T) |
+| E223 | Degenerate selection (ORIG/DEG/LATE/DAMP/SYM) + post hoc pair SE | `CLAUDE/EXPERIMENTS/E223_degenerate_selection.py`, `E223_posthoc.py` | — | `DATA/E223_degenerate_selection.json` | complete |
+| E224 | Static-wall radiation scattering | `CLAUDE/EXPERIMENTS/E224_wall_scattering.py` | — | `DATA/E224_wall_scattering.json` | complete (nan_run and INVALID step_run kept) |
+| E225 | Direct wall acceleration | `CLAUDE/EXPERIMENTS/E225_wall_acceleration.py` | — | `DATA/E225_wall_acceleration.json` | complete (INVALID first run kept) |
+| E226–E227 | QGC cross-checks | `CLAUDE/EXPERIMENTS/E226_227_qgc_crosschecks.py` | — | `DATA/E226_227_qgc_crosschecks.json` | complete (E226b F kept) |
+| E228 | Publication qualification | `CLAUDE/EXPERIMENTS/E228_publication_qualification.py` | — | `DATA/E228_publication_qualification.json` | complete |
+| T-CP34 | Regression tests E219–E228 | `TESTS/test_cp34_regressions.py` | — | — | 8 pass; full suite 253 pass |
