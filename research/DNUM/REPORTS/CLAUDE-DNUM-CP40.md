@@ -138,7 +138,12 @@ These properties separate cleanly. Connectivity survived everywhere in E294, whi
 
 ## Proposed subsequent experiments (CP41, for the principal's decision)
 
-<!-- NEXT -->
+1. **E302 — E297 at dt/2 (ensemble).** Rerun STATIC, C200_19 and HM_C200_19 (32 paired seeds) at dt/2. This tests whether the only significant cycle effect survives. Cost ≈ 3 h.
+2. **E303 — rate-neutral geometric protection.** Every geometric suppression tried (E294, E301) slows *all* moves. Register a kernel that is distance-suppressed but normalised to keep the total acceptance rate fixed (rejection-free / Gillespie clock), so that geometry and time scale are separated. Test formation and metric preservation together.
+3. **E304 — entropic penalty for fragmentation.** E293 shows the single lattice loses on counting. Test the smallest intrinsic term that lifts unions (e.g. a component-count chemical potential, or a global constraint) and state honestly that it is imposed. The question is whether *any* local term can do it; the CP39 additivity theorem says no.
+4. **E305 — GR shell beyond the membrane.** Nonradial (l ≥ 2) stability of the E296 equilibria. Then a wall with an equation of state (thin elastic shell) in place of a pure-tension membrane, and whether a slowly leaking shell can ever approach its turning point.
+5. **E306 — back-reacting work cycle.** Replace E299's prescribed metric with a minisuperspace Friedmann + scalar system, so the work extracted is paid for by the background. This tests whether net extraction survives energy accounting in GR.
+6. **E307 — ensemble selection with reflective walls** (registered not attempted since CP39): a RICH-type quench with the E288/E295 three-vacuum walls, to finally test PRS30's language at the ensemble level.
 
 ## Hardware and wall-clock benchmark
 
