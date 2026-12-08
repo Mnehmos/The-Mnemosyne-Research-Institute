@@ -387,3 +387,10 @@ recoil repayment, is not modelled.
 - **OQ-152 (E257)**: reflection-dominated walls — any admissible potential or bound-state structure with R > (k_L − k_H)/(k_L + k_H)? Nonlinear packets.
 - **OQ-153 (E258)**: heavy-disc collapse lengthened by excitation; phase/amplitude scan; 3D counterpart.
 - **OQ-154 (E255)**: dynamics beyond the symmetric sector; finite-size scaling of connected-start memory.
+- **OQ-150 narrowed (CP38)**: under normalisation the ground geometry is Ewens(½) (P_conn ∝ N^(−1/2)); the remaining question is purely dynamical (lifetimes beyond the t² regime).
+- **OQ-152 narrowed (CP38 E275)**: yes for a designed three-vacuum wall (R = 1 band); open for the DNUM two-vacuum wall and for a below-threshold control that behaves ordinarily.
+- **OQ-155 (E264c)**: prove ‖A²C_N‖/N² → √3 (or any uniform bound) rigorously; finite-time fragmentation beyond Taylor order.
+- **OQ-156 (E267/E268)**: an *intrinsic* locality notion that permits topology change without merges at infinite distance — does one exist? Constructive k*(N) bounds for N ≤ 64 (not produced).
+- **OQ-157 (E269)**: any common Hamiltonian in which macroscopic separation forms and then persists (none observed at N = 128 under Bg(3)).
+- **OQ-158 (E272)**: quantum/thermal dynamics on higher-valence graphs; does combinatorial protection (k_min ∝ L or N) survive dynamics?
+- **OQ-159 (E280)**: self-consistent expansion (Friedmann back-reaction, thermal bath) with resolution beyond a = 2; small-H non-monotonicity.

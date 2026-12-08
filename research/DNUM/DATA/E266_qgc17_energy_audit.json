@@ -1,0 +1,363 @@
+{
+ "experiment": "E266",
+ "audited_source_sha256": "0935957648458f135b02832e0568167f9b8c95b50baa5b9b699546b480f1f1aa",
+ "E266a_table": [
+  {
+   "model": "A_unrestricted",
+   "surv12": 0.0,
+   "surv16": 0.0,
+   "hops": 154.35
+  },
+  {
+   "model": "B_local_micro_penalty",
+   "surv12": 0.0,
+   "surv16": 0.0,
+   "hops": 155.4
+  },
+  {
+   "model": "C_mobile_matter_coupling",
+   "surv12": 0.0,
+   "surv16": 0.0,
+   "hops": 150.1
+  },
+  {
+   "model": "D_thermal_T0.5",
+   "surv12": 0.0,
+   "surv16": 0.0,
+   "hops": 154.35
+  },
+  {
+   "model": "E_combined_local_matter_thermal",
+   "surv12": 0.4,
+   "surv16": 0.6666666666666666,
+   "hops": 156.75
+  }
+ ],
+ "E266a": true,
+ "reimplementation_trajectory_identical_in_stale_mode": true,
+ "E266b": true,
+ "ensembles": {
+  "A_unrestricted|stale|free|12": {
+   "surv": 0.0,
+   "ci": [
+    0.0,
+    0.018846005918320894
+   ],
+   "min_ret_mean": 0.0,
+   "hops": 155.12125,
+   "acc": 270.19,
+   "dec_changed_frac": 0.0,
+   "frac_stale_nonzero": 0.0,
+   "mean_abs_stale": 0.0
+  },
+  "A_unrestricted|stale|free|16": {
+   "surv": 0.0,
+   "ci": [
+    0.0,
+    0.018846005918320894
+   ],
+   "min_ret_mean": 0.0,
+   "hops": 157.99375,
+   "acc": 302.7,
+   "dec_changed_frac": 0.0,
+   "frac_stale_nonzero": 0.0,
+   "mean_abs_stale": 0.0
+  },
+  "A_unrestricted|fresh|metropolis|12": {
+   "surv": 0.0,
+   "ci": [
+    0.0,
+    0.018846005918320894
+   ],
+   "min_ret_mean": 0.0,
+   "hops": 155.12125,
+   "acc": 270.19,
+   "dec_changed_frac": 0.0,
+   "frac_stale_nonzero": 0.0,
+   "mean_abs_stale": 0.0
+  },
+  "A_unrestricted|fresh|metropolis|16": {
+   "surv": 0.0,
+   "ci": [
+    0.0,
+    0.018846005918320894
+   ],
+   "min_ret_mean": 0.0,
+   "hops": 157.99375,
+   "acc": 302.7,
+   "dec_changed_frac": 0.0,
+   "frac_stale_nonzero": 0.0,
+   "mean_abs_stale": 0.0
+  },
+  "B_local_micro_penalty|stale|free|12": {
+   "surv": 0.0,
+   "ci": [
+    0.0,
+    0.018846005918320894
+   ],
+   "min_ret_mean": 0.0,
+   "hops": 155.83625,
+   "acc": 209.66,
+   "dec_changed_frac": 0.0,
+   "frac_stale_nonzero": 0.0,
+   "mean_abs_stale": 0.0
+  },
+  "B_local_micro_penalty|stale|free|16": {
+   "surv": 0.0,
+   "ci": [
+    0.0,
+    0.018846005918320894
+   ],
+   "min_ret_mean": 0.00125,
+   "hops": 157.63625,
+   "acc": 254.8,
+   "dec_changed_frac": 0.0,
+   "frac_stale_nonzero": 0.0,
+   "mean_abs_stale": 0.0
+  },
+  "B_local_micro_penalty|fresh|metropolis|12": {
+   "surv": 0.0,
+   "ci": [
+    0.0,
+    0.018846005918320894
+   ],
+   "min_ret_mean": 0.0,
+   "hops": 155.83625,
+   "acc": 209.66,
+   "dec_changed_frac": 0.0,
+   "frac_stale_nonzero": 0.0,
+   "mean_abs_stale": 0.0
+  },
+  "B_local_micro_penalty|fresh|metropolis|16": {
+   "surv": 0.0,
+   "ci": [
+    0.0,
+    0.018846005918320894
+   ],
+   "min_ret_mean": 0.00125,
+   "hops": 157.63625,
+   "acc": 254.8,
+   "dec_changed_frac": 0.0,
+   "frac_stale_nonzero": 0.0,
+   "mean_abs_stale": 0.0
+  },
+  "C_mobile_matter_coupling|stale|free|12": {
+   "surv": 0.055,
+   "ci": [
+    0.030985020801370097,
+    0.0957879244659355
+   ],
+   "min_ret_mean": 0.10375,
+   "hops": 152.91,
+   "acc": 45.69,
+   "dec_changed_frac": 0.7438291198327047,
+   "frac_stale_nonzero": 0.8464386128133009,
+   "mean_abs_stale": 2.4004706147199992
+  },
+  "C_mobile_matter_coupling|stale|free|16": {
+   "surv": 0.18,
+   "ci": [
+    0.13294550662534108,
+    0.2391159371623843
+   ],
+   "min_ret_mean": 0.22375,
+   "hops": 156.43125,
+   "acc": 41.53,
+   "dec_changed_frac": 0.8103636003695394,
+   "frac_stale_nonzero": 0.8774239063405443,
+   "mean_abs_stale": 2.726884184826008
+  },
+  "C_mobile_matter_coupling|fresh|free|12": {
+   "surv": 0.0,
+   "ci": [
+    0.0,
+    0.018846005918320894
+   ],
+   "min_ret_mean": 0.0,
+   "hops": 152.1425,
+   "acc": 242.905,
+   "dec_changed_frac": 0.1790964236537531,
+   "frac_stale_nonzero": 0.3045080812418019,
+   "mean_abs_stale": 0.5308935548514367
+  },
+  "C_mobile_matter_coupling|fresh|free|16": {
+   "surv": 0.0,
+   "ci": [
+    0.0,
+    0.018846005918320894
+   ],
+   "min_ret_mean": 0.0,
+   "hops": 155.595,
+   "acc": 283.68,
+   "dec_changed_frac": 0.15033113682009064,
+   "frac_stale_nonzero": 0.2511062584266491,
+   "mean_abs_stale": 0.4178512139945022
+  },
+  "C_mobile_matter_coupling|fresh|metropolis|12": {
+   "surv": 0.0,
+   "ci": [
+    0.0,
+    0.018846005918320894
+   ],
+   "min_ret_mean": 0.0,
+   "hops": 30.72625,
+   "acc": 179.135,
+   "dec_changed_frac": 0.04387510899207836,
+   "frac_stale_nonzero": 0.07866236383986645,
+   "mean_abs_stale": 0.12066492527596093
+  },
+  "C_mobile_matter_coupling|fresh|metropolis|16": {
+   "surv": 0.0,
+   "ci": [
+    0.0,
+    0.018846005918320894
+   ],
+   "min_ret_mean": 0.0,
+   "hops": 36.36625,
+   "acc": 228.6,
+   "dec_changed_frac": 0.04141904384574749,
+   "frac_stale_nonzero": 0.07559547176170667,
+   "mean_abs_stale": 0.11515523229663355
+  },
+  "D_thermal_T0.5|stale|free|12": {
+   "surv": 0.0,
+   "ci": [
+    0.0,
+    0.018846005918320894
+   ],
+   "min_ret_mean": 0.0,
+   "hops": 155.12125,
+   "acc": 270.19,
+   "dec_changed_frac": 0.0,
+   "frac_stale_nonzero": 0.0,
+   "mean_abs_stale": 0.0
+  },
+  "D_thermal_T0.5|stale|free|16": {
+   "surv": 0.0,
+   "ci": [
+    0.0,
+    0.018846005918320894
+   ],
+   "min_ret_mean": 0.0,
+   "hops": 157.99375,
+   "acc": 302.7,
+   "dec_changed_frac": 0.0,
+   "frac_stale_nonzero": 0.0,
+   "mean_abs_stale": 0.0
+  },
+  "D_thermal_T0.5|fresh|metropolis|12": {
+   "surv": 0.0,
+   "ci": [
+    0.0,
+    0.018846005918320894
+   ],
+   "min_ret_mean": 0.0,
+   "hops": 155.12125,
+   "acc": 270.19,
+   "dec_changed_frac": 0.0,
+   "frac_stale_nonzero": 0.0,
+   "mean_abs_stale": 0.0
+  },
+  "D_thermal_T0.5|fresh|metropolis|16": {
+   "surv": 0.0,
+   "ci": [
+    0.0,
+    0.018846005918320894
+   ],
+   "min_ret_mean": 0.0,
+   "hops": 157.99375,
+   "acc": 302.7,
+   "dec_changed_frac": 0.0,
+   "frac_stale_nonzero": 0.0,
+   "mean_abs_stale": 0.0
+  },
+  "E_combined_local_matter_thermal|stale|free|12": {
+   "surv": 0.66,
+   "ci": [
+    0.5918836703220929,
+    0.7220856077840445
+   ],
+   "min_ret_mean": 0.68375,
+   "hops": 155.45375,
+   "acc": 5.385,
+   "dec_changed_frac": 0.6764113279355248,
+   "frac_stale_nonzero": 0.975411423926565,
+   "mean_abs_stale": 3.2383738903625043
+  },
+  "E_combined_local_matter_thermal|stale|free|16": {
+   "surv": 0.765,
+   "ci": [
+    0.7015850701327535,
+    0.8184265467305365
+   ],
+   "min_ret_mean": 0.77375,
+   "hops": 157.355,
+   "acc": 3.375,
+   "dec_changed_frac": 0.7854575109010419,
+   "frac_stale_nonzero": 0.9867754924292322,
+   "mean_abs_stale": 3.5557967782951287
+  },
+  "E_combined_local_matter_thermal|fresh|free|12": {
+   "surv": 0.0,
+   "ci": [
+    0.0,
+    0.018846005918320894
+   ],
+   "min_ret_mean": 0.0,
+   "hops": 154.23875,
+   "acc": 192.43,
+   "dec_changed_frac": 0.17234802445819855,
+   "frac_stale_nonzero": 0.3642765751706689,
+   "mean_abs_stale": 0.6354212214470017
+  },
+  "E_combined_local_matter_thermal|fresh|free|16": {
+   "surv": 0.0,
+   "ci": [
+    0.0,
+    0.018846005918320894
+   ],
+   "min_ret_mean": 0.00125,
+   "hops": 157.0075,
+   "acc": 240.62,
+   "dec_changed_frac": 0.1480458086423863,
+   "frac_stale_nonzero": 0.29098463254918094,
+   "mean_abs_stale": 0.4877260261311339
+  },
+  "E_combined_local_matter_thermal|fresh|metropolis|12": {
+   "surv": 0.0,
+   "ci": [
+    0.0,
+    0.018846005918320894
+   ],
+   "min_ret_mean": 0.0,
+   "hops": 9.305,
+   "acc": 126.215,
+   "dec_changed_frac": 0.010932740286680745,
+   "frac_stale_nonzero": 0.023348461284815665,
+   "mean_abs_stale": 0.035335543440976336
+  },
+  "E_combined_local_matter_thermal|fresh|metropolis|16": {
+   "surv": 0.0,
+   "ci": [
+    0.0,
+    0.018846005918320894
+   ],
+   "min_ret_mean": 0.0,
+   "hops": 8.4775,
+   "acc": 174.015,
+   "dec_changed_frac": 0.00795113125176369,
+   "frac_stale_nonzero": 0.016549461998322662,
+   "mean_abs_stale": 0.02484996619336028
+  }
+ },
+ "E266c_H0_survives": true,
+ "E266e": {
+  "I_random_hamiltonians": [
+   1.9999999999999996,
+   2.0000000000000013
+  ],
+  "E266e": true,
+  "reason": "psi = (|0>|vac> + |1>|site0>)/sqrt2; any env unitary U with U|vac> = |vac> maps it to (|0>|vac> + |1>U|site0>)/sqrt2 whose reference marginal is I/2 for every U, so I(ref:env) = 2 S(ref) = 2 bits identically; it carries no information about geometry change."
+ },
+ "wall_s": 74.26006770133972
+}

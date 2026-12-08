@@ -279,3 +279,14 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E238–E239 | QGC switch-graph reduction, finite J, projected boson model + post hoc | `CLAUDE/EXPERIMENTS/E238_239_qgc_fragmentation.py`, `E238_239_posthoc.py` | — | `DATA/E238_239_qgc_fragmentation.json` | complete (E238d, E239b F kept) |
 | E241–E242 | Cosmogenesis matrix; publication qualification | `CLAUDE/EXPERIMENTS/E241_242_qualification.py` | — | `DATA/E241_242_qualification.json` | complete |
 | T-CP35 | Regression tests E229–E242 | `TESTS/test_cp35_regressions.py` | — | — | 9 pass; full suite 262 pass |
+| E263–E265 | Switch split count; normalised short-time fragmentation; low-density degeneracy | `CLAUDE/EXPERIMENTS/E263_265_switch_combinatorics.py` | — | `DATA/E263_265_switch_combinatorics.json` | complete (E264c F kept) |
+| E266 | QGC17 energy-accounting audit | `CLAUDE/EXPERIMENTS/E266_qgc17_energy_audit.py` | — | `DATA/E266_qgc17_energy_audit.json` | complete |
+| E267–E270 | Locality atlas; collective order (BFS); formation vs persistence (+ post hoc e269p); propagation | `CLAUDE/EXPERIMENTS/E267_270_locality.py` | — | `DATA/E267_270_locality*.json`; invalid: `DATA/E267_run1_INVALID_degU.json`, `DATA/E268_run1_partial_killed.log` | complete (E269a F kept) |
+| E271–E273 | Large-N symmetric sector; beyond cycles; continuum limit | `CLAUDE/EXPERIMENTS/E271_273_extensive_geometry.py` | — | `DATA/E271_273_extensive_geometry.json` | complete |
+| E274 | Wall-mode repair | `CLAUDE/EXPERIMENTS/E274_wall_mode_repair.py` | — | `DATA/E274_wall_mode_repair.json` | complete |
+| E275 | Reflection-dominated walls | `CLAUDE/EXPERIMENTS/E275_reflective_walls.py` | — | `DATA/E275_reflective_walls.json`; invalid run 1 kept | complete (E275b F kept) |
+| E276 | 2D/3D ecology (+ post hoc radial) | `CLAUDE/EXPERIMENTS/E276_domain_ecology.py` | — | `DATA/E276_domain_ecology.json`, `DATA/E276_posthoc_radial.json` | complete (radiation-shortening F kept) |
+| E277–E279 | Nariai limit; causal classification; continuum thermal pressure | `CLAUDE/EXPERIMENTS/E277_279_gravity_thermal.py` | — | `DATA/E277_279_gravity_thermal.json` | complete |
+| E280 | Expansion and selection (+ post-hoc window) | `CLAUDE/EXPERIMENTS/E280_expansion_selection.py`, `E280_posthoc_window.py` | — | `DATA/E280_expansion_selection.json`, `DATA/E280_posthoc_window.json` | complete (monotone and conservation F kept) |
+| E281–E282 | Collective matrix; publication audit | `CLAUDE/EXPERIMENTS/E281_282_matrix_publication.py` | — | `DATA/E281_282_matrix_publication.json` | complete |
+| T-CP38 | Regression tests E263–E282 | `TESTS/test_cp38_regressions.py` | — | — | 17 pass; full suite 298 pass |

@@ -132,3 +132,8 @@ not be shown in the mobile app. This needs the user's action in the environment 
 | 77 (update) | Full texts of L102–L104 | E243–E250 | Not read; hosts unreachable |
 | 80 | PRS25 combined handoff archive: Principal CP36-A–D, QGC CP11–14, PRS23 missing materials (MS 79); PRS24 never received | CP37 E251–E262 | **Not received** (2026-12-08); nothing reconstructed; coordination items executed on Claude's side only |
 | 77 (update) | Full texts of L105 | E256–E262 | Not read; arxiv.org and journals.aps.org refused by proxy (re-checked CP37) |
+| 79 (update) | PRS23 combined handoff | CP36 | **Resolved 2026-12-08** (present in `QGC/handoff_CP37_QGC17/`, checksums verified) |
+| 80 (update) | PRS25 combined handoff | CP37 | **Resolved 2026-12-08** (present in `QGC/handoff_CP37_QGC17/`) |
+| 78 (update) | QGC CP10 source `qgc89_91_verification.py` | CP35 | Still partial (not in the CP37/QGC17 archive) |
+| 81 | PRS24, PRS26, PRS27, PRS28 (PRS28 cited by VO20 E266 "recover PRS28"); CP17 600-run audit cited in PRS28; QGC18 (Gemini QGC154–157, QGC164) | CP38 E266, E270 | **Not received**; nothing reconstructed |
+| 77 (update) | Full texts of L106 | E263–E282 | Not read; hosts unreachable |
