@@ -101,7 +101,7 @@
    "consistent": true,
    "gravitational": true,
    "distinct": true,
-   "reason": "5.7\u201342 % of rest mass converted vs 0.7 % for fusion; needs an existing BH/NS, so not engineerable now."
+   "reason": "5.7\u201342 % of rest mass converted vs 0.7 % (H burning) or 0.4 % (D\u2013T fusion); needs an existing BH/NS, so not engineerable now."
   },
   {
    "mechanism": "Kerr rotational extraction (Penrose/BZ)",
@@ -122,7 +122,7 @@
    "consistent": true,
    "gravitational": true,
    "distinct": false,
-   "reason": "EM coupling stronger by 1.8e16 for 1 kg / 1 \u03bcC (E310c)."
+   "reason": "EM coupling delivers 1.8e16 \u00d7 the power for 1 kg / 1 \u03bcC (E310c)."
   },
   {
    "mechanism": "radiation-supported shell engines",

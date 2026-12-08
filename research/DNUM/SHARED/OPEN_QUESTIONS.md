@@ -407,3 +407,10 @@ recoil repayment, is not modelled.
 - **OQ-164 answered (CP40 E297)**: beyond-heating effect in at most 1 arm; new **OQ-166**: dt/2 ensemble rerun to test robustness of the C200_19 effect.
 - **OQ-167 (CP40 E299)**: back-reaction of extracted work on a self-consistent Friedmann background.
 - **OQ-168 (CP40 E301)**: a protection mechanism that does not act by reducing the move rate (every tested geometric suppression slows annealing as much as collapse).
+- **OQ-167 answered negatively (CP41 E306)**: with full back-reaction and classical modes, the oscillating background gives no measurable transfer at H/m ≤ 0.16. New **OQ-169**: quantum (Bogoliubov) production and its back-reaction; **OQ-170**: H/m ≈ 1 and resonant massive χ through gravity only.
+- **OQ-171 (CP41 E311)**: a material (elastic, emissive, creeping) shell film; the elastic breathing mode raises the mapped power to ~0.16 W/kg at 2000 K.
+- **OQ-172 (CP41)**: non-spherical driven shells and cylindrical/rotating sources — the only routes past Birkhoff for an exterior gravitational signal.
+- **OQ-173 (CP41)**: Blandford–Znajek computed rather than recalled.
+- **OQ-174 (CP41)**: multi-flyby tours as the one engineerable gravitational energy channel (Δv per year vs chemical/electric).
+- **OQ-168 still open (CP41 E303)**: accepted-move matching shows no structural protection from distance suppression. **OQ-175**: a move-rate-neutral protection mechanism.
+- **OQ-166 (CP41 E302)**: dt/2 ensemble — see CP41 manifest.

@@ -141,3 +141,4 @@ not be shown in the mobile app. This needs the user's action in the environment 
 | 77 (update) | Full texts of L107 | E283–E292 | Not read; hosts unreachable |
 | 82 | PRS31; PRS32 lost inline math, §8 three-form list, shell widget, network figure, DOI/inspirehep records; PRS10, PRS14, PRS24, PRS26–28; CP17 600-run audit; QGC18 | CP40 | **Not received**; nothing reconstructed |
 | 77 (update) | Full texts of L108 (incl. Quantum Graphity papers, Sorkin–Wald–Zhang 1981) | E293–E301 | Not read; required before any external comparison |
+| 77 (update) | Full texts of L109 | E306–E314 | Not read; required before any external comparison |

@@ -181,7 +181,7 @@
    "back_reaction": "negligible",
    "stability_lifetime": "steady",
    "materials_energy_conditions": "ordinary",
-   "scaling_feasibility": "EM 1.8e16 \u00d7 stronger for 1 kg (E310c)"
+   "scaling_feasibility": "EM power 1.8e16 \u00d7 larger for 1 kg, 1 \u03bcC (E310c)"
   },
   {
    "name": "Tidal engine (Earth\u2013Moon)",

@@ -149,7 +149,7 @@ H41-0 (no net work without a named reservoir): **stands**; largest closure resid
 - **back reaction:** negligible
 - **stability lifetime:** steady
 - **materials energy conditions:** ordinary
-- **scaling feasibility:** EM 1.8e16 × stronger for 1 kg (E310c)
+- **scaling feasibility:** EM power 1.8e16 × larger for 1 kg, 1 μC (E310c)
 - **closure residual:** 1.0e-07
 
 ### 11. Tidal engine (Earth–Moon) (E310d)

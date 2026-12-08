@@ -76,7 +76,7 @@ atlas = [
     A("Near-field gravitational resonator", "E310", "rejected", "no",
       "actuator (external)", "≈ 0", f"P_load ≈ {e310['base']['P_load']:.1e} W (1 t, 5 m)",
       "∝ d⁻⁶ A²", "driver → load via gravity", "negligible",
-      "steady", "ordinary", f"EM 1.8e16 × stronger for 1 kg (E310c)",
+      "steady", "ordinary", "EM power 1.8e16 × larger for 1 kg, 1 μC (E310c)",
       label="Newtonian; artificial; gravitational", closure=e310["E310a_max_resid_rel"]),
     A("Tidal engine (Earth–Moon)", "E310d", "conventional", "yes (natural; tidal power plants exist)",
       "Earth rotation 2.1e29 J", "natural", "3.7 TW dissipation (recalled)", "tidal power (recalled)",

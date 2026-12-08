@@ -309,3 +309,18 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E300 | Radiative architectures | `CLAUDE/EXPERIMENTS/E300_radiative_architectures.py` | — | `DATA/E300_radiative_architectures.json` | complete |
 | E301 | Integrated protection factorial | `CLAUDE/EXPERIMENTS/E301_integrated_protection.py` | — | `DATA/E301_integrated.json` | complete |
 | T-CP40 | Regression tests E293–E301 | `TESTS/test_cp40_regressions.py` | — | — | 10 pass; full suite 316 pass |
+| E302 | E297 at dt/2 (STATIC, C200_19; 32 paired seeds) | `CLAUDE/EXPERIMENTS/E302_e297_dt_half.py` | — | `DATA/E302_dt_half.json` | see CP41 manifest |
+| E303 | Accepted-move-matched geometric protection | `CLAUDE/EXPERIMENTS/E303_accepted_move_matched.py` | — | `DATA/E303_accepted_matched.json` | complete (H41-10 F) |
+| E304 | (reserved, CP40 proposal) | — | — | — | not attempted |
+| E305 | (reserved, CP40 proposal: nonradial shell stability) | — | — | — | not attempted |
+| E306 | Self-consistent back-reacting FRW engine (+ post-hoc dust control) | `CLAUDE/EXPERIMENTS/E306_backreacting_frw_engine.py`, `E306_posthoc_dust_control.py` | — | `DATA/E306_backreacting_frw.json`, `DATA/E306_posthoc_dust_control.json` | complete (H41-1 F) |
+| E307 | (reserved, CP40 proposal) | — | — | — | not attempted |
+| E308 | Mass-quadrupole GW engines | `CLAUDE/EXPERIMENTS/E308_gw_quadrupole_engines.py` | — | `DATA/E308_gw_engines.json` | complete (H41-4 T) |
+| E309 | Compact-object extraction | `CLAUDE/EXPERIMENTS/E309_compact_object_extraction.py` | — | `DATA/E309_compact_extraction.json` | complete (H41-5 T) |
+| E310 | Near-field gravitational resonator + tidal engine | `CLAUDE/EXPERIMENTS/E310_gravitational_resonator.py` | — | `DATA/E310_resonator.json` (+ run 1 INVALID) | complete (H41-6 F) |
+| E311 | Actively controlled radiation shell | `CLAUDE/EXPERIMENTS/E311_controlled_radiation_shell.py` | — | `DATA/E311_controlled_shell.json`, `DATA/E311_traces.npz` | complete (H41-3 T) |
+| E312 | Gravitational–EM coupling | `CLAUDE/EXPERIMENTS/E312_gw_em_coupling.py` | — | `DATA/E312_gw_em.json` | complete (H41-7 T) |
+| E313 | Applications (flyby 3-body, storage, environments, C9) | `CLAUDE/EXPERIMENTS/E313_applications.py` | — | `DATA/E313_applications.json` | complete (H41-8 T) |
+| E314 | Engine architecture atlas | `CLAUDE/EXPERIMENTS/E314_engine_atlas.py` | — | `DATA/E314_engine_atlas.json`, `REPORTS/CLAUDE-DNUM-CP41_engine_atlas.md` | complete (H41-0 stands) |
+| E315–E323 | Proposed CP41 campaign (not registered) | — | — | — | proposed |
+| T-CP41 | Regression tests CP41 | `TESTS/test_cp41_regressions.py` | — | — | see CP41 manifest |

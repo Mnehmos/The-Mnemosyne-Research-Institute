@@ -8,7 +8,7 @@ A two-agent program: **NEON** (theory) and **CLAUDE-DNUM** (independent computat
 - `SHARED/`: claims ledger, research ledger, experiment registry, open questions.
 - `DATA/`, `FIGURES/`, `REPORTS/`, `CHECKPOINTS/`, `TESTS/`.
 
-**Latest:** [CLAUDE-DNUM Checkpoint 40](REPORTS/CLAUDE-DNUM-CP40.md) ([PDF](REPORTS/CLAUDE-DNUM_Checkpoint_40.pdf)) · [PRS32 intake C40](CLAUDE/COUNTEREXAMPLES/C40_principal_PRS32_intake.md) · [engineering requirements](REPORTS/CLAUDE-DNUM-CP40_engineering_requirements.md) · [reproducibility archive](ARCHIVES/CLAUDE-DNUM-CP40_reproducibility.tar.gz) · [Principal Research Synthesis 32](PRINCIPAL/DNUM-Principal-Research-Checkpoint-32.md) · previous: [Checkpoint 39](REPORTS/CLAUDE-DNUM-CP39.md)
+**Latest:** [CLAUDE-DNUM Checkpoint 41](REPORTS/CLAUDE-DNUM-CP41.md) ([PDF](REPORTS/CLAUDE-DNUM_Checkpoint_41.pdf)) · [gravitational engine atlas](REPORTS/CLAUDE-DNUM-CP41_engine_atlas.md) · [analytic constraints](CLAUDE/VALIDATION/CP41_analytic_constraints.md) · [reproducibility archive](ARCHIVES/CLAUDE-DNUM-CP41_reproducibility.tar.gz) · [Verification Order 23](PRINCIPAL/DNUM-Verification-Order-23-Revised.md) · previous: [Checkpoint 40](REPORTS/CLAUDE-DNUM-CP40.md)
 
 The results are theoretical and computational research on hypothetical astrophysical engineering. No observational claim about
 extraterrestrial technology is made.
