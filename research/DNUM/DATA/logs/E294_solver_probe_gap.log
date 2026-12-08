@@ -1,0 +1,41 @@
+None lobpcg gap 13.384735486636728 resid 5.85474274283084e-11 iters 39 0.4624464511871338
+None arpack-uniformised gap 13.384735486636789 0.12055850028991699
+/tmp/claude-0/s/718109466488/scratchpad/e294_gap2.py:7: UserWarning: Exited at iteration 40 with accuracies 
+[8.12375533e-11 1.11561739e-10 6.32631206e-11]
+not reaching the requested tolerance 1e-10.
+Use iteration 40 instead with accuracy 
+8.535413761247354e-11.
+
+  w, V, hist = spl.lobpcg(L, X, Y=Y, largest=False, tol=1e-10, maxiter=5000, retResidualNormsHistory=True)
+/tmp/claude-0/s/718109466488/scratchpad/e294_gap2.py:7: UserWarning: Exited postprocessing with accuracies 
+[8.12375533e-11 1.11584886e-10 6.32222885e-11]
+not reaching the requested tolerance 1e-10.
+  w, V, hist = spl.lobpcg(L, X, Y=Y, largest=False, tol=1e-10, maxiter=5000, retResidualNormsHistory=True)
+0.5 lobpcg gap 8.10253014620464e-06 resid 8.123755330741225e-11 iters 42 2.1137139797210693
+0.5 arpack-uniformised gap 8.102530078126495e-06 0.44860315322875977
+/tmp/claude-0/s/718109466488/scratchpad/e294_gap2.py:7: UserWarning: Exited at iteration 5000 with accuracies 
+[1.41107098e-11 1.29832501e-11 2.09974902e-07]
+not reaching the requested tolerance 1e-10.
+Use iteration 3947 instead with accuracy 
+6.675573268106638e-08.
+
+  w, V, hist = spl.lobpcg(L, X, Y=Y, largest=False, tol=1e-10, maxiter=5000, retResidualNormsHistory=True)
+/tmp/claude-0/s/718109466488/scratchpad/e294_gap2.py:7: UserWarning: Exited postprocessing with accuracies 
+[1.25818099e-11 1.41832488e-11 2.00240452e-07]
+not reaching the requested tolerance 1e-10.
+  w, V, hist = spl.lobpcg(L, X, Y=Y, largest=False, tol=1e-10, maxiter=5000, retResidualNormsHistory=True)
+1.0 lobpcg gap 0.02415094165571961 resid 1.25818099791759e-11 iters 3949 294.0051259994507
+1.0 arpack-uniformised gap 0.024150941655721056 0.3121974468231201
+/tmp/claude-0/s/718109466488/scratchpad/e294_gap2.py:7: UserWarning: Exited at iteration 5000 with accuracies 
+[1.08467443e-09 2.36331193e-09 2.05207765e-04]
+not reaching the requested tolerance 1e-10.
+Use iteration 4986 instead with accuracy 
+3.840726968952601e-05.
+
+  w, V, hist = spl.lobpcg(L, X, Y=Y, largest=False, tol=1e-10, maxiter=5000, retResidualNormsHistory=True)
+/tmp/claude-0/s/718109466488/scratchpad/e294_gap2.py:7: UserWarning: Exited postprocessing with accuracies 
+[1.88242189e-09 1.04129048e-09 1.15218425e-04]
+not reaching the requested tolerance 1e-10.
+  w, V, hist = spl.lobpcg(L, X, Y=Y, largest=False, tol=1e-10, maxiter=5000, retResidualNormsHistory=True)
+2.0 lobpcg gap 1.3161728702802622 resid 1.882421884867618e-09 iters 4988 417.8300542831421
+2.0 arpack-uniformised gap 1.3161728702802584 0.38858604431152344

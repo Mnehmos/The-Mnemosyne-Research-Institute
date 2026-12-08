@@ -109,7 +109,9 @@ def exact_family(name, n, E0, xis=(0.5, 1.0, 2.0), betas=(0.0, 1.0)):
         if M <= 4000:
             w = np.linalg.eigvalsh(L.toarray()); gap = float(np.sort(w)[1])
         else:
-            w = spl.eigsh(L.tocsc(), k=3, sigma=-1e-6, which="LM", return_eigenvectors=False, tol=1e-10); gap = float(np.sort(w)[1])
+            # shift-invert stalled at 19 355 states (fill-in); ARPACK on the uniformised P = I − L/λ (agrees with LOBPCG to ~1e-12 in a probe)
+            dg = np.asarray(W.sum(axis=1)).ravel(); lam = 1.01 * dg.max(); P = (sp.identity(M) - L / lam).tocsr()
+            mu = spl.eigsh(P, k=2, which="LA", tol=1e-12, return_eigenvectors=False, maxiter=100000); gap = float(lam * (1 - np.sort(mu)[0]))
         gaps["inf" if xi is None else str(xi)] = gap
     out["gap"] = gaps; out["gap_ratio"] = {k: v / gaps["inf"] for k, v in gaps.items()}
     return out
