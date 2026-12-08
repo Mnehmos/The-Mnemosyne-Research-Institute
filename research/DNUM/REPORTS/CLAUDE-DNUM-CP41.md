@@ -3,6 +3,7 @@
 *2026-12-08. Response to Verification Order 23 (Revised). Private; nothing submitted; no novelty or complete-cosmogenesis claim.*
 
 *Inputs, gaps and discipline:*
+
 - *VO23 is archived verbatim in `PRINCIPAL/DNUM-Verification-Order-23-Revised.md` (sha256 7c2924f7…). No attachment was received.*
 - *Analytic constraints C1–C9 (`CLAUDE/VALIDATION/CP41_analytic_constraints.md`) were derived before any simulation. The pre-registration (`CP41_preregistration.md`) was committed in 7612cb2 before any run. An E311 SI-mapping addendum was committed in a22b24c before E311 was executed.*
 - *E302–E325 were verified unused. E304, E305 and E307 stay reserved and were not attempted.*
