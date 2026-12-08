@@ -91,7 +91,7 @@
 | E294 long ξ = 1, 200N | connected | 0.59, 0.79 | 2.16 | 1.5 | 256 moves; order 0.23 |
 | E294e energy + k_s | connected | 1.0 | 1.97 | 1.0 | persists by arrest (0 moves) |
 | E293 anneal | <!-- E293_GEO --> | | | | |
-| E301 G+T+C cell | connected (1.0) | Spearman 0.11 (no memory of start) | 1.47 | — | E/N 1.07, square order 0.51; 0/6 formed | | | | | |
+| E301 G+T+C cell | connected (1.0) | Spearman 0.11 (no memory of start) | 1.47 | — | E/N 1.07, square order 0.51; 0/6 formed |
 
 These properties separate cleanly. Connectivity survived everywhere in E294, while metric structure was lost under uniform switching. Spectral dimension rose under uniform switching (shortcuts) and stayed ≈ 2 only when moves stopped.
 

@@ -70,3 +70,19 @@ def test_E298_orbit_basis_exact_and_no_protection():
     assert d["E298a"] and d["E298b"] and d["H40_6"] and d["E298c_protection_any"] is False
     for f in d["families"]:
         assert f["detailed_balance_maxdev"] < 1e-12 and abs(f["slope"] - f["slope_target"]) < 1e-3
+
+
+def test_E297_registered_failure_and_energy_accuracy():
+    d = D("E297_cycles.json"); V = d["verdict"]
+    assert V["E297a"] is False and V["E297b"] is True and V["E297c_all_runs"] and V["H40_5"] is False
+    S = d["summary"]; assert all(S[a]["n"] == 32 for a in S)
+    assert S["C200_19"]["vs_STATIC"]["significant"] and S["C200_19"]["vs_STATIC"]["mean"] < 0
+    assert sum(S[a]["vs_STATIC"]["significant"] for a in ("C200_19", "C200_13", "C100_19", "C400_19")) == 1
+    c = D("E297_convergence.json"); assert c["pass_"] and all(3.5 < r < 4.5 for r in c["ratio"].values())   # 2nd-order energy
+
+
+def test_E301_no_integration_geometry_slows_annealing():
+    d = D("E301_integrated.json"); assert d["integration"] is False and d["H40_9"] is False
+    C = d["cells"]; assert sum(c["formed"] for c in C.values()) == 0 and all(c["largest"] == 1.0 for c in C.values())
+    assert min(C[k]["mean_E_per_N"] for k in C if k.startswith("G1")) > 2 * max(C[k]["mean_E_per_N"] for k in C if k.startswith("G0"))
+    assert all(r["E_per_N"] >= 0 for r in d["runs"]) and len(d["runs"]) == 48
