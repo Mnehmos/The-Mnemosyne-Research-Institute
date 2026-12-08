@@ -85,12 +85,19 @@ def exact_family(name, n, E0, xis=(0.5, 1.0, 2.0), betas=(0.0, 1.0)):
                     cl = np.nonzero(lab == lab[0])[0]; Wc = W[cl][:, cl].tocsc()
                     Q = (Wc - sp.diags(np.asarray(Wc.sum(axis=1)).ravel())).T.tolil()
                     Q[0, :] = np.ones(len(cl)); bvec = np.zeros(len(cl)); bvec[0] = 1
-                    pi = spl.spsolve(Q.tocsc(), bvec); pi = np.maximum(pi, 0); pi /= pi.sum()
+                    Qc = Q.tocsc()
+                    if len(cl) <= 4000:
+                        pi = spl.spsolve(Qc, bvec); solver = "spsolve"
+                    else:   # run 3 (direct SuperLU on 19 320 states) was too slow (fill-in); ILU-preconditioned GMRES, residual checked below
+                        ilu = spl.spilu(Qc, drop_tol=1e-6, fill_factor=20); Mpre = spl.LinearOperator(Qc.shape, ilu.solve)
+                        pi, info = spl.gmres(Qc, bvec, M=Mpre, rtol=1e-13, atol=0.0, restart=200, maxiter=2000); solver = f"ilu-gmres(info={info})"
+                    lin_resid = float(np.linalg.norm(Qc @ pi - bvec) / max(np.linalg.norm(pi), 1e-300))
+                    pi = np.maximum(pi, 0); pi /= pi.sum()
                     piBc = piB[cl] / piB[cl].sum()
                     kl = float(np.sum(pi[pi > 0] * np.log(pi[pi > 0] / piBc[pi > 0])))
                     res.append(dict(cap=cap, xi=xi, beta=beta, kernel=kern, db_resid_vs_boltzmann=db, boltzmann_stationarity_resid=stat_resid, n_classes=int(nc),
                                     start_class_size=int(len(cl)), irreducible=bool(nc == 1), max_dev_pi_vs_boltz=float(np.max(np.abs(pi - piBc))),
-                                    KL_pi_boltz=kl, P_conn_stationary=float(pi @ conn[cl]), P_conn_boltz=float(piBc @ conn[cl])))
+                                    KL_pi_boltz=kl, P_conn_stationary=float(pi @ conn[cl]), P_conn_boltz=float(piBc @ conn[cl]), solver=solver, linear_resid=lin_resid))
                     print(name, res[-1], flush=True)
     out["rows"] = res
     # spectral gaps (symmetric kernel, capped, β = 0, irreducible) relative to uniform rates
