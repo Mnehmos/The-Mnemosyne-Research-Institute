@@ -82,7 +82,7 @@ def test_E314_atlas_size_and_H41_0():
 @pytest.mark.skipif(not os.path.exists(os.path.join(ROOT, "DATA", "E302_dt_half.json")), reason="E302 not finished")
 def test_E302_present_and_consistent():
     d = D("E302_dt_half.json")
-    assert len(d["runs"]) == 64 and set(d["verdict"]) >= {"E302a", "E302b", "H41_9"}
+    assert len(d["runs"]) == 64 and d["verdict"]["H41_9"] and d["paired_dt_half"]["mean"] < 0 and d["cons_rel_max"] < 1e-3
 
 
 @pytest.mark.skipif(not os.path.exists(os.path.join(ROOT, "DATA", "E303_accepted_matched.json")), reason="E303 not finished")

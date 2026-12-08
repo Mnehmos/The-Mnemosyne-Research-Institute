@@ -309,7 +309,7 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E300 | Radiative architectures | `CLAUDE/EXPERIMENTS/E300_radiative_architectures.py` | — | `DATA/E300_radiative_architectures.json` | complete |
 | E301 | Integrated protection factorial | `CLAUDE/EXPERIMENTS/E301_integrated_protection.py` | — | `DATA/E301_integrated.json` | complete |
 | T-CP40 | Regression tests E293–E301 | `TESTS/test_cp40_regressions.py` | — | — | 10 pass; full suite 316 pass |
-| E302 | E297 at dt/2 (STATIC, C200_19; 32 paired seeds) | `CLAUDE/EXPERIMENTS/E302_e297_dt_half.py` | — | `DATA/E302_dt_half.json` | see CP41 manifest |
+| E302 | E297 at dt/2 (STATIC, C200_19; 32 paired seeds) | `CLAUDE/EXPERIMENTS/E302_e297_dt_half.py` | — | `DATA/E302_dt_half.json` | complete (H41-9 T) |
 | E303 | Accepted-move-matched geometric protection | `CLAUDE/EXPERIMENTS/E303_accepted_move_matched.py` | — | `DATA/E303_accepted_matched.json` | complete (H41-10 F) |
 | E304 | (reserved, CP40 proposal) | — | — | — | not attempted |
 | E305 | (reserved, CP40 proposal: nonradial shell stability) | — | — | — | not attempted |

@@ -584,4 +584,4 @@ scenario model.
 | CL-297 | (2026-12-08, CP41 E313) Full 3-body Sun–Jupiter–probe flybys: energy closure ≤ 2.6e-12 of ΔE_probe; Δv 10.5 km/s vs patched conic 10.6 (0.7 %); C9 advantage table: gravity assist, accretion, Kerr, lensing pass; GW rotor, near-field, Gertsenshtein, mass-based gravity fail. H41-8 T | [NUM]/[CALC] | E313 |
 | CL-298 | (2026-12-08, CP41 E314) Gravitational engine architecture atlas: 19 architectures × 9 VO23 §4 fields + class + C9 verdict; H41-0 stands (max closure residual 1.0e-7) | [SYNTH] | E314 |
 | CL-299 | (2026-12-08, CP41 E303, natural track) Accepted-move-matched kernels (L = 16, 3 seeds): k_s advantage gone by A = 5N (⟨d⟩/⟨d⟩₀ 0.54–0.56 for all kernels, ρ ≈ 0); protection = slowing. H41-10 F (prediction T failed) | [NUM] | E303 |
-| CL-300 | (2026-12-08, CP41 E302, natural track) E297 dt/2 ensemble — see CP41 manifest for the verdict | [NUM] | E302 |
+| CL-300 | (2026-12-08, CP41 E302, natural track) E297 at dt/2 (32 paired seeds): Δf(C200_19 − STATIC) −0.0443 ± 0.0082 (z −5.37) vs −0.0278 ± 0.0077 at dt; difference 1.46 combined SE; energy ≤ 1.3e-4. H41-9 T (one arm; dt-robust) | [NUM] | E302 |

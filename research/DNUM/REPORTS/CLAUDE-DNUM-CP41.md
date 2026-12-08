@@ -28,7 +28,7 @@
 | Does near-field gravity couple usefully? | **It couples exactly as Newton says, uselessly.** The power law is ∝ d⁻⁶ A² (slopes −6.0008 and 2.0022; C4 to 0.1 %). Electrostatic coupling delivers 1.8e16 × the power for 1 kg and 1 μC (the force ratio is 1.35e8). The registered 1e-10 accounting threshold was missed (1.0e-7, integrator), so **H41-6 F** as registered. |
 | GW ↔ EM? | **Negligible in the lab (H41-7 T):** conversion 8.3e-34 at 10 T over 10 m, about 8e-8 at a magnetar. Lensing *does* concentrate light without optics, but needs a solar-mass lens at ≥ 548 AU. |
 | Does any gravitational mechanism have a distinct functional advantage? | **Yes (H41-8 T), for natural reservoirs only.** The candidates are: gravity assists (≈ 10 km/s per Jupiter pass with zero propellant; 3-body energy closure 3e-12); accretion and Kerr conversion (5.7–32 % of rest mass, against 0.4 % for D–T fusion); lensing. None is engineerable from scratch now. |
-| Natural track: does C200_19 survive dt/2 (E302)? | *Pending (running at time of writing).* |
+| Natural track: does C200_19 survive dt/2 (E302)? | **Yes (H41-9 T).** At dt/2 the paired Δf(C200_19 − STATIC) is −0.044 ± 0.008 (z −5.4, 32 pairs; energy drift ≤ 1.3e-4), the same sign as at dt (−0.028 ± 0.008). The two differ by 1.5 combined SE. The effect is dt-robust in sign and significance, and slightly larger at the finer step. |
 | Natural track: is distance-suppressed switching structural protection (E303)? | **No (H41-10 F; prediction T failed).** At equal *accepted* moves the metric ratio converges to the uniform-kernel value by A = 5N (ξ = 1: 0.544–0.548 vs uniform 0.543–0.552). The early advantage (ξ = 0.5: 0.67 vs 0.55 at A = N) is gone by 5N. Protection = slowing. |
 
 ## Headline
@@ -74,7 +74,9 @@
 | E313a | 3-body energy closure 1e-10; patched conic 5 % | **T** | closure ≤ 2.6e-12; Δv 10.53 vs 10.60 km/s (0.7 %) |
 | H41-8 | ≥ 1 mechanism passes C9 with closed accounting | **T** | gravity assist, accretion, Kerr, lensing |
 | E314 | atlas ≥ 14 × 9; H41-0 | **T** | 19 architectures; H41-0 stands |
-| E302 | dt/2 ensemble | *pending* | |
+| E302a | dt/2 paired Δf significant, same sign | **T** | −0.0443 ± 0.0082 (z −5.37) |
+| E302b | within 2 combined SE of dt value | **T** | |Δ| = 0.0165, combined SE 0.0113 (1.46) |
+| H41-9 | a ∧ b | **T** | |
 | E303a/b | structural protection at A = 5N, 10N | **F**, **F** | 0/3 seeds at each |
 | H41-10 | | **F** | |
 
@@ -116,7 +118,7 @@ The full 19 × 9 table is the **architecture atlas**, `REPORTS/CLAUDE-DNUM-CP41_
 ## Natural cosmogenesis (Track B, VO23 §6)
 
 - **E303 (H41-10 F).** E301's geometric factor doubled the final E_loc/N by cutting acceptance; E303 removes that confound by matching *accepted* moves. Result: the distance kernel preserves ⟨d⟩ only while few moves have been accepted. At A = 5N and 10N every kernel sits at ⟨d⟩/⟨d⟩₀ ≈ 0.54–0.56 with Spearman ρ ≈ 0. It is slowing, not structural selection. OQ-168 remains open.
-- **E302.** *Pending; filled on completion.*
+- **E302 (H41-9 T).** The single C200_19 effect from CP40 survives halving the time step: −0.044 ± 0.008 at dt/2 against −0.028 ± 0.008 at dt. That closes CP40's dt-sensitivity caveat (OQ-166) for this arm. It remains one arm out of four, and E297 already showed it is not pure heating. It is a regulation effect of a few per cent in final fraction, not formation.
 - Natural cosmogenesis remains unachieved (H40-0 carried). Under VO23 this has no bearing on the Track A verdicts.
 
 ## Errata (new; earlier files untouched)
@@ -144,7 +146,7 @@ See `SHARED/CLAIMS_LEDGER.md`. None is new physics. All are reproductions (Peter
 | E319 | Blandford–Znajek scaling with a force-free split-monopole check | the one Kerr channel quoted but not computed |
 | E320 | Multi-flyby tour optimiser (Δv per year vs chemical) with exact accounting | quantify the one mechanism in use |
 | E321 | Self-consistent cylindrical (Levi-Civita / cosmic-string) engines: is there a non-spherical exterior signal? | VO23 §2 rotating matter beyond Birkhoff |
-| E322 | E302 follow-up: dt/4 if E302 is ambiguous | Track B robustness |
+| E322 | C200_19 mechanism: amplitude/period scan around the one robust arm (E302 T) | Track B: what the dt-robust effect depends on |
 | E323 | Track B: a move-rate-neutral protection (accepted-move-matched by construction) | OQ-168 |
 
 ## Deliverables

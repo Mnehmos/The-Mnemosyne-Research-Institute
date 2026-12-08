@@ -413,4 +413,4 @@ recoil repayment, is not modelled.
 - **OQ-173 (CP41)**: Blandford–Znajek computed rather than recalled.
 - **OQ-174 (CP41)**: multi-flyby tours as the one engineerable gravitational energy channel (Δv per year vs chemical/electric).
 - **OQ-168 still open (CP41 E303)**: accepted-move matching shows no structural protection from distance suppression. **OQ-175**: a move-rate-neutral protection mechanism.
-- **OQ-166 (CP41 E302)**: dt/2 ensemble — see CP41 manifest.
+- **OQ-166 answered (CP41 E302)**: the C200_19 effect is dt-robust (−0.044 ± 0.008 at dt/2). Open: its dependence on amplitude and period (proposed E322).
