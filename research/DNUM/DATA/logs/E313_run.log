@@ -1,0 +1,93 @@
+{
+ "experiment": "E313",
+ "flybys": [
+  {
+   "b_AU": 0.004,
+   "rp_RJ": 2.939498896827736,
+   "vinf_kms": 5.575431041869507,
+   "dv_num_kms": 10.533433342539977,
+   "dv_patched_kms": 10.604072821254489,
+   "rel_dv": 0.006661542211679706,
+   "dspeed_bary_kms": 11.105800241371572,
+   "dE_probe": 6.0030249638565705e-06,
+   "dE_rest": -6.0136500073730385e-06,
+   "dE_int": 1.0625043531862332e-08,
+   "closure_rel": 2.564426162772391e-12,
+   "dE_probe_per_kg_J": 141319049.7011538
+  },
+  {
+   "b_AU": 0.008,
+   "rp_RJ": 6.416211126074527,
+   "vinf_kms": 5.653513267957628,
+   "dv_num_kms": 9.964149892552804,
+   "dv_patched_kms": 10.134228459322772,
+   "rel_dv": 0.016782586602683894,
+   "dspeed_bary_kms": 10.899328660247857,
+   "dE_probe": 5.520628824207269e-06,
+   "dE_rest": -5.531542470189454e-06,
+   "dE_int": 1.0913645991518289e-08,
+   "closure_rel": 1.6905981502133876e-12,
+   "dE_probe_per_kg_J": 129962814.39558743
+  },
+  {
+   "b_AU": 0.02,
+   "rp_RJ": 22.598385886764735,
+   "vinf_kms": 5.9498553095761615,
+   "dv_num_kms": 8.218620889213897,
+   "dv_patched_kms": 8.19851228370821,
+   "rel_dv": 0.002452713957097513,
+   "dspeed_bary_kms": 9.485107445238402,
+   "dE_probe": 3.8055541064300316e-06,
+   "dE_rest": -3.8171182545924595e-06,
+   "dE_int": 1.1564148160822146e-08,
+   "closure_rel": 4.219437111194205e-13,
+   "dE_probe_per_kg_J": 89587715.05116552
+  }
+ ],
+ "E313a": true,
+ "patched_conic_within_5pct": true,
+ "dv_chemical_stage_kms": 4.848167790300203,
+ "gw_rocket_thrust_per_watt": 3.3356409519815204e-09,
+ "storage_J_per_kg": {
+  "Kerr_rotation_max (derived 0.293c^2)": 2.6323929722548636e+16,
+  "accretion_a0 (E309)": 5140879622374597.0,
+  "accretion_a0.998 (E309)": 2.8850041237451844e+16,
+  "fusion_DT (recalled ~3.4e14)": 340000000000000.0,
+  "antimatter (2c^2 per kg of fuel incl. matter: c^2)": 8.987551787368176e+16,
+  "flywheel_CF (sigma/rho, 2.5GPa/1600)": 781250.0,
+  "Li_ion (recalled 0.9 MJ/kg)": 900000.0,
+  "pumped_hydro_500m (derived g h)": 4903.325
+ },
+ "environments": {
+  "R=100m": {
+   "mass_for_1g_kg": 1469315134171374.0,
+   "density_if_solid_sphere": 350773149.84465843,
+   "rotation_rad_s": 0.31315571206669696,
+   "rotation_rpm": 2.990416771972627,
+   "tidal_grad_over_g_per_m": 0.02
+  },
+  "R=1000m": {
+   "mass_for_1g_kg": 1.4693151341713738e+17,
+   "density_if_solid_sphere": 35077314.98446584,
+   "rotation_rad_s": 0.09902853124226371,
+   "rotation_rpm": 0.9456528152601877,
+   "tidal_grad_over_g_per_m": 0.002
+  },
+  "R=100000m": {
+   "mass_for_1g_kg": 1.469315134171374e+21,
+   "density_if_solid_sphere": 350773.1498446584,
+   "rotation_rad_s": 0.009902853124226372,
+   "rotation_rpm": 0.09456528152601877,
+   "tidal_grad_over_g_per_m": 2e-05
+  },
+  "R=6.371e+06m": {
+   "mass_for_1g_kg": 5.96389738118829e+24,
+   "density_if_solid_sphere": 5505.778525265396,
+   "rotation_rad_s": 0.0012406707265945297,
+   "rotation_rpm": 0.011847532733215968,
+   "tidal_grad_over_g_per_m": 3.1392246115209543e-07
+  }
+ },
+ "H41_8": true,
+ "radiation_management": "horizon = perfect absorber at T_H; see E300 numbers (not recomputed)"
+}
