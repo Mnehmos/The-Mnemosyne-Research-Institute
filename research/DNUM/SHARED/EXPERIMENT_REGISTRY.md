@@ -304,8 +304,8 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E295 | Pinned composite wall | `CLAUDE/EXPERIMENTS/E295_pinned_wall.py` | — | `DATA/E295_pinned_wall.json` | complete |
 | E296 | GR radiation-filled shell (TOV + Israel) | `CLAUDE/EXPERIMENTS/E296_gr_radiation_shell.py` | — | `DATA/E296_gr_radiation_shell.json` | complete |
 | E297 | Cycles re-registered (exact energy, paired, heat-matched) + dt/2 | `CLAUDE/EXPERIMENTS/E297_cycles_reregistered.py` | — | `DATA/E297_cycles.json`, `DATA/E297_convergence.json` | complete |
-| E298 | Exact dynamics beyond the symmetric sector | `CLAUDE/EXPERIMENTS/E298_beyond_symmetric.py` | — | `DATA/E298_beyond_symmetric.json` | complete |
-| E299 | Driven work from prescribed cycles | `CLAUDE/EXPERIMENTS/E299_cycle_work.py` | — | `DATA/E299_cycle_work.json` | complete |
+| E298 | Exact dynamics beyond the symmetric sector | `CLAUDE/EXPERIMENTS/E298_beyond_symmetric_sector.py` | — | `DATA/E298_beyond_symmetric.json` | complete |
+| E299 | Driven work from prescribed cycles | `CLAUDE/EXPERIMENTS/E299_cycle_work_extraction.py` | — | `DATA/E299_cycle_work.json` | complete |
 | E300 | Radiative architectures | `CLAUDE/EXPERIMENTS/E300_radiative_architectures.py` | — | `DATA/E300_radiative_architectures.json` | complete |
 | E301 | Integrated protection factorial | `CLAUDE/EXPERIMENTS/E301_integrated_protection.py` | — | `DATA/E301_integrated.json` | complete |
 | T-CP40 | Regression tests E293–E301 | `TESTS/test_cp40_regressions.py` | — | — | 10 pass; full suite 316 pass |

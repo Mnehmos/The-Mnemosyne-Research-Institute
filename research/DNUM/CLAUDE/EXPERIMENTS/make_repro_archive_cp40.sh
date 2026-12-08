@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 # CLAUDE-DNUM CP40 reproducibility archive (PRS32 request: the principal could not certify the test suite without the source package).
-# Builds ARCHIVES/CLAUDE-DNUM-CP40_reproducibility.tar.gz: CLAUDE/ (code, validation, memos), DATA/*.json and data files (logs excluded),
+# Builds ARCHIVES/CLAUDE-DNUM-CP40_reproducibility.tar.gz: CLAUDE/ (code, validation, memos), DATA (logs excluded),
 # TESTS/, QGC/ and MATH/ (read by two legacy tests), plus README_REPRO.md and SHA256SUMS of every member.
 # Deterministic: sorted names, fixed mtime/owner. Verifies by extracting to a temp dir and running the full suite there.
 set -euo pipefail
 cd "$(dirname "$0")/../.."                      # research/DNUM
 OUT=ARCHIVES/CLAUDE-DNUM-CP40_reproducibility.tar.gz; STAGE=$(mktemp -d); trap 'rm -rf "$STAGE"' EXIT
 mkdir -p ARCHIVES "$STAGE/dnum"
-tar --exclude='__pycache__' --exclude='DATA/logs' --exclude='*.pdf' -cf - CLAUDE DATA TESTS QGC MATH | tar -xf - -C "$STAGE/dnum"
+tar --exclude='__pycache__' --exclude='DATA/logs' -cf - CLAUDE DATA TESTS QGC MATH | tar -xf - -C "$STAGE/dnum"
 cat > "$STAGE/dnum/README_REPRO.md" <<'EOF'
 # CLAUDE-DNUM reproducibility package (as of Checkpoint 40)
 

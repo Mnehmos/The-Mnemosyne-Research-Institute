@@ -97,7 +97,11 @@
 
 ## 5. Reproducibility archive
 
-<!-- ARCHIVE -->
+- **Archive:** `ARCHIVES/CLAUDE-DNUM-CP40_reproducibility.tar.gz` (15 MB, sha256 `73c0d334e26e7316a8ed9e698713c12a236bc61ed11beca9df5f91d6140668f6`).
+- **Contents:** CLAUDE/ (all experiment code, pre-registrations, memos as snapshots), DATA/ (all result files; run logs stay in the repository under `DATA/logs/`), TESTS/, and QGC/ and MATH/ (read by two legacy tests). It also contains `README_REPRO.md` and `SHA256SUMS` covering every member.
+- **One-command check:** `tar -xzf CLAUDE-DNUM-CP40_reproducibility.tar.gz && cd dnum && sha256sum -c SHA256SUMS && python3 -m pytest -q TESTS`.
+- **Result on extraction:** 316 pass in a fresh directory (numpy, scipy, mpmath, matplotlib, pytest; no network). This answers PRS32's note that the 306-test claim could not be certified without the source package.
+- **Builder:** `CLAUDE/EXPERIMENTS/make_repro_archive_cp40.sh` (deterministic: sorted names, fixed mtime and owner; self-verifies by extraction).
 
 ## 6. Missing inputs (MS 82)
 

@@ -183,4 +183,22 @@ Nothing was read. All items are recalled or principal-reported:
 
 ## Reproducibility
 
-<!-- REPRO -->
+Experiments in `CLAUDE/EXPERIMENTS/`:
+- `relational_cp40.py` (shared relational-graph kernel, probes and metrics)
+- `E293_formation_kinetics.py` (parts `census`, `pt`, `anneal`)
+- `E294_reversible_distance_kernel.py` (parts `exact`, `torus` (includes the continuum width), `long`, `energy`)
+- `E295_pinned_wall.py`
+- `E296_gr_radiation_shell.py`
+- `E297_cycles_reregistered.py` (phases `1`, `2`, `conv`)
+- `E298_beyond_symmetric_sector.py`
+- `E299_cycle_work_extraction.py`
+- `E300_radiative_architectures.py`
+- `E301_integrated_protection.py`
+- Figures: `make_figures_cp40.py`; archive: `make_repro_archive_cp40.sh`
+
+Data, tests and archive:
+- Data in `DATA/E293…` through `DATA/E301…`; run logs in `DATA/logs/` (the incomplete E294 run 3 is kept).
+- Tests: `TESTS/test_cp40_regressions.py`; 10 tests; full suite 316 pass, both in the repository and from the extracted archive.
+- Archive: `ARCHIVES/CLAUDE-DNUM-CP40_reproducibility.tar.gz` (sha256 `73c0d334e26e7316a8ed9e698713c12a236bc61ed11beca9df5f91d6140668f6`); see C40 §5.
+- Engineering requirements: `REPORTS/CLAUDE-DNUM-CP40_engineering_requirements.md`.
+- Manifest: `CHECKPOINTS/CLAUDE-DNUM-CP40.md`.
