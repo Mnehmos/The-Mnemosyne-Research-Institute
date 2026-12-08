@@ -382,3 +382,8 @@ recoil repayment, is not modelled.
 - **OQ-150 (E245)**: normalisation of the graph-switch term (K vs K/N) and the large-N law for t*/K; physical justification of the switch term.
 - **OQ-151 (E243e/E245d)**: fermion fragments under finite coupling for N ≥ 12 (needs a sign-aware reduction).
 - **OQ-146 narrowed (CP36)**: thin-wall Israel junction done (E249); full Einstein–scalar evolution still open. **OQ-147 narrowed**: 3D lattice thermal pressure checked (E248c); quantum vs classical ΔP open.
+- **OQ-149 RESOLVED (CP37)**: E256 — shape mode contributes ≈ 1/3 of residual selection; near-wall continuum ≈ 2/3; neither necessary nor sufficient.
+- **OQ-150 narrowed (CP37)**: normalised t*_B saturates (10.43 at N = 20); asymptotics beyond N = 20 and the physical justification of the switch term open.
+- **OQ-152 (E257)**: reflection-dominated walls — any admissible potential or bound-state structure with R > (k_L − k_H)/(k_L + k_H)? Nonlinear packets.
+- **OQ-153 (E258)**: heavy-disc collapse lengthened by excitation; phase/amplitude scan; 3D counterpart.
+- **OQ-154 (E255)**: dynamics beyond the symmetric sector; finite-size scaling of connected-start memory.

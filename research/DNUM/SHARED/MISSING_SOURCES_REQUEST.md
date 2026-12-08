@@ -130,3 +130,5 @@ not be shown in the mobile app. This needs the user's action in the environment 
 | 78 | QGC CP10 original source package; QGC107–QGC109 | VO18 E238–E240 | Not supplied (COORDINATION.md: CP10 source not available; CP10 ledger ends at QGC100) |
 | 79 | PRS23 combined handoff: principal's 39 Hamiltonians, N ≤ 100 optimisation code and raw results, QGC CP11 package (nine checksums) | CP36 E243–E245 | **Not received** (no file attached to PRS23, 2026-12-08); CP36 checks are independent reconstructions |
 | 77 (update) | Full texts of L102–L104 | E243–E250 | Not read; hosts unreachable |
+| 80 | PRS25 combined handoff archive: Principal CP36-A–D, QGC CP11–14, PRS23 missing materials (MS 79); PRS24 never received | CP37 E251–E262 | **Not received** (2026-12-08); nothing reconstructed; coordination items executed on Claude's side only |
+| 77 (update) | Full texts of L105 | E256–E262 | Not read; arxiv.org and journals.aps.org refused by proxy (re-checked CP37) |
