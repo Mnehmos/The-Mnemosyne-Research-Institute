@@ -377,3 +377,8 @@ recoil repayment, is not modelled.
 - **OQ-146 (E235)**: Einstein–scalar (spherical or 3+1) simulation with constraint monitoring and Israel matching of competing domains.
 - **OQ-147 (E230/E234)**: 3D lattice selection; quantum vs classical (cutoff-dependent) ΔP; interacting thermal masses; σ(T).
 - **OQ-148 (E240)**: Hamma-type link–boson exchange model with conserved total charge (needs source text and QGC107–109).
+- **OQ-145 RESOLVED (CP36)**: E247 — removing wall-localised excitations (REKINK) removes the residual selection; E246 — wobbling-wall recoil toward the heavy vacuum.
+- **OQ-149 (E246/E247)**: split the wall-excitation channel into shape-mode recoil vs near-wall radiation pressure; control the sign of the initial wobble (E246 drift magnitude phase dependent).
+- **OQ-150 (E245)**: normalisation of the graph-switch term (K vs K/N) and the large-N law for t*/K; physical justification of the switch term.
+- **OQ-151 (E243e/E245d)**: fermion fragments under finite coupling for N ≥ 12 (needs a sign-aware reduction).
+- **OQ-146 narrowed (CP36)**: thin-wall Israel junction done (E249); full Einstein–scalar evolution still open. **OQ-147 narrowed**: 3D lattice thermal pressure checked (E248c); quantum vs classical ΔP open.

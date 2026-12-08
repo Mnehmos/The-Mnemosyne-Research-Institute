@@ -128,3 +128,5 @@ not be shown in the mobile app. This needs the user's action in the environment 
 | 76 (resolved) | Principal Checkpoint 34-A package | VO17 | **Supplied** 2026-12-07 in `QGC/handoff_CP34_CP10/DNUM_Principal_P34A_Reproducibility.zip` (checksums OK) |
 | 77 (update) | Full texts of L102–L103 (Romańczukiewicz 2017; Hamma et al. 2010; finite-T QFT; domain-wall gravity; ZKO) | E229–E242 | Not read; hosts unreachable (re-checked 2026-12-07: HTTP 000) |
 | 78 | QGC CP10 original source package; QGC107–QGC109 | VO18 E238–E240 | Not supplied (COORDINATION.md: CP10 source not available; CP10 ledger ends at QGC100) |
+| 79 | PRS23 combined handoff: principal's 39 Hamiltonians, N ≤ 100 optimisation code and raw results, QGC CP11 package (nine checksums) | CP36 E243–E245 | **Not received** (no file attached to PRS23, 2026-12-08); CP36 checks are independent reconstructions |
+| 77 (update) | Full texts of L102–L104 | E243–E250 | Not read; hosts unreachable |
