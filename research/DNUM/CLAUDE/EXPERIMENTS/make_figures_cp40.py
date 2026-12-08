@@ -101,12 +101,13 @@ def environments():
         ax[0, 2].set_xlabel("κ"); ax[0, 2].set_ylabel("plateau width"); ax[0, 2].legend(fontsize=7); ax[0, 2].set_title("E295a pinning: width ∝ −ln κ (fails in range)")
     else: blank(ax[0, 2], "E295 pending")
     c = D("E297_cycles.json")
-    if c and "verdicts" in c:
-        V = c["verdicts"]; arms = [a for a in V.get("E297a_arms", {})]
-        for k, (key, lab) in enumerate((("E297a_arms", "cyclic − STATIC"), ("E297b_arms", "cyclic − heat-matched"))):
-            vals = V.get(key, {}); ax[1, 0].errorbar(np.arange(len(arms)) + 0.15 * k, [vals[a]["mean"] for a in arms], yerr=[2 * vals[a]["se"] for a in arms], fmt="o", color=C[k], label=lab + " (±2 SE)")
+    if c and "summary" in c:
+        S = c["summary"]; arms = [a for a in S if not a.startswith("HM_") and a != "STATIC"]
+        for k, (key, lab) in enumerate((("vs_STATIC", "cyclic − STATIC"), ("vs_HM", "cyclic − heat-matched"))):
+            ax[1, 0].errorbar(np.arange(len(arms)) + 0.15 * k, [S[a][key]["mean"] for a in arms], yerr=[2 * S[a][key]["se"] for a in arms], fmt="o", color=C[k], label=lab + " (±2 SE)")
         ax[1, 0].axhline(0, color="k", lw=0.6); ax[1, 0].set_xticks(range(len(arms))); ax[1, 0].set_xticklabels(arms, fontsize=7)
-        ax[1, 0].set_ylabel("paired Δ(light-vacuum fraction change)"); ax[1, 0].legend(fontsize=7); ax[1, 0].set_title("E297 cycles with heat-matched controls")
+        ax[1, 0].set_ylabel("paired difference in Δf (t = 30 → end)"); ax[1, 0].legend(fontsize=7)
+        ax[1, 0].set_title(f"E297 (n=32 paired): E297a {c['verdict']['E297a']}, E297b {c['verdict']['E297b']}")
     else: blank(ax[1, 0], "E297 pending")
     w = D("E299_cycle_work.json")
     if w:
