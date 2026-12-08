@@ -47,3 +47,26 @@ def test_E300_constants_and_scales():
     assert abs(p_rad(1e5) / 25219.1 - 1) < 1e-4
     d = D("E300_radiative_architectures.json"); assert d["checks_pass"]
     a = d["A2_orbital"]["rows"]["1 TW|1000K"]["area_two_sided_m2"]; assert abs(a / 9.7975e6 - 1) < 1e-3
+
+
+def test_E294_reversible_kernel_detailed_balance_and_reducibility():
+    d = D("E294_reversible_kernel.json")
+    assert d["E294a"] and d["E294b"] and d["H40_2"] and d["E294c"]
+    assert d["E294b_irreducible_capN"] and not d["E294b_irreducible_uncapped"]   # uncapped span constraint fragments the state space
+    assert d["E294d"] is False                                                     # registered failure (uniform width/ω not > 0.3)
+    for fam in d["exact"]:
+        for r in fam["rows"]:
+            if r["kernel"] == "sym":
+                assert r["db_resid_vs_boltzmann"] < 1e-12 and r["boltzmann_stationarity_resid"] < 1e-12
+        g = fam["gap_ratio"]; assert g["0.5"] < g["1.0"] < g["2.0"] < 1.0          # slowing, not prevention
+    tor = d["torus"]
+    assert all(t["final"]["mean_d_ratio"] < 0.4 for t in tor if t["kernel"] == "uniform")
+    assert all(t["final"]["mean_d_ratio"] > 0.9 for t in tor if t["kernel"] == "sym" and t["xi"] == 0.5)
+    assert all(e["accepted"] == 0 for e in d["energy"])                            # E294e persistence is frozen arrest
+
+
+def test_E298_orbit_basis_exact_and_no_protection():
+    d = D("E298_beyond_symmetric.json")
+    assert d["E298a"] and d["E298b"] and d["H40_6"] and d["E298c_protection_any"] is False
+    for f in d["families"]:
+        assert f["detailed_balance_maxdev"] < 1e-12 and abs(f["slope"] - f["slope_target"]) < 1e-3
