@@ -88,10 +88,11 @@ def exact_family(name, n, E0, xis=(0.5, 1.0, 2.0), betas=(0.0, 1.0)):
                     Qc = Q.tocsc()
                     if len(cl) <= 4000:
                         pi = spl.spsolve(Qc, bvec); solver = "spsolve"
-                    else:   # run 3 (direct SuperLU on 19 320 states) was too slow (fill-in); ILU-preconditioned GMRES, residual checked below
-                        ilu = spl.spilu(Qc, drop_tol=1e-6, fill_factor=20); Mpre = spl.LinearOperator(Qc.shape, ilu.solve)
-                        pi, info = spl.gmres(Qc, bvec, M=Mpre, rtol=1e-13, atol=0.0, restart=200, maxiter=2000); solver = f"ilu-gmres(info={info})"
-                    lin_resid = float(np.linalg.norm(Qc @ pi - bvec) / max(np.linalg.norm(pi), 1e-300))
+                    else:   # run 3 (direct SuperLU on 19 320 states) stalled on fill-in; ARPACK on the uniformised chain P = I + Q/λ (no factorisation)
+                        oc = np.asarray(Wc.sum(axis=1)).ravel(); lam = 1.01 * oc.max()
+                        PT = (sp.identity(len(cl)) + (Wc - sp.diags(oc)).T / lam).tocsr()
+                        wv, vv = spl.eigs(PT, k=1, which="LM", tol=1e-14, maxiter=200000); pi = np.abs(vv[:, 0].real); solver = f"arpack(eig={wv[0].real:.15f})"
+                    lin_resid = float(np.linalg.norm(Qc @ (pi / pi.sum()) - bvec) / max(np.linalg.norm(pi / pi.sum()), 1e-300))
                     pi = np.maximum(pi, 0); pi /= pi.sum()
                     piBc = piB[cl] / piB[cl].sum()
                     kl = float(np.sum(pi[pi > 0] * np.log(pi[pi > 0] / piBc[pi > 0])))
