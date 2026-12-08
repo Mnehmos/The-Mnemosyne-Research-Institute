@@ -1,0 +1,25 @@
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2767: RuntimeWarning: overflow encountered in dot
+  sqnorm = x.dot(x)
+/usr/local/lib/python3.13/site-packages/scipy/integrate/_ivp/common.py:127: RuntimeWarning: invalid value encountered in scalar divide
+  d2 = norm((f1 - f0) / scale) / h0
+tolman 1.9391155348102984e-12 box turning {'x': 0.663248273371761, 'two_m_over_R': 0.49263878170380604}
+E296a True 0.00010709570807662437 78 equilibria
+m2 0.0001 0.0006000032798799582 0.0006000032759957146 6.473703980360653e-09 0.00754000351338346 0.005026539339522722 4.523920879795362e-06
+Traceback (most recent call last):
+  File "/home/user/The-Mnemosyne-Research-Institute/research/DNUM/CLAUDE/EXPERIMENTS/E296_gr_radiation_shell.py", line 155, in <module>
+    d1, d2 = d_dR(fun, Req, 2e-3 * Req)
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/The-Mnemosyne-Research-Institute/research/DNUM/CLAUDE/EXPERIMENTS/E296_gr_radiation_shell.py", line 95, in d_dR
+    return (4 * c1(h / 2) - c1(h)) / 3, (4 * c2(h / 2) - c2(h)) / 3
+                ~~^^^^^^^
+  File "/home/user/The-Mnemosyne-Research-Institute/research/DNUM/CLAUDE/EXPERIMENTS/E296_gr_radiation_shell.py", line 93, in c1
+    def c1(h): return (fun(R + h) - fun(R - h)) / (2 * h)
+                                    ~~~^^^^^^^
+  File "/home/user/The-Mnemosyne-Research-Institute/research/DNUM/CLAUDE/EXPERIMENTS/E296_gr_radiation_shell.py", line 148, in <lambda>
+    fun = lambda R, S0=S0, sg=sg, Req=Req: M_scaled(R, S0, sg, base, Req)
+                                           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/The-Mnemosyne-Research-Institute/research/DNUM/CLAUDE/EXPERIMENTS/E296_gr_radiation_shell.py", line 84, in M_scaled
+    x = brentq(g, lo, hi, xtol=1e-15, rtol=1e-15, maxiter=200)
+  File "/usr/local/lib/python3.13/site-packages/scipy/optimize/_zeros_py.py", line 858, in brentq
+    r = _zeros._brentq(f, a, b, xtol, rtol, maxiter, args, full_output, disp)
+ValueError: f(a) and f(b) must have different signs

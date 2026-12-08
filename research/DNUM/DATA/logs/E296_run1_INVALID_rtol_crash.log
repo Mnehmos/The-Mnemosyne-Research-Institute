@@ -1,0 +1,14 @@
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2767: RuntimeWarning: overflow encountered in dot
+  sqnorm = x.dot(x)
+/usr/local/lib/python3.13/site-packages/scipy/integrate/_ivp/common.py:127: RuntimeWarning: invalid value encountered in scalar divide
+  d2 = norm((f1 - f0) / scale) / h0
+tolman 1.9391155348102984e-12 box turning {'x': 0.663248273371761, 'two_m_over_R': 0.49263878170380604}
+Traceback (most recent call last):
+  File "/home/user/The-Mnemosyne-Research-Institute/research/DNUM/CLAUDE/EXPERIMENTS/E296_gr_radiation_shell.py", line 129, in <module>
+    rts = roots_membrane(base, float(sg), 60.0)
+  File "/home/user/The-Mnemosyne-Research-Institute/research/DNUM/CLAUDE/EXPERIMENTS/E296_gr_radiation_shell.py", line 61, in roots_membrane
+    out.append(brentq(lambda R: F_membrane(sol, R, sig, rv), Rs[i], Rs[i + 1], xtol=1e-15, rtol=4e-16, maxiter=200))
+               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/scipy/optimize/_zeros_py.py", line 856, in brentq
+    raise ValueError(f"rtol too small ({rtol:g} < {_rtol:g})")
+ValueError: rtol too small (4e-16 < 8.88178e-16)

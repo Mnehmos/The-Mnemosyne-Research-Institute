@@ -1,0 +1,661 @@
+{
+ "experiment": "E300",
+ "constants": {
+  "c": 299792458.0,
+  "hbar": 1.0545718176461565e-34,
+  "kB": 1.380649e-23,
+  "G": 6.6743e-11,
+  "sigma_SB": 5.6703744191844314e-08,
+  "a_rad": 7.565733250280007e-16
+ },
+ "check_pressure_table": {
+  "300": {
+   "ours": 2.042747977575602e-06,
+   "principal": 2e-06,
+   "rel": 0.021373988787801057
+  },
+  "1000": {
+   "ours": 0.0002521911083426669,
+   "principal": 0.000252,
+   "rel": 0.0007583664391543898
+  },
+  "10000": {
+   "ours": 2.521911083426669,
+   "principal": 2.52,
+   "rel": 0.0007583664391543898
+  },
+  "100000": {
+   "ours": 25219.110834266692,
+   "principal": 25219,
+   "rel": 4.394871592428018e-06
+  }
+ },
+ "check_pressure_pass": true,
+ "check_pressure_300K_note": "principal gives 0.000002 Pa (1 s.f.); exact 2.04e-6 Pa",
+ "check_a_eq_4sigma_over_c": 0.0,
+ "check_TH_sun": {
+  "T_H": 6.170073828591918e-08,
+  "recalled": 6.2e-08,
+  "rel": 0.004826801840013162
+ },
+ "checks_pass": true,
+ "A1_planet": {
+  "P_abs_W": 1.2148460559711382e+17,
+  "T_eff_K": 254.57814011450162,
+  "rows": {
+   "1 GW": {
+    "dT_eff_K": 5.238897119170253e-07,
+    "forcing_W_m2": 1.960536471508769e-06,
+    "dT_surface_with_lambda08_K": 1.5684291772070152e-06,
+    "albedo_offset_needed": 5.7620469405107096e-09,
+    "fraction_of_absorbed_solar": 8.231495629301014e-09
+   },
+   "1 TW": {
+    "dT_eff_K": 0.0005238897119170254,
+    "forcing_W_m2": 0.0019605364715087692,
+    "dT_surface_with_lambda08_K": 0.0015684291772070154,
+    "albedo_offset_needed": 5.76204694051071e-06,
+    "fraction_of_absorbed_solar": 8.231495629301014e-06
+   },
+   "100 TW": {
+    "dT_eff_K": 0.052388971191702535,
+    "forcing_W_m2": 0.19605364715087692,
+    "dT_surface_with_lambda08_K": 0.15684291772070155,
+    "albedo_offset_needed": 0.0005762046940510709,
+    "fraction_of_absorbed_solar": 0.0008231495629301014
+   }
+  },
+  "class_": "conventional (heat is rejected by the planet's own 255 K emission; requirement is a reflectivity/albedo budget)"
+ },
+ "A2_orbital": {
+  "rows": {
+   "1 GW|300K": {
+    "area_two_sided_m2": 1209569.2633512178,
+    "area_directional_m2": 2419138.5267024357,
+    "mass_1_to_5_kg_m2": [
+     1209569.2633512178,
+     6047846.316756089
+    ],
+    "directional_thrust_N": 3.3356409519815204,
+    "side_length_two_sided_km": 1.0998041931867772
+   },
+   "1 GW|600K": {
+    "area_two_sided_m2": 75598.07847663498,
+    "area_directional_m2": 151196.15695326997,
+    "mass_1_to_5_kg_m2": [
+     75598.07847663498,
+     377990.3923831749
+    ],
+    "directional_thrust_N": 3.3356409519815204,
+    "side_length_two_sided_km": 0.27495104741869053
+   },
+   "1 GW|1000K": {
+    "area_two_sided_m2": 9797.510966940994,
+    "area_directional_m2": 19595.021933881988,
+    "mass_1_to_5_kg_m2": [
+     9797.510966940994,
+     48987.55483470497
+    ],
+    "directional_thrust_N": 3.3356409519815204,
+    "side_length_two_sided_km": 0.09898237705238744
+   },
+   "1 GW|1500K": {
+    "area_two_sided_m2": 1935.3108081989442,
+    "area_directional_m2": 3870.6216163978884,
+    "mass_1_to_5_kg_m2": [
+     1935.3108081989442,
+     9676.55404099472
+    ],
+    "directional_thrust_N": 3.3356409519815204,
+    "side_length_two_sided_km": 0.04399216757786486
+   },
+   "1 TW|300K": {
+    "area_two_sided_m2": 1209569263.3512177,
+    "area_directional_m2": 2419138526.7024355,
+    "mass_1_to_5_kg_m2": [
+     1209569263.3512177,
+     6047846316.756088
+    ],
+    "directional_thrust_N": 3335.6409519815206,
+    "side_length_two_sided_km": 34.778862306740535
+   },
+   "1 TW|600K": {
+    "area_two_sided_m2": 75598078.476635,
+    "area_directional_m2": 151196156.95327,
+    "mass_1_to_5_kg_m2": [
+     75598078.476635,
+     377990392.38317496
+    ],
+    "directional_thrust_N": 3335.6409519815206,
+    "side_length_two_sided_km": 8.694715548920218
+   },
+   "1 TW|1000K": {
+    "area_two_sided_m2": 9797510.966940993,
+    "area_directional_m2": 19595021.933881987,
+    "mass_1_to_5_kg_m2": [
+     9797510.966940993,
+     48987554.834704965
+    ],
+    "directional_thrust_N": 3335.6409519815206,
+    "side_length_two_sided_km": 3.13009759703128
+   },
+   "1 TW|1500K": {
+    "area_two_sided_m2": 1935310.8081989442,
+    "area_directional_m2": 3870621.6163978884,
+    "mass_1_to_5_kg_m2": [
+     1935310.8081989442,
+     9676554.04099472
+    ],
+    "directional_thrust_N": 3335.6409519815206,
+    "side_length_two_sided_km": 1.3911544875386574
+   },
+   "100 TW|300K": {
+    "area_two_sided_m2": 120956926335.12178,
+    "area_directional_m2": 241913852670.24356,
+    "mass_1_to_5_kg_m2": [
+     120956926335.12178,
+     604784631675.6089
+    ],
+    "directional_thrust_N": 333564.09519815206,
+    "side_length_two_sided_km": 347.78862306740535
+   },
+   "100 TW|600K": {
+    "area_two_sided_m2": 7559807847.663499,
+    "area_directional_m2": 15119615695.326998,
+    "mass_1_to_5_kg_m2": [
+     7559807847.663499,
+     37799039238.3175
+    ],
+    "directional_thrust_N": 333564.09519815206,
+    "side_length_two_sided_km": 86.94715548920216
+   },
+   "100 TW|1000K": {
+    "area_two_sided_m2": 979751096.6940993,
+    "area_directional_m2": 1959502193.3881986,
+    "mass_1_to_5_kg_m2": [
+     979751096.6940993,
+     4898755483.470496
+    ],
+    "directional_thrust_N": 333564.09519815206,
+    "side_length_two_sided_km": 31.300975970312802
+   },
+   "100 TW|1500K": {
+    "area_two_sided_m2": 193531080.81989443,
+    "area_directional_m2": 387062161.63978887,
+    "mass_1_to_5_kg_m2": [
+     193531080.81989443,
+     967655404.0994722
+    ],
+    "directional_thrust_N": 333564.09519815206,
+    "side_length_two_sided_km": 13.911544875386573
+   }
+  },
+  "note": "directional (one-sided) emission costs 2\u00d7 area and produces photon thrust Q/c (3.34 kN per TW) that must be cancelled or used",
+  "class_": "conventional for T \u2264 1500 K (area and mass scale linearly with Q)"
+ },
+ "A3_black_hole": {
+  "M_min_for_TH_below_CMB_kg": 4.501561807352843e+22,
+  "rows": {
+   "1e12 kg": {
+    "M_kg": 1000000000000.0,
+    "r_s_m": 1.485232053823733e-15,
+    "A_capture_m2": 4.6778067093758154e-29,
+    "T_H_K": 122690067059.4017,
+    "hawking_power_W": 356162214.4778495,
+    "T_min_source_1 GW": 139343430335.53824,
+    "T_min_source_1 TW": 783585692714.5566,
+    "T_min_source_100 TW": 2477915530898.8066,
+    "accretion_mass_rate_kg_s_per_TW": 1.1126500560536185e-05
+   },
+   "M_min(T_H=T_cmb)": {
+    "M_kg": 4.501561807352843e+22,
+    "r_s_m": 6.685863888549139e-05,
+    "A_capture_m2": 9.479134977138876e-08,
+    "T_H_K": 2.7255,
+    "hawking_power_W": 1.7576055204707145e-13,
+    "T_min_source_1 GW": 656757.2700993104,
+    "T_min_source_1 TW": 3693217.5359604224,
+    "T_min_source_100 TW": 11678979.308109753,
+    "accretion_mass_rate_kg_s_per_TW": 1.1126500560536185e-05
+   },
+   "1e-6 M_sun": {
+    "M_kg": 1.98847e+24,
+    "r_s_m": 0.0029533393820668783,
+    "A_capture_m2": 0.00018496108263900816,
+    "T_H_K": 0.06170073828591918,
+    "hawking_power_W": 9.007613778744512e-17,
+    "T_min_source_1 GW": 98815.93314016069,
+    "T_min_source_1 TW": 555682.827919589,
+    "T_min_source_100 TW": 1757223.392869306,
+    "accretion_mass_rate_kg_s_per_TW": 1.1126500560536185e-05
+   },
+   "1 M_sun": {
+    "M_kg": 1.98847e+30,
+    "r_s_m": 2953.3393820668784,
+    "A_capture_m2": 184961082.6390082,
+    "T_H_K": 6.170073828591918e-08,
+    "hawking_power_W": 9.007613778744512e-29,
+    "T_min_source_1 GW": 98.8159331401607,
+    "T_min_source_1 TW": 555.6828279195889,
+    "T_min_source_100 TW": 1757.223392869306,
+    "accretion_mass_rate_kg_s_per_TW": 1.1126500560536185e-05
+   },
+   "10 M_sun": {
+    "M_kg": 1.98847e+31,
+    "r_s_m": 29533.393820668785,
+    "A_capture_m2": 18496108263.90082,
+    "T_H_K": 6.170073828591918e-09,
+    "hawking_power_W": 9.007613778744512e-31,
+    "T_min_source_1 GW": 31.248341783782234,
+    "T_min_source_1 TW": 175.72233928693058,
+    "T_min_source_100 TW": 555.6828279195889,
+    "accretion_mass_rate_kg_s_per_TW": 1.1126500560536185e-05
+   }
+  },
+  "carnot_gain_vs_deep_space_at_300K": 0.009084999794330872,
+  "class_": "speculative gravitational: needs a black hole (none within reach); the sink advantage over the 2.7 K sky is \u2264 0.9 % of Carnot efficiency at 300 K"
+ },
+ "A4_shell": {
+  "rows": {
+   "T=1e+03|R=1e+00|eps=1e-03": {
+    "p_Pa": 0.0002521911083426669,
+    "tension_N_m": 0.00012609555417133345,
+    "stress_1cm_Pa": 0.012609555417133345,
+    "E_rad_J": 0.0031691269330799596,
+    "absorbed_flux_W_m2": 56.703744191844315,
+    "leak_power_W": 712.560264736532,
+    "leak_lifetime_s": 4.447521269308694e-06,
+    "wall_cooling_feasible": true
+   },
+   "T=1e+03|R=1e+00|eps=1e-05": {
+    "p_Pa": 0.0002521911083426669,
+    "tension_N_m": 0.00012609555417133345,
+    "stress_1cm_Pa": 0.012609555417133345,
+    "E_rad_J": 0.0031691269330799596,
+    "absorbed_flux_W_m2": 0.5670374419184432,
+    "leak_power_W": 7.12560264736532,
+    "leak_lifetime_s": 0.0004447521269308694,
+    "wall_cooling_feasible": true
+   },
+   "T=1e+03|R=1e+02|eps=1e-03": {
+    "p_Pa": 0.0002521911083426669,
+    "tension_N_m": 0.012609555417133345,
+    "stress_1cm_Pa": 1.2609555417133345,
+    "E_rad_J": 3169.1269330799596,
+    "absorbed_flux_W_m2": 56.703744191844315,
+    "leak_power_W": 7125602.64736532,
+    "leak_lifetime_s": 0.0004447521269308694,
+    "wall_cooling_feasible": true
+   },
+   "T=1e+03|R=1e+02|eps=1e-05": {
+    "p_Pa": 0.0002521911083426669,
+    "tension_N_m": 0.012609555417133345,
+    "stress_1cm_Pa": 1.2609555417133345,
+    "E_rad_J": 3169.1269330799596,
+    "absorbed_flux_W_m2": 0.5670374419184432,
+    "leak_power_W": 71256.0264736532,
+    "leak_lifetime_s": 0.044475212693086935,
+    "wall_cooling_feasible": true
+   },
+   "T=1e+03|R=1e+04|eps=1e-03": {
+    "p_Pa": 0.0002521911083426669,
+    "tension_N_m": 1.2609555417133345,
+    "stress_1cm_Pa": 126.09555417133345,
+    "E_rad_J": 3169126933.0799594,
+    "absorbed_flux_W_m2": 56.703744191844315,
+    "leak_power_W": 71256026473.6532,
+    "leak_lifetime_s": 0.044475212693086935,
+    "wall_cooling_feasible": true
+   },
+   "T=1e+03|R=1e+04|eps=1e-05": {
+    "p_Pa": 0.0002521911083426669,
+    "tension_N_m": 1.2609555417133345,
+    "stress_1cm_Pa": 126.09555417133345,
+    "E_rad_J": 3169126933.0799594,
+    "absorbed_flux_W_m2": 0.5670374419184432,
+    "leak_power_W": 712560264.736532,
+    "leak_lifetime_s": 4.447521269308694,
+    "wall_cooling_feasible": true
+   },
+   "T=1e+04|R=1e+00|eps=1e-03": {
+    "p_Pa": 2.521911083426669,
+    "tension_N_m": 1.2609555417133345,
+    "stress_1cm_Pa": 126.09555417133345,
+    "E_rad_J": 31.691269330799596,
+    "absorbed_flux_W_m2": 567037.4419184432,
+    "leak_power_W": 7125602.6473653205,
+    "leak_lifetime_s": 4.447521269308694e-06,
+    "wall_cooling_feasible": true
+   },
+   "T=1e+04|R=1e+00|eps=1e-05": {
+    "p_Pa": 2.521911083426669,
+    "tension_N_m": 1.2609555417133345,
+    "stress_1cm_Pa": 126.09555417133345,
+    "E_rad_J": 31.691269330799596,
+    "absorbed_flux_W_m2": 5670.374419184433,
+    "leak_power_W": 71256.02647365321,
+    "leak_lifetime_s": 0.0004447521269308694,
+    "wall_cooling_feasible": true
+   },
+   "T=1e+04|R=1e+02|eps=1e-03": {
+    "p_Pa": 2.521911083426669,
+    "tension_N_m": 126.09555417133345,
+    "stress_1cm_Pa": 12609.555417133344,
+    "E_rad_J": 31691269.330799595,
+    "absorbed_flux_W_m2": 567037.4419184432,
+    "leak_power_W": 71256026473.6532,
+    "leak_lifetime_s": 0.0004447521269308694,
+    "wall_cooling_feasible": true
+   },
+   "T=1e+04|R=1e+02|eps=1e-05": {
+    "p_Pa": 2.521911083426669,
+    "tension_N_m": 126.09555417133345,
+    "stress_1cm_Pa": 12609.555417133344,
+    "E_rad_J": 31691269.330799595,
+    "absorbed_flux_W_m2": 5670.374419184433,
+    "leak_power_W": 712560264.7365321,
+    "leak_lifetime_s": 0.044475212693086935,
+    "wall_cooling_feasible": true
+   },
+   "T=1e+04|R=1e+04|eps=1e-03": {
+    "p_Pa": 2.521911083426669,
+    "tension_N_m": 12609.555417133344,
+    "stress_1cm_Pa": 1260955.5417133344,
+    "E_rad_J": 31691269330799.598,
+    "absorbed_flux_W_m2": 567037.4419184432,
+    "leak_power_W": 712560264736532.0,
+    "leak_lifetime_s": 0.044475212693086935,
+    "wall_cooling_feasible": true
+   },
+   "T=1e+04|R=1e+04|eps=1e-05": {
+    "p_Pa": 2.521911083426669,
+    "tension_N_m": 12609.555417133344,
+    "stress_1cm_Pa": 1260955.5417133344,
+    "E_rad_J": 31691269330799.598,
+    "absorbed_flux_W_m2": 5670.374419184433,
+    "leak_power_W": 7125602647365.321,
+    "leak_lifetime_s": 4.447521269308694,
+    "wall_cooling_feasible": true
+   },
+   "T=3e+04|R=1e+00|eps=1e-03": {
+    "p_Pa": 204.2747977575602,
+    "tension_N_m": 102.1373988787801,
+    "stress_1cm_Pa": 10213.73988787801,
+    "E_rad_J": 2566.9928157947675,
+    "absorbed_flux_W_m2": 45930032.79539389,
+    "leak_power_W": 577173814.4365909,
+    "leak_lifetime_s": 4.447521269308694e-06,
+    "wall_cooling_feasible": false
+   },
+   "T=3e+04|R=1e+00|eps=1e-05": {
+    "p_Pa": 204.2747977575602,
+    "tension_N_m": 102.1373988787801,
+    "stress_1cm_Pa": 10213.73988787801,
+    "E_rad_J": 2566.9928157947675,
+    "absorbed_flux_W_m2": 459300.327953939,
+    "leak_power_W": 5771738.1443659095,
+    "leak_lifetime_s": 0.0004447521269308694,
+    "wall_cooling_feasible": true
+   },
+   "T=3e+04|R=1e+02|eps=1e-03": {
+    "p_Pa": 204.2747977575602,
+    "tension_N_m": 10213.73988787801,
+    "stress_1cm_Pa": 1021373.9887878009,
+    "E_rad_J": 2566992815.7947674,
+    "absorbed_flux_W_m2": 45930032.79539389,
+    "leak_power_W": 5771738144365.909,
+    "leak_lifetime_s": 0.0004447521269308694,
+    "wall_cooling_feasible": false
+   },
+   "T=3e+04|R=1e+02|eps=1e-05": {
+    "p_Pa": 204.2747977575602,
+    "tension_N_m": 10213.73988787801,
+    "stress_1cm_Pa": 1021373.9887878009,
+    "E_rad_J": 2566992815.7947674,
+    "absorbed_flux_W_m2": 459300.327953939,
+    "leak_power_W": 57717381443.659096,
+    "leak_lifetime_s": 0.044475212693086935,
+    "wall_cooling_feasible": true
+   },
+   "T=3e+04|R=1e+04|eps=1e-03": {
+    "p_Pa": 204.2747977575602,
+    "tension_N_m": 1021373.988787801,
+    "stress_1cm_Pa": 102137398.8787801,
+    "E_rad_J": 2566992815794767.5,
+    "absorbed_flux_W_m2": 45930032.79539389,
+    "leak_power_W": 5.771738144365909e+16,
+    "leak_lifetime_s": 0.044475212693086935,
+    "wall_cooling_feasible": false
+   },
+   "T=3e+04|R=1e+04|eps=1e-05": {
+    "p_Pa": 204.2747977575602,
+    "tension_N_m": 1021373.988787801,
+    "stress_1cm_Pa": 102137398.8787801,
+    "E_rad_J": 2566992815794767.5,
+    "absorbed_flux_W_m2": 459300.327953939,
+    "leak_power_W": 577173814436591.0,
+    "leak_lifetime_s": 4.447521269308694,
+    "wall_cooling_feasible": true
+   },
+   "T=1e+05|R=1e+00|eps=1e-03": {
+    "p_Pa": 25219.110834266692,
+    "tension_N_m": 12609.555417133346,
+    "stress_1cm_Pa": 1260955.5417133346,
+    "E_rad_J": 316912.69330799597,
+    "absorbed_flux_W_m2": 5670374419.184431,
+    "leak_power_W": 71256026473.6532,
+    "leak_lifetime_s": 4.447521269308694e-06,
+    "wall_cooling_feasible": false
+   },
+   "T=1e+05|R=1e+00|eps=1e-05": {
+    "p_Pa": 25219.110834266692,
+    "tension_N_m": 12609.555417133346,
+    "stress_1cm_Pa": 1260955.5417133346,
+    "E_rad_J": 316912.69330799597,
+    "absorbed_flux_W_m2": 56703744.19184432,
+    "leak_power_W": 712560264.7365321,
+    "leak_lifetime_s": 0.0004447521269308694,
+    "wall_cooling_feasible": false
+   },
+   "T=1e+05|R=1e+02|eps=1e-03": {
+    "p_Pa": 25219.110834266692,
+    "tension_N_m": 1260955.5417133346,
+    "stress_1cm_Pa": 126095554.17133346,
+    "E_rad_J": 316912693307.996,
+    "absorbed_flux_W_m2": 5670374419.184431,
+    "leak_power_W": 712560264736532.0,
+    "leak_lifetime_s": 0.0004447521269308694,
+    "wall_cooling_feasible": false
+   },
+   "T=1e+05|R=1e+02|eps=1e-05": {
+    "p_Pa": 25219.110834266692,
+    "tension_N_m": 1260955.5417133346,
+    "stress_1cm_Pa": 126095554.17133346,
+    "E_rad_J": 316912693307.996,
+    "absorbed_flux_W_m2": 56703744.19184432,
+    "leak_power_W": 7125602647365.321,
+    "leak_lifetime_s": 0.044475212693086935,
+    "wall_cooling_feasible": false
+   },
+   "T=1e+05|R=1e+04|eps=1e-03": {
+    "p_Pa": 25219.110834266692,
+    "tension_N_m": 126095554.17133346,
+    "stress_1cm_Pa": 12609555417.133347,
+    "E_rad_J": 3.1691269330799597e+17,
+    "absorbed_flux_W_m2": 5670374419.184431,
+    "leak_power_W": 7.12560264736532e+18,
+    "leak_lifetime_s": 0.044475212693086935,
+    "wall_cooling_feasible": false
+   },
+   "T=1e+05|R=1e+04|eps=1e-05": {
+    "p_Pa": 25219.110834266692,
+    "tension_N_m": 126095554.17133346,
+    "stress_1cm_Pa": 12609555417.133347,
+    "E_rad_J": 3.1691269330799597e+17,
+    "absorbed_flux_W_m2": 56703744.19184432,
+    "leak_power_W": 7.125602647365321e+16,
+    "leak_lifetime_s": 4.447521269308694,
+    "wall_cooling_feasible": false
+   }
+  },
+  "T_max_cooling_limited_K": {
+   "1e-03": 20492.600132210035,
+   "1e-05": 64803.29159685137
+  },
+  "p_at_T_max_Pa": {
+   "1e-03": 44.47521269308694,
+   "1e-05": 4447.521269308693
+  }
+ },
+ "A4_gravitating_scale": [
+  {
+   "T_K": 10000.0,
+   "x": 0.01,
+   "R_m": 3.9995675074549555e+19,
+   "R_ly": 4227.559807894718,
+   "zero_tension_compactness": 0.0562139550228834
+  },
+  {
+   "T_K": 10000.0,
+   "x": 0.1,
+   "R_m": 3.9995675074549554e+20,
+   "R_ly": 42275.59807894717,
+   "zero_tension_compactness": 0.4219576244205023
+  },
+  {
+   "T_K": 10000.0,
+   "x": 0.3,
+   "R_m": 1.1998702522364865e+21,
+   "R_ly": 126826.79423684151,
+   "zero_tension_compactness": 0.6821511939190897
+  },
+  {
+   "T_K": 10000.0,
+   "x": 1.0,
+   "R_m": 3.999567507454955e+21,
+   "R_ly": 422755.9807894717,
+   "zero_tension_compactness": 0.6560775314651974
+  },
+  {
+   "T_K": 10000.0,
+   "x": 2.0,
+   "R_m": 7.99913501490991e+21,
+   "R_ly": 845511.9615789434,
+   "zero_tension_compactness": 0.6246181603200246
+  },
+  {
+   "T_K": 100000.0,
+   "x": 0.01,
+   "R_m": 3.999567507454955e+17,
+   "R_ly": 42.27559807894717,
+   "zero_tension_compactness": 0.0562139550228834
+  },
+  {
+   "T_K": 100000.0,
+   "x": 0.1,
+   "R_m": 3.999567507454955e+18,
+   "R_ly": 422.7559807894717,
+   "zero_tension_compactness": 0.4219576244205023
+  },
+  {
+   "T_K": 100000.0,
+   "x": 0.3,
+   "R_m": 1.1998702522364865e+19,
+   "R_ly": 1268.267942368415,
+   "zero_tension_compactness": 0.6821511939190897
+  },
+  {
+   "T_K": 100000.0,
+   "x": 1.0,
+   "R_m": 3.999567507454955e+19,
+   "R_ly": 4227.559807894717,
+   "zero_tension_compactness": 0.6560775314651974
+  },
+  {
+   "T_K": 100000.0,
+   "x": 2.0,
+   "R_m": 7.99913501490991e+19,
+   "R_ly": 8455.119615789434,
+   "zero_tension_compactness": 0.6246181603200246
+  },
+  {
+   "T_K": 10000000.0,
+   "x": 0.01,
+   "R_m": 39995675074549.55,
+   "R_ly": 0.004227559807894717,
+   "zero_tension_compactness": 0.0562139550228834
+  },
+  {
+   "T_K": 10000000.0,
+   "x": 0.1,
+   "R_m": 399956750745495.5,
+   "R_ly": 0.04227559807894717,
+   "zero_tension_compactness": 0.4219576244205023
+  },
+  {
+   "T_K": 10000000.0,
+   "x": 0.3,
+   "R_m": 1199870252236486.2,
+   "R_ly": 0.12682679423684148,
+   "zero_tension_compactness": 0.6821511939190897
+  },
+  {
+   "T_K": 10000000.0,
+   "x": 1.0,
+   "R_m": 3999567507454954.5,
+   "R_ly": 0.42275598078947163,
+   "zero_tension_compactness": 0.6560775314651974
+  },
+  {
+   "T_K": 10000000.0,
+   "x": 2.0,
+   "R_m": 7999135014909909.0,
+   "R_ly": 0.8455119615789433,
+   "zero_tension_compactness": 0.6246181603200246
+  }
+ ],
+ "A4_membrane_compactness_0p01": [
+  {
+   "T_K": 10000.0,
+   "R_m": 1.0843383595682285e+20,
+   "tension_N_m": 1.3521450919249997e+20,
+   "compactness": 0.00914561667984437
+  },
+  {
+   "T_K": 100000.0,
+   "R_m": 1.0843383595682285e+18,
+   "tension_N_m": 1.3521450919249995e+22,
+   "compactness": 0.00914561667984437
+  },
+  {
+   "T_K": 10000000.0,
+   "R_m": 108433835956822.83,
+   "tension_N_m": 1.3521450919249995e+26,
+   "compactness": 0.00914561667984437
+  }
+ ],
+ "A4_class": "conventional only as a weak (\u2264 kPa) radiation-pressure vessel with active wall cooling; gravitating radiation shells need light-year scales and are speculative",
+ "feasibility": [
+  {
+   "arch": "1 planetary heat rejection",
+   "requirement": "albedo offset \u2248 5.7e-6 per TW (no feedbacks)",
+   "cls": "conventional"
+  },
+  {
+   "arch": "2 directional orbital radiators",
+   "requirement": "two-sided area per TW: 9.8 km\u00b2 at 1000 K, 1210 km\u00b2 at 300 K; one-sided doubles it and gives 3.3 kN/TW thrust",
+   "cls": "conventional"
+  },
+  {
+   "arch": "3 black-hole horizon capture",
+   "requirement": "M \u2265 4.5e22 kg for T_H < T_cmb; source \u2265 T_min by radiance limit; a black hole",
+   "cls": "speculative gravitational"
+  },
+  {
+   "arch": "4 radiation-supported shell",
+   "requirement": "T \u2264 6.5e+04 K at \u03b5 = 1e-5 (wall cooling 1e7 W/m\u00b2) \u21d2 p \u2264 4.4e+03 Pa; a membrane shell with 2M/R \u2248 0.01 at 1e5 K has R \u2248 115 ly",
+   "cls": "speculative (gravitating); conventional only as weak vessel"
+  }
+ ],
+ "wall_s": 0.0011849403381347656
+}
