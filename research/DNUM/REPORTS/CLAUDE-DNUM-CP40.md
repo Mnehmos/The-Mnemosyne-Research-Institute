@@ -26,7 +26,7 @@
 | Does the symmetric-sector conclusion survive beyond it? | **Yes (H40-6 T).** Exact Aut(G₀)-invariant dynamics in ring8, cube, ring9 and ring10: short-time slopes equal 2k to 1e-5. Protection is absent in all four (e.g. ring10 P̄_disc = 0.33 vs P_mc = 0.37). |
 | Can expansion cycles do work? | **Driven work only (H40-7 T).** With a prescribed metric, the energy balance closes to 1.6e-9; conformal and adiabatic controls give zero. W_load > 0 for every load, peaking near parametric resonance (P ≈ 3). **The source is the prescribed metric: not autonomous energy; back-reaction not modelled.** |
 | What do the four radiative architectures need? | Planetary rejection: albedo offset ≈ 5.7e-6 per TW (conventional). Orbital radiators: 9.8 km²/TW at 1000 K, 1210 km²/TW at 300 K (conventional). Black-hole capture: M ≥ 4.5e22 kg just to be colder than the CMB (speculative). Radiation shell: ≤ 4.4 kPa with wall cooling. A gravitating shell needs light-year radii (speculative). See `REPORTS/CLAUDE-DNUM-CP40_engineering_requirements.md`. |
-| Do the protections combine? | <!-- E301_KISS --> |
+| Do the protections combine? | **No (H40-9 F).** In a 2×2×2 factorial (48 paired runs, N = 64, 4.1e5 proposals), no run formed a lattice. The geometric factor (k_s, ξ = 1) *doubles* the final E_loc/N (1.01–1.11 vs 0.42–0.48) because it cuts acceptance 2–10×: it slows annealing rather than protecting. Cooling and cycling have no significant effect. Every graph stayed connected; spectral dimension 1.47–1.51 and Spearman ρ ≤ 0.2 in every cell, i.e. no metric order emerged. |
 | Is there a cosmogenesis architecture? | **No (H40-0 stands).** <!-- H40_0_KISS --> |
 
 ## Headline
@@ -77,8 +77,8 @@
 | E299c | W_load > 0 for γ > 0 | **T** | runaway 7–22 of 120 per arm |
 | H40-7 | | **T** (driven) | |
 | E300 | checks (p(T), a = 4σ/c, T_H) | **T** | p(300 K) 2.04e-6 Pa (principal 2e-6, 1 s.f.) |
-| E301 | integration | <!-- E301_V --> | <!-- E301_NUM --> |
-| H40-9 | | <!-- H40_9 --> | |
+| E301 | integration | **F** | G+T+C 1.07 ± 0.04 vs G-only 1.07, T-only 0.43, C-only 0.42 (paired diffs +0.005, −0.64, −0.64); 0/48 formed |
+| H40-9 | | **F** | |
 
 ### Distinguishing the five geometry properties (PRS32 requirement)
 
@@ -91,7 +91,7 @@
 | E294 long ξ = 1, 200N | connected | 0.59, 0.79 | 2.16 | 1.5 | 256 moves; order 0.23 |
 | E294e energy + k_s | connected | 1.0 | 1.97 | 1.0 | persists by arrest (0 moves) |
 | E293 anneal | <!-- E293_GEO --> | | | | |
-| E301 best cell | <!-- E301_GEO --> | | | | |
+| E301 G+T+C cell | connected (1.0) | Spearman 0.11 (no memory of start) | 1.47 | — | E/N 1.07, square order 0.51; 0/6 formed | | | | | |
 
 These properties separate cleanly. Connectivity survived everywhere in E294, while metric structure was lost under uniform switching. Spectral dimension rose under uniform switching (shortcuts) and stayed ≈ 2 only when moves stopped.
 
@@ -134,7 +134,7 @@ These properties separate cleanly. Connectivity survived everywhere in E294, whi
 | H40-6 | E284 conclusions hold beyond the symmetric sector | **T** |
 | H40-7 | Prescribed cycles deliver net work with closed balance | **T** (driven) |
 | H40-8 | — | not registered (PRS32 lists none; C40 §6) |
-| H40-9 | Combined protections beat each alone | <!-- H40_9 --> |
+| H40-9 | Combined protections beat each alone | **F** |
 
 ## Proposed subsequent experiments (CP41, for the principal's decision)
 
@@ -155,7 +155,7 @@ These properties separate cleanly. Connectivity survived everywhere in E294, whi
 | E298 | see log |
 | E299 | 801 s |
 | E300 | < 1 s |
-<!-- E301_TIME -->
+| E301 (48 runs) | 9399 s |
 
 ## Literature status
 
