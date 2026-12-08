@@ -18,7 +18,7 @@
 
 | Question | Answer (tested models only) |
 |---|---|
-| Why does the relational model not form a lattice: glass or thermodynamics? | **Thermodynamics, at least in part, and exactly.** The E_loc = 0 states are disjoint unions of square-tiled tori and Klein bottles. The exact census (N ≤ 144) shows a *single* lattice is a minority of zero-energy states at N ≥ 64: P₁(64) = 0.43, P₁(144) = 0.06. So H40-1 (purely kinetic) is **F** regardless of sampling. <!-- E293_SAMPLING_KISS --> |
+| Why does the relational model not form a lattice: glass or thermodynamics? | **Thermodynamics, at least in part, and exactly.** The E_loc = 0 states are disjoint unions of square-tiled tori and Klein bottles. The exact census (N ≤ 144) shows a *single* lattice is a minority of zero-energy states at N ≥ 64: P₁(64) = 0.43, P₁(144) = 0.06. So H40-1 (purely kinetic) is **F** regardless of sampling. It is *also* kinetically hindered. Parallel tempering finds the zero-energy torus at N = 30 (2/2) but not at N = 50 or 64 (best E/N 0.12–0.47). Slow anneals at N = 64 end at 0.34–0.53. A heated 8×8 torus holds E = 0 to T = 1.52 and melts by 1.91, but cooling back ends glassy (E/N 0.88–1.09). The registered "kinetic" verdict is still **F**, because tempering reached 0.12 N, under the registered 0.3 N floor. |
 | Can a reversible, intrinsic distance kernel protect metric structure? | **It slows collapse without changing the ensemble: by freezing, not by protection.** The symmetric kernel exp(−(ℓ_f + ℓ_r)/2ξ) satisfies detailed balance (residual ≤ 1e-16), so the equilibrium ensemble is unchanged (H40-2 **T**). Metric preservation on the 32×32 torus at ξ = 0.5 comes with only 1–4 accepted moves in 20N proposals. At ξ = 1, ⟨d⟩ is still preserved at 0.92 after 20N, but has fallen to 0.59 after 200N. The relaxation gap shrinks by 10⁻⁷–10⁻³: delay, not prevention. The naive one-way kernel is *driven* and fragments (P_conn 1e-8 at ξ = 0.5). Without a span cap the state space is reducible, so formation is *forbidden* by construction. |
 | Does a pinned composite wall give the two-sided recoil? | **No (H40-3 F).** The plateau width only falls logarithmically with the pin (≈ a − 0.40 ln κ); width 12 would need κ ≈ 1e-12. A post-hoc, more strongly pinned wall (κ = 0.1, width 1.56) reverses 9/12 above band but only 3 below. |
 | Is a self-consistent GR radiation shell stable? | **Yes, for the idealised membrane (H40-4 T).** Static TOV radiation interiors matched by Israel junctions to Schwarzschild: radially stable equilibria up to 2M/R = 0.51, confirmed by two methods (13 rows). Flat limit to 1e-4. The rigid-box turning point is 2M/R = 0.4926 (consistent with the *recalled* SWZ-line value ≈ 0.49). The membrane obeys WEC and DEC, saturates NEC, violates SEC. Leakage shrinks the shell and lowers compactness, so **no horizon forms** in this family. |
@@ -27,11 +27,11 @@
 | Can expansion cycles do work? | **Driven work only (H40-7 T).** With a prescribed metric, the energy balance closes to 1.6e-9; conformal and adiabatic controls give zero. W_load > 0 for every load, peaking near parametric resonance (P ≈ 3). **The source is the prescribed metric: not autonomous energy; back-reaction not modelled.** |
 | What do the four radiative architectures need? | Planetary rejection: albedo offset ≈ 5.7e-6 per TW (conventional). Orbital radiators: 9.8 km²/TW at 1000 K, 1210 km²/TW at 300 K (conventional). Black-hole capture: M ≥ 4.5e22 kg just to be colder than the CMB (speculative). Radiation shell: ≤ 4.4 kPa with wall cooling. A gravitating shell needs light-year radii (speculative). See `REPORTS/CLAUDE-DNUM-CP40_engineering_requirements.md`. |
 | Do the protections combine? | **No (H40-9 F).** In a 2×2×2 factorial (48 paired runs, N = 64, 4.1e5 proposals), no run formed a lattice. The geometric factor (k_s, ξ = 1) *doubles* the final E_loc/N (1.01–1.11 vs 0.42–0.48) because it cuts acceptance 2–10×: it slows annealing rather than protecting. Cooling and cycling have no significant effect. Every graph stayed connected; spectral dimension 1.47–1.51 and Spearman ρ ≤ 0.2 in every cell, i.e. no metric order emerged. |
-| Is there a cosmogenesis architecture? | **No (H40-0 stands).** <!-- H40_0_KISS --> |
+| Is there a cosmogenesis architecture? | **No (H40-0 stands).** The only lattice formed in CP40 is at N = 30 by parallel tempering, where formation is thermodynamically easy and the system is tiny. Persistence and metric preservation came only from frozen dynamics (E294, E301). The E296 shell persists as an idealised membrane; it is not formed. No row reaches formation + persistence + locality without imposition. |
 
 ## Headline
 
-**1. The relational lattice is thermodynamically outnumbered.** E_loc is additive over components. Its zero-energy states are therefore all disjoint unions of flat square-tiled surfaces (tori from HNF lattice quotients, plus axis-aligned Klein bottles). The census counts them with automorphism weights 1/|Aut|, cross-checked against explicit automorphism counts to 2.8e-16. A single surface is the majority only for N ≲ 60. This is an exact, model-specific statement. It does not depend on sampling, and it settles the thermodynamic half of PRS32's question. <!-- E293_SAMPLING_HEADLINE -->
+**1. The relational lattice is thermodynamically outnumbered.** E_loc is additive over components. Its zero-energy states are therefore all disjoint unions of flat square-tiled surfaces (tori from HNF lattice quotients, plus axis-aligned Klein bottles). The census counts them with automorphism weights 1/|Aut|, cross-checked against explicit automorphism counts to 2.8e-16. A single surface is the majority only for N ≲ 60. This is an exact, model-specific statement. It does not depend on sampling, and it settles the thermodynamic half of PRS32's question. Sampling adds the kinetic half. At N = 50 the lattice is the thermodynamic majority (P₁ = 0.67), yet 1.8e6 tempering proposals do not reach it. Strong hysteresis separates a melting torus from a glassy cooled state. Both obstacles act, and they act in different size ranges: kinetics already at N = 50, counting from N ≈ 60. Every low-energy state sampled was a single component; fragmentation into unions was never observed, so the census minority is not what blocks the samplers at these sizes.
 
 **2. Reversible distance suppression is an equilibrium-preserving delay, not a protection.** E294 answers the PRS32 requirement directly. With detailed balance enforced, the stationary distribution is the Boltzmann ensemble for every ξ. The kernel only rescales relaxation times (gap ratios 4e-8 to 0.1). When metric structure survives, accepted moves have stopped. The two alternatives each change the physics:
 - the naive (one-way) kernel is a nonequilibrium drive;
@@ -46,7 +46,7 @@
 | ID | Registered test | Verdict | Key numbers |
 |---|---|---|---|
 | E293a | Exact census of E_loc = 0, P₁(N) | thermodynamic disfavour at 64: **T** | P₁ = 0.668 (50), 0.433 (64), 0.154 (100), 0.063 (144); formula vs explicit max rel 2.8e-16 |
-| E293 kinetic | no E = 0 at N ∈ {50, 64}; E_best/N > 0.3; hysteresis | <!-- E293_KIN --> | <!-- E293_KIN_NUM --> |
+| E293 kinetic | no E = 0 at N ∈ {50, 64}; E_best/N > 0.3; hysteresis | **F** (2 of 3 legs) | no E = 0 at N ∈ {50, 64} ✓; hysteresis ✓ (melt 1.91, cooled 0.88–1.09); E_best/N > 0.3 ✗ (0.12 at N = 50). N = 30: E = 0 found 2/2 |
 | H40-1 | kinetic AND P₁(64) ≥ 0.5 | **F** (P₁(64) = 0.43) | |
 | E294a | detailed balance of k_s | **T** | residual ≤ 1.2e-16; π_B stationarity ≤ 2.3e-15 |
 | E294b | stationary = Boltzmann, irreducible | **T** with span cap N; uncapped reducible | ring8 92 classes, cubic8 36 |
@@ -90,7 +90,7 @@
 | E294c k_s ξ = 2 | connected | 0.40–0.43, 0.22–0.32 | 3.3–3.6 | 4–6 | 280–337 moves; order 0.12–0.20 |
 | E294 long ξ = 1, 200N | connected | 0.59, 0.79 | 2.16 | 1.5 | 256 moves; order 0.23 |
 | E294e energy + k_s | connected | 1.0 | 1.97 | 1.0 | persists by arrest (0 moves) |
-| E293 anneal | <!-- E293_GEO --> | | | | |
+| E293 anneal | connected (4/4 single component) | n/a (random start) | not measured | not measured | E/N 0.34–0.53; 0/4 formed; ⟨d⟩ 3.6–3.8 | | | | | |
 | E301 G+T+C cell | connected (1.0) | Spearman 0.11 (no memory of start) | 1.47 | — | E/N 1.07, square order 0.51; 0/6 formed |
 
 These properties separate cleanly. Connectivity survived everywhere in E294, while metric structure was lost under uniform switching. Spectral dimension rose under uniform switching (shortcuts) and stayed ≈ 2 only when moves stopped.
@@ -119,13 +119,14 @@ These properties separate cleanly. Connectivity survived everywhere in E294, whi
 - **E295b–d** were run post hoc after E295a failed and are labelled post hoc.
 - **E297 dt sensitivity.** Energy converges at second order, but single-run Δf changes by 0.03 (STATIC) and 0.07 (C200_19) between dt and dt/2. The paired ensemble effect (−0.028) is not shown to be dt-robust. A dt/2 ensemble rerun is proposed.
 - **E299** efficiencies > 1 are transient drain of stored mode energy, not over-unity. Back-reaction is not modelled (registered).
-<!-- E293_E301_DEVIATIONS -->
+- **E293 kinetic floor.** The registered floor E_best > 0.3 N was set from CP39 annealing (0/18 runs below it) and is broken by parallel tempering at N = 50 (0.12 N). The other two legs pass. The verdict is kept as **F**; the kinetic hindrance is reported descriptively. The tempering graphs were not saved. The N = 30 zero-energy states are single surfaces in the census by the classification (46 orientable lattice quotients and 3 Klein classes at n = 30), but the specific graphs were not matched.
+- **E301** ran concurrently with E297 phase 2, so its wall clock is inflated. Seeds, budget and verdict rules were as registered.
 
 ## Hypotheses
 
 | ID | Statement | Verdict |
 |---|---|---|
-| H40-0 | No tested architecture achieves formation, persistence and locality together | <!-- H40_0 --> |
+| H40-0 | No tested architecture achieves formation, persistence and locality together | **Stands** |
 | H40-1 | Formation fails kinetically, not thermodynamically | **F** (thermodynamically disfavoured at N ≥ 64) |
 | H40-2 | Reversible distance switching preserves metric without changing the ensemble | **T** (by slowing; frozen at ξ = 0.5) |
 | H40-3 | Pinned composite wall gives two-sided recoil | **F** |
@@ -152,7 +153,8 @@ These properties separate cleanly. Connectivity survived everywhere in E294, whi
 | Experiment | Wall clock |
 |---|---|
 | E293 census (N ≤ 144) | 135 s |
-<!-- E293_TIMES -->
+| E293 parallel tempering (6 runs) | 2685 s |
+| E293 anneal + hysteresis | 375 s |
 | E294 exact (run 4) | see log |
 | E295 | 328 s |
 | E296 | 61 s |

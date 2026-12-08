@@ -400,7 +400,7 @@ recoil repayment, is not modelled.
 - **OQ-162 (E288)**: pin the composite-wall plateau mode; then an ensemble selection run with reflective walls.
 - **OQ-163 (E289)**: self-consistent Einstein–radiation–shell static solutions and stability (Tolman interior + Israel junction).
 - **OQ-164 (E290)**: separate heating from selection in cycles (heat-matched static control; exact discrete energy).
-- **OQ-160 resolved in part (CP40 E293)**: the E_loc torus is thermodynamically a minority among zero-energy states for N ≥ 64 (exact census). <!-- OQ160_KIN -->
+- **OQ-160 resolved in part (CP40 E293)**: the E_loc torus is thermodynamically a minority among zero-energy states for N ≥ 64 (exact census). Kinetics also hinder it (no E = 0 at N = 50 despite P₁ = 0.67; hysteresis). Open: whether a cluster or loop move (beyond 2-switches) removes the kinetic barrier.
 - **OQ-161 answered for the tested kernel (CP40 E294)**: reversible distance suppression preserves the ensemble and delays collapse; metric survives only where moves stop; no formation.
 - **OQ-162 (CP40 E295)**: pinning by a fourth term fails logarithmically; open: a pin that fixes width without freezing the wall; ensemble selection with reflective walls still not attempted.
 - **OQ-163 answered (CP40 E296)**: radially stable static GR radiation shells exist to 2M/R ≈ 0.51 for an idealised membrane. New **OQ-165**: nonradial stability; a material (not membrane) wall; whether any physical leakage path reaches a horizon.

@@ -65,7 +65,7 @@
 | Exp. | Registered verdict | What it means for PRS32 |
 |---|---|---|
 | E293 census | thermodynamic disfavour at N = 64: **T**; H40-1 **F** | A single lattice is a minority of E_loc = 0 states for N ≥ 64 (P₁ = 0.43 → 0.06 at 144). PRS32's "formation" question has an exact thermodynamic part |
-| E293 sampling | <!-- E293_MEMO --> | |
+| E293 sampling | kinetic **F** (2/3 legs) | No E = 0 at N ≥ 50 and strong hysteresis (melt 1.91; cooled glassy 0.88–1.09), but tempering reached 0.12 N, under the 0.3 N floor. The torus *is* found at N = 30. Formation fails for both reasons, at different sizes |
 | E294 | H40-2 **T**; E294d **F** | Reversibility enforced: the ensemble is unchanged and only the clock changes. Metric preservation = frozen dynamics. Uncapped spans forbid formation (reducible); the naive kernel is a nonequilibrium drive |
 | E295 | H40-3 **F** | The plateau width is not pinned in the registered range |
 | E296 (priority) | H40-4 **T** | Radially stable GR radiation shells exist to 2M/R ≈ 0.51 for an idealised membrane (SEC-violating, NEC-saturating). Leakage leads away from a horizon |
@@ -74,7 +74,7 @@
 | E299 | H40-7 **T** | Positive load work exists, but it is **driven** by the prescribed metric. "Autonomous energy" language is not supported |
 | E300 | checks **T** | Requirements table: two conventional architectures (planetary, orbital); BH sink and gravitating shells speculative |
 | E301 | H40-9 **F** | No combination formed a lattice; the geometric (distance-suppression) factor makes annealing *worse* |
-| Matrix | H40-0 stands | <!-- H40_0_MEMO --> |
+| Matrix | H40-0 stands | Only N = 30 formed (tempering, small and thermodynamically favourable); persistence came only from freezing |
 
 ## 4. Relation to Quantum Graphity (literature: *principal-reported* citation, *recalled* content)
 

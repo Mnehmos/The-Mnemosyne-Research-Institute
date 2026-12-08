@@ -86,3 +86,13 @@ def test_E301_no_integration_geometry_slows_annealing():
     C = d["cells"]; assert sum(c["formed"] for c in C.values()) == 0 and all(c["largest"] == 1.0 for c in C.values())
     assert min(C[k]["mean_E_per_N"] for k in C if k.startswith("G1")) > 2 * max(C[k]["mean_E_per_N"] for k in C if k.startswith("G0"))
     assert all(r["E_per_N"] >= 0 for r in d["runs"]) and len(d["runs"]) == 48
+
+
+def test_E293_sampling_kinetic_verdict_and_hysteresis():
+    d = D("E293_formation.json"); assert d["E293_kinetic"] is False and d["H40_1"] is False
+    pt = d["pt"]; assert all(r["reached_zero"] for r in pt if r["N"] == 30)
+    assert not any(r["reached_zero"] for r in pt if r["N"] in (50, 64)) and min(r["E_best"] / r["N"] for r in pt if r["N"] == 50) < 0.3
+    assert not any(r["formed"] for r in d["anneal"]) and abs(d["E293_melt_T"] - 1.909) < 0.01
+    for h in d["hyst"]:
+        assert all(r["E_per_N"] == 0 for r in h["rows"] if r["phase"] == "heat" and r["T"] < 1.6)
+        assert [r for r in h["rows"] if r["phase"] == "cool"][-1]["E_per_N"] > 0.3

@@ -299,7 +299,7 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E290–E291 | Expansion–contraction cycles; energy/entropy | `CLAUDE/EXPERIMENTS/E290_291_cycles.py` | — | `DATA/E290_291_cycles.json` | complete |
 | E292 | Trilemma matrix | `CLAUDE/EXPERIMENTS/E292_trilemma.py` | — | `DATA/E292_trilemma.json` | complete |
 | T-CP39 | Regression tests E283–E292 | `TESTS/test_cp39_regressions.py` | — | — | 8 pass; full suite 306 pass |
-| E293 | Relational formation: exact E_loc = 0 census; parallel tempering; slow anneal; hysteresis | `CLAUDE/EXPERIMENTS/E293_formation_kinetics.py` | — | `DATA/E293_formation.json` | <!-- E293_STATUS --> |
+| E293 | Relational formation: exact E_loc = 0 census; parallel tempering; slow anneal; hysteresis | `CLAUDE/EXPERIMENTS/E293_formation_kinetics.py` | — | `DATA/E293_formation.json` | complete |
 | E294 | Reversible distance-dependent switching (exact chains, torus, continuum, long, energy) | `CLAUDE/EXPERIMENTS/E294_reversible_distance_kernel.py`, `relational_cp40.py` | — | `DATA/E294_reversible_kernel.json` | complete (run 3 INCOMPLETE kept) |
 | E295 | Pinned composite wall | `CLAUDE/EXPERIMENTS/E295_pinned_wall.py` | — | `DATA/E295_pinned_wall.json` | complete |
 | E296 | GR radiation-filled shell (TOV + Israel) | `CLAUDE/EXPERIMENTS/E296_gr_radiation_shell.py` | — | `DATA/E296_gr_radiation_shell.json` | complete |
@@ -308,4 +308,4 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E299 | Driven work from prescribed cycles | `CLAUDE/EXPERIMENTS/E299_cycle_work.py` | — | `DATA/E299_cycle_work.json` | complete |
 | E300 | Radiative architectures | `CLAUDE/EXPERIMENTS/E300_radiative_architectures.py` | — | `DATA/E300_radiative_architectures.json` | complete |
 | E301 | Integrated protection factorial | `CLAUDE/EXPERIMENTS/E301_integrated_protection.py` | — | `DATA/E301_integrated.json` | complete |
-| T-CP40 | Regression tests E293–E301 | `TESTS/test_cp40_regressions.py` | — | — | <!-- TCP40 --> |
+| T-CP40 | Regression tests E293–E301 | `TESTS/test_cp40_regressions.py` | — | — | 10 pass; full suite 316 pass |
