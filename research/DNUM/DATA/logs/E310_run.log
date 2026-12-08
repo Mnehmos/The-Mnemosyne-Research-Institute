@@ -1,0 +1,14 @@
+{'m': 1000.0, 'd': 5.0, 'A': 0.1, 'omega': 1.0, 'Q': 100.0, 'coupling': 'grav', 'W_act': np.float64(1.0675138529489697e-11), 'dE_load': np.float64(3.2107559395682216e-14), 'dU': np.float64(2.1393897395825812e-14), 'W_load': np.float64(1.0621637087539732e-11), 'resid': np.float64(-1.484154273789065e-20), 'resid_rel': np.float64(1.3902904113976045e-09), 'P_load': 5.708486339985754e-16, 'P_pred_C4': 5.701923902719999e-16, 'ratio_to_C4': 1.0011509163183718}
+{
+ "experiment": "E310",
+ "slope_d": -6.000780352064664,
+ "slope_A": 2.0021765767394863,
+ "E310a_max_resid_rel": 1.0115321757004542e-07,
+ "E310a": false,
+ "E310b": true,
+ "E310c_ratio_1000kg": 18133.063226966726,
+ "E310c_ratio_1kg_analytic": 1.8133071118565784e+16,
+ "H41_6": false,
+ "wall_s": 171.3661744594574
+}
+{'E_rot_J': 2.1376331628211192e+29, 'dissipation_W': 3700000000000.0, 'spin_down_e_folding_s': 5.7773869265435656e+16, 'dLOD_ms_per_century': 2.3532540932800323, 'recalled_observed_tidal_ms_per_century': 2.3, 'rel': 0.023153953600014043, 'note': 'upper bound: all 3.7 TW charged to the spin; part is lunar-orbit work'}

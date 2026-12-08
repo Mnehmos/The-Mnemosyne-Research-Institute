@@ -1,0 +1,25 @@
+{
+ "experiment": "E308",
+ "Planck_luminosity_W": 3.6282549044112803e+52,
+ "E308a": true,
+ "E308b_Pdot": -2.402222917807175e-12,
+ "E308b_rel_vs_recalled": 0.0009262157529896786,
+ "E308b": true,
+ "textbook_beam_W": 2.2676708722307372e-29,
+ "E308c_max_current_W": 2.0047629366188123e-23,
+ "E308c": true,
+ "E308c_max_hypothetical_W": 2.780114026368496e-20,
+ "E308d_max_eta_per_rotation_lab": 1.8282191985222664e-46,
+ "E308e_slope": 4.999999999999997,
+ "E308e": true,
+ "H41_4": true,
+ "wall_s": 0.00919651985168457
+}
+steel_HS|1e+03 L=0.799 w=0.399 rim=714 P=9.145e-30 E=1.062e+08 life=1.161e+37 eta=8.680e-51
+steel_HS|1e+06 L=7.99 w=3.99 rim=714 P=9.145e-26 E=1.062e+11 life=1.161e+36 eta=8.680e-51
+Ti_alloy|1e+03 L=0.967 w=0.483 rim=705 P=5.782e-30 E=1.035e+08 life=1.790e+37 eta=4.593e-51
+Ti_alloy|1e+06 L=9.67 w=4.83 rim=705 P=5.782e-26 E=1.035e+11 life=1.790e+36 eta=4.593e-51
+CF_composite|1e+03 L=1.36 w=0.679 rim=2092 P=2.005e-27 E=9.115e+08 life=4.546e+35 eta=3.821e-49
+CF_composite|1e+06 L=13.6 w=6.79 rim=2092 P=2.005e-23 E=9.115e+11 life=4.546e+34 eta=3.821e-49
+hypothetical_50GPa|1e+03 L=1.22 w=0.61 rim=6742 P=2.780e-24 E=9.470e+09 life=3.406e+33 eta=1.828e-46
+hypothetical_50GPa|1e+06 L=12.2 w=6.1 rim=6742 P=2.780e-20 E=9.470e+12 life=3.406e+32 eta=1.828e-46
