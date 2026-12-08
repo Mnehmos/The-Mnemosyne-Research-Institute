@@ -137,3 +137,5 @@ not be shown in the mobile app. This needs the user's action in the environment 
 | 78 (update) | QGC CP10 source `qgc89_91_verification.py` | CP35 | Still partial (not in the CP37/QGC17 archive) |
 | 81 | PRS24, PRS26, PRS27, PRS28 (PRS28 cited by VO20 E266 "recover PRS28"); CP17 600-run audit cited in PRS28; QGC18 (Gemini QGC154–157, QGC164) | CP38 E266, E270 | **Not received**; nothing reconstructed |
 | 77 (update) | Full texts of L106 | E263–E282 | Not read; hosts unreachable |
+| 81 (update, CP39) | As above, plus PRS10 and PRS14 absent from `PRINCIPAL/`; PRS30 figures and lost inline math | CP39 | **Not received**; no cross-lineage claim made |
+| 77 (update) | Full texts of L107 | E283–E292 | Not read; hosts unreachable |

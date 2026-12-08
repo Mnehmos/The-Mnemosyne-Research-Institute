@@ -394,3 +394,9 @@ recoil repayment, is not modelled.
 - **OQ-157 (E269)**: any common Hamiltonian in which macroscopic separation forms and then persists (none observed at N = 128 under Bg(3)).
 - **OQ-158 (E272)**: quantum/thermal dynamics on higher-valence graphs; does combinatorial protection (k_min ∝ L or N) survive dynamics?
 - **OQ-159 (E280)**: self-consistent expansion (Friedmann back-reaction, thermal bath) with resolution beyond a = 2; small-H non-monotonicity.
+- **OQ-158 narrowed (CP39 E283/E284)**: combinatorial k_min = N^((d−1)/d) proved for tori; small-N exact dynamics show no dynamical protection. Remaining: N ≥ 16 regular-graph dynamics beyond the symmetric sector.
+- **OQ-160 (E287)**: is the E_loc torus kinetically inaccessible (glass) or entropically disfavoured against fragmented zero-energy unions?
+- **OQ-161 (E286)**: an intrinsic (graph-distance) length-dependent switch rate — does it give formation, connectivity and a sharp long-wavelength spectrum together?
+- **OQ-162 (E288)**: pin the composite-wall plateau mode; then an ensemble selection run with reflective walls.
+- **OQ-163 (E289)**: self-consistent Einstein–radiation–shell static solutions and stability (Tolman interior + Israel junction).
+- **OQ-164 (E290)**: separate heating from selection in cycles (heat-matched static control; exact discrete energy).

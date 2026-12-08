@@ -290,3 +290,12 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E280 | Expansion and selection (+ post-hoc window) | `CLAUDE/EXPERIMENTS/E280_expansion_selection.py`, `E280_posthoc_window.py` | — | `DATA/E280_expansion_selection.json`, `DATA/E280_posthoc_window.json` | complete (monotone and conservation F kept) |
 | E281–E282 | Collective matrix; publication audit | `CLAUDE/EXPERIMENTS/E281_282_matrix_publication.py` | — | `DATA/E281_282_matrix_publication.json` | complete |
 | T-CP38 | Regression tests E263–E282 | `TESTS/test_cp38_regressions.py` | — | — | 17 pass; full suite 298 pass |
+| E283 | Torus fragmentation bounds | `CLAUDE/EXPERIMENTS/E283_torus_bounds.py` | — | `DATA/E283_torus_bounds.json` | complete |
+| E284 | Quantum/classical dynamical fragmentation | `CLAUDE/EXPERIMENTS/E284_dynamical_fragmentation.py`, `graph_tools_cp39.py` | — | `DATA/E284_dynamical_fragmentation.json`, `DATA/E284_markov.json` | complete |
+| E285 | Matter-coupled cycle geometry | `CLAUDE/EXPERIMENTS/E285_matter_geometry.py` | — | `DATA/E285_matter_geometry.json` | complete |
+| E286–E287 | Shortcut suppression; relational locality | `CLAUDE/EXPERIMENTS/E286_287_locality.py` | — | `DATA/E286_287_locality.json` | complete |
+| E288 | Independent recoil-reversal reproduction (+ post-hoc convention check) | `CLAUDE/EXPERIMENTS/E288_recoil_independent.py`, `E288_posthoc_convention.py` | — | `DATA/E288_recoil_independent.json`, `DATA/E288_posthoc_convention.json` | complete |
+| E289 | Radiation-supported shells | `CLAUDE/EXPERIMENTS/E289_radiation_shell.py` | — | `DATA/E289_radiation_shell.json` | complete |
+| E290–E291 | Expansion–contraction cycles; energy/entropy | `CLAUDE/EXPERIMENTS/E290_291_cycles.py` | — | `DATA/E290_291_cycles.json` | complete |
+| E292 | Trilemma matrix | `CLAUDE/EXPERIMENTS/E292_trilemma.py` | — | `DATA/E292_trilemma.json` | complete |
+| T-CP39 | Regression tests E283–E292 | `TESTS/test_cp39_regressions.py` | — | — | 8 pass; full suite 306 pass |
