@@ -1,0 +1,86 @@
+{
+ "experiment": "E346",
+ "rows": [
+  {
+   "quantity": "R_max_ohm",
+   "claude": 10.43,
+   "principal": 10.43,
+   "ratio": 1.0
+  },
+  {
+   "quantity": "A_mm2",
+   "claude": 27.037392138063282,
+   "principal": 27.0,
+   "ratio": 1.0013848940023438
+  },
+  {
+   "quantity": "m_Al_kg",
+   "claude": 730.0095877277087,
+   "principal": 730.0,
+   "ratio": 1.0000131338735736
+  },
+  {
+   "quantity": "solar_area_m2",
+   "claude": 690.7352436933628,
+   "principal": 691.0,
+   "ratio": 0.9996168504969071
+  },
+  {
+   "quantity": "fleet_installed_MW",
+   "claude": 1.043,
+   "principal": 1.04,
+   "ratio": 1.0028846153846154
+  },
+  {
+   "quantity": "fleet_usable_kW",
+   "claude": 730.1,
+   "principal": 730.1,
+   "ratio": 1.0
+  },
+  {
+   "quantity": "fleet_annual_GWh",
+   "claude": 4.4800396199999994,
+   "principal": 4.48,
+   "ratio": 1.0000088437499999
+  },
+  {
+   "quantity": "fleet_life_GWh",
+   "claude": 22.400198099999997,
+   "principal": 22.4,
+   "ratio": 1.0000088437499999
+  },
+  {
+   "quantity": "P_el_kW (E343-PH, i=2)",
+   "claude": 10.426769407364983,
+   "principal": 10.431,
+   "ratio": 0.99959442118349
+  },
+  {
+   "quantity": "P_spin_kW",
+   "claude": 13.607473805668015,
+   "principal": 13.611,
+   "ratio": 0.9997409305464708
+  },
+  {
+   "quantity": "P_Io_kW",
+   "claude": 3.1805446226205225,
+   "principal": 3.18,
+   "ratio": 1.000171264975007
+  },
+  {
+   "quantity": "theta_star_deg",
+   "claude": 23.55248358655424,
+   "principal": 23.549,
+   "ratio": 1.0001479292774318
+  },
+  {
+   "quantity": "E_5yr_MWh",
+   "claude": 457.0064871556439,
+   "principal": 457.15,
+   "ratio": 0.9996860705581186
+  }
+ ],
+ "H44_A": true,
+ "note": "PRS43 'usable operating power' 730.1 kW applies the 70 % loss factor only (power while operating); the annual 4.48 GWh applies both duty and loss (time-average 511 kW). Consistent once labelled.",
+ "time_average_fleet_kW": 511.07
+}

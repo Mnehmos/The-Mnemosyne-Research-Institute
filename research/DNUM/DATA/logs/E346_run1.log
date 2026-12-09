@@ -1,0 +1,14 @@
+R_max_ohm                           10.43      10.43 1.0000
+A_mm2                              27.037         27 1.0014
+m_Al_kg                            730.01        730 1.0000
+solar_area_m2                      690.74        691 0.9996
+fleet_installed_MW                  1.043       1.04 1.0029
+fleet_usable_kW                     730.1      730.1 1.0000
+fleet_annual_GWh                     4.48       4.48 1.0000
+fleet_life_GWh                       22.4       22.4 1.0000
+P_el_kW (E343-PH, i=2)             10.427     10.431 0.9996
+P_spin_kW                          13.607     13.611 0.9997
+P_Io_kW                            3.1805       3.18 1.0002
+theta_star_deg                     23.552     23.549 1.0001
+E_5yr_MWh                          457.01     457.15 0.9997
+H44-A True

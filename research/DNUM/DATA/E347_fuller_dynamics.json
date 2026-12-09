@@ -1,0 +1,39 @@
+{
+ "experiment": "E347",
+ "J2": 0.014696,
+ "J4": -0.000587,
+ "n_Io": 4.111481659478392e-05,
+ "kappa_Io": 4.108870077932458e-05,
+ "n_Io_CR3BP": 4.110274609061407e-05,
+ "runs": [
+  {
+   "acc": 0.0001835,
+   "theta_star_CR3BP_deg": 23.55248358655424,
+   "survived_5yr": false,
+   "t_end_day": 1826.25,
+   "impact": false,
+   "lam_min_deg": 10.954086454197055,
+   "lam_max_deg": 53.533779921669364,
+   "lam_late_mean_deg": 26.78955697802569,
+   "max_dr_over_a": 0.18715955834069253,
+   "P_el_late_kW": 10.413350531226397,
+   "Eel_MWh_per_t": 456.68446524512416
+  },
+  {
+   "acc": 0.0005,
+   "theta_star_CR3BP_deg": 14.688007821340122,
+   "survived_5yr": false,
+   "t_end_day": 1826.25,
+   "impact": false,
+   "lam_min_deg": -179.9926077620319,
+   "lam_max_deg": 179.96040417110314,
+   "lam_late_mean_deg": -1.539076369761413,
+   "max_dr_over_a": 11.82989134746088,
+   "P_el_late_kW": 2.5399992536036713,
+   "Eel_MWh_per_t": 689.6636510112829
+  }
+ ],
+ "E347a": false,
+ "E347b": false,
+ "H44_1": false
+}
