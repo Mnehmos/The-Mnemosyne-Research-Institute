@@ -1,0 +1,189 @@
+{
+ "experiment": "E325",
+ "tidal_base": {
+  "torque_Nm": 5.266468463163039e+16,
+  "recession_cm_per_yr": 4.473090879602501,
+  "dLOD_ms_per_century": 2.442531364786078,
+  "power_to_orbit_W": 140369841707.9762,
+  "dissipated_W": 3700000000000.0005,
+  "spin_power_W": 3840369841707.9766
+ },
+ "E325a": true,
+ "extraction": {
+  "Px=1e+11W": {
+   "torque_Nm": 5.408805448653932e+16,
+   "recession_cm_per_yr": 4.593985227699866,
+   "dLOD_ms_per_century": 2.5085457259965125,
+   "power_to_orbit_W": 144163621213.59717,
+   "dissipated_W": 3800000000000.0,
+   "spin_power_W": 3944163621213.597,
+   "scale": 1.027027027027027,
+   "extra_dLOD_after_1e4yr_ms": 6.601436121043447,
+   "extra_recession_after_1e4yr_m": 12.089434809736499
+  },
+  "Px=1e+12W": {
+   "torque_Nm": 6.689838318071968e+16,
+   "recession_cm_per_yr": 5.68203436057615,
+   "dLOD_ms_per_century": 3.102674976890423,
+   "power_to_orbit_W": 178307636764.18597,
+   "dissipated_W": 4700000000000.0,
+   "spin_power_W": 4878307636764.186,
+   "scale": 1.2702702702702702,
+   "extra_dLOD_after_1e4yr_ms": 66.01436121043452,
+   "extra_recession_after_1e4yr_m": 120.89434809736491
+  },
+  "Px=1e+13W": {
+   "torque_Nm": 1.9500167012252333e+17,
+   "recession_cm_per_yr": 16.56252568933899,
+   "dLOD_ms_per_century": 9.043967485829533,
+   "power_to_orbit_W": 519747792270.074,
+   "dissipated_W": 13700000000000.0,
+   "spin_power_W": 14219747792270.074,
+   "scale": 3.7027027027027026,
+   "extra_dLOD_after_1e4yr_ms": 660.1436121043456,
+   "extra_recession_after_1e4yr_m": 1208.9434809736488
+  }
+ },
+ "E325b": true,
+ "jovian_EDT": {
+  "v_corotation_kms": 74.15594499999999,
+  "v_kepler_kms": 17.33261290791995,
+  "E_V_per_km": 104.27081438896688,
+  "P_10km_10A_W": 10427.08143889669,
+  "note": "current assumed \u2264 10 A (plasma collection order, recalled); the drag torque spins the tether up, so the energy comes from Jupiter's rotation"
+ },
+ "E325d": true,
+ "reservoirs": [
+  {
+   "reservoir": "Earth rotation",
+   "E_rec_J": 2.1376331628211192e+29,
+   "P_nat_W": 3700000000000.0,
+   "P_acc_W": 1000000000000.0,
+   "coupling": "ocean tides \u2192 barrages / tidal stream (exploitable order 0.1\u20131 TW, recalled)",
+   "cls": "practical-now",
+   "change": "each extra TW adds (P/3.7 TW) \u00d7 2.4 ms/century to the LOD rate and recession (E325b)",
+   "tau_yr_at_P_acc": 6773750737.765608
+  },
+  {
+   "reservoir": "Lunar orbit (binding)",
+   "E_rec_J": -3.8067419186540317e+28,
+   "P_nat_W": 140369841707.9762,
+   "P_acc_W": 0.0,
+   "coupling": "none as a power source (it receives tidal energy); usable as a flyby momentum bank (E320f)",
+   "cls": "inaccessible",
+   "change": "lowering the Moon reverses the tidal flow",
+   "tau_yr_at_P_acc": null
+  },
+  {
+   "reservoir": "Earth heliocentric orbit",
+   "E_rec_J": 2.649208040023953e+33,
+   "P_nat_W": 0.0,
+   "P_acc_W": 7200000000.0,
+   "coupling": "gravity assists: 1e9 kg/yr \u00d7 2.3e8 J/kg (E320) delivered as craft kinetic energy",
+   "cls": "practical-now (transport)",
+   "change": "fraction 8.6e-23 per tonne (E320c); balanced traffic: zero",
+   "tau_yr_at_P_acc": 1.1659491251376464e+16
+  },
+  {
+   "reservoir": "Hydrological cycle in Earth's gravity",
+   "E_rec_J": NaN,
+   "P_nat_W": 10000000000000.0,
+   "P_acc_W": 500000000000.0,
+   "coupling": "hydropower (solar-driven; recalled \u2248 0.5 TW average electric)",
+   "cls": "practical-now",
+   "change": "none on the gravitational source",
+   "tau_yr_at_P_acc": null
+  },
+  {
+   "reservoir": "Jupiter rotation",
+   "E_rec_J": 3.6433882055686745e+34,
+   "P_nat_W": 100000000000000.0,
+   "P_acc_W": 10427.08143889669,
+   "coupling": "EDT in the corotating magnetosphere at Io (per 10 km tether, current-limited)",
+   "cls": "engineering-conceivable",
+   "change": "\u03c4 = E/P per tether \u2248 1.1e+23 yr",
+   "tau_yr_at_P_acc": 1.1072322209739423e+23
+  },
+  {
+   "reservoir": "Jupiter heliocentric orbit",
+   "E_rec_J": 1.6179388653275353e+35,
+   "P_nat_W": 0.0,
+   "P_acc_W": 7200000000.0,
+   "coupling": "gravity assists (traffic-limited, as Earth)",
+   "cls": "practical-now (transport)",
+   "change": "negligible",
+   "tau_yr_at_P_acc": 7.120748450309624e+17
+  },
+  {
+   "reservoir": "Io tidal heating (Laplace resonance)",
+   "E_rec_J": NaN,
+   "P_nat_W": 100000000000000.0,
+   "P_acc_W": 0.0,
+   "coupling": "geothermal on Io (recalled 1e14 W total); no named present coupling",
+   "cls": "engineering-conceivable",
+   "change": "resonance pumped by Jupiter's spin",
+   "tau_yr_at_P_acc": null
+  },
+  {
+   "reservoir": "Sun gravitational binding",
+   "E_rec_J": 2.2760041889994713e+41,
+   "P_nat_W": 3.828e+26,
+   "P_acc_W": 0.0,
+   "coupling": "luminosity is nuclear, not contraction; collectors take sunlight, not gravity",
+   "cls": "inaccessible (as gravity)",
+   "change": "\u2014",
+   "tau_yr_at_P_acc": null
+  },
+  {
+   "reservoir": "Crab pulsar rotation",
+   "E_rec_J": 1.7380807088359243e+42,
+   "P_nat_W": 4.5e+31,
+   "P_acc_W": 0.0,
+   "coupling": "none (2 kpc, recalled)",
+   "cls": "astrophysical-only",
+   "change": "spin-down \u2248 1e3 yr scale",
+   "tau_yr_at_P_acc": null
+  },
+  {
+   "reservoir": "Kerr BH, 10 M_sun, a*=1",
+   "E_rec_J": 5.234434453539628e+47,
+   "P_nat_W": 1.26e+32,
+   "P_acc_W": 0.0,
+   "coupling": "none present-day; natural accretion \u2264 L_Edd (recalled 1.26e31 W per M_sun); BZ not computed",
+   "cls": "astrophysical-only",
+   "change": "spin-down by extraction (E309)",
+   "tau_yr_at_P_acc": null
+  },
+  {
+   "reservoir": "Sgr A* (4e6 M_sun), a*\u22641",
+   "E_rec_J": 2.093773781415851e+53,
+   "P_nat_W": 1e+29,
+   "P_acc_W": 0.0,
+   "coupling": "none (8 kpc)",
+   "cls": "astrophysical-only",
+   "change": "\u2014",
+   "tau_yr_at_P_acc": null
+  },
+  {
+   "reservoir": "Phobos orbit (decaying)",
+   "E_rec_J": 2.434520291165049e+22,
+   "P_nat_W": NaN,
+   "P_acc_W": 0.0,
+   "coupling": "none",
+   "cls": "inaccessible",
+   "change": "Phobos falls in ~ 5e7 yr (recalled)",
+   "tau_yr_at_P_acc": null
+  }
+ ],
+ "E325c": true,
+ "large_reservoirs": [
+  "Earth heliocentric orbit",
+  "Jupiter rotation",
+  "Jupiter heliocentric orbit",
+  "Sun gravitational binding",
+  "Crab pulsar rotation",
+  "Kerr BH, 10 M_sun, a*=1",
+  "Sgr A* (4e6 M_sun), a*\u22641"
+ ],
+ "H42_2": true
+}
