@@ -414,3 +414,11 @@ recoil repayment, is not modelled.
 - **OQ-174 (CP41)**: multi-flyby tours as the one engineerable gravitational energy channel (Δv per year vs chemical/electric).
 - **OQ-168 still open (CP41 E303)**: accepted-move matching shows no structural protection from distance suppression. **OQ-175**: a move-rate-neutral protection mechanism.
 - **OQ-166 answered (CP41 E302)**: the C200_19 effect is dt-robust (−0.044 ± 0.008 at dt/2). Open: its dependence on amplitude and period (proposed E322).
+- **OQ-174 partly answered (CP42 E320)**: tours give large Δv to reused mass; payload boarding dominates. **OQ-176**: momentum-exchange tethers to supply cycler boarding Δv with a balanced momentum bank.
+- **OQ-177 (CP42)**: computed (OML) current collection for a Jovian EDT.
+- **OQ-178 (CP42)**: closed-form Rayleigh onset threshold and η ∝ A for the heat-driven shell.
+- **OQ-179 (CP42)**: SGL imaging S/N with corona and pointing (30 pc exoplanet).
+- **OQ-180 (CP42)**: theory of the friction channel: why a zero-mean H(t)φ̇ slows domain conversion; sign and size of the friction work.
+- **OQ-181 (CP42)**: the period window (strong 150–250, weak 100 and 400) and measurement-phase dependence.
+- **OQ-182 (CP42)**: does the friction effect survive in 2D?
+- **OQ-175 still open**: no move-rate-neutral protection mechanism found; CP42 slowing is kinetics.

@@ -23,6 +23,7 @@ def test_E320_maintenance_formula():
     assert abs(dv / d["maintenance_dv_kms"] - 1) < 1e-9
 
 
+@pytest.mark.skipif(not os.path.isdir(os.path.join(ROOT, "DATA", "logs")), reason="logs are excluded from the archive")
 def test_E320_run1_invalid_log_kept():
     assert os.path.exists(os.path.join(ROOT, "DATA", "logs", "E320_run1_INVALID_rotating_frame_bug.log"))
 

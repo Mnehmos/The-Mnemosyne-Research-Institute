@@ -324,3 +324,17 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E314 | Engine architecture atlas | `CLAUDE/EXPERIMENTS/E314_engine_atlas.py` | — | `DATA/E314_engine_atlas.json`, `REPORTS/CLAUDE-DNUM-CP41_engine_atlas.md` | complete (H41-0 stands) |
 | E315–E323 | Proposed CP41 campaign (not registered) | — | — | — | proposed |
 | T-CP41 | Regression tests CP41 | `TESTS/test_cp41_regressions.py` | — | — | see CP41 manifest |
+| E319 | Radiation-shell scaling (incl. E317) + post hoc small amplitude | `CLAUDE/EXPERIMENTS/E319_shell_scaling.py`, `E319_posthoc_small_amplitude.py` | — | `DATA/E319_shell_scaling.json`, `DATA/E319_posthoc_small_amplitude.json` | complete (H42-6 F) |
+| E320 | Gravity-assist infrastructure | `CLAUDE/EXPERIMENTS/E320_gravity_assist_infrastructure.py` | — | `DATA/E320_transport.json` (run 1 INVALID log kept) | complete (H42-1 T) |
+| E322 | C200_19 neighbourhood | `CLAUDE/EXPERIMENTS/E329_c200_modes.py E322` | — | `DATA/E322_neighbourhood.json` | complete (E322a T) |
+| E324 | CP41 audit (post hoc) | `CLAUDE/EXPERIMENTS/E324_cp41_audit.py` | — | `DATA/E324_cp41_audit.json` | complete (H42-A T) |
+| E325 | Natural reservoirs | `CLAUDE/EXPERIMENTS/E325_natural_reservoirs.py` | — | `DATA/E325_reservoirs.json` (run 1 INVALID kept) | complete (H42-2 T) |
+| E326 | Gravitational optics | `CLAUDE/EXPERIMENTS/E326_gravitational_optics.py` | — | `DATA/E326_optics.json` | complete (H42-3 T) |
+| E327 | Collective gravitational response | `CLAUDE/EXPERIMENTS/E327_collective_gw.py` | — | `DATA/E327_collective_gw.json` (run 1 INVALID kept) | complete (H42-4 T) |
+| E328 | Atlas v2 | `CLAUDE/EXPERIMENTS/E328_atlas_v2.py` | — | `DATA/E328_atlas_v2.json`, `REPORTS/CLAUDE-DNUM-CP42_atlas_table.md` | complete (H42-0 stands) |
+| E329 | Independent replication (+ E329-0 bitcheck, post hoc P100/P400) | `CLAUDE/EXPERIMENTS/E329_c200_modes.py`, `E329_posthoc_P100_P400.py` | E297 | `DATA/E329_*.json` | complete (E329a T) |
+| E330 | dt/4 | `CLAUDE/EXPERIMENTS/E329_c200_modes.py E330` | — | `DATA/E330_dt_quarter.json` | complete (E330a T) |
+| E331 | Mechanism controls | `CLAUDE/EXPERIMENTS/E329_c200_modes.py E331` | — | `DATA/E331_mechanism_controls.json` | complete (a F, b T, c T) |
+| E315, E316, E318, E321, E323 | CP41 proposals not attempted in CP42 | — | — | — | proposed |
+| E332–E340 | CP43 proposals (`CLAUDE/VALIDATION/CP43_plan.md`) | — | — | — | proposed, not registered |
+| T-CP42 | Regression tests CP42 | `TESTS/test_cp42_regressions.py` | — | — | see CP42 manifest |
