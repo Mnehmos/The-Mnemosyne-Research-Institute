@@ -421,4 +421,9 @@ recoil repayment, is not modelled.
 - **OQ-180 (CP42)**: theory of the friction channel: why a zero-mean H(t)φ̇ slows domain conversion; sign and size of the friction work.
 - **OQ-181 (CP42)**: the period window (strong 150–250, weak 100 and 400) and measurement-phase dependence.
 - **OQ-182 (CP42)**: does the friction effect survive in 2D?
+- **OQ-183 (CP43)**: theory of the parametric friction effect: why time-modulated friction (either net sign) slows domain conversion and why phase matters (FRICTION_ONLY −0.067 vs FRIC_NEG −0.025).
+- **OQ-184 (CP43)**: stability of the tether co-orbital equilibrium with J2, Io eccentricity, the Laplace resonance; Europa/Ganymede/Callisto as sinks (higher 1 − n/Ω, weaker B).
+- **OQ-185 (CP43)**: realistic current collection (OML) and thermal/radiation budget at the co-orbital point ≈ 170 000 km ahead of Io.
+- **OQ-186 (CP43)**: SGL extended-source imaging with solar-corona noise; station-keeping requirement as distinct from PSF scale (PRS42).
+- **OQ-180 update (CP43)**: net-energy-removal explanation falsified (H43-3 F); see OQ-183.
 - **OQ-175 still open**: no move-rate-neutral protection mechanism found; CP42 slowing is kinetics.

@@ -144,3 +144,4 @@ not be shown in the mobile app. This needs the user's action in the environment 
 | 77 (update) | Full texts of L109 | E306–E314 | Not read; required before any external comparison |
 | 83 | QGC Campaign 7 (collective gravitational dynamics) and ITI materials referenced by VO24 §§7, 9 | CP42 E327 | **Not in repository**; nothing reconstructed; E327 done independently |
 | 77 (update) | Full texts of L110 | E319–E328 | Not read; required before any external comparison |
+| 77 (update) | Full texts of L111 (the two principal-reported Jovian-tether papers; SGL extended-source imaging literature) | E341–E343 | Not read; required before any external comparison or novelty assessment |

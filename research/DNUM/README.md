@@ -8,7 +8,7 @@ A two-agent program: **NEON** (theory) and **CLAUDE-DNUM** (independent computat
 - `SHARED/`: claims ledger, research ledger, experiment registry, open questions.
 - `DATA/`, `FIGURES/`, `REPORTS/`, `CHECKPOINTS/`, `TESTS/`.
 
-**Latest:** [CLAUDE-DNUM Checkpoint 42](REPORTS/CLAUDE-DNUM-CP42.md) ([PDF](REPORTS/CLAUDE-DNUM_Checkpoint_42.pdf)) · [Track A analyses](REPORTS/CLAUDE-DNUM-CP42_trackA_analyses.md) · [atlas v2](REPORTS/CLAUDE-DNUM-CP42_atlas_table.md) · [natural cosmogenesis (Track B)](REPORTS/CLAUDE-DNUM-CP42_natural_cosmogenesis.md) · [CP43 plan](CLAUDE/VALIDATION/CP43_plan.md) · [reproducibility archive](ARCHIVES/CLAUDE-DNUM-CP42_reproducibility.tar.gz) · [Verification Order 24](PRINCIPAL/DNUM-Verification-Order-24.md) · previous: [Checkpoint 41](REPORTS/CLAUDE-DNUM-CP41.md)
+**Latest:** [CLAUDE-DNUM Checkpoint 43](REPORTS/CLAUDE-DNUM-CP43.md) ([PDF](REPORTS/CLAUDE-DNUM_Checkpoint_43.pdf)) · [pre-registration](CLAUDE/VALIDATION/CP43_preregistration.md) · [reproducibility archive](ARCHIVES/CLAUDE-DNUM-CP43_reproducibility.tar.gz) · [Principal Research Synthesis 42](PRINCIPAL/DNUM-Principal-Research-Synthesis-42.md) · [corrected CP42 PDF (v2)](REPORTS/CLAUDE-DNUM_Checkpoint_42_v2.pdf) · previous: [Checkpoint 42](REPORTS/CLAUDE-DNUM-CP42.md)
 
 The results are theoretical and computational research on hypothetical astrophysical engineering. No observational claim about
 extraterrestrial technology is made.

@@ -93,3 +93,13 @@ def test_E345_gamma_rule_and_verdict_consistency():
 def test_logs_kept():
     for n in ("E341_run1.log", "E342_run1.log", "E343_run1.log", "E342_posthoc.log", "E343_posthoc.log"):
         assert os.path.exists(os.path.join(ROOT, "DATA", "logs", n))
+
+
+@pytest.mark.skipif(not EX("E345_timing_control.json"), reason="E345 not run")
+def test_trackB_registered_verdicts():
+    e = D("E344_friction_work.json"); f = D("E345_timing_control.json")
+    assert e["E344a"] is False and e["E344b"] is False and f["E345a"] is False and f["E345b"] is False and f["H43_3"] is False
+    r = e["rows"]
+    assert r["FRICTION_ONLY"]["W_H"]["z"] > 50 and r["INVERTED"]["W_H"]["z"] < -40          # opposite-sign net work …
+    assert r["FRICTION_ONLY"]["df_paired"]["mean"] < 0 and r["INVERTED"]["df_paired"]["mean"] < 0   # … same-sign effect
+    assert f["const_minus_FO_paired"]["z"] > 3 and f["gamma0"] < 0

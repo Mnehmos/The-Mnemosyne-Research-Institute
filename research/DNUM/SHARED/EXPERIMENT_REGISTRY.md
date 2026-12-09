@@ -335,6 +335,12 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E329 | Independent replication (+ E329-0 bitcheck, post hoc P100/P400) | `CLAUDE/EXPERIMENTS/E329_c200_modes.py`, `E329_posthoc_P100_P400.py` | E297 | `DATA/E329_*.json` | complete (E329a T) |
 | E330 | dt/4 | `CLAUDE/EXPERIMENTS/E329_c200_modes.py E330` | — | `DATA/E330_dt_quarter.json` | complete (E330a T) |
 | E331 | Mechanism controls | `CLAUDE/EXPERIMENTS/E329_c200_modes.py E331` | — | `DATA/E331_mechanism_controls.json` | complete (a F, b T, c T) |
+| E341 | PRS42 number audit | `CLAUDE/EXPERIMENTS/E341_prs42_audit.py` | E320 data | `DATA/E341_prs42_audit.json` | complete (H43-A T) |
+| E342 | Tether Jacobi identity, migration, constant-energy limit (+ post hoc two-sided controller) | `CLAUDE/EXPERIMENTS/E342_tether_jacobi.py E342`, `E342_posthoc_two_sided.py` | — | `DATA/E342_*.json` | complete (a T, b T, c F; H43-1 F) |
+| E343 | Io as angular-momentum sink, CR3BP + tether (+ post hoc trapped-orbit and thrust scan) | `CLAUDE/EXPERIMENTS/E342_tether_jacobi.py E343`, `E343_posthoc_trapped.py`, `E343_posthoc_thrust_scan.py` | — | `DATA/E343_*.json` | complete (a T, b T; H43-2 T) |
+| E344 | Friction-work bookkeeping (+ post hoc correlations) | `CLAUDE/EXPERIMENTS/E344_friction_work.py E344` | E329 | `DATA/E344_*.json` | complete (E344-0 T, a F, b F) |
+| E345 | Timing vs net removal | `CLAUDE/EXPERIMENTS/E344_friction_work.py E345` | E344 | `DATA/E345_timing_control.json` | complete (a F, b F; H43-3 F) |
+| T-CP43 | Regression tests CP43 | `TESTS/test_cp43_regressions.py` | — | — | see CP43 manifest |
 | E315, E316, E318, E321, E323 | CP41 proposals not attempted in CP42 | — | — | — | proposed |
 | E332–E340 | CP43 proposals (`CLAUDE/VALIDATION/CP43_plan.md`) | — | — | — | proposed, not registered |
 | T-CP42 | Regression tests CP42 | `TESTS/test_cp42_regressions.py` | — | — | see CP42 manifest |
