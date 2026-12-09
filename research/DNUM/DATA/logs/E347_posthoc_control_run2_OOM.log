@@ -1,0 +1,1 @@
+run 2 (5 jobs, Pool 4, dense_output) killed by Claude after a worker reached 6.7 GB RSS and the kernel OOM-killed a process; run 3 uses t_eval sampling and Pool(2)

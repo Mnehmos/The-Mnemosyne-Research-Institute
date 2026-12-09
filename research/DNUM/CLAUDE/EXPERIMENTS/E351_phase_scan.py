@@ -138,14 +138,28 @@ if __name__ == "__main__":
         r = run(("PH000", 200, 1.9, 7000, 1, None, 1.0, "friction_phase", 0.0, 0.0, 1.0)); ref = [x for x in fo if x["seed"] == 7000 and x["sgn"] == 1][0]
         out = dict(experiment="E351-0", bitwise_equal=bool(r["df"] == ref["df"] and r["W_H"] == ref["W_H"]), df=(r["df"], ref["df"]), W_H=(r["W_H"], ref["W_H"]))
         json.dump(out, open(D("E351_0_check.json"), "w"), indent=1); print(out, flush=True)
-    if what == "E351":
-        GM = -725.2 / 3.8997e6
+    GM = -725.2 / 3.8997e6
+    SPEC = [("PH045", "friction_phase", 0.0, math.pi / 4, 1.0), ("PH090", "friction_phase", 0.0, math.pi / 2, 1.0), ("PH225", "friction_phase", 0.0, 5 * math.pi / 4, 1.0),
+            ("PH270", "friction_phase", 0.0, 3 * math.pi / 2, 1.0), ("AMP50_000", "friction_phase", 0.0, 0.0, 0.5), ("AMP50_180", "friction_phase", 0.0, math.pi, 0.5),
+            ("CONST_M", "friction_const", GM, 0.0, 1.0), ("CONST_P", "friction_const", -GM, 0.0, 1.0)]
+    os.makedirs(D("E351_arms"), exist_ok=True)
+    if what == "arm":      # run 2+: one arm per call, cached (run 1 stopped at the 2-h background limit)
+        for name in sys.argv[2:]:
+            a_, m_, g_, ph_, amp_ = [x for x in SPEC if x[0] == name][0]
+            jobs = [(a_, 200, 1.9, sd, sg, None, 1.0, m_, g_, ph_, amp_) for sd in SEEDS_NEW for sg in (1, -1)]
+            with Pool(4) as p: runs = p.map(run, jobs, chunksize=1)
+            json.dump([{k: r[k] for k in KEEP} for r in runs], open(os.path.join(D("E351_arms"), name + ".json"), "w"))
+            print("arm done", name, time.time() - t0, flush=True)
+    if what in ("E351", "collect"):
         spec = [("PH045", "friction_phase", 0.0, math.pi / 4, 1.0), ("PH090", "friction_phase", 0.0, math.pi / 2, 1.0), ("PH225", "friction_phase", 0.0, 5 * math.pi / 4, 1.0),
                 ("PH270", "friction_phase", 0.0, 3 * math.pi / 2, 1.0), ("AMP50_000", "friction_phase", 0.0, 0.0, 0.5), ("AMP50_180", "friction_phase", 0.0, math.pi, 0.5),
                 ("CONST_M", "friction_const", GM, 0.0, 1.0), ("CONST_P", "friction_const", -GM, 0.0, 1.0)]
-        jobs = [(a, 200, 1.9, sd, sg, None, 1.0, m, g, ph, amp) for (a, m, g, ph, amp) in spec for sd in SEEDS_NEW for sg in (1, -1)]
-        with Pool(4) as p: runs = p.map(run, jobs, chunksize=1)
-        slim = [{k: r[k] for k in KEEP} for r in runs]
+        if what == "collect":
+            slim = [r for (a, *_) in spec for r in json.load(open(os.path.join(D("E351_arms"), a + ".json")))]
+        else:
+            jobs = [(a, 200, 1.9, sd, sg, None, 1.0, m, g, ph, amp) for (a, m, g, ph, amp) in spec for sd in SEEDS_NEW for sg in (1, -1)]
+            with Pool(4) as p: runs = p.map(run, jobs, chunksize=1)
+            slim = [{k: r[k] for k in KEEP} for r in runs]
         A = {a: [r for r in slim if r["arm"] == a] for a, *_ in spec}; A["PH000"] = fo; A["PH180"] = neg
         key = lambda r: (r["seed"], r["sgn"]); sd = {key(r): r["df"] for r in st}
         def dvec(R): return {key(r): r["df"] - sd[key(r)] for r in R}

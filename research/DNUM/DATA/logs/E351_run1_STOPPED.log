@@ -1,0 +1,1 @@
+run 1 (all 8 arms in one Pool.map) stopped by the session's 2-h background limit before completion; no partial output (Pool.map returns at the end). Rerun split by arm with per-arm caching (E351_phase_scan.py arm <ARM>; collect).
