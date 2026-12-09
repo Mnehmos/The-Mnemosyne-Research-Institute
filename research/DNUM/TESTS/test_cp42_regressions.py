@@ -119,3 +119,29 @@ def test_E331_controls_recorded():
     d = D("E331_mechanism_controls.json")
     for k in ("E331a", "E331b", "E331c"):
         assert isinstance(d[k], bool)
+
+
+def test_trackB_verdicts_H42_5():
+    r = D("E329_independent_replication.json")
+    q = D("E330_dt_quarter.json")
+    assert r["E329a"] and r["paired"]["mean"] < 0 and r["paired"]["z"] < -2       # registered prediction F failed
+    assert q["E330a"] and abs(q["paired_dt_quarter"]["mean"] - q["paired_dt_half"]["mean"]) < 2 * q["combined_se"]
+    assert r["cons_rel_max"] < 1e-3 and q["cons_rel_max"] < 1e-3
+
+
+def test_E331_friction_channel():
+    m = D("E331_mechanism_controls.json")
+    assert m["E331a"] is False and m["E331b"] and m["E331c"]
+    assert not m["rows"]["const_a"]["significant"] and m["fraction_of_effect"]["friction_only"] > 1.0
+
+
+def test_E322_neighbourhood_all_negative():
+    n = D("E322_neighbourhood.json")
+    assert n["E322a"] and n["n_sig_neg"] == 8 and n["n_sig_pos"] == 0           # registered prediction F failed
+
+
+def test_E331_a_eff_formula():
+    import math
+    from scipy.special import i0
+    c = math.log(1.9) / 2
+    assert abs((math.exp(-2 * c) * i0(2 * c)) ** -0.5 - D("E329_0_bitcheck.json")["a_eff_19"]) < 1e-12

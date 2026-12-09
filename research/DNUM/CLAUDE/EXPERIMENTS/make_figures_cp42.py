@@ -74,19 +74,28 @@ ax[1].axvline(0.01, color=C[3], lw=0.6); ax[1].set_xlabel("strain amplitude A");
 ax[1].legend(frameon=False, fontsize=6)
 fig.tight_layout(); fig.savefig(FG + "CP42_E319_efficiency.png", dpi=200); plt.close(fig)
 
-# Fig 5: Track B (when available)
+# Fig 5: Track B — mechanism controls and neighbourhood (paired Δf vs STATIC, seeds 7000–7015)
 if os.path.exists(D + "E331_mechanism_controls.json") and os.path.exists(D + "E322_neighbourhood.json"):
     m = json.load(open(D + "E331_mechanism_controls.json"))
     n = json.load(open(D + "E322_neighbourhood.json"))
-    fig, ax = plt.subplots(1, 2, figsize=(7.2, 2.8))
-    ks = [k for k in m["contrasts"]]
-    ax[0].errorbar(range(len(ks)), [m["contrasts"][k]["mean"] for k in ks], yerr=[2 * m["contrasts"][k]["se"] for k in ks],
-                   fmt="o", color=C[0])
-    ax[0].axhline(0, color="k", lw=0.5); ax[0].set_xticks(range(len(ks))); ax[0].set_xticklabels(ks, rotation=30, fontsize=6)
-    ax[0].set_ylabel("Δf vs STATIC (±2 SE)"); ax[0].set_title("E331 mechanism controls", fontsize=8)
-    rows = n["rows"]
-    ax[1].errorbar(range(len(rows)), [r["mean"] for r in rows], yerr=[2 * r["se"] for r in rows], fmt="o", color=C[1])
-    ax[1].axhline(0, color="k", lw=0.5); ax[1].set_xticks(range(len(rows)))
-    ax[1].set_xticklabels([r["arm"] for r in rows], rotation=45, fontsize=6); ax[1].set_title("E322 neighbourhood", fontsize=8)
+    fig, ax = plt.subplots(1, 2, figsize=(7.2, 2.9))
+    items = [("C200_19\n(E329)", m["reference_C200_19"])] + [(k.upper().replace("_", "\n"), v) for k, v in m["rows"].items()]
+    ax[0].errorbar(range(len(items)), [v["mean"] for _, v in items], yerr=[2 * v["se"] for _, v in items], fmt="o", color=C[0], capsize=2)
+    ax[0].axhline(0, color="k", lw=0.5); ax[0].set_xticks(range(len(items))); ax[0].set_xticklabels([k for k, _ in items], fontsize=6)
+    ax[0].set_ylabel("paired Δf vs STATIC (±2 SE)"); ax[0].set_title("E331: friction, not mean stretch", fontsize=8)
+    for i, am in enumerate((1.7, 1.9, 2.1)):
+        Ps, mu, se = [], [], []
+        for P in (150, 200, 250):
+            k = f"C{P}_{int(round(am * 10))}"
+            v = m["reference_C200_19"] if k == "C200_19" else n["rows"][k]
+            Ps.append(P + (i - 1) * 6); mu.append(v["mean"]); se.append(2 * v["se"])
+        ax[1].errorbar(Ps, mu, yerr=se, fmt="o-", color=C[i], capsize=2, label=f"a_max = {am}")
+    ph = D + "E329_posthoc_P100_P400.json"
+    if os.path.exists(ph):
+        q = json.load(open(ph))["rows"]
+        ax[1].errorbar([100, 400], [q["C100_19"]["mean"], q["C400_19"]["mean"]], yerr=[2 * q["C100_19"]["se"], 2 * q["C400_19"]["se"]],
+                       fmt="s", color=C[3], capsize=2, label="P = 100, 400 (post hoc)")
+    ax[1].axhline(0, color="k", lw=0.5); ax[1].set_xlabel("period P"); ax[1].legend(frameon=False, fontsize=6)
+    ax[1].set_title("E322 neighbourhood", fontsize=8)
     fig.tight_layout(); fig.savefig(FG + "CP42_trackB.png", dpi=200); plt.close(fig)
 print("ok")
