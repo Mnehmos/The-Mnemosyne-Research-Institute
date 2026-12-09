@@ -1,0 +1,104 @@
+{
+ "experiment": "E341",
+ "rows": [
+  {
+   "quantity": "emf_V_per_km",
+   "claude": 104.272204211116,
+   "principal": 104.0,
+   "ratio": 1.0026173481838077
+  },
+  {
+   "quantity": "P_el_kW (10 A, 10 km)",
+   "claude": 10.4272204211116,
+   "principal": 10.4,
+   "ratio": 1.0026173481838077
+  },
+  {
+   "quantity": "P_spin_kW (Principal route)",
+   "claude": 13.572233003707115,
+   "principal": 13.56,
+   "ratio": 1.0009021389164539
+  },
+  {
+   "quantity": "P_orb_kW (Principal route)",
+   "claude": 3.172233003707115,
+   "principal": 3.16,
+   "ratio": 1.0038712037047832
+  },
+  {
+   "quantity": "electrical_share",
+   "claude": 0.7662703695964657,
+   "principal": 0.767,
+   "ratio": 0.9990487217685341
+  },
+  {
+   "quantity": "orbital_share",
+   "claude": 0.23372963040353437,
+   "principal": 0.233,
+   "ratio": 1.0031314609593749
+  },
+  {
+   "quantity": "thrust_N",
+   "claude": 0.1835,
+   "principal": 0.183,
+   "ratio": 1.0027322404371584
+  },
+  {
+   "quantity": "migration_km_per_day",
+   "claude": 771.4702484278926,
+   "principal": 770.0,
+   "ratio": 1.0019094135427176
+  },
+  {
+   "quantity": "annual_MWh (70% duty)",
+   "claude": 63.983509948024995,
+   "principal": 63.8,
+   "ratio": 1.002876331473746
+  },
+  {
+   "quantity": "specific_W_per_kg",
+   "claude": 7.299054294778119,
+   "principal": 7.28,
+   "ratio": 1.0026173481838077
+  },
+  {
+   "quantity": "cycler_maint_kms (rounded angles)",
+   "claude": 0.7702717372069569,
+   "principal": 0.77,
+   "ratio": 1.0003529054635802
+  },
+  {
+   "quantity": "H0",
+   "claude": 0.010082217267386274,
+   "principal": 0.01008,
+   "ratio": 1.0002199670026064
+  }
+ ],
+ "cycler_maint_exact_kms": 0.7621486771549214,
+ "mean_H_over_cycle": 0.0,
+ "exact_P_spin_kW": 13.607756263109582,
+ "exact_P_orb_kW": 3.1805358419979823,
+ "D4_moon_sink_fractions": {
+  "Io": {
+   "electrical_fraction": 0.7662285660448465,
+   "to_moon_fraction": 0.23377143395515357
+  },
+  "Europa": {
+   "electrical_fraction": 0.8835421946869426,
+   "to_moon_fraction": 0.11645780531305734
+  },
+  "Ganymede": {
+   "electrical_fraction": 0.9422024225483345,
+   "to_moon_fraction": 0.05779757745166549
+  },
+  "Callisto": {
+   "electrical_fraction": 0.9752221889354903,
+   "to_moon_fraction": 0.024777811064509686
+  }
+ },
+ "D4_check_Io_vs_local": {
+  "n_over_Omega": 0.23377143395515357,
+  "v_orb_over_v_cor": 0.23372963040353437
+ },
+ "H43_A": true
+}

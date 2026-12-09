@@ -1,0 +1,135 @@
+{
+ "experiment": "E343-PH (post hoc)",
+ "trapped": [
+  {
+   "i": 2,
+   "a_over_aIo_late_mean": 1.0001178244791198,
+   "a_spread": 0.0020175570502739427,
+   "e_late_mean": 0.0014975164736386432,
+   "n_over_nIo_late": 0.9998001125537048,
+   "lam_rel_late_min_deg": 22.18058661695939,
+   "lam_rel_late_max_deg": 24.95489792632431,
+   "P_el_late_W": 10426.769407364984,
+   "P_spin_late_W": 13607.473805668014,
+   "D4_pred_W": 10426.929183047492,
+   "D4_ratio": 0.9999846766310864,
+   "P_to_Io_W": 3180.5446226205227,
+   "Eel_5yr_MWh": 457.0064871556439,
+   "min_dist_Io_km": null
+  },
+  {
+   "i": 4,
+   "a_over_aIo_late_mean": 1.0001326917875717,
+   "a_spread": 0.0056893906660668795,
+   "e_late_mean": 0.021929204008708417,
+   "n_over_nIo_late": 0.9997801812513463,
+   "lam_rel_late_min_deg": 18.572925644924435,
+   "lam_rel_late_max_deg": 29.459097421259905,
+   "P_el_late_W": 10426.194405250799,
+   "P_spin_late_W": 13625.620161256982,
+   "D4_pred_W": 10440.834097902281,
+   "D4_ratio": 0.9985978426135107,
+   "P_to_Io_W": 3184.786063354703,
+   "Eel_5yr_MWh": 456.97182018632566,
+   "min_dist_Io_km": null
+  },
+  {
+   "i": 9,
+   "a_over_aIo_late_mean": 1.0000979930470764,
+   "a_spread": 0.0066784300028757656,
+   "e_late_mean": 0.04206543424745429,
+   "n_over_nIo_late": 0.999833149934896,
+   "lam_rel_late_min_deg": 15.586405110391919,
+   "lam_rel_late_max_deg": 34.894638832764464,
+   "P_el_late_W": 10424.681653312226,
+   "P_spin_late_W": 13669.660881145655,
+   "D4_pred_W": 10474.580954520025,
+   "D4_ratio": 0.9952361529855506,
+   "P_to_Io_W": 3195.079926625629,
+   "Eel_5yr_MWh": 456.92395371743754,
+   "min_dist_Io_km": null
+  },
+  {
+   "i": 19,
+   "a_over_aIo_late_mean": 1.0001188207468394,
+   "a_spread": 0.005219390129432001,
+   "e_late_mean": 0.011921524781656713,
+   "n_over_nIo_late": 0.9998005658903794,
+   "lam_rel_late_min_deg": 19.755332833443703,
+   "lam_rel_late_max_deg": 27.892563247636286,
+   "P_el_late_W": 10426.576448613278,
+   "P_spin_late_W": 13611.685011889424,
+   "D4_pred_W": 10430.156082446523,
+   "D4_ratio": 0.9996567995910176,
+   "P_to_Io_W": 3181.5289294429003,
+   "Eel_5yr_MWh": 456.9456429380948,
+   "min_dist_Io_km": null
+  },
+  {
+   "i": 26,
+   "a_over_aIo_late_mean": 1.0001220375729605,
+   "a_spread": 0.0033120050071140644,
+   "e_late_mean": 0.004636615016965801,
+   "n_over_nIo_late": 0.9997943706930555,
+   "lam_rel_late_min_deg": 21.248404417664997,
+   "lam_rel_late_max_deg": 26.11297545595998,
+   "P_el_late_W": 10426.731204936077,
+   "P_spin_late_W": 13607.857929532327,
+   "D4_pred_W": 10427.223523671468,
+   "D4_ratio": 0.9999527852515798,
+   "P_to_Io_W": 3180.634405860859,
+   "Eel_5yr_MWh": 456.9918151146174,
+   "min_dist_Io_km": null
+  }
+ ],
+ "analytic_equilibrium": {
+  "thrust_acc": 0.0001835,
+  "theta_star_deg": 23.55248358655424,
+  "distance_from_Io_km": 172129.62253005223,
+  "note": "POST HOC: equilibrium leading angle where Io tangential pull balances tether thrust; numerical trapped orbits librate about ~23 deg",
+  "thrust_scan": [
+   {
+    "acc_ms2": 1e-05,
+    "theta_deg": 53.494007811886334,
+    "dist_km": 379573.6417580587,
+    "P_el_kW_per_t": 0.5683
+   },
+   {
+    "acc_ms2": 3e-05,
+    "theta_deg": 44.70417381732453,
+    "dist_km": 320742.57390039234,
+    "P_el_kW_per_t": 1.7049
+   },
+   {
+    "acc_ms2": 0.0001,
+    "theta_deg": 30.47754620980635,
+    "dist_km": 221681.08020545216,
+    "P_el_kW_per_t": 5.683
+   },
+   {
+    "acc_ms2": 0.0001835,
+    "theta_deg": 23.55248358655424,
+    "dist_km": 172129.62253005223,
+    "P_el_kW_per_t": 10.428305
+   },
+   {
+    "acc_ms2": 0.0003,
+    "theta_deg": 18.771308168692045,
+    "dist_km": 137540.7744291698,
+    "P_el_kW_per_t": 17.049
+   },
+   {
+    "acc_ms2": 0.001,
+    "theta_deg": 10.449319149764948,
+    "dist_km": 76801.00869797805,
+    "P_el_kW_per_t": 56.83
+   },
+   {
+    "acc_ms2": 0.003,
+    "theta_deg": 6.050462476397096,
+    "dist_km": 44511.0387274463,
+    "P_el_kW_per_t": 170.49
+   }
+  ]
+ }
+}
