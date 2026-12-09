@@ -1,0 +1,121 @@
+{
+ "experiment": "E326",
+ "wave": {
+  "rows": [
+   {
+    "beta": 0.3,
+    "eps": 0.2,
+    "G_eps_analytic": 1.8982401976582945,
+    "G_eps_numeric": 1.8982401976582945,
+    "rel_num": 0.0,
+    "G_limit": 2.2223946690459795,
+    "G_closed": 2.2223946690459933,
+    "rel_closed": 6.217248937900877e-15
+   },
+   {
+    "beta": 1.0,
+    "eps": 0.2,
+    "G_eps_analytic": 4.078520997699612,
+    "G_eps_numeric": 4.078520997699612,
+    "rel_num": 0.0,
+    "G_limit": 6.294940748526829,
+    "G_closed": 6.2949407485269555,
+    "rel_closed": 1.9984014443252818e-14
+   },
+   {
+    "beta": 3.0,
+    "eps": 0.2,
+    "G_eps_analytic": 5.54499261703133,
+    "G_eps_numeric": 5.54499261703133,
+    "rel_num": 0.0,
+    "G_limit": 18.849556044293706,
+    "G_closed": 18.849556044294836,
+    "rel_closed": 5.995204332975845e-14
+   }
+  ],
+  "E326a_gain": true,
+  "occulter_validation": {
+   "beta": 50.0,
+   "U": 12.5,
+   "delta_amp_numeric": 0.018782771526309704,
+   "delta_amp_asymptotic": 0.018806319451591873,
+   "asym_rel_err": 0.0012536981163395744,
+   "G_full": 314.1592653589793,
+   "G_occulted": 309.4177130709653,
+   "dG_rel": 0.015092829691322307
+  },
+  "sun_1um": [
+   {
+    "z_AU": 560,
+    "zf_over_z": 0.9781089105851257,
+    "delta_amp": 0.00013085288245293886,
+    "dG_bound": 0.000261722887382724
+   },
+   {
+    "z_AU": 650,
+    "zf_over_z": 0.8426784460425699,
+    "delta_amp": 1.5686899402305106e-05,
+    "dG_bound": 3.137404488342307e-05
+   },
+   {
+    "z_AU": 800,
+    "zf_over_z": 0.684676237409588,
+    "delta_amp": 6.35904661452525e-06,
+    "dG_bound": 1.2718133666524346e-05
+   },
+   {
+    "z_AU": 1000,
+    "zf_over_z": 0.5477409899276704,
+    "delta_amp": 3.546920610221542e-06,
+    "dG_bound": 7.0938538010889e-06
+   }
+  ],
+  "beta_sun_1um": 18556378612.517452,
+  "G_sun_1um": 116593165452.63118,
+  "E326a": true
+ },
+ "radiance": {
+  "thetaE": 1.0,
+  "y": 2.0,
+  "r": 0.5,
+  "image_area": 0.8358493586348692,
+  "source_mu_integral": 0.8358493586348691,
+  "flux_magnification": 1.0642364568554386,
+  "rel": 2.220446049250313e-16,
+  "E326b": true,
+  "note": "image surface brightness equals source surface brightness; flux gain is purely solid-angle gain"
+ },
+ "effective_area": {
+  "D": 1.0,
+  "z_AU": 650.0,
+  "b_m": 757863620.9207804,
+  "A_mc": 2385051081.0773435,
+  "A_mc_se": 4457580.805391366,
+  "A_piBD": 2380898783.9076834,
+  "A_exact": 2380898783.9076834,
+  "rel": 0.001744004070112215,
+  "gain_geom": 3031454483.683121,
+  "E326c": true
+ },
+ "applications": {
+  "z_focal_Sun_AU": 547.7409899276704,
+  "z_focal_Jupiter_AU": 6059.533892569091,
+  "z_focal_Earth_AU": 15293.918928546766,
+  "alpha_cen_flux_W_m2": 2.7071381719686898e-08,
+  "theta_star_rad": 2.0586654283833792e-08,
+  "focal_spot_radius_m": 2001817.7697040697,
+  "P_point_source_bound_W": 64.45421981510323,
+  "mu_extended": 757.1760959856539,
+  "P_extended_W": 1.6098936926840047e-05,
+  "equivalent_mirror_diam_m": 27.516832957040204,
+  "sunlight_1m2_1AU_W": 1361.1664654085753,
+  "psf_first_null_m_1um": 0.04911146852449368,
+  "exoplanet_image_m": 669.223863034109,
+  "resolution_rad_1um": 6.597493087113955e-16,
+  "A_eff_point_m2": 2380898783.9076834,
+  "equivalent_mirror_diam_point_m": 55058.645857695425,
+  "transit_650AU_at_20AU_per_yr_yr": 32.5,
+  "E326d": true
+ },
+ "H42_3": true
+}
