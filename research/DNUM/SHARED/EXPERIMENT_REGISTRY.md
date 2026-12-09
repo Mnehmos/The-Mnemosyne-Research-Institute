@@ -341,6 +341,13 @@ Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, Linux x86-64, 4 co
 | E344 | Friction-work bookkeeping (+ post hoc correlations) | `CLAUDE/EXPERIMENTS/E344_friction_work.py E344` | E329 | `DATA/E344_*.json` | complete (E344-0 T, a F, b F) |
 | E345 | Timing vs net removal | `CLAUDE/EXPERIMENTS/E344_friction_work.py E345` | E344 | `DATA/E345_timing_control.json` | complete (a F, b F; H43-3 F) |
 | T-CP43 | Regression tests CP43 | `TESTS/test_cp43_regressions.py` | — | — | see CP43 manifest |
+| E346 | PRS43 number audit | `CLAUDE/EXPERIMENTS/E346_prs43_audit.py` | E343 data | `DATA/E346_prs43_audit.json` | complete (H44-A T) |
+| E347 | Co-orbital equilibrium in fuller model (+ post hoc ablation; post hoc current-scheduling scan, run 4 cached by job) | `E347_fuller_dynamics.py`, `E347_posthoc_ablation.py`, `E347_posthoc_control.py job/collect` | E343 | `DATA/E347_*.json`, `DATA/E347_control_jobs/` | complete (a F, b F; H44-1 F). Control runs 1–3 stopped/OOM (kept); jobs 2–4 stopped unfinished |
+| E348 | Bare-tether OML generator at Io (+ post hoc boundary) | `E348_bare_tether_oml.py E348`, `E348_posthoc_boundary.py` | — | `DATA/E348_*.json` | complete (a T, b T, c T; H44-2 T) |
+| E349 | Moon comparison | `E348_bare_tether_oml.py E349` | E348 | `DATA/E349_moon_comparison.json` | complete (a T, b T; H44-3 T) |
+| E350 | Fleet and environment bounds | `E348_bare_tether_oml.py E350` | E348 | `DATA/E350_fleet_bounds.json` | complete (a F, b T, c T; H44-4 F) |
+| E351 | Friction phase scan + matched-work control | `E351_phase_scan.py check / arm / collect` | E344, E345 | `DATA/E351_*.json`, `DATA/E351_arms/` | complete (0 T, a T, b T, c T, d F, e T; H44-5 F). Run 1 stopped at 2 h (kept) |
+| T-CP44 | Regression tests CP44 | `TESTS/test_cp44_regressions.py` | — | — | see CP44 manifest |
 | E315, E316, E318, E321, E323 | CP41 proposals not attempted in CP42 | — | — | — | proposed |
 | E332–E340 | CP43 proposals (`CLAUDE/VALIDATION/CP43_plan.md`) | — | — | — | proposed, not registered |
 | T-CP42 | Regression tests CP42 | `TESTS/test_cp42_regressions.py` | — | — | see CP42 manifest |

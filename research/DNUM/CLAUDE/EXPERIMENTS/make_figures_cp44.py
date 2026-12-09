@@ -19,10 +19,11 @@ def trackA():
         s = r["series"]; ax[0].semilogy(s["t_day"], np.maximum(np.abs(np.array(s["r_over_a"]) - 1), 1e-6), color=C[r["level"]], lw=1, label=names[r["level"]])
     if EX("E347_posthoc_control.json"):
         for r in D("E347_posthoc_control.json")["runs"]:
-            if r["acc"] == 1.835e-4 and r["beta"] == 10.0:
-                s = r["series"]; ax[0].semilogy(s["t_day"], np.maximum(s["dr"], 1e-6), color="k", lw=1.2, ls="--", label="full + current schedule β=10 (post hoc)")
+            if r["acc"] == 1.835e-4 and r["beta"] in (-1.0, 3.0):
+                s = r["series"]; ax[0].semilogy(s["t_day"], np.maximum(s["dr"], 1e-6), color="k", lw=1.2, ls="--" if r["beta"] < 0 else ":",
+                                                 label=f"full + current I∝r^{3 + r['beta']:.0f} (β={r['beta']:+.0f}, post hoc)")
     ax[0].set_xlabel("time [day]"); ax[0].set_ylabel("|r/a_Io − 1|"); ax[0].set_title("10 kW/t equilibrium: what destabilises it", fontsize=9)
-    ax[0].legend(fontsize=6.5, frameon=False, loc="lower right")
+    ax[0].set_ylim(1e-6, 30); ax[0].legend(fontsize=6, frameon=False, loc="upper left", ncol=2)
     e = D("E348_bare_tether_oml.json")["best"]
     for i, d in enumerate((0.5, 1.0, 2.0)):
         Ls = [5, 10, 20, 50]; ax[1].plot(Ls, [e[f"{L}km_x{d}"]["P_per_kg"] for L in Ls], "o-", color=C[i], label=f"Io torus density ×{d}")
@@ -52,7 +53,8 @@ def trackB():
     ax[0].legend(fontsize=7, frameon=False); ax[0].set_title("Phase dependence of the friction effect", fontsize=9)
     arms = ["PH000", "CONST_M", "CONST_P"]; lab = ["modulated\n(W_H +725)", "constant γ<0\n(matched W_H)", "constant γ>0"]
     ax[1].bar(range(3), [r[a]["df_paired"]["mean"] for a in arms], yerr=[2 * r[a]["df_paired"]["se"] for a in arms], color=[C[1], C[2], C[3]], capsize=3)
-    for i, a in enumerate(arms): ax[1].text(i, 0.004, f"W_H={r[a]['W_H']['mean']:.0f}", ha="center", fontsize=7)
+    for i, a in enumerate(arms): ax[1].text(i, -0.095, f"W_H = {r[a]['W_H']['mean']:+.0f}", ha="center", fontsize=7)
+    ax[1].set_ylim(-0.1, 0.035)
     ax[1].axhline(0, color="0.5", lw=0.7); ax[1].set_xticks(range(3)); ax[1].set_xticklabels(lab, fontsize=7.5); ax[1].set_ylabel("Δf vs STATIC")
     ax[1].set_title("Same net work, different timing", fontsize=9)
     fig.tight_layout(); fig.savefig(F("CP44_phase.png"), dpi=144); plt.close(fig)

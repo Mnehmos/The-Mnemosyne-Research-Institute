@@ -145,3 +145,5 @@ not be shown in the mobile app. This needs the user's action in the environment 
 | 83 | QGC Campaign 7 (collective gravitational dynamics) and ITI materials referenced by VO24 §§7, 9 | CP42 E327 | **Not in repository**; nothing reconstructed; E327 done independently |
 | 77 (update) | Full texts of L110 | E319–E328 | Not read; required before any external comparison |
 | 77 (update) | Full texts of L111 (the two principal-reported Jovian-tether papers; SGL extended-source imaging literature) | E341–E343 | Not read; required before any external comparison or novelty assessment |
+| 84 | QGC findings on nonadiabatic quantum bounces and particle creation cited in PRS43 §9 | CP44 F5, OQ-191 | **Not in repository** (only QGC CP01–CP08 handoffs present); nothing reconstructed |
+| 77 (update) | Full texts of L112 (PRS43 principal-reported Jovian EDT papers; Sanmartín bare-tether OML, recalled) | E346–E350 | Not read; required before any external comparison or novelty assessment |

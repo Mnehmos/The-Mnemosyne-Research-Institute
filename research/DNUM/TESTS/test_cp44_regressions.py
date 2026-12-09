@@ -58,7 +58,24 @@ def test_E350_fleet_bound_registered_failure():
 
 @pytest.mark.skipif(not EX("E347_posthoc_control.json"), reason="control not run")
 def test_E347_control_posthoc_recorded():
-    d = D("E347_posthoc_control.json"); assert len(d["runs"]) >= 5
+    d = D("E347_posthoc_control.json"); R = {(r["acc"], r["beta"]): r for r in d["runs"]}
+    assert len(d["runs"]) == 16 and d["n_jobs"] == 19            # jobs 2–4 stopped unfinished (recorded)
+    e = D("E347_fuller_dynamics.json")["runs"]                   # β = −3 is the unscheduled E347 model (E-CP44-3)
+    assert abs(R[(1.835e-4, -3.0)]["Eel_MWh_per_t"] - e[0]["Eel_MWh_per_t"]) < 1e-6 and abs(R[(5e-4, -3.0)]["Eel_MWh_per_t"] - e[1]["Eel_MWh_per_t"]) < 1e-6
+    for acc in (1.835e-4, 5e-4, 8e-4):                           # β = −1 confines all three over 5 yr (post hoc, one IC each)
+        r = R[(acc, -1.0)]; assert not r["impact"] and r["t_end_day"] > 1826 and r["max_dr"] < 0.014 and 0 < r["lam_min"] and r["lam_max"] < 30
+    assert R[(1.835e-4, 3.0)]["impact"] and R[(1.835e-4, 10.0)]["impact"]   # the predicted remedy direction (β > 0) fails
+
+
+def test_E351_registered_verdicts():
+    d = D("E351_phase_scan.json")
+    assert d["E351a"] and d["E351b"] and d["E351b_Wmatch"] and d["E351c"] and d["E351d_scored"] and not d["E351d"] and d["E351e"] and d["H44_5"] is False
+    assert abs(d["rows"]["CONST_M"]["W_H"]["mean"] / 725.2 - 1) < 0.1 and 0.0 < d["R_E"] < 0.375 and not (0.25 <= d["R_O"] <= 1.0)
+
+
+def test_E348_posthoc_boundary():
+    d = D("E348_posthoc_boundary.json"); assert d["registered"] is False
+    assert 20 < d["best"]["10"]["P_per_kg"] < 30 and 25 < d["best"]["20"]["P_per_kg"] < 35   # thinner tape helps < 2.5x; E348b window still holds
 
 
 @pytest.mark.skipif(not EX("E351_phase_scan.json"), reason="E351 not run")

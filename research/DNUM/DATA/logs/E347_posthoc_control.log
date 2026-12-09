@@ -1,0 +1,1 @@
+(run 3 stdout: empty — Pool.map prints only at the end; process stopped, see E347_posthoc_control_run3_STOPPED.log)

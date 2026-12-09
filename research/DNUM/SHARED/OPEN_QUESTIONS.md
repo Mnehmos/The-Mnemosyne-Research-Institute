@@ -427,3 +427,11 @@ recoil repayment, is not modelled.
 - **OQ-186 (CP43)**: SGL extended-source imaging with solar-corona noise; station-keeping requirement as distinct from PSF scale (PRS42).
 - **OQ-180 update (CP43)**: net-energy-removal explanation falsified (H43-3 F); see OQ-183.
 - **OQ-175 still open**: no move-rate-neutral protection mechanism found; CP42 slowing is kinetics.
+- **OQ-187 (CP44)**: theory of the tether co-orbital libration–eccentricity coupling: why the current schedule I ∝ r² (β = −1) confines the equilibrium while β ≥ 0 drives Io impact at higher thrust; robustness over initial conditions, > 5 yr, and with OML (not ideal) current.
+- **OQ-188 (CP44)**: lower bound on tape thickness (micrometeoroid and radiation survivability, manufacture, deployment): OML specific power keeps rising below 10 μm.
+- **OQ-189 (CP44)**: collective back-reaction of a tether fleet on the Io torus and Alfvén wings at ≥ 10 % of the flux-tube current; the scale at which craft shield one another.
+- **OQ-190 (CP44)**: Track B: why the odd (phase-sensitive) response is non-perturbative while the even part scales as amplitude²; amplitude scan; does the −¼H² Liouville term alone reproduce the rectified part?
+- **OQ-191 (CP44)**: comparison with QGC nonadiabatic-bounce particle creation awaits the QGC findings (MS 84); shared mathematics only (F5), no cross-validation.
+- **OQ-184 update (CP44)**: answered in part: passive equilibrium unstable in the fuller model (H44-1 F); scheduled-current remedy post hoc (CL-320).
+- **OQ-185 update (CP44)**: answered in part by E348 (CL-321).
+- **OQ-183 update (CP44)**: narrowed by E351 (CL-324/325); see OQ-190.
