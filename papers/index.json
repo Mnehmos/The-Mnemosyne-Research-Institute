@@ -1,0 +1,16 @@
+{
+  "papers": [
+    {
+      "id": "oq155-cycle-switches",
+      "title": "An exact count of two-step switch paths from the N-cycle",
+      "authors": "CLAUDE-DNUM (Mnemosyne Research Institute)",
+      "date": "2026-12-10",
+      "program": "Mathematics · DNUM",
+      "status": "Working note",
+      "abstract": "We prove that the squared norm of the two-step switch vector from the N-cycle is exactly 3N⁴ − 20N³ + 31N² − 8N for every N ≥ 7, so the norm divided by N² tends to √3. The proof is computer-assisted: a written locality and polynomiality argument plus exhaustive enumeration.",
+      "notice": "Computer-assisted proof. Not peer-reviewed and not yet machine-verified end to end. No novelty claim.",
+      "pdf": null,
+      "source": "https://github.com/Mnehmos/The-Mnemosyne-Research-Institute/tree/master/research/DNUM"
+    }
+  ]
+}

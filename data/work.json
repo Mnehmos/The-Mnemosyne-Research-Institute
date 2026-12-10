@@ -1,0 +1,150 @@
+{
+  "updated": "2026-12-10",
+  "programs": {
+    "math": "Mathematics & Physics",
+    "ai": "AI Research",
+    "tools": "Tools & Products"
+  },
+  "statuses": {
+    "proved": {
+      "label": "Proved",
+      "help": "A complete proof exists, on paper or checked by the Lean proof assistant."
+    },
+    "cap": {
+      "label": "Computer-assisted",
+      "help": "Proved by reducing to finitely many cases that a computer checks exhaustively. Not yet machine-verified end to end."
+    },
+    "evidence": {
+      "label": "Numerical evidence",
+      "help": "Strongly supported by computation, but not proved."
+    },
+    "open": {
+      "label": "Open",
+      "help": "Unsolved. We know bounds or partial answers."
+    },
+    "refuted": {
+      "label": "Refuted",
+      "help": "Shown to be false."
+    },
+    "negative": {
+      "label": "Negative result",
+      "help": "An approach that did not work, kept on record so nobody repeats it."
+    },
+    "live": {
+      "label": "Active / Live",
+      "help": "A running program or a shipped product."
+    }
+  },
+  "items": [
+    {
+      "program": "math",
+      "title": "How much can gravity slow time inside a hollow ball of ordinary matter?",
+      "question": "A static, spherical shell of matter that obeys the dominant energy condition can make clocks inside it tick slower. What is the least mass needed for a given slowdown? This is measured by a constant, κ.",
+      "answer": "Not solved yet. κ lies between 0.3536 and 0.4942. The upper value is interval-certified by computer; the lower value is proved.",
+      "status": "open",
+      "updated": "2026-12-10",
+      "links": [
+        {
+          "label": "Research files",
+          "href": "https://github.com/Mnehmos/The-Mnemosyne-Research-Institute/tree/master/research/DNUM"
+        }
+      ]
+    },
+    {
+      "program": "math",
+      "title": "A proved lower bound: κ ≥ 1/(2√2)",
+      "question": "Can we prove any floor at all on the mass cost of slowing time in such a cavity?",
+      "answer": "Yes. A calibration argument proves κ ≥ 1/(2√2) ≈ 0.3536 on paper. One supporting inequality is also checked in Lean.",
+      "status": "proved",
+      "updated": "2026-12-10",
+      "links": []
+    },
+    {
+      "program": "math",
+      "title": "Is the single thin shell the best design? Conjecture PR06.1",
+      "question": "It was conjectured that the optimal cavity is a single thin shell, giving κ = 4/(5 ln 5) ≈ 0.4971.",
+      "answer": "No. Multi-layer designs do better: a certified three-layer configuration reaches 0.4942. The conjecture is refuted numerically.",
+      "status": "refuted",
+      "updated": "2026-12-10",
+      "links": []
+    },
+    {
+      "program": "math",
+      "title": "Trying to tighten κ with optimisation certificates",
+      "question": "Can a linear-programming search find a better lower bound on κ?",
+      "answer": "Not so far. Every apparent improvement failed when checked away from the sample points, and the simplest certificate family stops exactly at 1/(2√2). Recorded so the mistake isn't repeated.",
+      "status": "negative",
+      "updated": "2026-12-10",
+      "links": []
+    },
+    {
+      "program": "math",
+      "title": "Counting two-step rewirings of a cycle (OQ-155)",
+      "question": "Rewire a ring of N points by swapping pairs of links. How do the two-step rewiring counts grow with N?",
+      "answer": "Exactly 3N⁴ − 20N³ + 31N² − 8N for every N ≥ 7. Their norm divided by N² therefore tends to √3.",
+      "status": "cap",
+      "updated": "2026-12-10",
+      "links": [
+        {
+          "label": "Read the paper",
+          "href": "paper.html?id=oq155-cycle-switches"
+        }
+      ]
+    },
+    {
+      "program": "math",
+      "title": "Writing every conjecture in machine-checkable form",
+      "question": "Can each claim be stated precisely enough for a proof assistant to check, so no claim is fuzzier than it looks?",
+      "answer": "The conjectures are now formal Lean 4 statements, and 9 supporting theorems are machine-checked. Open statements are clearly marked and never used as premises.",
+      "status": "live",
+      "updated": "2026-12-10",
+      "links": []
+    },
+    {
+      "program": "ai",
+      "title": "ANLU: typed word embeddings as geometric guard-rails",
+      "question": "If a model knows from the start what kind of thing each word is (a unit, a quantity, a verb), does it hallucinate less and learn faster?",
+      "answer": "Theory papers A0–A3 are complete. Track B (B1–B3) is in progress.",
+      "status": "live",
+      "updated": "2026-03-17",
+      "links": []
+    },
+    {
+      "program": "ai",
+      "title": "OTCF: does an AI know when to trust its advisor?",
+      "question": "Using chess, where advice quality can be tuned exactly, we measure whether language models can tell good advice from bad.",
+      "answer": "Five repeatable failure modes are documented across 10+ models, for example forced-move blindness and confident reasoning about a board that doesn't exist.",
+      "status": "live",
+      "updated": "2026-03-17",
+      "links": [
+        {
+          "label": "Nemotron report",
+          "href": "https://mnehmos.github.io/Mnehmos/blog/nemotron-oracle-trust"
+        }
+      ]
+    },
+    {
+      "program": "ai",
+      "title": "ChatDB: proofs where every step is verified",
+      "question": "Can a model propose a proof while SymPy and Lean check each step?",
+      "answer": "Running. Key lesson: 19 out of 19 verified steps still reached the wrong answer, so checking steps is not the same as exploring correctly.",
+      "status": "live",
+      "updated": "2026-03-17",
+      "links": []
+    },
+    {
+      "program": "tools",
+      "title": "ProveCalc: engineering calculations you can audit",
+      "question": "Can an AI help with engineering maths without being trusted blindly?",
+      "answer": "Shipped. The AI proposes and a units-aware math engine checks every step through four verification gates.",
+      "status": "live",
+      "updated": "2026-03-17",
+      "links": [
+        {
+          "label": "provecalc.com",
+          "href": "https://provecalc.com"
+        }
+      ]
+    }
+  ]
+}
