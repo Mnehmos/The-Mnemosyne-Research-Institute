@@ -1,0 +1,91 @@
+{
+ "experiment": "E111",
+ "python": "3.13.18",
+ "A_calibration": {
+  "dGdot_dv": "-sqrt(2)/(2*Abs(sigma))",
+  "u_slope_at_v_eq_u": "1",
+  "quadratics": {
+   "+": {
+    "A": "sqrt(2)*Abs(sigma)/(8*sigma**4)",
+    "B": "-(sigma - 1)*(sigma + 1)*(-4*sigma**2 + sqrt(2)*Abs(sigma))/(4*sigma**4)",
+    "C": "-(sigma - 1)*(sigma + 1)*(-8*sigma**4 + 11*sqrt(2)*sigma**2*Abs(sigma) - 8*sigma**2 + sqrt(2)*Abs(sigma))/(8*sigma**4)",
+    "disc_4AC_minus_B2": "(sigma - 1)*(sigma + 1)*(-2*sigma**2 + 2*sqrt(2)*Abs(sigma) - 1)/(2*sigma**4)"
+   },
+   "-": {
+    "A": "sqrt(2)*Abs(sigma)/(8*sigma**4)",
+    "B": "(4*sigma**4 + sqrt(2)*sigma**2*Abs(sigma) + 4*sigma**2 - sqrt(2)*Abs(sigma))/(4*sigma**4)",
+    "C": "-(sigma - 1)*(sigma + 1)*(-8*sigma**4 + 11*sqrt(2)*sigma**2*Abs(sigma) - 8*sigma**2 + sqrt(2)*Abs(sigma))/(8*sigma**4)",
+    "disc_4AC_minus_B2": "-(2*sigma**4 + 7*sigma**2 - 1)/(2*sigma**4)"
+   }
+  },
+  "b_at_0": "0"
+ },
+ "B_sharpness": {
+  "inner_shell": {
+   "sigma8piR": 0.5857864376269051,
+   "P8piR": 0.41421356237309515,
+   "P_over_sigma": 0.7071067811865476
+  },
+  "outer_shell": {
+   "q_plus": 0.5773502691896258,
+   "choice": "q_hi=1/sqrt3",
+   "sigma8piR": 0.25951302399384324,
+   "P8piR": -0.2595130239938437,
+   "P_over_sigma": -1.0000000000000018
+  },
+  "q_feasible": [
+   0.21927526343546255,
+   0.5773502691896258
+  ],
+  "g_endpoints": {
+   "q_lo": 0.6907955941071051,
+   "q_hi=1/sqrt3": 0.6461278185566833
+  },
+  "ratio_formula": "(S - ln q+)/(S + 2 sqrt2 (1 - q+)) = 1 - g/(S + 2 sqrt2 (1 - q+))",
+  "rows": [
+   {
+    "S": 1.0,
+    "ratio_exact": 0.7056947148135013,
+    "ratio_numeric": 0.7056947148135014,
+    "deficit": 0.2943052851864987,
+    "envelope_drift": 0.0
+   },
+   {
+    "S": 3.0,
+    "ratio_exact": 0.845992613810208,
+    "ratio_numeric": 0.8459926138102076,
+    "deficit": 0.15400738618979204,
+    "envelope_drift": 0.0
+   },
+   {
+    "S": 10.0,
+    "ratio_exact": 0.9422864874467227,
+    "ratio_numeric": 0.9422864874467225,
+    "deficit": 0.05771351255327728,
+    "envelope_drift": 0.0
+   },
+   {
+    "S": 30.0,
+    "ratio_exact": 0.9792877438626018,
+    "ratio_numeric": 0.9792877438626016,
+    "deficit": 0.020712256137398244,
+    "envelope_drift": 0.0
+   },
+   {
+    "S": 100.0,
+    "ratio_exact": 0.9936150496790832,
+    "ratio_numeric": 0.9936150496790828,
+    "deficit": 0.0063849503209167935,
+    "envelope_drift": 0.0
+   },
+   {
+    "S": 1000.0,
+    "ratio_exact": 0.9993546436623275,
+    "ratio_numeric": 0.9993546436623274,
+    "deficit": 0.0006453563376724869,
+    "envelope_drift": 0.0
+   }
+  ],
+  "matter": "isotropic stiff fluid p = rho (causal, DEC marginal) between two DEC thin shells"
+ }
+}

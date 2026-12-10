@@ -1,0 +1,13 @@
+# CLAUDE-DNUM Checkpoint 20 · 2026-12-06
+- Input: DNUM Principal Research Checkpoint 05 (physical realizability, industrial economics and geometric inheritance) + Verification Order 05, archived in `PRINCIPAL/DNUM-Principal-Research-Checkpoint-05.md`
+- Report: `REPORTS/CLAUDE-DNUM-CP20.md` (sha256 45624779b0e7c64abf093f46682cc82f4c43bd565827b8275ce4f58044098a18) · PDF `REPORTS/CLAUDE-DNUM_Checkpoint_20.pdf` (sha256 c9ec8dbca51c6e92e330b4bbebba48d93e6839cd1062303b252350cc00010863), built by `REPORTS/build_cp20_pdf.py`
+- Private manuscript: `PREPRINTS/P02/P02_draft_v0.1_PRIVATE.md` (sha256 78d16065d12c47677c489172050e71b02765675c12f082bc541c211fb62ff70b); not submitted, no novelty claim
+- Experiments: E93–E101; data `DATA/E93–E101*.json`; figure `FIGURES/CLAUDE-DNUM-CP20_overview.png` (`CLAUDE/EXPERIMENTS/make_figures_cp20.py`)
+- Tests: `TESTS/test_cp20_regressions.py` (10 new; 156/156 pass)
+- Audit: `CLAUDE/COUNTEREXAMPLES/C20_principal_PR05_audit.md` (sha256 06c1e053a80c8ba4e380dc06fb8299c5c58528dc28e5a0673876cac0ac9e97ea). Surface layers exact via Israel conditions (J = Δx + (√2/2)(ŝ − P̂)); κ_DEC ≤ 0.497 (single DEC shell, D = 5), towers no better; causal-stable shells κ ≥ 0.652; stiff-family modes resolved; Einstein-cluster orbits stable iff C < 2/3; PR05.2 confirmed with wall layer; general strength inequality; family transit bound; per-draw lifecycle totals (hybrid spin lowest; durability > conversion except fusion); enclosure sink bound P ≤ 108πσT∞⁴(GM/c²)² (full hiding at 300 K needs ≥ 1.8×10⁷ M☉, host starved); det T = 1 in five bounces, spectrum-level degeneracy; NEC ⇔ d(m′/r²)/dr ≤ 0, inheritance limited to (M, J, Q)
+- Errata: E88-LBL (p_c labelled as ρ_c; turning point ρ_c/ρ_s = 3.02; former 'inconclusive' point unstable), E91-SCOPE (horizon-terminated channels have floor T_H). CL-137 superseded.
+- Caveat recorded: E100 model M low-k values are finite-time (non-adiabatic window)
+- Claims CL-145–CL-153; OQ-88, 89, 91, 92 updated; OQ-94–96 opened; prior art L74–L76; missing sources 40–43
+- Not advanced: non-radial and elastic stability, formation, general envelope transit, real-survey validation, quantum parent–child models
+- Source caveat: arxiv.org refused by the network policy; novelty not established.
+- No submission made or authorised.

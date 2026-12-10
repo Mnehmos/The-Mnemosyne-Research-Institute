@@ -1,0 +1,271 @@
+{
+ "experiment": "E147_149",
+ "literature": "Carballo-Rubio et al. 2026 and McMaken 2023 not accessed (403); INCOMPLETE reproduction",
+ "runs": {
+  "ordinary": [
+   {
+    "kind": "ordinary",
+    "V": 5,
+    "B": 2.8061700320476746,
+    "max_lnq": 4.712028103583491,
+    "best_r0": 0.047,
+    "max_lnE": 0.2976942350183869,
+    "all_final_finite": true
+   },
+   {
+    "kind": "ordinary",
+    "V": 10,
+    "B": 5.612340064095349,
+    "max_lnq": 8.500161534527551,
+    "best_r0": 0.047,
+    "max_lnE": 6.041234241176349,
+    "all_final_finite": true
+   },
+   {
+    "kind": "ordinary",
+    "V": 20,
+    "B": 11.224680128190698,
+    "max_lnq": 15.183327056035425,
+    "best_r0": 0.047,
+    "max_lnE": 18.429884266945063,
+    "all_final_finite": true
+   },
+   {
+    "kind": "ordinary",
+    "V": 40,
+    "B": 22.449360256381397,
+    "max_lnq": 27.501265487732095,
+    "best_r0": 0.047,
+    "max_lnE": 41.62618494601231,
+    "all_final_finite": true
+   },
+   {
+    "kind": "ordinary",
+    "V": 80,
+    "B": 44.89872051276279,
+    "max_lnq": 51.07180064692431,
+    "best_r0": 0.047,
+    "max_lnE": 87.11502587461426,
+    "all_final_finite": true
+   },
+   {
+    "kind": "ordinary",
+    "V": 160,
+    "B": 89.79744102552559,
+    "max_lnq": 97.13131306938206,
+    "best_r0": 0.047,
+    "max_lnE": 177.45855444331374,
+    "all_final_finite": true
+   }
+  ],
+  "inner_extremal": [
+   {
+    "kind": "inner_extremal",
+    "V": 5,
+    "B": 0.0,
+    "max_lnq": 2.6080422702001624,
+    "best_r0": 0.047,
+    "max_lnE": -2.8455633187275167,
+    "all_final_finite": true
+   },
+   {
+    "kind": "inner_extremal",
+    "V": 10,
+    "B": 0.0,
+    "max_lnq": 3.4976995686244035,
+    "best_r0": 0.047,
+    "max_lnE": -2.1671940694121155,
+    "all_final_finite": true
+   },
+   {
+    "kind": "inner_extremal",
+    "V": 20,
+    "B": 0.0,
+    "max_lnq": 4.622713413985452,
+    "best_r0": 0.047,
+    "max_lnE": -1.1016721256403272,
+    "all_final_finite": true
+   },
+   {
+    "kind": "inner_extremal",
+    "V": 40,
+    "B": 0.0,
+    "max_lnq": 6.484407456821121,
+    "best_r0": 0.047,
+    "max_lnE": 1.4016162595011714,
+    "all_final_finite": true
+   },
+   {
+    "kind": "inner_extremal",
+    "V": 80,
+    "B": 0.0,
+    "max_lnq": 9.490528592351584,
+    "best_r0": 0.047,
+    "max_lnE": 6.152740968234793,
+    "all_final_finite": true
+   },
+   {
+    "kind": "inner_extremal",
+    "V": 160,
+    "B": 0.0,
+    "max_lnq": 13.48614516773576,
+    "best_r0": 0.047,
+    "max_lnE": 12.824919927674655,
+    "all_final_finite": true
+   }
+  ]
+ },
+ "fits": {
+  "ordinary_dlnq_dV": 0.5838168116503937,
+  "dB_dV": 0.5612340064095351,
+  "extremal_dlnq_dlnV": 3.584333468184717,
+  "ordinary_dlnE_dV": 1.1346949695010724,
+  "extremal_dlnE_dlnV": 5.3724002827171855,
+  "plateau_extremal_dlnq_dlnV": 3.2389722689971747,
+  "plateau_ordinary_dlnq_dV": 0.8552014452877303,
+  "plateau_dB_dV": 0.8306709265175724
+ },
+ "verdict": {
+  "H147a": true,
+  "H147b": false,
+  "H148a": true,
+  "H149a": true,
+  "posthoc_plateau_extremal_polynomial": false
+ },
+ "posthoc_sine_extremal": {
+  "residual_by_power": {
+   "0.25": 2.0339048752383118,
+   "0.333": 1.1200839626119081,
+   "0.5": 0.13685840970987062,
+   "0.6": 0.04252971999968058
+  },
+  "kappa_eff_budget": [
+   {
+    "V": 5,
+    "B_eff": 2.9167637609951718,
+    "max_lnq": 2.6080422702001624
+   },
+   {
+    "V": 10,
+    "B_eff": 3.674892059823236,
+    "max_lnq": 3.4976995686244035
+   },
+   {
+    "V": 20,
+    "B_eff": 4.630073862705517,
+    "max_lnq": 4.622713413985452
+   },
+   {
+    "V": 40,
+    "B_eff": 5.83352752099407,
+    "max_lnq": 6.484407456821121
+   },
+   {
+    "V": 80,
+    "B_eff": 7.349784113509392,
+    "max_lnq": 9.490528592351584
+   },
+   {
+    "V": 160,
+    "B_eff": 9.260147715071177,
+    "max_lnq": 13.48614516773576
+   }
+  ]
+ },
+ "posthoc_plateau": {
+  "ordinary": [
+   {
+    "kind": "ordinary",
+    "V": 10,
+    "B": 7.551674874242268,
+    "max_lnq": 10.138950691067006,
+    "best_r0": 0.047,
+    "max_lnE": 9.96772286058747,
+    "all_final_finite": true
+   },
+   {
+    "kind": "ordinary",
+    "V": 20,
+    "B": 15.858384139417993,
+    "max_lnq": 19.46433213635381,
+    "best_r0": 0.047,
+    "max_lnE": 27.422136078010176,
+    "all_final_finite": true
+   },
+   {
+    "kind": "ordinary",
+    "V": 40,
+    "B": 32.471802669769424,
+    "max_lnq": 37.22344533540337,
+    "best_r0": 0.047,
+    "max_lnE": 61.6011966677689,
+    "all_final_finite": true
+   },
+   {
+    "kind": "ordinary",
+    "V": 80,
+    "B": 65.69863973047227,
+    "max_lnq": 71.67578399205904,
+    "best_r0": 0.047,
+    "max_lnE": 128.81251626935128,
+    "all_final_finite": true
+   },
+   {
+    "kind": "ordinary",
+    "V": 160,
+    "B": 132.15231385187806,
+    "max_lnq": 139.40937123631974,
+    "best_r0": 0.047,
+    "max_lnE": 262.4229408063158,
+    "all_final_finite": true
+   }
+  ],
+  "inner_extremal": [
+   {
+    "kind": "inner_extremal",
+    "V": 10,
+    "B": 0.0,
+    "max_lnq": 3.094992606007067,
+    "best_r0": 0.047,
+    "max_lnE": -2.646307042400327,
+    "all_final_finite": true
+   },
+   {
+    "kind": "inner_extremal",
+    "V": 20,
+    "B": 0.0,
+    "max_lnq": 4.67850898097591,
+    "best_r0": 0.9174195201919635,
+    "max_lnE": -0.9296830091342336,
+    "all_final_finite": true
+   },
+   {
+    "kind": "inner_extremal",
+    "V": 40,
+    "B": 0.0,
+    "max_lnq": 7.00910025566291,
+    "best_r0": 0.9911660721853359,
+    "max_lnE": 2.7090441209386587,
+    "all_final_finite": true
+   },
+   {
+    "kind": "inner_extremal",
+    "V": 80,
+    "B": 0.0,
+    "max_lnq": 9.259157665609813,
+    "best_r0": 1.024998975,
+    "max_lnE": 5.958854795824173,
+    "all_final_finite": true
+   },
+   {
+    "kind": "inner_extremal",
+    "V": 160,
+    "B": 0.0,
+    "max_lnq": 11.41210483155108,
+    "best_r0": 1.0401805555555557,
+    "max_lnE": 8.927507770246331,
+    "all_final_finite": true
+   }
+  ]
+ }
+}

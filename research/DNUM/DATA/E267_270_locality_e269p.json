@@ -1,0 +1,132 @@
+{
+ "experiment": "E267-E270",
+ "E269_posthoc": {
+  "rows": [
+   {
+    "T": 1.5,
+    "chains": 8,
+    "sweeps": 16000,
+    "list_rate": 0.363875,
+    "number_rate": 0.0,
+    "final_nmacro": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "T": 1.2,
+    "chains": 8,
+    "sweeps": 16000,
+    "list_rate": 0.310625,
+    "number_rate": 0.0,
+    "final_nmacro": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "T": 1.0,
+    "chains": 8,
+    "sweeps": 16000,
+    "list_rate": 0.244625,
+    "number_rate": 0.0,
+    "final_nmacro": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "T": 0.85,
+    "chains": 8,
+    "sweeps": 16000,
+    "list_rate": 0.2034375,
+    "number_rate": 0.0,
+    "final_nmacro": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "T": 0.7,
+    "chains": 8,
+    "sweeps": 16000,
+    "list_rate": 0.188875,
+    "number_rate": 0.0,
+    "final_nmacro": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "T": 0.6,
+    "chains": 8,
+    "sweeps": 16000,
+    "list_rate": 0.1756875,
+    "number_rate": 0.0,
+    "final_nmacro": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "T": 0.5,
+    "chains": 8,
+    "sweeps": 16000,
+    "list_rate": 0.1675625,
+    "number_rate": 0.0,
+    "final_nmacro": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "note": "POST-HOC; rates per sweep (N proposals); window 0.3 <= T <= 1.0 for fits",
+  "B_list_rate": 0.3489699670299588,
+  "points_list_rate": 5,
+  "B_number_rate": null,
+  "points_number_rate": 0
+ },
+ "wall_s_e269p": 199.3561146259308
+}

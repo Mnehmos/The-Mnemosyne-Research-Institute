@@ -1,0 +1,244 @@
+{
+ "experiment": "E320",
+ "cycler_solutions": [
+  {
+   "e": 0.39043438688501825,
+   "a_AU": 1.599514477379295,
+   "q_AU": 0.9750090230899997,
+   "Q_AU": 2.2240199316685905,
+   "period_yr": 2.022939539645198,
+   "S_yr": 2.1353109146719835,
+   "nu1_deg": 24.355964640957037,
+   "vinf_E_kms": 6.397237833157446,
+   "delta_req_deg": 80.16072111089592,
+   "delta_max_deg": 73.33062188149678,
+   "maintenance_dv_kms": 0.7621486771549214,
+   "reaches_mars": true,
+   "vinf_M_kms": 9.678355697647062,
+   "earth_to_mars_days": 145.35862347195172,
+   "vin": [
+    4118.934491687513,
+    4894.79627228426
+   ],
+   "vout": [
+    -4118.934491687513,
+    4894.79627228426
+   ]
+  }
+ ],
+ "cycler": {
+  "e": 0.39043438688501825,
+  "a_AU": 1.599514477379295,
+  "q_AU": 0.9750090230899997,
+  "Q_AU": 2.2240199316685905,
+  "period_yr": 2.022939539645198,
+  "S_yr": 2.1353109146719835,
+  "nu1_deg": 24.355964640957037,
+  "vinf_E_kms": 6.397237833157446,
+  "delta_req_deg": 80.16072111089592,
+  "delta_max_deg": 73.33062188149678,
+  "maintenance_dv_kms": 0.7621486771549214,
+  "reaches_mars": true,
+  "vinf_M_kms": 9.678355697647062,
+  "earth_to_mars_days": 145.35862347195172,
+  "vin": [
+   4118.934491687513,
+   4894.79627228426
+  ],
+  "vout": [
+   -4118.934491687513,
+   4894.79627228426
+  ]
+ },
+ "E320a": true,
+ "E320b": true,
+ "flyby_3body": {
+  "rp_km": 6988.112899348755,
+  "turn_deg": 71.82004617389404,
+  "patched_deg": 71.21319305012366,
+  "rel": 0.00852163900786257
+ },
+ "E320d": true,
+ "backreaction": {
+  "E_orb_J": -2.6491279310378e+33,
+  "d_eps_per_kg_J": 227557673.57098016,
+  "frac_per_tonne": 8.589908811305843e-23,
+  "years_to_frac_1em12_at_1e9_t_per_yr": 11.641567122154111,
+  "momentum_bank": "balanced inbound/outbound flows with equal specific \u0394\u03b5 and \u0394h leave the planet's orbit unchanged (exact)"
+ },
+ "jovian_moon_flybys": [
+  {
+   "moon": "Io",
+   "vinf_kms": 2.0,
+   "delta_deg": 51.79235268867277,
+   "dv_max_kms": 1.7469670202566026,
+   "v_orbit_kms": 17.332588514548394
+  },
+  {
+   "moon": "Io",
+   "vinf_kms": 4.0,
+   "delta_deg": 18.68910358887544,
+   "dv_max_kms": 1.2989690159920377,
+   "v_orbit_kms": 17.332588514548394
+  },
+  {
+   "moon": "Io",
+   "vinf_kms": 6.0,
+   "delta_deg": 9.098973383231538,
+   "dv_max_kms": 0.9518413145305469,
+   "v_orbit_kms": 17.332588514548394
+  },
+  {
+   "moon": "Io",
+   "vinf_kms": 8.0,
+   "delta_deg": 5.298489301836521,
+   "dv_max_kms": 0.7395450846407939,
+   "v_orbit_kms": 17.332588514548394
+  },
+  {
+   "moon": "Europa",
+   "vinf_kms": 2.0,
+   "delta_deg": 37.96571866295998,
+   "dv_max_kms": 1.301141110055628,
+   "v_orbit_kms": 13.741569265938834
+  },
+  {
+   "moon": "Europa",
+   "vinf_kms": 4.0,
+   "delta_deg": 12.349676064889213,
+   "dv_max_kms": 0.8605020382670486,
+   "v_orbit_kms": 13.741569265938834
+  },
+  {
+   "moon": "Europa",
+   "vinf_kms": 6.0,
+   "delta_deg": 5.828801305762951,
+   "dv_max_kms": 0.6101274648965157,
+   "v_orbit_kms": 13.741569265938834
+  },
+  {
+   "moon": "Europa",
+   "vinf_kms": 8.0,
+   "delta_deg": 3.352324456575464,
+   "dv_max_kms": 0.46800603273574803,
+   "v_orbit_kms": 13.741569265938834
+  },
+  {
+   "moon": "Ganymede",
+   "vinf_kms": 2.0,
+   "delta_deg": 56.695707049826844,
+   "dv_max_kms": 1.8992936787014592,
+   "v_orbit_kms": 10.879080166840033
+  },
+  {
+   "moon": "Ganymede",
+   "vinf_kms": 4.0,
+   "delta_deg": 21.247586312507895,
+   "dv_max_kms": 1.4748761378956268,
+   "v_orbit_kms": 10.879080166840033
+  },
+  {
+   "moon": "Ganymede",
+   "vinf_kms": 6.0,
+   "delta_deg": 10.475348808285586,
+   "dv_max_kms": 1.095448761254098,
+   "v_orbit_kms": 10.879080166840033
+  },
+  {
+   "moon": "Ganymede",
+   "vinf_kms": 8.0,
+   "delta_deg": 6.13188616595306,
+   "dv_max_kms": 0.8557642870728448,
+   "v_orbit_kms": 10.879080166840033
+  },
+  {
+   "moon": "Callisto",
+   "vinf_kms": 2.0,
+   "delta_deg": 49.27854278725467,
+   "dv_max_kms": 1.667615594423596,
+   "v_orbit_kms": 8.203036914943635
+  },
+  {
+   "moon": "Callisto",
+   "vinf_kms": 4.0,
+   "delta_deg": 17.44403461216161,
+   "dv_max_kms": 1.213125296380716,
+   "v_orbit_kms": 8.203036914943635
+  },
+  {
+   "moon": "Callisto",
+   "vinf_kms": 6.0,
+   "delta_deg": 8.441103480021411,
+   "dv_max_kms": 0.8831510958436953,
+   "v_orbit_kms": 8.203036914943635
+  },
+  {
+   "moon": "Callisto",
+   "vinf_kms": 8.0,
+   "delta_deg": 4.903148311768167,
+   "dv_max_kms": 0.6843997743568818,
+   "v_orbit_kms": 8.203036914943635
+  }
+ ],
+ "jovian_hohmann": [
+  {
+   "transfer": "Io\u2192Europa",
+   "dv_hohmann_kms": 3.5435370372175914,
+   "vinf_dep_kms": 1.87517156635625,
+   "vinf_arr_kms": 1.6683654708613411,
+   "dv_one_flyby_at_vinf_kms": 1.7576567870018343,
+   "flybys_lower_bound": 2.016057437050646,
+   "tof_days": 1.3044207651137532
+  },
+  {
+   "transfer": "Europa\u2192Ganymede",
+   "dv_hohmann_kms": 2.824183989686886,
+   "vinf_dep_kms": 1.495013648294458,
+   "vinf_arr_kms": 1.3291703413924278,
+   "dv_one_flyby_at_vinf_kms": 1.3849084947623838,
+   "flybys_lower_bound": 2.039256745386233,
+   "tof_days": 2.624437952213799
+  },
+  {
+   "transfer": "Ganymede\u2192Callisto",
+   "dv_hohmann_kms": 2.624177888641766,
+   "vinf_dep_kms": 1.4054530613899332,
+   "vinf_arr_kms": 1.2187248272518327,
+   "dv_one_flyby_at_vinf_kms": 1.8179532588378073,
+   "flybys_lower_bound": 1.4434792951274045,
+   "tof_days": 5.796197028202265
+  }
+ ],
+ "lunar": {
+  "vinf_moon_kms": 0.8288356692668132,
+  "delta_deg": 105.37242610724861,
+  "v_after_kms": 1.473563424846677,
+  "escape_at_moon_kms": 1.440098493928954,
+  "C3_km2s2": 0.09750549482942722,
+  "dv_TLI_kms": 3.083774085543525,
+  "dv_direct_same_C3_kms": 3.182586542721977,
+  "dv_saved_kms": 0.09881245717845195
+ },
+ "comparison": {
+  "hohmann": {
+   "dv_TMI_kms": 3.570588675481734,
+   "dv_MOI_kms": 2.091411105672331,
+   "prop_fraction_chem": 0.7228037527834432,
+   "tof_days": 258.8689900293609
+  },
+  "cycler_payload": {
+   "dv_board_LEO_kms": 4.923519481117425,
+   "dv_alight_LMO_kms": 7.404348076406049,
+   "prop_fraction_chem": 0.9387957840895848,
+   "habitat_prop_per_cycle_fraction": 0.15861474822514965
+  },
+  "electric": {
+   "Isp_s": 3000,
+   "dv_kms_recalled": 5.7,
+   "prop_fraction": 0.17613292634506372,
+   "power_system_W_per_kg_recalled": 50,
+   "note": "power and thruster mass add \u2248 thrust\u00b7v_e/(2\u00b7\u03b7\u00b7\u03b1) of dead mass; transfer \u2265 1 yr (recalled order)"
+  }
+ },
+ "H42_1": true
+}

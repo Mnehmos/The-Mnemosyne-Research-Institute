@@ -1,0 +1,1 @@
+Nested archives preserve original bytes. CP36 handoff is the previously missing source MS80. CP37A is the new principal audit. QGC CP15–17 and Principal CP15A/16A are separate lineages. CP17 principal 600-run audit is not included as a standalone package; consult PRS28. CP18 not yet supplied. No source files should be overwritten. Verify SHA256SUMS before import.

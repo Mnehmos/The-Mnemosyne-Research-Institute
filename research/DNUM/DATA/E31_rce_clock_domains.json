@@ -1,0 +1,587 @@
+{
+ "experiment": "E31",
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "A_routes": {
+  "D=1.2": {
+   "static_r": 6.545454545454545,
+   "static_accel_c2_over_rg": 0.028009259259259265,
+   "static_accel_SI": {
+    "10Msun": 170436024935.6935,
+    "SgrA*": 396362.8486876593,
+    "M87*": 262.20926913183615
+   },
+   "photon_rocket_hover_power_W_per_kg": {
+    "10Msun": 5.109543484722085e+19,
+    "SgrA*": 118826592667955.45,
+    "M87*": 78608361303.41669
+   },
+   "self_supported_shell_allowed (DEC, r>=2.5)": true,
+   "orbit_r": 9.818181818181817,
+   "orbit_stable": true,
+   "orbit_energy_cost_mc2 (E-1, + = must supply)": -0.04444444444444451,
+   "orbit_instability_efold_time_rg_over_c": null,
+   "SR_flight_energy_cost_mc2 (gamma-1)": 0.19999999999999996
+  },
+  "D=1.414": {
+   "static_r": 4.001208730072965,
+   "static_accel_c2_over_rg": 0.0883216134398472,
+   "static_accel_SI": {
+    "10Msun": 537436016113.78625,
+    "SgrA*": 1249851.2002646192,
+    "M87*": 826.8246401750557
+   },
+   "photon_rocket_hover_power_W_per_kg": {
+    "10Msun": 1.6111926428847958e+20,
+    "SgrA*": 374695963461580.44,
+    "M87*": 247875791213.0455
+   },
+   "self_supported_shell_allowed (DEC, r>=2.5)": true,
+   "orbit_r": 6.001813095109447,
+   "orbit_stable": true,
+   "orbit_energy_cost_mc2 (E-1, + = must supply)": -0.05719094766619526,
+   "orbit_instability_efold_time_rg_over_c": null,
+   "SR_flight_energy_cost_mc2 (gamma-1)": 0.4139999999999999
+  },
+  "D=2.0": {
+   "static_r": 2.6666666666666665,
+   "static_accel_c2_over_rg": 0.28125,
+   "static_accel_SI": {
+    "10Msun": 1711403060304.6907,
+    "SgrA*": 3980007.1169876526,
+    "M87*": 2632.9277850841395
+   },
+   "photon_rocket_hover_power_W_per_kg": {
+    "10Msun": 5.1306573007746544e+20,
+    "SgrA*": 1193176116459222.0,
+    "M87*": 789331892426.8699
+   },
+   "self_supported_shell_allowed (DEC, r>=2.5)": true,
+   "orbit_r": 4.0,
+   "orbit_stable": false,
+   "orbit_energy_cost_mc2 (E-1, + = must supply)": 0.0,
+   "orbit_instability_efold_time_rg_over_c": 11.313708219345646,
+   "SR_flight_energy_cost_mc2 (gamma-1)": 1.0
+  },
+  "D=2.236": {
+   "static_r": 2.5000380028882194,
+   "static_accel_c2_over_rg": 0.3577491235173718,
+   "static_accel_SI": {
+    "10Msun": 2176899359320.7144,
+    "SgrA*": 5062556.649583057,
+    "M87*": 3349.0759374164836
+   },
+   "photon_rocket_hover_power_W_per_kg": {
+    "10Msun": 6.526180097493821e+20,
+    "SgrA*": 1517716301742749.2,
+    "M87*": 1004027707306.7418
+   },
+   "self_supported_shell_allowed (DEC, r>=2.5)": true,
+   "orbit_r": 3.750057004332329,
+   "orbit_stable": false,
+   "orbit_energy_cost_mc2 (E-1, + = must supply)": 0.04348479427549212,
+   "orbit_instability_efold_time_rg_over_c": 9.375403461502101,
+   "SR_flight_energy_cost_mc2 (gamma-1)": 1.2360000000000002
+  },
+  "D=3.0": {
+   "static_r": 2.25,
+   "static_accel_c2_over_rg": 0.5925925925925924,
+   "static_accel_SI": {
+    "10Msun": 3605919205251.034,
+    "SgrA*": 8385858.61686287,
+    "M87*": 5547.568008078514
+   },
+   "photon_rocket_hover_power_W_per_kg": {
+    "10Msun": 1.081027381891614e+21,
+    "SgrA*": 2514017167189800.0,
+    "M87*": 1663119049064.0217
+   },
+   "self_supported_shell_allowed (DEC, r>=2.5)": false,
+   "orbit_r": 3.375,
+   "orbit_stable": false,
+   "orbit_energy_cost_mc2 (E-1, + = must supply)": 0.22222222222222188,
+   "orbit_instability_efold_time_rg_over_c": 7.030446204695953,
+   "SR_flight_energy_cost_mc2 (gamma-1)": 2.0
+  },
+  "D=10.0": {
+   "static_r": 2.0202020202020203,
+   "static_accel_c2_over_rg": 2.4502499999999987,
+   "static_accel_SI": {
+    "10Msun": 14909743461374.457,
+    "SgrA*": 34673822.00319641,
+    "M87*": 22938.06686365301
+   },
+   "photon_rocket_hover_power_W_per_kg": {
+    "10Msun": 4.4698286404348763e+21,
+    "SgrA*": 1.0394950326592736e+16,
+    "M87*": 6876659446822.887
+   },
+   "self_supported_shell_allowed (DEC, r>=2.5)": false,
+   "orbit_r": 3.0303030303030303,
+   "orbit_stable": false,
+   "orbit_energy_cost_mc2 (E-1, + = must supply)": 2.399999999999998,
+   "orbit_instability_efold_time_rg_over_c": 5.328635855125744,
+   "SR_flight_energy_cost_mc2 (gamma-1)": 9.0
+  },
+  "D=100.0": {
+   "static_r": 2.000200020002,
+   "static_accel_c2_over_rg": 24.99500025001526,
+   "static_accel_SI": {
+    "10Msun": 152094293049573.78,
+    "SgrA*": 353707658.25482273,
+    "M87*": 233991.22007626735
+   },
+   "photon_rocket_hover_power_W_per_kg": {
+    "10Msun": 4.559672196110404e+22,
+    "SgrA*": 1.060388882816373e+17,
+    "M87*": 70148803017083.13
+   },
+   "self_supported_shell_allowed (DEC, r>=2.5)": false,
+   "orbit_r": 3.0003000300030003,
+   "orbit_stable": false,
+   "orbit_energy_cost_mc2 (E-1, + = must supply)": 32.340000000001844,
+   "orbit_instability_efold_time_rg_over_c": 5.197451578293186,
+   "SR_flight_energy_cost_mc2 (gamma-1)": 99.0
+  }
+ },
+ "A_lyapunov_convergence (r=4, step 1e-3 vs 1e-5)": 1.848293326389694e-06,
+ "A_kerr_isco": {
+  "0.0": {
+   "r_isco": 6.0,
+   "D": 1.4142135623730951,
+   "E_isco": 0.9428090415820634,
+   "energy_cost_mc2": -0.057190958417936644
+  },
+  "0.5": {
+   "r_isco": 4.233002529530826,
+   "D": 1.659297905141926,
+   "E_isco": 0.9178820066607758,
+   "energy_cost_mc2": -0.0821179933392242
+  },
+  "0.9": {
+   "r_isco": 2.320883041761887,
+   "D": 2.6963775519113087,
+   "E_isco": 0.844247008005536,
+   "energy_cost_mc2": -0.15575299199446402
+  },
+  "0.99": {
+   "r_isco": 1.4544979380596716,
+   "D": 6.081170269094732,
+   "E_isco": 0.7359698998837358,
+   "energy_cost_mc2": -0.26403010011626415
+  },
+  "0.998": {
+   "r_isco": 1.2369706551751847,
+   "D": 10.790942834217487,
+   "E_isco": 0.6790058343838012,
+   "energy_cost_mc2": -0.32099416561619876
+  },
+  "0.9999": {
+   "r_isco": 1.0785264346464465,
+   "D": 30.516002893161467,
+   "E_isco": 0.6179584685149125,
+   "energy_cost_mc2": -0.38204153148508746
+  },
+  "0.999999": {
+   "r_isco": 1.016095438195963,
+   "D": 144.62521529177386,
+   "E_isco": 0.5864244644443987,
+   "energy_cost_mc2": -0.41357553555560134
+  }
+ },
+ "A_max_D": {
+  "self_supported_static_shell (DEC r>=2.5)": 2.2360679774997902,
+  "stable_Schwarzschild_orbit (ISCO)": 1.414213562373095,
+  "stable_Kerr_ISCO_a0.998 (Thorne limit)": 10.790942834217487
+ },
+ "A_scale": {
+  "hardware_lifetime_energy_J_per_kg (assumed 1 kW/kg, 10 yr)": 315576000000.0,
+  "c2_J_per_kg": 8.987551787368176e+16,
+  "ratio_c2_over_lifetime_energy": 284798.33027125563
+ },
+ "B_breakeven": {
+  "D2.0|10Msun|job0.001s": {
+   "t_roundtrip_s": 0.09971315468745467,
+   "speedup_remote": 0.019858379039030635,
+   "speedup_suspended_local": 2.0,
+   "speedup_D_local_processors": 2.0
+  },
+  "D2.0|10Msun|job1s": {
+   "t_roundtrip_s": 0.09971315468745467,
+   "speedup_remote": 1.8186560663343272,
+   "speedup_suspended_local": 2.0,
+   "speedup_D_local_processors": 2.0
+  },
+  "D2.0|10Msun|job3600s": {
+   "t_roundtrip_s": 0.09971315468745467,
+   "speedup_remote": 1.9999446053372782,
+   "speedup_suspended_local": 2.0,
+   "speedup_D_local_processors": 2.0
+  },
+  "D2.0|10Msun|job3.1536e+07s": {
+   "t_roundtrip_s": 0.09971315468745467,
+   "speedup_remote": 1.9999999936762332,
+   "speedup_suspended_local": 2.0,
+   "speedup_D_local_processors": 2.0
+  },
+  "D2.0|SgrA*|job0.001s": {
+   "t_roundtrip_s": 42876.656515605515,
+   "speedup_remote": 4.66454270431895e-08,
+   "speedup_suspended_local": 2.0,
+   "speedup_D_local_processors": 2.0
+  },
+  "D2.0|SgrA*|job1s": {
+   "t_roundtrip_s": 42876.656515605515,
+   "speedup_remote": 4.664434025847684e-05,
+   "speedup_suspended_local": 2.0,
+   "speedup_D_local_processors": 2.0
+  },
+  "D2.0|SgrA*|job3600s": {
+   "t_roundtrip_s": 42876.656515605515,
+   "speedup_remote": 0.15491647936383823,
+   "speedup_suspended_local": 2.0,
+   "speedup_D_local_processors": 2.0
+  },
+  "D2.0|SgrA*|job3.1536e+07s": {
+   "t_roundtrip_s": 42876.656515605515,
+   "speedup_remote": 1.9972844723400407,
+   "speedup_suspended_local": 2.0,
+   "speedup_D_local_processors": 2.0
+  },
+  "D2.0|M87*|job0.001s": {
+   "t_roundtrip_s": 64813550.54684555,
+   "speedup_remote": 3.085774476316638e-11,
+   "speedup_suspended_local": 2.0,
+   "speedup_D_local_processors": 2.0
+  },
+  "D2.0|M87*|job1s": {
+   "t_roundtrip_s": 64813550.54684555,
+   "speedup_remote": 3.0857744287542276e-08,
+   "speedup_suspended_local": 2.0,
+   "speedup_D_local_processors": 2.0
+  },
+  "D2.0|M87*|job3600s": {
+   "t_roundtrip_s": 64813550.54684555,
+   "speedup_remote": 0.00011108171123314526,
+   "speedup_suspended_local": 2.0,
+   "speedup_D_local_processors": 2.0
+  },
+  "D2.0|M87*|job3.1536e+07s": {
+   "t_roundtrip_s": 64813550.54684555,
+   "speedup_remote": 0.6546164423396468,
+   "speedup_suspended_local": 2.0,
+   "speedup_D_local_processors": 2.0
+  },
+  "D10.8|10Msun|job0.001s": {
+   "t_roundtrip_s": 0.09953514464470484,
+   "speedup_remote": 0.10742512022206391,
+   "speedup_suspended_local": 10.8,
+   "speedup_D_local_processors": 10.8
+  },
+  "D10.8|10Msun|job1s": {
+   "t_roundtrip_s": 0.09953514464470484,
+   "speedup_remote": 9.82233269450412,
+   "speedup_suspended_local": 10.8,
+   "speedup_D_local_processors": 10.8
+  },
+  "D10.8|10Msun|job3600s": {
+   "t_roundtrip_s": 0.09953514464470484,
+   "speedup_remote": 10.799701402821876,
+   "speedup_suspended_local": 10.8,
+   "speedup_D_local_processors": 10.8
+  },
+  "D10.8|10Msun|job3.1536e+07s": {
+   "t_roundtrip_s": 0.09953514464470484,
+   "speedup_remote": 10.79999996591262,
+   "speedup_suspended_local": 10.8,
+   "speedup_D_local_processors": 10.8
+  },
+  "D10.8|SgrA*|job0.001s": {
+   "t_roundtrip_s": 42800.11219722308,
+   "speedup_remote": 2.523357812217356e-07,
+   "speedup_suspended_local": 10.8,
+   "speedup_D_local_processors": 10.8
+  },
+  "D10.8|SgrA*|job1s": {
+   "t_roundtrip_s": 42800.11219722308,
+   "speedup_remote": 0.0002523298915746563,
+   "speedup_suspended_local": 10.8,
+   "speedup_D_local_processors": 10.8
+  },
+  "D10.8|SgrA*|job3600s": {
+   "t_roundtrip_s": 42800.11219722308,
+   "speedup_remote": 0.8379290083338821,
+   "speedup_suspended_local": 10.8,
+   "speedup_D_local_processors": 10.8
+  },
+  "D10.8|SgrA*|job3.1536e+07s": {
+   "t_roundtrip_s": 42800.11219722308,
+   "speedup_remote": 10.78536229337126,
+   "speedup_suspended_local": 10.8,
+   "speedup_D_local_processors": 10.8
+  },
+  "D10.8|M87*|job0.001s": {
+   "t_roundtrip_s": 64697844.019058146,
+   "speedup_remote": 1.6692982839817193e-10,
+   "speedup_suspended_local": 10.8,
+   "speedup_D_local_processors": 10.8
+  },
+  "D10.8|M87*|job1s": {
+   "t_roundtrip_s": 64697844.019058146,
+   "speedup_remote": 1.6692982582060698e-07,
+   "speedup_suspended_local": 10.8,
+   "speedup_D_local_processors": 10.8
+  },
+  "D10.8|M87*|job3600s": {
+   "t_roundtrip_s": 64697844.019058146,
+   "speedup_remote": 0.0006009139454221099,
+   "speedup_suspended_local": 10.8,
+   "speedup_D_local_processors": 10.8
+  },
+  "D10.8|M87*|job3.1536e+07s": {
+   "t_roundtrip_s": 64697844.019058146,
+   "speedup_remote": 3.5391790016467577,
+   "speedup_suspended_local": 10.8,
+   "speedup_D_local_processors": 10.8
+  }
+ },
+ "B_theorem": "For any job of W operations on a processor of rate R, a slow client at clock ratio D sees turnaround (W/R + t_rt)/D of its proper time. An ideally suspended local client (duty cycle 1/D) sees W/(R D). The remote architecture never beats ideal suspension; it equals it only as t_rt R/W -> 0.",
+ "C_channel": {
+  "D1.414|SNR1": {
+   "downlink_freq_factor": 1.414,
+   "downlink_power_per_client_time": 1.9993959999999997,
+   "downlink_SNR_factor_fixed_Trx": 1.414,
+   "downlink_capacity_per_client_s_over_B": 1.797795905995409,
+   "downlink_capacity_per_coord_s_over_B": 1.2714256760929343,
+   "uplink_capacity_per_coord_s_over_B": 0.5457168005273144,
+   "flat_capacity_over_B": 1.0
+  },
+  "D1.414|SNR100": {
+   "downlink_freq_factor": 1.414,
+   "downlink_power_per_client_time": 1.9993959999999997,
+   "downlink_SNR_factor_fixed_Trx": 1.414,
+   "downlink_capacity_per_client_s_over_B": 10.115480745215756,
+   "downlink_capacity_per_coord_s_over_B": 7.153805336079036,
+   "uplink_capacity_per_coord_s_over_B": 4.359498512647566,
+   "flat_capacity_over_B": 6.658211482751795
+  },
+  "D2.236|SNR1": {
+   "downlink_freq_factor": 2.236,
+   "downlink_power_per_client_time": 4.999696000000001,
+   "downlink_SNR_factor_fixed_Trx": 2.236,
+   "downlink_capacity_per_client_s_over_B": 3.7882571549690036,
+   "downlink_capacity_per_coord_s_over_B": 1.6942116077678906,
+   "uplink_capacity_per_coord_s_over_B": 0.23850242378657754,
+   "flat_capacity_over_B": 1.0
+  },
+  "D2.236|SNR100": {
+   "downlink_freq_factor": 2.236,
+   "downlink_power_per_client_time": 4.999696000000001,
+   "downlink_SNR_factor_fixed_Trx": 2.236,
+   "downlink_capacity_per_client_s_over_B": 17.465874766759605,
+   "downlink_capacity_per_coord_s_over_B": 7.811214117513239,
+   "uplink_capacity_per_coord_s_over_B": 2.466386090527302,
+   "flat_capacity_over_B": 6.658211482751795
+  },
+  "D10.8|SNR1": {
+   "downlink_freq_factor": 10.8,
+   "downlink_power_per_client_time": 116.64000000000001,
+   "downlink_SNR_factor_fixed_Trx": 10.8,
+   "downlink_capacity_per_client_s_over_B": 38.45572150832437,
+   "downlink_capacity_per_coord_s_over_B": 3.560714954474479,
+   "uplink_capacity_per_coord_s_over_B": 0.011829217333182655,
+   "flat_capacity_over_B": 1.0
+  },
+  "D10.8|SNR100": {
+   "downlink_freq_factor": 10.8,
+   "downlink_power_per_client_time": 116.64000000000001,
+   "downlink_SNR_factor_fixed_Trx": 10.8,
+   "downlink_capacity_per_client_s_over_B": 108.84402872353422,
+   "downlink_capacity_per_coord_s_over_B": 10.07815080773465,
+   "uplink_capacity_per_coord_s_over_B": 0.31100506147089996,
+   "flat_capacity_over_B": 6.658211482751795
+  }
+ },
+ "C_starvation": "Under direct control, a slow client issuing I_c instructions per proper second delivers I_c/D per coordinate second; a remote side needing I_req per second is utilised at U = min(1, I_c/(D I_req)). Full utilisation requires each instruction to carry >= D I_req/I_c units of autonomous work.",
+ "C_orbital_doppler": {
+  "4.0": {
+   "g_min": 0.2928932188134525,
+   "g_max": 1.7071067811865472,
+   "swing": 5.828427124746189
+  },
+  "6.0": {
+   "g_min": 0.47140452079103173,
+   "g_max": 1.4142135623730951,
+   "swing": 3.0
+  },
+  "10.0": {
+   "g_min": 0.6181211855761083,
+   "g_max": 1.2942445893589216,
+   "swing": 2.0938363213560542
+  },
+  "30.0": {
+   "g_min": 0.7978952661559234,
+   "g_max": 1.1697441668377349,
+   "swing": 1.4660372312688283
+  },
+  "100.0": {
+   "g_min": 0.8945250996244634,
+   "g_max": 1.09555338403743,
+   "swing": 1.2247318543631271
+  }
+ },
+ "D_direct_control_min_spectral_radius": {
+  "lam_h=0.05|delay_steps=0": 0.8461867108719276,
+  "lam_h=0.05|delay_steps=1": 0.7924844642712809,
+  "lam_h=0.05|delay_steps=2": 0.7010139427294992,
+  "lam_h=0.05|delay_steps=4": 0.8412263052336781,
+  "lam_h=0.05|delay_steps=8": 0.9344832907563019,
+  "lam_h=0.2|delay_steps=0": 0.33579172551949044,
+  "lam_h=0.2|delay_steps=1": 0.6107893642655267,
+  "lam_h=0.2|delay_steps=2": 0.8144091074550284,
+  "lam_h=0.2|delay_steps=4": 0.9777366673552874,
+  "lam_h=0.2|delay_steps=8": 1.0858160916691064,
+  "lam_h=0.5|delay_steps=0": 0.0009692431218024655,
+  "lam_h=0.5|delay_steps=1": 0.8253225637501587,
+  "lam_h=0.5|delay_steps=2": 1.0996004010453642,
+  "lam_h=0.5|delay_steps=4": 1.3191832731313768,
+  "lam_h=0.5|delay_steps=8": 1.582871821402287,
+  "lam_h=1.0|delay_steps=0": 0.0033965394937536253,
+  "lam_h=1.0|delay_steps=1": 1.3622570883411729,
+  "lam_h=1.0|delay_steps=2": 1.8131318911796483,
+  "lam_h=1.0|delay_steps=4": 2.5576705806069584,
+  "lam_h=1.0|delay_steps=8": 2.7159603374761936,
+  "lam_h=2.0|delay_steps=0": 0.009696304665749444,
+  "lam_h=2.0|delay_steps=1": 3.697645203600745,
+  "lam_h=2.0|delay_steps=2": 6.843349431177012,
+  "lam_h=2.0|delay_steps=4": 7.380442849854967,
+  "lam_h=2.0|delay_steps=8": 7.38905322294751
+ },
+ "D_simulation": {
+  "D1.0|direct": {
+   "rms_median": 0.008263939484353288,
+   "diverged": 1,
+   "runs": 8,
+   "design_spectral_radius": 0.8415330404153741,
+   "lam0_times_h_plus_trt": 0.25
+  },
+  "D1.0|autonomous": {
+   "rms_median": 0.005075451004482895,
+   "diverged": 0,
+   "runs": 8,
+   "design_spectral_radius": null,
+   "lam0_times_h_plus_trt": 0.25
+  },
+  "D2.0|direct": {
+   "rms_median": 0.009131525880709219,
+   "diverged": 0,
+   "runs": 8,
+   "design_spectral_radius": 0.737697570034252,
+   "lam0_times_h_plus_trt": 0.30000000000000004
+  },
+  "D2.0|autonomous": {
+   "rms_median": 0.005025065031778386,
+   "diverged": 0,
+   "runs": 8,
+   "design_spectral_radius": null,
+   "lam0_times_h_plus_trt": 0.30000000000000004
+  },
+  "D5.0|direct": {
+   "rms_median": 0.011351315202395369,
+   "diverged": 0,
+   "runs": 8,
+   "design_spectral_radius": 0.6439542750569347,
+   "lam0_times_h_plus_trt": 0.45
+  },
+  "D5.0|autonomous": {
+   "rms_median": 0.004766676719325569,
+   "diverged": 0,
+   "runs": 8,
+   "design_spectral_radius": null,
+   "lam0_times_h_plus_trt": 0.45
+  },
+  "D10.8|direct": {
+   "rms_median": Infinity,
+   "diverged": 4,
+   "runs": 8,
+   "design_spectral_radius": 0.8587706725607277,
+   "lam0_times_h_plus_trt": 0.74
+  },
+  "D10.8|autonomous": {
+   "rms_median": 0.005132766698873237,
+   "diverged": 0,
+   "runs": 8,
+   "design_spectral_radius": null,
+   "lam0_times_h_plus_trt": 0.74
+  },
+  "D20.0|direct": {
+   "rms_median": Infinity,
+   "diverged": 4,
+   "runs": 8,
+   "design_spectral_radius": 1.3622570883411729,
+   "lam0_times_h_plus_trt": 1.2
+  },
+  "D20.0|autonomous": {
+   "rms_median": 0.005215047748307925,
+   "diverged": 0,
+   "runs": 8,
+   "design_spectral_radius": null,
+   "lam0_times_h_plus_trt": 1.2
+  },
+  "D30.0|direct": {
+   "rms_median": 11.737230404917941,
+   "diverged": 2,
+   "runs": 8,
+   "design_spectral_radius": 2.2468754197752476,
+   "lam0_times_h_plus_trt": 1.7
+  },
+  "D30.0|autonomous": {
+   "rms_median": 0.0051630212190740335,
+   "diverged": 0,
+   "runs": 8,
+   "design_spectral_radius": null,
+   "lam0_times_h_plus_trt": 1.7
+  }
+ },
+ "D_direct_design_threshold_D (lam0 h_c = 0.05, lam0 trt = 0.2)": 14.0,
+ "E_preservation": {
+  "D=1.118": {
+   "r": 10.002432739552816,
+   "intrinsic_rate_per_coord_time": 0.8944543828264757,
+   "external_isotropic_photon_dose_per_coord_time": 1.317405793165769,
+   "sky_fraction": 0.9427448274119958
+  },
+  "D=1.414": {
+   "r": 4.001208730072965,
+   "intrinsic_rate_per_coord_time": 0.7072135785007072,
+   "external_isotropic_photon_dose_per_coord_time": 1.9727924562295045,
+   "sky_fraction": 0.6978035429746122
+  },
+  "D=2.0": {
+   "r": 2.6666666666666665,
+   "intrinsic_rate_per_coord_time": 0.5,
+   "external_isotropic_photon_dose_per_coord_time": 3.098612181134004,
+   "sky_fraction": 0.3873265226417505
+  },
+  "D=2.236": {
+   "r": 2.5000380028882194,
+   "intrinsic_rate_per_coord_time": 0.44722719141323786,
+   "external_isotropic_photon_dose_per_coord_time": 3.5284943921599687,
+   "sky_fraction": 0.31562691750119654
+  },
+  "D=3.0": {
+   "r": 2.25,
+   "intrinsic_rate_per_coord_time": 0.3333333333333333,
+   "external_isotropic_photon_dose_per_coord_time": 4.88315603019296,
+   "sky_fraction": 0.1808576307478874
+  },
+  "D=10.0": {
+   "r": 2.0202020202020203,
+   "intrinsic_rate_per_coord_time": 0.1,
+   "external_isotropic_photon_dose_per_coord_time": 16.822173004596543,
+   "sky_fraction": 0.01682217300459654
+  },
+  "arrhenius_1eV_300K_to_77K": 4.491631582052715e+48,
+  "arrhenius_0.5eV_300K_to_200K": 15842.187696085128
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "experiment": "E213",
+ "params": {
+  "v": 1.0,
+  "lp": 0.5,
+  "g": 0.4,
+  "m02": 0.1,
+  "lam": 0.5
+ },
+ "base": {
+  "n_minima": 3,
+  "A": {
+   "phi": 1.0,
+   "chi": 7.540686263860242e-17,
+   "V": 1.4215487332492633e-33,
+   "m_phi": 1.0,
+   "m_chi": 0.7071067811865476,
+   "mixing_angle": 0.0,
+   "lam3_chi": 2.2622058791580725e-16,
+   "lam3_phichichi": 0.4,
+   "lam4_chi": 3.0,
+   "dimless": {
+    "m_chi_over_m_phi": 0.7071067811865476,
+    "lam3_chi_over_m_chi": 3.199242235185497e-16,
+    "lam3_phichichi_over_m_phi": 0.4,
+    "lam4_chi": 3.0,
+    "chi_vev_over_m_chi": 1.0664140783951656e-16
+   }
+  },
+  "B": {
+   "phi": -1.1173182114436555,
+   "chi": -0.8329793329671314,
+   "V": -0.0524664512849171,
+   "m_phi": 1.2283412520223518,
+   "m_chi": 0.7467478263535313,
+   "mixing_angle": 0.388104133538211,
+   "lam3_chi": 1.7744034155869812,
+   "lam3_phichichi": -0.5770873486670818,
+   "lam4_chi": 2.263784068369359,
+   "dimless": {
+    "m_chi_over_m_phi": 0.6079318960623354,
+    "lam3_chi_over_m_chi": 2.376174865150433,
+    "lam3_phichichi_over_m_phi": -0.4698102809109115,
+    "lam4_chi": 2.263784068369359,
+    "chi_vev_over_m_chi": 1.115476073140621
+   }
+  },
+  "n_B": 2,
+  "eps": 0.0524664512849171,
+  "barrier": 0.12536688560661274,
+  "eps_over_barrier": 0.41850326767748663,
+  "sigma": 0.6589282794774793,
+  "B0": 173916.59713707128,
+  "saddle": [
+   -0.003180794890704261,
+   -0.08571367634837485
+  ]
+ },
+ "E213c_rescaling": {
+  "0.001": {
+   "max_rel_dimless_A": 2.0000041288365966,
+   "max_rel_dimless_B": 5.2453465195816954e-05,
+   "max_rel_mass_scaling": 3.965187655952107e-05,
+   "eps_scaling": 0.9999999952302828,
+   "sigma_scaling": 1.0585239015976855,
+   "B0_ratio": 1.2554594261199554
+  },
+  "10.0": {
+   "max_rel_dimless_A": 0.0,
+   "max_rel_dimless_B": 1.1591933697737468e-09,
+   "max_rel_mass_scaling": 2.422858358386293e-09,
+   "eps_scaling": 0.9999999999999996,
+   "sigma_scaling": 1.0116989993739183,
+   "B0_ratio": 1.0476236205546745
+  }
+ },
+ "E213d_one_loop": {
+  "eps_tree": 0.0524664512849171,
+  "eps_1loop": 0.05420865017170394,
+  "rel_eps": 0.03320596007772458,
+  "masses_tree": {
+   "A": [
+    0.7071067811865476,
+    1.0
+   ],
+   "B": [
+    0.7467478263535313,
+    1.2283412520223518
+   ]
+  },
+  "masses_1loop": {
+   "A": [
+    0.704162123319313,
+    1.0113075039868493
+   ],
+   "B": [
+    0.759166060176301,
+    1.2426957790934565
+   ]
+  },
+  "rel_mass": 0.01662975556743107,
+  "vacuum_shift": {
+   "A": [
+    0.010503662764951516,
+    4.172534481552097e-20
+   ],
+   "B": [
+    -0.009475953607783971,
+    -0.014600598406370069
+   ]
+  },
+  "ordering_preserved": true
+ },
+ "verdict": {
+  "E213a": true,
+  "E213b": true,
+  "E213c": false,
+  "E213d": true,
+  "E213e_reported": true,
+  "E213c_note": "FAILED as registered: arbitrary eigenvector sign flipped cubic couplings (A deviation 2.0); unscaled minimiser/string tolerances gave 4e-5 mass and 1\u20136 % tension errors. Numerical, not physical.",
+  "posthoc_E213c": true,
+  "sigma_note": "registered base sigma 0.6589 / B0 1.739e5 were not converged (string method); converged post hoc: sigma = 0.66663, B0 = 1.822e5 (supersedes)"
+ },
+ "interpretation": "Vacua A and B are two environments of ONE theory with different dimensionless low-energy physics (chi mass ratio, Z2 symmetric vs broken, cubic chi vertex present only in B). The parameters of the underlying Lagrangian are identical in both: 'different effective laws' here means different vacuum-dependent couplings, not different fundamental laws. Unit rescaling changes no dimensionless observable (E213c).",
+ "posthoc": {
+  "base_sigma_converged": 0.6666307264595136,
+  "base_B0": 182192.18820047847,
+  "string_iters": 48000,
+  "rescaling": {
+   "0.001": {
+    "max_rel_dimless": 1.1770271274277408e-15,
+    "max_rel_mass_scaling": 2.220446049250313e-16,
+    "sigma_scaling": 1.0,
+    "B0_ratio": 1.0000000000000013
+   },
+   "10.0": {
+    "max_rel_dimless": 4.726261087674226e-16,
+    "max_rel_mass_scaling": 2.220446049250313e-16,
+    "sigma_scaling": 0.9999999999999993,
+    "B0_ratio": 0.9999999999999996
+   }
+  }
+ }
+}

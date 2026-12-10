@@ -1,0 +1,219 @@
+{
+ "experiment": "E189_E190",
+ "E189_basic": {
+  "T_H_Msun": 6.169337433251986e-08,
+  "t_evap_Msun_yr": 2.0967435325400916e+67,
+  "P_H_Msun_W": 9.005223142935526e-29,
+  "M_T_equals_CMB_kg": 4.503050332014017e+22,
+  "M_lifetime_equals_age_kg": 173013254089.27017
+ },
+ "E189_kardashev_hawking": [
+  {
+   "type": "I (1e16 W, convention)",
+   "P_W": 1e+16,
+   "M_hawking_kg": 188747853.98900098,
+   "lifetime_s": 565488822.2148522,
+   "accretion_mass_rate_kg_s_eta0_1": 1.1125940753920447
+  },
+  {
+   "type": "II (L_sun 3.8e26 W)",
+   "P_W": 3.8e+26,
+   "M_hawking_kg": 968.2560609762224,
+   "lifetime_s": 7.633938025507482e-08,
+   "accretion_mass_rate_kg_s_eta0_1": 42278574864.897705
+  },
+  {
+   "type": "III (Milky Way ~4e37 W)",
+   "P_W": 4e+37,
+   "M_hawking_kg": 0.0029843656103707046,
+   "lifetime_s": 2.2352908369561944e-24,
+   "accretion_mass_rate_kg_s_eta0_1": 4.450376301568179e+21
+  },
+  {
+   "type": "IV (extended convention, 1e46 W)",
+   "P_W": 1e+46,
+   "M_hawking_kg": 1.8874785398900098e-07,
+   "lifetime_s": 5.654888222148522e-37,
+   "accretion_mass_rate_kg_s_eta0_1": 1.1125940753920447e+30
+  }
+ ],
+ "E189_isco": {
+  "0.0": {
+   "r_isco": 6.0,
+   "efficiency": 0.057190958417936755,
+   "dt_dtau": 1.414213562373095
+  },
+  "0.5": {
+   "r_isco": 4.233002529530826,
+   "efficiency": 0.0821179933392241,
+   "dt_dtau": 1.6592979051419263
+  },
+  "0.9": {
+   "r_isco": 2.320883041761887,
+   "efficiency": 0.15575299199446402,
+   "dt_dtau": 2.6963775519113087
+  },
+  "0.998": {
+   "r_isco": 1.2369706551751847,
+   "efficiency": 0.3209941656162,
+   "dt_dtau": 10.790942834217452
+  },
+  "0.9999": {
+   "r_isco": 1.0785264346464465,
+   "efficiency": 0.38204153148508746,
+   "dt_dtau": 30.516002893161467
+  },
+  "0.999999": {
+   "r_isco": 1.016095438195963,
+   "efficiency": 0.4135755355552768,
+   "dt_dtau": 144.62521529185778
+  }
+ },
+ "E189_penrose_max": 0.29289321881345254,
+ "E189_landauer": [
+  {
+   "T_K": 300,
+   "bits_per_J": 3.4831325482652566e+20,
+   "label": "room"
+  },
+  {
+   "T_K": 2.725,
+   "bits_per_J": 3.834641337539732e+22,
+   "label": "CMB today"
+  },
+  {
+   "T_K": 6.169337433251986e-08,
+   "bits_per_J": 1.6937633510650227e+30,
+   "label": "T_H(1 Msun)"
+  },
+  {
+   "T_K": 6.169337433251986e-17,
+   "bits_per_J": 1.6937633510650226e+39,
+   "label": "T_H(1e9 Msun)"
+  }
+ ],
+ "E189_hover": [
+  {
+   "M_msun": 10,
+   "gamma": 2,
+   "r_over_rg": 2.666666666666667,
+   "accel_m_s2": 1711583376159.8665,
+   "accel_g": 174473330903.14642,
+   "tidal_per_m_s2": 43458186.4679011
+  },
+  {
+   "M_msun": 10,
+   "gamma": 10,
+   "r_over_rg": 2.0202020202020203,
+   "accel_m_s2": 14911314373104.758,
+   "accel_g": 1520011658828.2117,
+   "tidal_per_m_s2": 99952438.21420558
+  },
+  {
+   "M_msun": 10,
+   "gamma": 100,
+   "r_over_rg": 2.000200020002,
+   "accel_m_s2": 152110317920041.62,
+   "accel_g": 15505638931706.586,
+   "tidal_per_m_s2": 102981097.04453422
+  },
+  {
+   "M_msun": 4300000.0,
+   "gamma": 2,
+   "r_over_rg": 2.6666666666666665,
+   "accel_m_s2": 3980426.4561857376,
+   "accel_g": 405751.93233289884,
+   "tidal_per_m_s2": 0.00023503616261709646
+  },
+  {
+   "M_msun": 4300000.0,
+   "gamma": 10,
+   "r_over_rg": 2.0202020202020203,
+   "accel_m_s2": 34677475.28629014,
+   "accel_g": 3534910.834484214,
+   "tidal_per_m_s2": 0.0005405756528621179
+  },
+  {
+   "M_msun": 4300000.0,
+   "gamma": 100,
+   "r_over_rg": 2.000200020002,
+   "accel_m_s2": 353744925.39544576,
+   "accel_g": 36059625.42257347,
+   "tidal_per_m_s2": 0.000556955635719493
+  },
+  {
+   "M_msun": 1000000000.0,
+   "gamma": 2,
+   "r_over_rg": 2.6666666666666665,
+   "accel_m_s2": 17115.833761598667,
+   "accel_g": 1744.7333090314644,
+   "tidal_per_m_s2": 4.345818646790112e-09
+  },
+  {
+   "M_msun": 1000000000.0,
+   "gamma": 10,
+   "r_over_rg": 2.0202020202020203,
+   "accel_m_s2": 149113.14373104757,
+   "accel_g": 15200.116588282117,
+   "tidal_per_m_s2": 9.995243821420558e-09
+  },
+  {
+   "M_msun": 1000000000.0,
+   "gamma": 100,
+   "r_over_rg": 2.000200020002,
+   "accel_m_s2": 1521103.179200417,
+   "accel_g": 155056.38931706594,
+   "tidal_per_m_s2": 1.0298109704453427e-08
+  },
+  {
+   "M_msun": 100000000000.0,
+   "gamma": 2,
+   "r_over_rg": 2.666666666666667,
+   "accel_m_s2": 171.1583376159867,
+   "accel_g": 17.447333090314647,
+   "tidal_per_m_s2": 4.3458186467901125e-13
+  },
+  {
+   "M_msun": 100000000000.0,
+   "gamma": 10,
+   "r_over_rg": 2.0202020202020203,
+   "accel_m_s2": 1491.1314373104758,
+   "accel_g": 152.00116588282117,
+   "tidal_per_m_s2": 9.99524382142056e-13
+  },
+  {
+   "M_msun": 100000000000.0,
+   "gamma": 100,
+   "r_over_rg": 2.000200020002,
+   "accel_m_s2": 15211.031792004169,
+   "accel_g": 1550.5638931706594,
+   "tidal_per_m_s2": 1.029810970445343e-12
+  }
+ ],
+ "E190": {
+  "T_dS_K": 2.2153477491077746e-30,
+  "S_dS_kB": 3.255363286662358e+122,
+  "S_BH_bits": {
+   "1": 1.5139822239666486e+77,
+   "10": 1.5139822239666487e+79,
+   "4300000.0": 2.7993531321143332e+90,
+   "1000000000.0": 1.5139822239666488e+95
+  },
+  "separations": [
+   "1 survival of the parent civilization: unaffected by cosmogenesis (the parent universe continues)",
+   "2 transfer of physical systems: requires a causal curve parent -> child interior; none exists in any admissible geometry found (E176/E184: interior re-contact is between child points; parent signals at chi_b need the junction, obstructed by X30/Lemma W_c)",
+   "3 transfer of recoverable information: bounded by the same causal requirement; across a black-hole horizon, information capacity of the hole ~ S_BH/ln2 bits (Bekenstein\u2013Hawking) \u2014 a capacity, not a channel",
+   "4 low-entropy initial conditions: expansion dilutes entropy DENSITY; comoving entropy is constant adiabatically and increases at reheating; no 'reset' follows from expansion (VO14)",
+   "5 useful free energy in the child: set by the child's own vacuum energy / reheating, not by the parent",
+   "6 clock comparison: no invariant ratio without a causal connection; proper time is defined only along worldlines",
+   "7 generalized entropy: GSL in the parent (S_BH + S_outside non-decreasing) holds regardless of the interior"
+  ]
+ },
+ "verdict": {
+  "E189a": true,
+  "E189b": true,
+  "E189c": true,
+  "E189d": true,
+  "E190a": true
+ }
+}

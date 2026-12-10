@@ -1,0 +1,185 @@
+{
+ "experiment": "E92",
+ "python": "3.13.18",
+ "background": {
+  "a": "(1+t^2)^(1/6)",
+  "max_app_over_a": 0.3333333333333333,
+  "asymptotic_check": -0.9997417596522592
+ },
+ "bogoliubov": [
+  {
+   "k": 0.03162277660168379,
+   "beta2": 5.300115370119402,
+   "norm_check": 1.0000000000001474
+  },
+  {
+   "k": 0.039810717055349734,
+   "beta2": 4.635904632960704,
+   "norm_check": 1.0000000000000693
+  },
+  {
+   "k": 0.05011872336272722,
+   "beta2": 4.0127694500859405,
+   "norm_check": 0.9999999999999449
+  },
+  {
+   "k": 0.06309573444801933,
+   "beta2": 3.4306859268333945,
+   "norm_check": 0.9999999999999041
+  },
+  {
+   "k": 0.07943282347242814,
+   "beta2": 2.8898715366746663,
+   "norm_check": 1.0000000000000804
+  },
+  {
+   "k": 0.1,
+   "beta2": 2.3909131343317935,
+   "norm_check": 1.000000000000016
+  },
+  {
+   "k": 0.12589254117941676,
+   "beta2": 1.934907415487955,
+   "norm_check": 1.0000000000000258
+  },
+  {
+   "k": 0.15848931924611137,
+   "beta2": 1.5235731336823024,
+   "norm_check": 0.9999999999999192
+  },
+  {
+   "k": 0.19952623149688797,
+   "beta2": 1.159264274529553,
+   "norm_check": 0.9999999999999998
+  },
+  {
+   "k": 0.251188643150958,
+   "beta2": 0.8447752783581723,
+   "norm_check": 1.0000000000000098
+  },
+  {
+   "k": 0.31622776601683794,
+   "beta2": 0.5828125481817287,
+   "norm_check": 0.9999999999999974
+  },
+  {
+   "k": 0.3981071705534973,
+   "beta2": 0.3750536971741225,
+   "norm_check": 0.9999999999999796
+  },
+  {
+   "k": 0.5011872336272725,
+   "beta2": 0.22088349840497098,
+   "norm_check": 0.9999999999999711
+  },
+  {
+   "k": 0.6309573444801932,
+   "beta2": 0.11619355791928254,
+   "norm_check": 0.9999999999999651
+  },
+  {
+   "k": 0.7943282347242817,
+   "beta2": 0.05293400572188724,
+   "norm_check": 0.9999999999999489
+  },
+  {
+   "k": 1.0,
+   "beta2": 0.020083299767169455,
+   "norm_check": 0.9999999999999353
+  },
+  {
+   "k": 1.2589254117941675,
+   "beta2": 0.006039979185454457,
+   "norm_check": 0.9999999999998903
+  },
+  {
+   "k": 1.584893192461114,
+   "beta2": 0.0013530359315359068,
+   "norm_check": 1.0000000000003362
+  },
+  {
+   "k": 1.9952623149688797,
+   "beta2": 0.0002087577745654606,
+   "norm_check": 0.9999999999988541
+  },
+  {
+   "k": 2.511886431509581,
+   "beta2": 2.0102557775501976e-05,
+   "norm_check": 1.000000000001169
+  },
+  {
+   "k": 3.1622776601683795,
+   "beta2": 1.0674499438823254e-06,
+   "norm_check": 0.9999999999929762
+  },
+  {
+   "k": 3.981071705534973,
+   "beta2": 2.6746041395822027e-08,
+   "norm_check": 0.9999999999292613
+  },
+  {
+   "k": 5.011872336272725,
+   "beta2": 2.59893510458384e-10,
+   "norm_check": 0.9999999999080614
+  },
+  {
+   "k": 6.309573444801936,
+   "beta2": 7.65753168997379e-13,
+   "norm_check": 0.999999999885231
+  },
+  {
+   "k": 7.943282347242821,
+   "beta2": 5.480517495850898e-16,
+   "norm_check": 0.9999999998506327
+  },
+  {
+   "k": 10.0,
+   "beta2": 4.54671546222533e-19,
+   "norm_check": 0.9999999998142537
+  },
+  {
+   "k": 12.589254117941675,
+   "beta2": 1.9475842528753918e-19,
+   "norm_check": 0.9999999997640572
+  },
+  {
+   "k": 15.848931924611142,
+   "beta2": 1.2035035894921574e-19,
+   "norm_check": 0.9999999997033744
+  },
+  {
+   "k": 19.952623149688808,
+   "beta2": 2.0013740237433117e-20,
+   "norm_check": 0.9999999996269864
+  },
+  {
+   "k": 25.11886431509582,
+   "beta2": 6.0503929211360355e-21,
+   "norm_check": 0.99999999953048
+  },
+  {
+   "k": 31.622776601683793,
+   "beta2": 3.1217353929054575e-22,
+   "norm_check": 0.9999999994089195
+  }
+ ],
+ "feature_inheritance": {
+  "k0=0.3": {
+   "n_in_peak": 0.482952342426856,
+   "n_out_peak": 1.6287062612888459,
+   "beta2_at_k0": 0.5828125481817287,
+   "distortion": 3.3723954067693884
+  },
+  "k0=10.0": {
+   "n_in_peak": 0.5,
+   "n_out_peak": 0.5,
+   "beta2_at_k0": 4.54671546222533e-19,
+   "distortion": 1.0
+  }
+ },
+ "summary": {
+  "k_adiabatic_threshold": 1.9952623149688797,
+  "statement": "The bounce acts as a scattering potential of width ~1 and height a''/a ~ 0.33: modes with k >~ few k_b pass adiabatically (|beta|^2 -> 0, features inherited unchanged); modes with k <~ k_b are mixed (|beta|^2 >~ 1), so the post-bounce spectrum carries a bounce-generated feature superposed on any inherited one. Linear evolution is symplectic (|alpha|^2 - |beta|^2 = 1 checked), so information is not destroyed in this model; recovering a pre-bounce spectrum requires knowing the bounce model. Whether k_b maps to observable scales depends on the post-bounce expansion history (e.g. the number of inflationary e-folds) - not modelled here.",
+  "bounce_vs_parent_child": "This is a single-universe bounce solution of an effective theory. It demonstrates transfer of linear perturbations across a bounce; it does not demonstrate parent-child universe formation, causal communication between universes, or any mechanism for encoding chosen information."
+ }
+}

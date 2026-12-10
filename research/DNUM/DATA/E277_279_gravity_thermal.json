@@ -1,0 +1,474 @@
+{
+ "experiment": "E277-E279",
+ "E277": {
+  "rows": [
+   {
+    "side": 1,
+    "k": 2,
+    "y": -0.7072536587197763,
+    "f_over_F0": 0.49958397246366276,
+    "fp_over_2beta": -4.01,
+    "F0": 7.78976683195648e-07,
+    "disc": 0.9999976630717708,
+    "R_minus_r0": -0.00015586020745929225
+   },
+   {
+    "side": 1,
+    "k": 3,
+    "y": -0.707121508205401,
+    "f_over_F0": 0.4999583397341808,
+    "fp_over_2beta": -4.001,
+    "F0": 7.810221888108595e-09,
+    "disc": 0.9999999765693345,
+    "R_minus_r0": -1.5621094583978052e-05
+   },
+   {
+    "side": 1,
+    "k": 4,
+    "y": -0.7071082542819421,
+    "f_over_F0": 0.4999958333973514,
+    "fp_over_2beta": -4.0001,
+    "F0": 7.812272140757127e-11,
+    "disc": 0.9999999997656318,
+    "R_minus_r0": -1.5624609383341302e-06
+   },
+   {
+    "side": 1,
+    "k": 5,
+    "y": -0.7071069285000229,
+    "f_over_F0": 0.49999958333397354,
+    "fp_over_2beta": -4.00001,
+    "F0": 7.812477213595073e-13,
+    "disc": 0.9999999999976562,
+    "R_minus_r0": -1.5624960937583415e-07
+   },
+   {
+    "side": 1,
+    "k": 6,
+    "y": -0.7071067959179345,
+    "f_over_F0": 0.4999999583333397,
+    "fp_over_2beta": -4.000001,
+    "F0": 7.8124977213547e-15,
+    "disc": 0.9999999999999766,
+    "R_minus_r0": -1.5624996093750835e-08
+   },
+   {
+    "side": 1,
+    "k": 7,
+    "y": -0.7071067826596866,
+    "f_over_F0": 0.4999999958333334,
+    "fp_over_2beta": -4.0000001,
+    "F0": 7.812499772135422e-17,
+    "disc": 0.9999999999999998,
+    "R_minus_r0": -1.5624999609375008e-09
+   },
+   {
+    "side": 1,
+    "k": 8,
+    "y": -0.7071067813338614,
+    "f_over_F0": 0.49999999958333335,
+    "fp_over_2beta": -4.00000001,
+    "F0": 7.812499977213542e-19,
+    "disc": 1.0,
+    "R_minus_r0": -1.56249999609375e-10
+   },
+   {
+    "side": 1,
+    "k": 9,
+    "y": -0.7071067812012789,
+    "f_over_F0": 0.49999999995833333,
+    "fp_over_2beta": -4.000000001,
+    "F0": 7.812499997721355e-21,
+    "disc": 1.0,
+    "R_minus_r0": -1.562499999609375e-11
+   },
+   {
+    "side": 1,
+    "k": 10,
+    "y": -0.7071067811880206,
+    "f_over_F0": 0.49999999999583333,
+    "fp_over_2beta": -4.0000000001,
+    "F0": 7.812499999772136e-23,
+    "disc": 1.0,
+    "R_minus_r0": -1.5624999999609376e-12
+   },
+   {
+    "side": 1,
+    "k": 11,
+    "y": -0.7071067811866948,
+    "f_over_F0": 0.49999999999958333,
+    "fp_over_2beta": -4.00000000001,
+    "F0": 7.812499999977213e-25,
+    "disc": 1.0,
+    "R_minus_r0": -1.5624999999960937e-13
+   },
+   {
+    "side": 1,
+    "k": 12,
+    "y": -0.7071067811865622,
+    "f_over_F0": 0.4999999999999583,
+    "fp_over_2beta": -4.000000000001,
+    "F0": 7.812499999997721e-27,
+    "disc": 1.0,
+    "R_minus_r0": -1.5624999999996093e-14
+   },
+   {
+    "side": -1,
+    "k": 2,
+    "y": 0.7069590289729266,
+    "f_over_F0": 0.5004173079219302,
+    "fp_over_2beta": -3.99,
+    "F0": 7.835339980049095e-07,
+    "disc": 0.9999976493998478,
+    "R_minus_r0": 0.00015664146084167022
+   },
+   {
+    "side": -1,
+    "k": 3,
+    "y": 0.7070920454209302,
+    "f_over_F0": 0.500041673069639,
+    "fp_over_2beta": -3.999,
+    "F0": 7.814779180006687e-09,
+    "disc": 0.9999999765556626,
+    "R_minus_r0": 1.5628907084316287e-05
+   },
+   {
+    "side": -1,
+    "k": 4,
+    "y": 0.7071053080036853,
+    "f_over_F0": 0.5000041667306868,
+    "fp_over_2beta": -3.9999,
+    "F0": 7.812727869924025e-11,
+    "disc": 0.9999999997656182,
+    "R_minus_r0": 1.562539063334164e-06
+   },
+   {
+    "side": -1,
+    "k": 5,
+    "y": 0.7071066338721974,
+    "f_over_F0": 0.5000004166673069,
+    "fp_over_2beta": -3.99999,
+    "F0": 7.812522786511739e-13,
+    "disc": 0.9999999999976562,
+    "R_minus_r0": 1.5625039062583416e-07
+   },
+   {
+    "side": -1,
+    "k": 6,
+    "y": 0.7071067664551519,
+    "f_over_F0": 0.5000000416666731,
+    "fp_over_2beta": -3.999999,
+    "F0": 7.812502278646368e-15,
+    "disc": 0.9999999999999766,
+    "R_minus_r0": 1.5625003906250834e-08
+   },
+   {
+    "side": -1,
+    "k": 7,
+    "y": 0.7071067797134084,
+    "f_over_F0": 0.5000000041666667,
+    "fp_over_2beta": -3.9999999,
+    "F0": 7.812500227864589e-17,
+    "disc": 0.9999999999999998,
+    "R_minus_r0": 1.562500039062501e-09
+   },
+   {
+    "side": -1,
+    "k": 8,
+    "y": 0.7071067810392336,
+    "f_over_F0": 0.5000000004166667,
+    "fp_over_2beta": -3.99999999,
+    "F0": 7.812500022786458e-19,
+    "disc": 1.0,
+    "R_minus_r0": 1.56250000390625e-10
+   },
+   {
+    "side": -1,
+    "k": 9,
+    "y": 0.7071067811718161,
+    "f_over_F0": 0.5000000000416667,
+    "fp_over_2beta": -3.999999999,
+    "F0": 7.812500002278647e-21,
+    "disc": 1.0,
+    "R_minus_r0": 1.562500000390625e-11
+   },
+   {
+    "side": -1,
+    "k": 10,
+    "y": 0.7071067811850744,
+    "f_over_F0": 0.5000000000041667,
+    "fp_over_2beta": -3.9999999999,
+    "F0": 7.812500000227864e-23,
+    "disc": 1.0,
+    "R_minus_r0": 1.5625000000390625e-12
+   },
+   {
+    "side": -1,
+    "k": 11,
+    "y": 0.7071067811864002,
+    "f_over_F0": 0.5000000000004167,
+    "fp_over_2beta": -3.99999999999,
+    "F0": 7.812500000022787e-25,
+    "disc": 1.0,
+    "R_minus_r0": 1.5625000000039063e-13
+   },
+   {
+    "side": -1,
+    "k": 12,
+    "y": 0.7071067811865328,
+    "f_over_F0": 0.5000000000000416,
+    "fp_over_2beta": -3.999999999999,
+    "F0": 7.812500000002278e-27,
+    "disc": 1.0,
+    "R_minus_r0": 1.5625000000003906e-14
+   }
+  ],
+  "E277a": true,
+  "identity_fp_over_2beta_plus_g_max": 3.8060169471712866e-48,
+  "nariai": {
+   "r0": 0.25,
+   "ell_dS2": 0.25,
+   "Lambda_eff": 16.0,
+   "R_wall": 0.25,
+   "y_wall": 0.7071067811865475,
+   "accel": 4.0,
+   "K_theta_jump": 4.0,
+   "K_tau_jump": 4.0,
+   "kappa": 4.0,
+   "metric": "ds^2 = -(1 - y^2) dT^2 + ell^2 dy^2/(1 - y^2) + r0^2 dOmega^2, ell = r0 = 1/4 (dS2 x S2, Nariai), T = sqrt(F0) t/ell-rescaled; obtained from SdS with r = r0 + y sqrt(F0/(3 chi)), t = T/(sqrt(F0)\u00b7sqrt(3chi)) as F0 -> 0",
+   "chart_note": "In the SdS chart at g = 4 the static region between r_b and r_c has zero coordinate width (r_b = r_c = r0, f(R) = 0): the wall appears to sit on a horizon. In the rescaled Nariai coordinates the wall is the static timelike worldline |y| = 1/sqrt2 with proper acceleration 4; the degenerate chart, not the geometry, is singular."
+  },
+  "wall_side_sign_y": {
+   "1": -1.0,
+   "-1": 1.0
+  },
+  "E277b": true
+ },
+ "E278": {
+  "rows": [
+   {
+    "g": 0.1,
+    "R": 0.9302325581395349,
+    "beta_out": 0.9069767441860465,
+    "f_R": 0.8226068144943213,
+    "horizons": [
+     0.05771447343192428,
+     2.7092994022781194
+    ],
+    "lambda_closed": 1.5202795795510773,
+    "lambda_numeric": 1.5202795795510773,
+    "growth_time": 0.6577737499409745,
+    "classification": "light interior + static wall + exterior static patch containing the COSMOLOGICAL horizon r_c (wall between r_b and r_c, normal toward increasing r)",
+    "two_way_signalling": true
+   },
+   {
+    "g": 0.5,
+    "R": 0.7272727272727273,
+    "beta_out": 0.6363636363636364,
+    "f_R": 0.4049586776859504,
+    "horizons": [
+     0.18021017520700955,
+     1.124655472986069
+    ],
+    "lambda_closed": 1.9445436482630056,
+    "lambda_numeric": 1.9445436482630056,
+    "growth_time": 0.51425947722658,
+    "classification": "light interior + static wall + exterior static patch containing the COSMOLOGICAL horizon r_c (wall between r_b and r_c, normal toward increasing r)",
+    "two_way_signalling": true
+   },
+   {
+    "g": 1.0,
+    "R": 0.5714285714285714,
+    "beta_out": 0.42857142857142855,
+    "f_R": 0.1836734693877551,
+    "horizons": [
+     0.23498833049835682,
+     0.7242809611338699
+    ],
+    "lambda_closed": 2.4748737341529163,
+    "lambda_numeric": 2.4748737341529163,
+    "growth_time": 0.4040610178208843,
+    "classification": "light interior + static wall + exterior static patch containing the COSMOLOGICAL horizon r_c (wall between r_b and r_c, normal toward increasing r)",
+    "two_way_signalling": true
+   },
+   {
+    "g": 2.0,
+    "R": 0.4,
+    "beta_out": 0.2,
+    "f_R": 0.04,
+    "horizons": [
+     0.2604422336326646,
+     0.43910074487995054
+    ],
+    "lambda_closed": 3.5355339059327378,
+    "lambda_numeric": 3.5355339059327378,
+    "growth_time": 0.282842712474619,
+    "classification": "light interior + static wall + exterior static patch containing the COSMOLOGICAL horizon r_c (wall between r_b and r_c, normal toward increasing r)",
+    "two_way_signalling": true
+   },
+   {
+    "g": 3.9,
+    "R": 0.25477707006369427,
+    "beta_out": 0.006369426751592362,
+    "f_R": 4.056959714390043e-05,
+    "horizons": [
+     0.25091042640011196,
+     0.2554524668885418
+    ],
+    "lambda_closed": 5.550788232314398,
+    "lambda_numeric": 5.550788232314398,
+    "growth_time": 0.18015459393287836,
+    "classification": "light interior + static wall + exterior static patch containing the COSMOLOGICAL horizon r_c (wall between r_b and r_c, normal toward increasing r)",
+    "two_way_signalling": true
+   },
+   {
+    "g": 4.0,
+    "R": 0.25,
+    "beta_out": 0.0,
+    "f_R": 6.681911775230489e-52,
+    "horizons": [
+     0.2499999961041508,
+     0.2500000038958492
+    ],
+    "lambda_closed": 5.656854249492381,
+    "lambda_numeric": 5.656854249492381,
+    "growth_time": 0.1767766952966369,
+    "classification": "Nariai limit: dS2 x S2 exterior, wall at |y| = 1/sqrt2",
+    "two_way_signalling": true
+   },
+   {
+    "g": 4.1,
+    "R": 0.245398773006135,
+    "beta_out": -0.006134969325153353,
+    "f_R": 3.763784862057259e-05,
+    "horizons": [
+     0.24477801404119617,
+     0.2490805370201331
+    ],
+    "lambda_closed": 5.762920266670362,
+    "lambda_numeric": 5.762920266670362,
+    "growth_time": 0.17352313648749634,
+    "classification": "light interior + exterior static patch on the BLACK-HOLE side: normal toward decreasing r, region bounded by the wall contains r_b (beyond the r-maximum)",
+    "two_way_signalling": true
+   },
+   {
+    "g": 6.0,
+    "R": 0.18181818181818182,
+    "beta_out": -0.09090909090909091,
+    "f_R": 0.008264462809917356,
+    "horizons": [
+     0.17540411847536982,
+     0.23155496326363562
+    ],
+    "lambda_closed": 7.7781745930520225,
+    "lambda_numeric": 7.7781745930520225,
+    "growth_time": 0.128564869306645,
+    "classification": "light interior + exterior static patch on the BLACK-HOLE side: normal toward decreasing r, region bounded by the wall contains r_b (beyond the r-maximum)",
+    "two_way_signalling": true
+   },
+   {
+    "g": 20.0,
+    "R": 0.0625,
+    "beta_out": -0.25,
+    "f_R": 0.0625,
+    "horizons": [
+     0.057029479646636225,
+     0.15873036382007616
+    ],
+    "lambda_closed": 22.627416997969522,
+    "lambda_numeric": 22.627416997969522,
+    "growth_time": 0.04419417382415922,
+    "classification": "light interior + exterior static patch on the BLACK-HOLE side: normal toward decreasing r, region bounded by the wall contains r_b (beyond the r-maximum)",
+    "two_way_signalling": true
+   }
+  ],
+  "E278a": true,
+  "causal_summary": [
+   "For every g the wall worldline is timelike in a static region (f(R) = beta_out^2 >= 0; = 0 only in the degenerate SdS chart at g = 4, where the Nariai chart shows a regular timelike worldline). Light rays cross it in both directions, so the light interior and the adjacent exterior static region are in two-way causal contact; neither orientation by itself makes the interior causally disconnected.",
+   "beta_out > 0 (g < 4): the exterior region bounded by the wall contains the cosmological horizon; signals sent outward beyond r_c never return. beta_out < 0 (g > 4): the bounded exterior contains the black-hole horizon r_b; signals sent inward past r_b never return.",
+   "The static solution is a maximum of the effective potential (V'' = -2 X'' < 0): perturbations grow as exp(lambda tau), lambda = sqrt(6m/(g R*^4)). dR > 0 drives the wall outward (light region expands into the exterior); dR < 0 drives collapse. Which global diagram applies is decided by this unstable mode, not by the sign of beta_out alone; no daughter-universe (causally disconnected) structure follows from beta_out < 0."
+  ]
+ },
+ "E279": {
+  "P_L": 3.951526375444126,
+  "P_H": 3.867691492557718,
+  "dP": 0.08383488288640795,
+  "rho_H": 12.297202064527202,
+  "ratio": 146.68359567209384,
+  "dP_bessel": 0.08383488288640654,
+  "rho_H_bessel": 12.297202064527202,
+  "targets": {
+   "dP": 0.08383488288,
+   "rho_H": 12.29720206,
+   "ratio": 146.683596
+  },
+  "rel": {
+   "dP": 7.643529041890939e-11,
+   "rho": 3.681489254648716e-10,
+   "ratio": 2.2354657178747723e-09,
+   "dP_bessel_vs_quad": 1.671925242012247e-14,
+   "rho_bessel_vs_quad": 0.0
+  },
+  "E279a": true,
+  "sign_note": "dP = P_L \u2212 P_H > 0: the light vacuum's bath exerts the larger pressure, pushing the wall into the heavy region",
+  "coleman_weinberg": [
+   {
+    "mu": 0.1,
+    "dV1_L_minus_H": -0.014438662731798321
+   },
+   {
+    "mu": 0.5,
+    "dV1_L_minus_H": -0.0036333696854536465
+   },
+   {
+    "mu": 1.0,
+    "dV1_L_minus_H": 0.0010202167327204477
+   },
+   {
+    "mu": 1.5,
+    "dV1_L_minus_H": 0.0037423902812175735
+   },
+   {
+    "mu": 2.5,
+    "dV1_L_minus_H": 0.0071719233608910325
+   },
+   {
+    "mu": 10.0,
+    "dV1_L_minus_H": 0.016479096197239224
+   }
+  ],
+  "cw_note": "\u0394V1 depends on the renormalisation scale mu (and on the finite counterterms fixing the tree-level vacuum energies): it is not a prediction until a physical renormalisation condition is imposed",
+  "species_note": "n_s identical free species multiply dP and rho by n_s; the ratio rho_H/dP is unchanged",
+  "classical": [
+   {
+    "Lambda": 5.0,
+    "dP_cl": 0.10641065971720612
+   },
+   {
+    "Lambda": 10.0,
+    "dP_cl": 0.26783875110354044
+   },
+   {
+    "Lambda": 20.0,
+    "dP_cl": 0.6002060713311159
+   },
+   {
+    "Lambda": 40.0,
+    "dP_cl": 1.2699031571891477
+   },
+   {
+    "Lambda": 80.0,
+    "dP_cl": 2.6118057684947
+   }
+  ],
+  "classical_slopes": [
+   0.032285618277266864,
+   0.03323673202275755,
+   0.033484854292901586,
+   0.0335475652826388
+  ],
+  "classical_slope_pred": 0.03356853023924513,
+  "E279c": true
+ },
+ "wall_s": 64.03840041160583
+}

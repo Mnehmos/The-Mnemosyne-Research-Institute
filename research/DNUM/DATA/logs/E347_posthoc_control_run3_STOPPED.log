@@ -1,0 +1,1 @@
+run 3 (5 jobs, Pool(2), t_eval) stopped by Claude at 1h48m, ~12 min before the 2-h background limit; Pool.map writes nothing until all jobs finish, so no partial output. Rerun as one cached job per process (E347_posthoc_control.py job <i>; collect).

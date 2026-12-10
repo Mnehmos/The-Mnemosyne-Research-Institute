@@ -1,0 +1,188 @@
+{
+ "experiment": "E13",
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "sympy": "1.14.0",
+ "E13-A": {
+  "r_plus": 1.0632139225171164,
+  "Omega_H": 0.4693317021457332,
+  "r_isco": 1.2369706551751847,
+  "Omega_isco": 0.42127459447271126,
+  "Gamma": 0.09267030836536898,
+  "e_isco": 0.6790058343838,
+  "l_isco": 1.391813163460091,
+  "eta_acc": 0.3209941656162,
+  "e_minus_Omega_l": 0.09267030836536883,
+  "alpha_zamo": 0.11229201586932099,
+  "gamma_rain": 8.905352640242407,
+  "four_gamma2": 317.22122258828966,
+  "beta_rain": 0.9936752503569787,
+  "exact_double_doppler": 315.21805018113236
+ },
+ "E13-B": {
+  "channels": {
+   "classI": {
+    "Pi": 0.6934157108058208,
+    "E": 0.2762941994566879,
+    "L": 0.503318155172199,
+    "E_minus_OmL": 0.06425904774576657,
+    "Gamma_Pi": 0.06425904774576693,
+    "rel_resid": 5.615123405356486e-15,
+    "E_minus_OmH_L": 0.040071032968869436
+   },
+   "classII": {
+    "Pi": 0.6605605123313333,
+    "E": 0.09714506101028708,
+    "L": 0.0852904853745793,
+    "E_minus_OmL": 0.061214346371730476,
+    "Gamma_Pi": 0.061214346371730774,
+    "rel_resid": 4.874224026768362e-15,
+    "E_minus_OmH_L": 0.057115532332600014
+   },
+   "negE": {
+    "Pi": 1.6774832495655538,
+    "E": -0.3222733395758037,
+    "L": -1.134001992664026,
+    "E_minus_OmL": 0.1554528900149803,
+    "Gamma_Pi": 0.15545289001498108,
+    "rel_resid": 4.999303114678116e-15,
+    "E_minus_OmH_L": 0.20994974587785692
+   },
+   "escaping": {
+    "Pi": 0.11013316221531348,
+    "E": 0.05327000808267007,
+    "L": 0.1022229551554725,
+    "E_minus_OmL": 0.010206074103746243,
+    "Gamma_Pi": 0.010206074103746304,
+    "rel_resid": 5.948939919699555e-15,
+    "E_minus_OmH_L": 0.00529353454118521
+   },
+   "captured": {
+    "Pi": 3.031459472702708,
+    "E": 0.051165920891171265,
+    "L": -0.5453933521172478,
+    "E_minus_OmL": 0.28092628413247744,
+    "Gamma_Pi": 0.2809262841324788,
+    "rel_resid": 4.7424100370826075e-15,
+    "E_minus_OmH_L": 0.30713631117932644
+   }
+  },
+  "clock_rate_E08": 0.09267030836536898,
+  "Gamma_analytic": 0.09267030836536898,
+  "note": "E08 weights are per unit local emitted energy; per distant time multiply by Gamma"
+ },
+ "E13-C": {
+  "positive_group": {
+   "Pi": 1.353976223137154,
+   "E": 0.37343926046697495,
+   "L": 0.5886086405467783
+  },
+  "negE_group": {
+   "Pi": 1.6774832495655538,
+   "E": -0.3222733395758037,
+   "L": -1.134001992664026
+  },
+  "modes": {
+   "torque_balanced": {
+    "w_plus": 0.6583043032483433,
+    "net_E_hole": 0.13571725885645106,
+    "net_L_hole": 5.551115123125783e-17,
+    "Pi": 1.4645171819366625,
+    "Gamma_Pi": 0.1357172588564517,
+    "E_over_GammaPi": 0.9999999999999953,
+    "L_over_GammaPi": 4.090205748258741e-16,
+    "station_mu_dl": 2.038334291932924,
+    "station_mu_de": 0.858698452233864,
+    "de_minus_Omega_dl": 4.440892098500626e-16
+   },
+   "constant_mass": {
+    "w_plus": 0.46322768849663987,
+    "net_E_hole": -2.7755575615628914e-17,
+    "net_L_hole": -0.336041050862052,
+    "Pi": 1.5276258375007048,
+    "Gamma_Pi": 0.14156555742809535,
+    "E_over_GammaPi": -1.9606164182786238e-16,
+    "L_over_GammaPi": -2.3737486502162475,
+    "station_mu_dl": 2.462210800337279,
+    "station_mu_de": 1.0372668564184173,
+    "de_minus_Omega_dl": 2.220446049250313e-16
+   },
+   "pure_penrose": {
+    "w_plus": 0.0,
+    "net_E_hole": -0.3222733395758037,
+    "net_L_hole": -1.134001992664026,
+    "Pi": 1.6774832495655538,
+    "Gamma_Pi": 0.15545289001498108,
+    "E_over_GammaPi": -2.0731254307639184,
+    "L_over_GammaPi": -7.2948273432210975,
+    "station_mu_dl": 3.468745260893173,
+    "station_mu_de": 1.4612942531119109,
+    "de_minus_Omega_dl": 4.440892098500626e-16
+   },
+   "pure_positive": {
+    "w_plus": 1.0,
+    "net_E_hole": 0.37343926046697495,
+    "net_L_hole": 0.5886086405467783,
+    "Pi": 1.353976223137154,
+    "Gamma_Pi": 0.1254733941174977,
+    "E_over_GammaPi": 2.9762425978313245,
+    "L_over_GammaPi": 4.691103199101991,
+    "station_mu_dl": 1.2958732898274898,
+    "station_mu_de": 0.5459184946600945,
+    "de_minus_Omega_dl": 4.440892098500626e-16
+   }
+  },
+  "note": "At the ISCO dl/dr = 0 and l is minimal: any mix with station_mu_dl > 0 moves the station off the ISCO outward; station_mu_dl < 0 would plunge it. de - Omega dl = 0 confirms the orbit stays circular to first order."
+ },
+ "E13-D": {
+  "net_killing_work_symbolic": "0",
+  "delta_h_over_c2": 1.1126500560536185e-11,
+  "delta_max_neon_mixed": 3.393797850623621e-10,
+  "delta_max_helical": 1.200654314936344e-10,
+  "breakeven_dh_over_c2_for_delta": {
+   "0.001": 3.278480643298084e-05,
+   "0.01": 0.0003278480643298084,
+   "0.1": 0.0032784806432980844,
+   "0.5": 0.01639240321649042,
+   "1": 0.03278480643298084
+  },
+  "breakeven_T_proton_gas_K": {
+   "0.01": 1427869430.2047188,
+   "0.1": 14278694302.047188
+  },
+  "note": "NEON pairs the co-rotating redshift Gamma with the Killing-energy deficit 1 - e. In consistent helical accounting (conserved E - Omega L) the carrier deficit is 1 - Gamma, which lowers the threshold by (1-e)/(1-Gamma). Both are ~1e-10."
+ },
+ "E13-E": {
+  "rows": {
+   "a=0.0": {
+    "A_shadow_pole": 84.82300164692441,
+    "A_shadow_equator": 84.82300164692441,
+    "A_avg": 84.82300164692441,
+    "classI_ceiling_pi_units": 108.0,
+    "ratio_to_schw": 1.0
+   },
+   "a=0.5": {
+    "A_shadow_pole": 81.75872516363799,
+    "A_shadow_equator": 83.56101470173157,
+    "A_avg": 83.16205021684826,
+    "classI_ceiling_pi_units": 105.88521095734262,
+    "ratio_to_schw": 0.9804186199753946
+   },
+   "a=0.9": {
+    "A_shadow_pole": 75.53264943050912,
+    "A_shadow_equator": 79.58708797499264,
+    "A_avg": 78.28316676908844,
+    "classI_ceiling_pi_units": 99.67322361750098,
+    "ratio_to_schw": 0.9229002186805647
+   },
+   "a=0.998": {
+    "A_shadow_pole": 72.75402601384855,
+    "A_shadow_equator": 76.60482890339932,
+    "A_avg": 75.26503033977444,
+    "classI_ceiling_pi_units": 95.83041296429262,
+    "ratio_to_schw": 0.887318638558265
+   }
+  },
+  "note": "P_I <= (sigma T^4/pi) * 4 pi <A> = 4 sigma T^4 <A>; Schwarzschild: 108 pi sigma T^4 r_g^2"
+ }
+}

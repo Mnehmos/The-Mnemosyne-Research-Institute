@@ -1,0 +1,111 @@
+{
+ "experiment": "E69",
+ "python": "3.13.18",
+ "A_b_crit": {
+  "numerical": 5.196152422772456,
+  "exact": 5.196152422706632,
+  "cross_section_over_pi": 27.00000000068406
+ },
+ "B_etendue": {
+  "G_mc_over_pi2": 108.0872,
+  "G_exact_over_pi2": 108.0,
+  "P_coeff_over_pi": 108.0872,
+  "note": "P = (sigma T^4/pi) G  =>  P/(sigma T^4 M^2) = G/pi = 108 pi"
+ },
+ "C_coefficients": {
+  "27pi": "collimated beam: P = F * 27 pi M^2 (projected cross-section)",
+  "108pi": "isotropic, thermal at T_inf (Class I): P_inf = 108 pi sigma T_inf^4 M^2 (= 4 x 27 pi); Kerr 4<A_shadow>: 95.83 pi at a = 0.998",
+  "112pi": "static emitters with local temperature <= T: supremum 108 pi + 4 pi (Class II from inside the photon sphere); opaque finite stacks reach <= 0.925 pi of the 4 pi part (CP03)",
+  "temperatures": "Class I bound uses the temperature seen at infinity; a static emitter at r with local T_loc has T_inf = T_loc sqrt(1 - 2M/r) on Class I rays",
+  "rates": "All coefficients give power in distant (Killing) energy per distant time; a local observer at r sees rates and energies blueshifted by 1/sqrt(1-2M/r) each.",
+  "killing_energy": "Captured photons have E_inf > 0 (Class I); negative-Killing-energy deposits exist only inside the ergoregion (Kerr) and are the superradiant/Penrose channel of E57/E61, not a waste-heat channel."
+ },
+ "C_kerr_classI_pi": {
+  "0.0": 108.0,
+  "0.5": 105.9,
+  "0.9": 99.7,
+  "0.99": 96.4,
+  "0.998": 95.83
+ },
+ "D_M_omega_peak": {
+  "10 Msun": {
+   "T=3K": 54587397.8888995,
+   "T=30K": 545873978.888995,
+   "T=300K": 5458739788.889951
+  },
+  "4e6 Msun": {
+   "T=3K": 21834959155559.797,
+   "T=30K": 218349591555597.97,
+   "T=300K": 2183495915555980.0
+  },
+  "1e10 Msun": {
+   "T=3K": 5.4587397888899496e+16,
+   "T=30K": 5.4587397888899494e+17,
+   "T=300K": 5.45873978888995e+18
+  }
+ },
+ "D_note": "M omega >> 1 in every case (>= 1e4): geometric optics holds; the low-frequency limit (absorption -> horizon area 16 pi M^2 for massless scalars, -> 0 for photons; recalled) is irrelevant for thermal heat at these masses.",
+ "E_recomputed_caps": {
+  "10 Msun|E61_27pi": {
+   "Pmax_W_at_300K": 8499114063787.093,
+   "Tmin_K_for_1e26W": 555619.9617911695,
+   "Tmin_K_for_1e30W": 5556199.617911695
+  },
+  "10 Msun|schw_108pi": {
+   "Pmax_W_at_300K": 33996456255148.37,
+   "Tmin_K_for_1e26W": 392882.64274514635,
+   "Tmin_K_for_1e30W": 3928826.427451464
+  },
+  "10 Msun|kerr_a0.998_95.83pi": {
+   "Pmax_W_at_300K": 30165559286396.93,
+   "Tmin_K_for_1e26W": 404802.70813058235,
+   "Tmin_K_for_1e30W": 4048027.0813058238
+  },
+  "10 Msun|static_sup_112pi": {
+   "Pmax_W_at_300K": 35255584264598.31,
+   "Tmin_K_for_1e26W": 389326.7780048201,
+   "Tmin_K_for_1e30W": 3893267.780048201
+  },
+  "4e6 Msun|E61_27pi": {
+   "Pmax_W_at_300K": 1.3598582502059345e+24,
+   "Tmin_K_for_1e26W": 878.512296357912,
+   "Tmin_K_for_1e30W": 8785.122963579119
+  },
+  "4e6 Msun|schw_108pi": {
+   "Pmax_W_at_300K": 5.439433000823738e+24,
+   "Tmin_K_for_1e26W": 621.2020021104454,
+   "Tmin_K_for_1e30W": 6212.020021104454
+  },
+  "4e6 Msun|kerr_a0.998_95.83pi": {
+   "Pmax_W_at_300K": 4.8264894858235085e+24,
+   "Tmin_K_for_1e26W": 640.0492803485007,
+   "Tmin_K_for_1e30W": 6400.492803485007
+  },
+  "4e6 Msun|static_sup_112pi": {
+   "Pmax_W_at_300K": 5.640893482335729e+24,
+   "Tmin_K_for_1e26W": 615.5796862949883,
+   "Tmin_K_for_1e30W": 6155.796862949883
+  },
+  "1e10 Msun|E61_27pi": {
+   "Pmax_W_at_300K": 8.499114063787093e+30,
+   "Tmin_K_for_1e26W": 17.570245927158236,
+   "Tmin_K_for_1e30W": 175.70245927158237
+  },
+  "1e10 Msun|schw_108pi": {
+   "Pmax_W_at_300K": 3.3996456255148374e+31,
+   "Tmin_K_for_1e26W": 12.424040042208908,
+   "Tmin_K_for_1e30W": 124.24040042208907
+  },
+  "1e10 Msun|kerr_a0.998_95.83pi": {
+   "Pmax_W_at_300K": 3.016555928639693e+31,
+   "Tmin_K_for_1e26W": 12.800985606970015,
+   "Tmin_K_for_1e30W": 128.00985606970013
+  },
+  "1e10 Msun|static_sup_112pi": {
+   "Pmax_W_at_300K": 3.5255584264598314e+31,
+   "Tmin_K_for_1e26W": 12.311593725899764,
+   "Tmin_K_for_1e30W": 123.11593725899765
+  }
+ },
+ "E_note": "Correct Class I cap is 4x E61's; T_min falls by 4^(1/4) = 1.414. E62's conclusions (cold sky equivalence) are unchanged."
+}

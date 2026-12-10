@@ -1,0 +1,150 @@
+{
+ "experiment": "E133-part1",
+ "A_shear": {
+  "w": 3.0,
+  "ideal_N_star": 2.533634153180694,
+  "ideal_scale_factor_ratio": 12.59921049894873,
+  "principal_value_N3": 0.06091991897885052,
+  "fitted_log_slope_in_ekpyrotic_phase": -5.999832530668989,
+  "predicted_slope": -6.0,
+  "transition_overshoot_factor": 1.0566033459234958,
+  "N_at_half_dominance": 1.536,
+  "A_holds": true
+ },
+ "B_spectrum": {
+  "w": 3.0,
+  "alpha": 0.19999999999999998,
+  "N_ekpyrotic": 3.0,
+  "rows": [
+   {
+    "k": 0.001,
+    "k_over_aH_at_transition": 0.0005,
+    "P_transition": 0.4999939872101328,
+    "P_end": 1.1248936530713014,
+    "ratio": 2.2498143614645945
+   },
+   {
+    "k": 0.0017782794100389228,
+    "k_over_aH_at_transition": 0.0008891397050194614,
+    "P_transition": 0.49999506833467217,
+    "P_end": 1.1248955133114136,
+    "ratio": 2.2498132172745025
+   },
+   {
+    "k": 0.0031622776601683794,
+    "k_over_aH_at_transition": 0.0015811388300841897,
+    "P_transition": 0.49999848715122,
+    "P_end": 1.1249014008686322,
+    "ratio": 2.249809608980709
+   },
+   {
+    "k": 0.005623413251903491,
+    "k_over_aH_at_transition": 0.0028117066259517455,
+    "P_transition": 0.5000092983976746,
+    "P_end": 1.12492001897222,
+    "ratio": 2.2497981989077576
+   },
+   {
+    "k": 0.01,
+    "k_over_aH_at_transition": 0.005,
+    "P_transition": 0.5000434865581593,
+    "P_end": 1.1249788906545581,
+    "ratio": 2.249762112487218
+   },
+   {
+    "k": 0.01778279410038923,
+    "k_over_aH_at_transition": 0.008891397050194615,
+    "P_transition": 0.5001515990000053,
+    "P_end": 1.125165063287388,
+    "ratio": 2.2496480377889907
+   },
+   {
+    "k": 0.03162277660168379,
+    "k_over_aH_at_transition": 0.015811388300841896,
+    "P_transition": 0.5004934804787483,
+    "P_end": 1.1257537930601853,
+    "ratio": 2.249287627050292
+   },
+   {
+    "k": 0.056234132519034905,
+    "k_over_aH_at_transition": 0.028117066259517452,
+    "P_transition": 0.501574604185,
+    "P_end": 1.1276155241607613,
+    "ratio": 2.2481511518969435
+   },
+   {
+    "k": 0.1,
+    "k_over_aH_at_transition": 0.05,
+    "P_transition": 0.5049934149490279,
+    "P_end": 1.1335029664114975,
+    "ratio": 2.2445895983136905
+   },
+   {
+    "k": 0.1778279410038923,
+    "k_over_aH_at_transition": 0.08891397050194615,
+    "P_transition": 0.5158046291132806,
+    "P_end": 1.1521219150211695,
+    "ratio": 2.2336401226211975
+   },
+   {
+    "k": 0.31622776601683794,
+    "k_over_aH_at_transition": 0.15811388300841897,
+    "P_transition": 0.549992603814356,
+    "P_end": 1.2110125752276295,
+    "ratio": 2.201870655766843
+   },
+   {
+    "k": 0.5623413251903491,
+    "k_over_aH_at_transition": 0.28117066259517454,
+    "P_transition": 0.6581039496602801,
+    "P_end": 1.397365381599607,
+    "ratio": 2.1233201568246796
+   },
+   {
+    "k": 1.0,
+    "k_over_aH_at_transition": 0.5,
+    "P_transition": 0.9999792760144953,
+    "P_end": 1.987908576961915,
+    "ratio": 1.9879497752042403
+   },
+   {
+    "k": 1.7782794100389228,
+    "k_over_aH_at_transition": 0.8891397050194614,
+    "P_transition": 2.0810912558569985,
+    "P_end": 3.867809086915613,
+    "ratio": 1.8585485264185784
+   },
+   {
+    "k": 3.1622776601683795,
+    "k_over_aH_at_transition": 1.5811388300841898,
+    "P_transition": 5.50012825589338,
+    "P_end": 9.936123715463324,
+    "ratio": 1.8065258214327604
+   },
+   {
+    "k": 5.62341325190349,
+    "k_over_aH_at_transition": 2.811706625951745,
+    "P_transition": 16.31122221205482,
+    "P_end": 30.31626559549338,
+    "ratio": 1.8586139776262827
+   },
+   {
+    "k": 10.0,
+    "k_over_aH_at_transition": 5.0,
+    "P_transition": 50.50119559656008,
+    "P_end": 105.5192694082386,
+    "ratio": 2.0894410154405554
+   }
+  ],
+  "superhubble_index_transition": 0.0005803537873818767,
+  "superhubble_index_end": 0.0004443477209064036,
+  "index_drift": -0.00013600606647547317,
+  "ratio_spread": 0.0007398121635404653,
+  "ratio_mean": 2.249510539481376,
+  "B_holds": true,
+  "analytic_superhubble_amplification": 2.2498148891013643,
+  "numeric_k_min_ratio_minus_analytic_rel": -2.3452452572319248e-07,
+  "analytic_check_holds": true
+ },
+ "scope": "massless minimally coupled TEST field = tensor-mode equation only. Scalar metric (zeta) and entropy perturbations not computed; no conclusion about them is drawn."
+}

@@ -1,0 +1,278 @@
+{
+ "experiment": "E168_E170",
+ "E168": {
+  "status": "BLOCKED: source unread (network: arxiv.org / doi.org / journals.aps.org unreachable)",
+  "paper": "Creating universes with thick walls, Phys. Rev. D 85, 103527 (2012)",
+  "comparison_obligation": "compare its equations and conclusions with E163 (Corollary T) and E167 once readable"
+ },
+ "E169_theorems": [
+  {
+   "name": "Penrose singularity theorem (1965)",
+   "status": "recalled; unread",
+   "assumptions": [
+    "Einstein equations (or effective Einstein form)",
+    "null convergence / NEC: R_ab k^a k^b >= 0 for all null k",
+    "a closed trapped surface",
+    "a non-compact Cauchy hypersurface (global hyperbolicity)"
+   ],
+   "conclusion": "null geodesic incompleteness",
+   "dnum": "DNUM effective models violate NEC where rho > rho_c/2 (E162), so the theorem does not apply there; but by E162 Lemma E and E163 Corollary T the violation must also reach the trapped rays OUTSIDE the core (d_v m < 0 with Delta m >= m - r/2), which local density-triggered physics does not supply."
+  },
+  {
+   "name": "Geroch topology theorem (1967)",
+   "status": "recalled; unread",
+   "assumptions": [
+    "compact region of spacetime between two spacelike slices",
+    "time orientability",
+    "no closed timelike curves"
+   ],
+   "conclusion": "spatial topology cannot change",
+   "dnum": "a baby universe that 'pinches off' with a new compact component needs CTCs, non-orientability or failure of the compactness assumption"
+  },
+  {
+   "name": "Gannon / Borde regular-black-hole results (1975 / 1997)",
+   "status": "recalled; unread (Borde PRD 55, 7615 not accessible)",
+   "assumptions": [
+    "NEC (or weak energy) holds",
+    "a trapped surface exists",
+    "the spacetime is regular (null complete)",
+    "global hyperbolicity / suitable causality"
+   ],
+   "conclusion": "(as recalled) a regular black hole with trapped surfaces requires topology change of the Cauchy surfaces (e.g. a closed universe inside) or failure of an assumption",
+   "dnum": "exactly the DNUM target structure; the recalled statement says it is unreachable classically without giving up NEC or global hyperbolicity"
+  },
+  {
+   "name": "CP29 Lemma E (E162, proved here)",
+   "status": "proved; numerically checked (2000 rays)",
+   "assumptions": [
+    "spherical symmetry",
+    "Einstein form",
+    "vacuum region m = m(v) along the ray"
+   ],
+   "conclusion": "an outgoing ray trapped at r_i untraps only after a mass drop Delta m >= m_i - r_i/2",
+   "dnum": "black-to-white or child formation needs O(M) negative energy flux through the exterior"
+  },
+  {
+   "name": "CP29 Corollary T (E163/E164, proved here)",
+   "status": "proved (Hayward-type monotonicity re-derived; Hayward 1996 unread)",
+   "assumptions": [
+    "spherical symmetry",
+    "Einstein form",
+    "asymptotically flat, R-monotone slice",
+    "DEC outside the outermost marginal sphere"
+   ],
+   "conclusion": "every (anti-)trapped sphere has R <= 2M; else a neck or DEC violation with integrated deficit >= R_m/2 - M",
+   "dnum": "thick walls do not evade the thin-wall obstruction; negative energy is relocated, not removed"
+  },
+  {
+   "name": "CP29 homogeneity lemma (E165, proved here)",
+   "status": "proved",
+   "assumptions": [
+    "FRW region with transitive isometries on slices",
+    "trigger = local scalar of fields and finitely many derivatives"
+   ],
+   "conclusion": "no local trigger distinguishes trapped from untrapped spheres inside homogeneous matter",
+   "dnum": "H49 excluded inside OS-type interiors; vacuum horizon-detecting invariants exist (Karlhede)"
+  }
+ ],
+ "E170": {
+  "pathways": [
+   "P1 horizonless bounce (M < M_crit)",
+   "P2 temporary trapped region (black-to-white)",
+   "P3 eternal RN-type tower (Cauchy horizon)",
+   "P4 degenerate inner horizon",
+   "P5 positive-energy thin wall",
+   "P6 negative-energy thin shell",
+   "P7 thick wall, canonical scalar (DEC)",
+   "P8 thick wall, phantom (DEC violated)",
+   "P9 external energy supply (Vaidya influx)",
+   "P10 compactness-triggered transition",
+   "P11 symmetron + EC phase-transition engine",
+   "P12 quantum nucleation (FGG/FMP)"
+  ],
+  "criteria": [
+   "conservation",
+   "constraints",
+   "stress-energy admissible",
+   "null defocusing",
+   "horizon evolution",
+   "semiclassical control",
+   "global causal consistency",
+   "sustained expansion",
+   "reheating",
+   "information inheritance"
+  ],
+  "table": [
+   [
+    "D",
+    "D",
+    "U",
+    "D",
+    "D",
+    "O",
+    "D",
+    "F",
+    "O",
+    "O"
+   ],
+   [
+    "D",
+    "D",
+    "F",
+    "F",
+    "F",
+    "F",
+    "U",
+    "U",
+    "O",
+    "O"
+   ],
+   [
+    "D",
+    "D",
+    "D",
+    "U",
+    "F",
+    "F",
+    "F",
+    "U",
+    "O",
+    "O"
+   ],
+   [
+    "D",
+    "D",
+    "F",
+    "U",
+    "F",
+    "U",
+    "F",
+    "U",
+    "O",
+    "O"
+   ],
+   [
+    "D",
+    "D",
+    "D",
+    "F",
+    "F",
+    "O",
+    "F",
+    "D",
+    "U",
+    "U"
+   ],
+   [
+    "D",
+    "D",
+    "F",
+    "D",
+    "D",
+    "O",
+    "U",
+    "D",
+    "D",
+    "U"
+   ],
+   [
+    "D",
+    "D",
+    "D",
+    "F",
+    "F",
+    "O",
+    "F",
+    "U",
+    "U",
+    "U"
+   ],
+   [
+    "D",
+    "D",
+    "F",
+    "D",
+    "D",
+    "O",
+    "U",
+    "U",
+    "U",
+    "U"
+   ],
+   [
+    "F",
+    "U",
+    "F",
+    "U",
+    "U",
+    "O",
+    "U",
+    "U",
+    "U",
+    "U"
+   ],
+   [
+    "U",
+    "U",
+    "U",
+    "U",
+    "F",
+    "O",
+    "U",
+    "U",
+    "O",
+    "O"
+   ],
+   [
+    "D",
+    "D",
+    "D",
+    "D",
+    "F",
+    "U",
+    "F",
+    "D",
+    "U",
+    "O"
+   ],
+   [
+    "O",
+    "O",
+    "U",
+    "O",
+    "O",
+    "F",
+    "O",
+    "U",
+    "O",
+    "O"
+   ]
+  ],
+  "evidence": [
+   "E156, E161",
+   "E154, E162, E166",
+   "CP27 E145",
+   "E155",
+   "E158",
+   "E157",
+   "E163",
+   "E163 post-hoc",
+   "E157",
+   "E165",
+   "E167",
+   "E160"
+  ],
+  "codes": {
+   "D": "demonstrated (within that model)",
+   "F": "failed",
+   "U": "unresolved",
+   "O": "outside approximation / not modelled"
+  },
+  "pathways_passing_all": []
+ },
+ "verdict": {
+  "E170a": true,
+  "note": "evidence column audited by hand against C29 sections; no pathway passes all criteria",
+  "n_pathways_passing_all": 0
+ }
+}

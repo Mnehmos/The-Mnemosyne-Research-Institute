@@ -1,0 +1,1155 @@
+{
+ "experiment": "E200",
+ "rows": [
+  {
+   "dM": 0.598004129238133,
+   "H_o": 0.0,
+   "k": 0.1,
+   "branch": "obstructed",
+   "cls": "A",
+   "cls_text": "A: far side whenever static -> permanent disconnection (eternal extension)",
+   "static_R_range": [
+    1.1960793707516668,
+    10000.0
+   ],
+   "beta_zero_R": 1.057888753167508,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.4983367743651108,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.9966735487302216,
+   "H_o": 0.0,
+   "k": 0.1,
+   "branch": "obstructed",
+   "cls": "A",
+   "cls_text": "A: far side whenever static -> permanent disconnection (eternal extension)",
+   "static_R_range": [
+    1.9934254564980967,
+    10000.0
+   ],
+   "beta_zero_R": 1.25429589230232,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.4983367743651108,
+   "factor": 2.0
+  },
+  {
+   "dM": 2.491683871825554,
+   "H_o": 0.0,
+   "k": 0.1,
+   "branch": "obstructed",
+   "cls": "A",
+   "cls_text": "A: far side whenever static -> permanent disconnection (eternal extension)",
+   "static_R_range": [
+    4.983793048599891,
+    10000.0
+   ],
+   "beta_zero_R": 1.7023152902072032,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.4983367743651108,
+   "factor": 5.0
+  },
+  {
+   "dM": 0.4493259612525169,
+   "H_o": 0.5,
+   "k": 0.1,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 1.0574016895520413,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.3744383010437641,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.7488766020875282,
+   "H_o": 0.5,
+   "k": 0.1,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 1.253718400680121,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.3744383010437641,
+   "factor": 2.0
+  },
+  {
+   "dM": 1.8721915052188205,
+   "H_o": 0.5,
+   "k": 0.1,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 1.701531525527382,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.3744383010437641,
+   "factor": 5.0
+  },
+  {
+   "dM": 0.1265396739786745,
+   "H_o": 0.9,
+   "k": 0.1,
+   "branch": "obstructed",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.26883140387772797,
+    0.9520066893509094
+   ],
+   "beta_zero_R": 1.0815335596328137,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.10544972831556208,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.21089945663112417,
+   "H_o": 0.9,
+   "k": 0.1,
+   "branch": "obstructed",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.5791619210831201,
+    0.7019076891816446
+   ],
+   "beta_zero_R": 1.2823305826560232,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.10544972831556208,
+   "factor": 2.0
+  },
+  {
+   "dM": 0.5272486415778104,
+   "H_o": 0.9,
+   "k": 0.1,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 1.7403636345717326,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.10544972831556208,
+   "factor": 5.0
+  },
+  {
+   "dM": 0.043009069236200105,
+   "H_o": 1.0,
+   "k": 0.1,
+   "branch": "obstructed",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.08667223584313248,
+    0.9537619666537778
+   ],
+   "beta_zero_R": 2.048896402951224,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.03584089103016676,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.07168178206033352,
+   "H_o": 1.0,
+   "k": 0.1,
+   "branch": "obstructed",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.14651429510626965,
+    0.9185863762165818
+   ],
+   "beta_zero_R": 2.4290698304388445,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.03584089103016676,
+   "factor": 2.0
+  },
+  {
+   "dM": 0.17920445515083377,
+   "H_o": 1.0,
+   "k": 0.1,
+   "branch": "obstructed",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.4488280595026801,
+    0.6969473963563211
+   ],
+   "beta_zero_R": 3.2970079929020026,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.03584089103016676,
+   "factor": 5.0
+  },
+  {
+   "dM": 0.020112549284743764,
+   "H_o": 1.05,
+   "k": 0.1,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.04029767593090862,
+    0.9315367652385748
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.01676045773728647,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.03352091547457294,
+   "H_o": 1.05,
+   "k": 0.1,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.06738449841650278,
+    0.9168958351033163
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.01676045773728647,
+   "factor": 2.0
+  },
+  {
+   "dM": 0.08380228868643236,
+   "H_o": 1.05,
+   "k": 0.1,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.17334846486690275,
+    0.8537289330483506
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.01676045773728647,
+   "factor": 5.0
+  },
+  {
+   "dM": 0.00311025042779378,
+   "H_o": 1.2,
+   "k": 0.1,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.0062212836099925575,
+    0.8301565521596477
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.0025918753564948167,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.0051837507129896335,
+   "H_o": 1.2,
+   "k": 0.1,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.010369552148225719,
+    0.8280946903428472
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.0025918753564948167,
+   "factor": 2.0
+  },
+  {
+   "dM": 0.012959376782474084,
+   "H_o": 1.2,
+   "k": 0.1,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.025944183058715247,
+    0.8200493713176445
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.0025918753564948167,
+   "factor": 5.0
+  },
+  {
+   "dM": 0.00044053660802597847,
+   "H_o": 1.5,
+   "k": 0.1,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.0008811300243451616,
+    0.6661929002234559
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.0003671138400216487,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.0007342276800432974,
+   "H_o": 1.5,
+   "k": 0.1,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.0014685204543830508,
+    0.6658861776861282
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.0003671138400216487,
+   "factor": 2.0
+  },
+  {
+   "dM": 0.0018355692001082436,
+   "H_o": 1.5,
+   "k": 0.1,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.003671470136203713,
+    0.6647831453738555
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.0003671138400216487,
+   "factor": 5.0
+  },
+  {
+   "dM": 7.825797369127598e-05,
+   "H_o": 2.0,
+   "k": 0.1,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.0001565164539760781,
+    0.4998963894154261
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 6.521497807606333e-05,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.00013042995615212665,
+   "H_o": 2.0,
+   "k": 0.1,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.00026087952797288627,
+    0.4998503493767081
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 6.521497807606333e-05,
+   "factor": 2.0
+  },
+  {
+   "dM": 0.00032607489038031666,
+   "H_o": 2.0,
+   "k": 0.1,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.0006521687727356002,
+    0.49966623162042256
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 6.521497807606333e-05,
+   "factor": 5.0
+  },
+  {
+   "dM": 0.5550285083814571,
+   "H_o": 0.0,
+   "k": 0.5,
+   "branch": "obstructed",
+   "cls": "A",
+   "cls_text": "A: far side whenever static -> permanent disconnection (eternal extension)",
+   "static_R_range": [
+    1.1100946254213957,
+    10000.0
+   ],
+   "beta_zero_R": 0.9611695415159313,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.4625237569845476,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.9250475139690952,
+   "H_o": 0.0,
+   "k": 0.5,
+   "branch": "obstructed",
+   "cls": "A",
+   "cls_text": "A: far side whenever static -> permanent disconnection (eternal extension)",
+   "static_R_range": [
+    1.8501204347718623,
+    10000.0
+   ],
+   "beta_zero_R": 1.1396198363200116,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.4625237569845476,
+   "factor": 2.0
+  },
+  {
+   "dM": 2.312618784922738,
+   "H_o": 0.0,
+   "k": 0.5,
+   "branch": "obstructed",
+   "cls": "A",
+   "cls_text": "A: far side whenever static -> permanent disconnection (eternal extension)",
+   "static_R_range": [
+    4.625514002458219,
+    10000.0
+   ],
+   "beta_zero_R": 1.5466783270971554,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.4625237569845476,
+   "factor": 5.0
+  },
+  {
+   "dM": 0.43263799656149365,
+   "H_o": 0.5,
+   "k": 0.5,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 0.952883923834837,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.36053166380124474,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.7210633276024895,
+   "H_o": 0.5,
+   "k": 0.5,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 1.1297959146727976,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.36053166380124474,
+   "factor": 2.0
+  },
+  {
+   "dM": 1.8026583190062238,
+   "H_o": 0.5,
+   "k": 0.5,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 1.5333454188635574,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.36053166380124474,
+   "factor": 5.0
+  },
+  {
+   "dM": 0.2119713315132625,
+   "H_o": 0.9,
+   "k": 0.5,
+   "branch": "obstructed",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.5919976735187178,
+    0.6897314036822512
+   ],
+   "beta_zero_R": 0.9876430227771067,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.1766427762610521,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.3532855525221042,
+   "H_o": 0.9,
+   "k": 0.5,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 1.1710083719305957,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.1766427762610521,
+   "factor": 2.0
+  },
+  {
+   "dM": 0.8832138813052605,
+   "H_o": 0.9,
+   "k": 0.5,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 1.5892784698824687,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.1766427762610521,
+   "factor": 5.0
+  },
+  {
+   "dM": 0.16022774203011586,
+   "H_o": 1.0,
+   "k": 0.5,
+   "branch": "obstructed",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.3719118360935014,
+    0.7607465648876008
+   ],
+   "beta_zero_R": 1.086225515052664,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.1335231183584299,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.2670462367168598,
+   "H_o": 1.0,
+   "k": 0.5,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 1.2878936443601605,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.1335231183584299,
+   "factor": 2.0
+  },
+  {
+   "dM": 0.6676155917921495,
+   "H_o": 1.0,
+   "k": 0.5,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 1.7479137549679185,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.1335231183584299,
+   "factor": 5.0
+  },
+  {
+   "dM": 0.13741354762148109,
+   "H_o": 1.05,
+   "k": 0.5,
+   "branch": "obstructed",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.30661966160107385,
+    0.7613073102324045
+   ],
+   "beta_zero_R": 1.230495415569059,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.11451128968456757,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.22902257936913514,
+   "H_o": 1.05,
+   "k": 0.5,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 1.4588142602753504,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.11451128968456757,
+   "factor": 2.0
+  },
+  {
+   "dM": 0.5725564484228378,
+   "H_o": 1.05,
+   "k": 0.5,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 1.9800675205036409,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.11451128968456757,
+   "factor": 5.0
+  },
+  {
+   "dM": 0.083653921033401,
+   "H_o": 1.2,
+   "k": 0.5,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.17503302559369047,
+    0.7318802032281001
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.0697116008611675,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.139423201722335,
+   "H_o": 1.2,
+   "k": 0.5,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.33113112148259144,
+    0.6168222057049594
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.0697116008611675,
+   "factor": 2.0
+  },
+  {
+   "dM": 0.3485580043058375,
+   "H_o": 1.2,
+   "k": 0.5,
+   "branch": "faster",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.0697116008611675,
+   "factor": 5.0
+  },
+  {
+   "dM": 0.03076078854925974,
+   "H_o": 1.5,
+   "k": 0.5,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.06206403397544629,
+    0.6334611720631037
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.02563399045771645,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.0512679809154329,
+   "H_o": 1.5,
+   "k": 0.5,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.10515743881284584,
+    0.6077990262993529
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.02563399045771645,
+   "factor": 2.0
+  },
+  {
+   "dM": 0.12816995228858225,
+   "H_o": 1.5,
+   "k": 0.5,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.37486940768883037,
+    0.3948571440500906
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.02563399045771645,
+   "factor": 5.0
+  },
+  {
+   "dM": 0.007920611257938115,
+   "H_o": 2.0,
+   "k": 0.5,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.015857692788557823,
+    0.4918582950052639
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.0066005093816150955,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.013201018763230191,
+   "H_o": 2.0,
+   "k": 0.5,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.02647768432067797,
+    0.48622803966013883
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.0066005093816150955,
+   "factor": 2.0
+  },
+  {
+   "dM": 0.03300254690807548,
+   "H_o": 2.0,
+   "k": 0.5,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.06722332658846965,
+    0.46297762208168036
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.0066005093816150955,
+   "factor": 5.0
+  },
+  {
+   "dM": 0.46188021507066795,
+   "H_o": 0.0,
+   "k": 1.0,
+   "branch": "obstructed",
+   "cls": "A",
+   "cls_text": "A: far side whenever static -> permanent disconnection (eternal extension)",
+   "static_R_range": [
+    0.9237618020134812,
+    10000.0
+   ],
+   "beta_zero_R": 0.7729653035870692,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.38490017922555664,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.7698003584511133,
+   "H_o": 0.0,
+   "k": 1.0,
+   "branch": "obstructed",
+   "cls": "A",
+   "cls_text": "A: far side whenever static -> permanent disconnection (eternal extension)",
+   "static_R_range": [
+    1.5397137920431847,
+    10000.0
+   ],
+   "beta_zero_R": 0.9164736861778119,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.38490017922555664,
+   "factor": 2.0
+  },
+  {
+   "dM": 1.9245008961277832,
+   "H_o": 0.0,
+   "k": 1.0,
+   "branch": "obstructed",
+   "cls": "A",
+   "cls_text": "A: far side whenever static -> permanent disconnection (eternal extension)",
+   "static_R_range": [
+    3.849107141228976,
+    10000.0
+   ],
+   "beta_zero_R": 1.2438270575767885,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.38490017922555664,
+   "factor": 5.0
+  },
+  {
+   "dM": 0.3856972571562172,
+   "H_o": 0.5,
+   "k": 1.0,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 0.7610268859134479,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.3214143809635144,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.6428287619270288,
+   "H_o": 0.5,
+   "k": 1.0,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 0.9023187873722648,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.3214143809635144,
+   "factor": 2.0
+  },
+  {
+   "dM": 1.607071904817572,
+   "H_o": 0.5,
+   "k": 1.0,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 1.2246161992650488,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.3214143809635144,
+   "factor": 5.0
+  },
+  {
+   "dM": 0.25403731180862993,
+   "H_o": 0.9,
+   "k": 1.0,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 0.7529393590761204,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.21169775984052497,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.42339551968104994,
+   "H_o": 0.9,
+   "k": 1.0,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 0.8927297340237238,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.21169775984052497,
+   "factor": 2.0
+  },
+  {
+   "dM": 1.0584887992026248,
+   "H_o": 0.9,
+   "k": 1.0,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 1.211602051459885,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.21169775984052497,
+   "factor": 5.0
+  },
+  {
+   "dM": 0.2205202888625492,
+   "H_o": 1.0,
+   "k": 1.0,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 0.7611670851589091,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.18376690738545767,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.36753381477091535,
+   "H_o": 1.0,
+   "k": 1.0,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 0.9024850159451269,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.18376690738545767,
+   "factor": 2.0
+  },
+  {
+   "dM": 0.9188345369272883,
+   "H_o": 1.0,
+   "k": 1.0,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 1.2248418026836605,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.18376690738545767,
+   "factor": 5.0
+  },
+  {
+   "dM": 0.2044705789614777,
+   "H_o": 1.05,
+   "k": 1.0,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 0.7694847195134297,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.17039214913456474,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.3407842982691295,
+   "H_o": 1.05,
+   "k": 1.0,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 0.9122628720815167,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.17039214913456474,
+   "factor": 2.0
+  },
+  {
+   "dM": 0.8519607456728238,
+   "H_o": 1.05,
+   "k": 1.0,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 1.2382262309589946,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.17039214913456474,
+   "factor": 5.0
+  },
+  {
+   "dM": 0.16035409842683862,
+   "H_o": 1.2,
+   "k": 1.0,
+   "branch": "obstructed",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.4766504419105547,
+    0.48560147810200466
+   ],
+   "beta_zero_R": 0.830385964584909,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.13362841535569886,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.2672568307113977,
+   "H_o": 1.2,
+   "k": 1.0,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 0.9845550406748941,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.13362841535569886,
+   "factor": 2.0
+  },
+  {
+   "dM": 0.6681420767784942,
+   "H_o": 1.2,
+   "k": 1.0,
+   "branch": "obstructed",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": 1.3362262525750843,
+   "zero_in_trapped": true,
+   "barrier_free": true,
+   "M_cr": 0.13362841535569886,
+   "factor": 5.0
+  },
+  {
+   "dM": 0.09406782488328437,
+   "H_o": 1.5,
+   "k": 1.0,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.20854510476931706,
+    0.5374276418380152
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.07838985406940364,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.1567797081388073,
+   "H_o": 1.5,
+   "k": 1.0,
+   "branch": "faster",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.07838985406940364,
+   "factor": 2.0
+  },
+  {
+   "dM": 0.3919492703470182,
+   "H_o": 1.5,
+   "k": 1.0,
+   "branch": "faster",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.07838985406940364,
+   "factor": 5.0
+  },
+  {
+   "dM": 0.03822995738431847,
+   "H_o": 2.0,
+   "k": 1.0,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.07839349013815602,
+    0.45616294101804383
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.03185829782026539,
+   "factor": 1.2
+  },
+  {
+   "dM": 0.06371659564053078,
+   "H_o": 2.0,
+   "k": 1.0,
+   "branch": "faster",
+   "cls": "B",
+   "cls_text": "B: parent's region I -> parent-accessible ordinary bubble",
+   "static_R_range": [
+    0.13793675345124043,
+    0.41652397084954795
+   ],
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.03185829782026539,
+   "factor": 2.0
+  },
+  {
+   "dM": 0.15929148910132696,
+   "H_o": 2.0,
+   "k": 1.0,
+   "branch": "faster",
+   "cls": "D",
+   "cls_text": "D: no static exterior region",
+   "static_R_range": null,
+   "beta_zero_R": null,
+   "zero_in_trapped": null,
+   "barrier_free": true,
+   "M_cr": 0.03185829782026539,
+   "factor": 5.0
+  }
+ ],
+ "E200d_counts": {
+  "A": 0,
+  "B": 9,
+  "C": 0,
+  "D": 27
+ },
+ "inheritance_table": {
+  "initial inheritance": "only via a non-classical formation step (white hole / NEC violation / tunnelling) in class A; trivially in class B (but B is not a separate child)",
+  "continuous inheritance": "class B only (ordinary bubble inside the parent)",
+  "delayed reconnection": "none found in classical thin-shell SdS (no class C); quantum evaporation of the exterior hole pinches the bridge (recalled), which disconnects rather than reconnects",
+  "permanent disconnection": "class A (every obstructed Schwarzschild-exterior case)",
+  "internal re-entry (E184)": "concerns the child's own points; says nothing about parent access"
+ },
+ "verdict": {
+  "E200a": true,
+  "E200b": true,
+  "E200c": false,
+  "E200d_reported": true
+ }
+}

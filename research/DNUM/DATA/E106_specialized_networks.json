@@ -1,0 +1,126 @@
+{
+ "experiment": "E106",
+ "python": "3.13.18",
+ "ledgers": {
+  "C1_centralised_stellar": {
+   "acquired_fuel_kg": 0.0,
+   "natural_consumption_kg": 0.0,
+   "host_energy_J": {
+    "p5": 3.630062228935522e+42,
+    "p50": 5.2832244653284e+42,
+    "p95": 9.570305201056173e+42
+   },
+   "manufactured_Mearth": {
+    "p5": 0.009695831217858913,
+    "p50": 18.910050290087348,
+    "p95": 15783.813771830934
+   },
+   "escaping_W": {
+    "p5": 1.150297306808985e+26,
+    "p50": 1.674152807985525e+26,
+    "p95": 3.03264671618126e+26
+   }
+  },
+  "C2_centralised_supermassive": {
+   "acquired_fuel_kg": 0.0,
+   "natural_consumption_Mearth": {
+    "p5": 6.144570879829704,
+    "p50": 14.448083426194131,
+    "p95": 65.15728114882481
+   },
+   "host_energy_J": {
+    "p5": 3.630062228935522e+42,
+    "p50": 5.2832244653284e+42,
+    "p95": 9.570305201056173e+42
+   },
+   "manufactured_Mearth": {
+    "p5": 0.4943203511291465,
+    "p50": 813.2700224407229,
+    "p95": 635090.8991667713
+   },
+   "escaping_W": {
+    "p5": 3.030245502958434e+25,
+    "p50": 6.862046679039098e+25,
+    "p95": 1.4720420567211705e+26
+   },
+   "host_accretion_luminosity_W": {
+    "p5": 2.5171348318209942e+23,
+    "p50": 2.812936046884034e+24,
+    "p95": 3.263847969270778e+25
+   },
+   "swarm_T_K": {
+    "p5": 300.0,
+    "p50": 300.0,
+    "p95": 300.0
+   },
+   "sink_coverage_needed": {
+    "p5": 0.0004999653830494956,
+    "p50": 0.0008878418508954864,
+    "p95": 0.0017670101605880611
+   },
+   "eddington_ratio_of_inflow": {
+    "p5": 8.29454934508571e-16,
+    "p50": 1.9503451626520028e-15,
+    "p95": 8.79557408076524e-15
+   }
+  },
+  "C3_distributed": {
+   "acquired_fuel_kg": 0.0,
+   "natural_consumption_kg": 0.0,
+   "host_energy_J": {
+    "p5": 4.2657841826096963e+42,
+    "p50": 7.550036472039998e+42,
+    "p95": 1.8175950719057244e+43
+   },
+   "manufactured_Mearth": {
+    "p5": 0.18133212860015893,
+    "p50": 239.48289526996757,
+    "p95": 142849.15399995365
+   },
+   "escaping_W": {
+    "p5": 8.539409391696767e+25,
+    "p50": 1.6649584848880695e+26,
+    "p95": 4.407385676105723e+26
+   },
+   "beam_spill_W": {
+    "p5": 1.3101165350516094e+20,
+    "p50": 8.585378574336449e+21,
+    "p95": 5.833802358503971e+23
+   },
+   "aperture_diameter_m": {
+    "p5": 8682512.84997705,
+    "p50": 24852253.179767445,
+    "p95": 69206201.97263779
+   },
+   "aperture_mass_kg": {
+    "p5": 1422722523464141.5,
+    "p50": 2.1649165973077688e+18,
+    "p95": 1.8227793217795502e+21
+   },
+   "sink_coverage_needed": {
+    "p5": 0.00010524253607593955,
+    "p50": 0.00024260531379398582,
+    "p95": 0.000455465751896852
+   },
+   "latency_yr": 26092.699788398048
+  }
+ },
+ "comparisons": {
+  "P_C3_escapes_less_than_C1": 0.5239,
+  "median_esc_ratio_C3_C1": 0.9872019515832864,
+  "P_C2_escapes_less_than_C3": 0.9995,
+  "P_C3_manufactured_less_than_C1": 0.0,
+  "P_C2_manufactured_less_than_C1": 0.0,
+  "C2_host_luminosity_over_capacity": {
+   "p5": 7.404109454613532e-07,
+   "p50": 8.274203716330132e-06,
+   "p95": 9.600553495267629e-05
+  }
+ },
+ "notes": [
+  "Natural consumption in C2 is the magnetised inflow required by BZ: ~1.5e9 kg/s for 1e26 W, an Eddington ratio ~2e-15 (output), far below the starvation threshold of E98 (~3e-11): a supermassive host CAN be self-powered and starved, IF a magnetised (MAD-like) inflow can be sustained at so small a rate (not modelled; plasma physics unknown at this rate).",
+  "C3's concealment gain is limited to the computation share f_c: manufacturing and conversion heat still escape at the energy node.",
+  "Beam apertures are a negligible manufactured mass; the 26 kyr inter-node latency restricts C3 to latency-tolerant computation.",
+  "Technology ranges are assumptions (copula rho = 0.6); not data."
+ ]
+}

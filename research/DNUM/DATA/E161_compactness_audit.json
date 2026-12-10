@@ -1,0 +1,186 @@
+{
+ "experiment": "E161",
+ "symbolic": {
+  "rho_H": "3*c**6/(32*pi*G**3*M**2)",
+  "rho_H_ok": true,
+  "ratio_cubed_minus": "0"
+ },
+ "families": [
+  {
+   "F": "1-x",
+   "Phi": 0.4724703937105775,
+   "M_crit_over_sqrt_rhoc_inv": 0.5319230405352434,
+   "max_comp_at_Mcrit": 0.9999999999999999,
+   "err": 1.1102230246251565e-16
+  },
+  {
+   "F": "1-x^2",
+   "Phi": 0.6197314511995575,
+   "M_crit_over_sqrt_rhoc_inv": 0.35408326098332793,
+   "max_comp_at_Mcrit": 0.9999999999999998,
+   "err": 2.220446049250313e-16
+  },
+  {
+   "F": "1-x^4",
+   "Phi": 0.7454341434376062,
+   "M_crit_over_sqrt_rhoc_inv": 0.26840881845024195,
+   "max_comp_at_Mcrit": 1.0,
+   "err": 0.0
+  },
+  {
+   "F": "(1-x)e^x",
+   "Phi": 0.6613990252234127,
+   "M_crit_over_sqrt_rhoc_inv": 0.3211555089429322,
+   "max_comp_at_Mcrit": 1.0,
+   "err": 0.0
+  },
+  {
+   "F": "smooth-step x_t=0.5",
+   "Phi": 0.7237021307006308,
+   "M_crit_over_sqrt_rhoc_inv": 0.2805891832832993,
+   "max_comp_at_Mcrit": 1.0000000000000002,
+   "err": 2.220446049250313e-16,
+   "M_H_at_trigger": 0.24430125595145996,
+   "bound_holds": false
+  }
+ ],
+ "E156_crosscheck": 4.440892098500626e-16,
+ "ode_1mx2": [
+  {
+   "M_over_Mcrit": 0.95,
+   "max_comp": 0.9663825297272991,
+   "predicted": 0.9663825297815459
+  },
+  {
+   "M_over_Mcrit": 1.0,
+   "max_comp": 0.9999999999294504,
+   "predicted": 1.0
+  },
+  {
+   "M_over_Mcrit": 1.05,
+   "max_comp": 1.0330615540718842,
+   "predicted": 1.033061554146507
+  }
+ ],
+ "rho_H_table": [
+  {
+   "M_msun": 10,
+   "rho_H": 1.842396082755843e+17
+  },
+  {
+   "M_msun": 4300000.0,
+   "rho_H": 996428.3844001314
+  },
+  {
+   "M_msun": 1000000000.0,
+   "rho_H": 18.423960827558428
+  },
+  {
+   "M_msun": 100000000000.0,
+   "rho_H": 0.0018423960827558435
+  }
+ ],
+ "planck_convention": {
+  "rho_P": 5.155822660122509e+96,
+  "rho_LQC": 2.11355e+96,
+  "ratio": 0.4099345806338846,
+  "B_max_rho_P": 1.2424533248940002,
+  "B_max_rho_LQC": 1.688332170616147,
+  "M_crit_kg_rho_P": 1.157751624438005e-08,
+  "M_crit_kg_rho_LQC": 1.8082485325184768e-08,
+  "mP_kg": 2.1765397176122063e-08
+ },
+ "radius_ratio": [
+  {
+   "M_msun": 10,
+   "rho_t": 2.3e+17,
+   "R_H_over_R_t": 1.0767501596176337
+  },
+  {
+   "M_msun": 10,
+   "rho_t": 2.11355e+96,
+   "R_H_over_R_t": 2.2553286743830572e+26
+  },
+  {
+   "M_msun": 10,
+   "rho_t": 5.155822660122509e+96,
+   "R_H_over_R_t": 3.036022527876586e+26
+  },
+  {
+   "M_msun": 1000000000.0,
+   "rho_t": 2.3e+17,
+   "R_H_over_R_t": 231978.78963775962
+  },
+  {
+   "M_msun": 1000000000.0,
+   "rho_t": 2.11355e+96,
+   "R_H_over_R_t": 4.858958333514478e+31
+  },
+  {
+   "M_msun": 1000000000.0,
+   "rho_t": 5.155822660122509e+96,
+   "R_H_over_R_t": 6.5409122537756035e+31
+  }
+ ],
+ "verdict": {
+  "E161a": true,
+  "E161b": true,
+  "E161c": false,
+  "E161d": true,
+  "posthoc_E161c_plateau": true,
+  "posthoc_general_bound": true,
+  "E161c_note": "FAILED as registered: the registered smooth step is not 1 below x_t (test mis-specified); see post-hoc"
+ },
+ "posthoc_plateau_triggers": [
+  {
+   "x_t": 0.1,
+   "M_crit": 0.32591885795706615,
+   "M_H_trigger": 0.5462742152960396,
+   "bound_holds": true
+  },
+  {
+   "x_t": 0.5,
+   "M_crit": 0.2357013066823161,
+   "M_H_trigger": 0.24430125595145996,
+   "bound_holds": true
+  },
+  {
+   "x_t": 0.9,
+   "M_crit": 0.18199796865901532,
+   "M_H_trigger": 0.18209140509867985,
+   "bound_holds": true
+  }
+ ],
+ "posthoc_general_bound": [
+  {
+   "F": "1-x",
+   "M_crit": 0.5319230405352434,
+   "general_bound": 0.5319230409907075,
+   "holds": true
+  },
+  {
+   "F": "1-x^2",
+   "M_crit": 0.35408326098332793,
+   "general_bound": 0.3540832611797425,
+   "holds": true
+  },
+  {
+   "F": "1-x^4",
+   "M_crit": 0.26840881845024195,
+   "general_bound": 0.26840881848963144,
+   "holds": true
+  },
+  {
+   "F": "(1-x)e^x",
+   "M_crit": 0.3211555089429322,
+   "general_bound": 0.3211555092044842,
+   "holds": true
+  },
+  {
+   "F": "smooth-step x_t=0.5",
+   "M_crit": 0.2805891832832993,
+   "general_bound": 0.2805891833699961,
+   "holds": true
+  }
+ ]
+}

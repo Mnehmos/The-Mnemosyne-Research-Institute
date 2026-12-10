@@ -1,0 +1,185 @@
+{
+ "experiment": "E208",
+ "E208a_rows": [
+  {
+   "channel": "scalar",
+   "gamma": 0.8888888888888888,
+   "lnA_WKB": 1.331550944832464,
+   "q_WKB": 0.08294042415867627,
+   "q": 0.04147021207933813,
+   "ln_sigma_max": 1.790087739684916,
+   "t_end": 44.71017783018607,
+   "x_end": 0.0009999999989999998,
+   "x_max": 1.99995364675515,
+   "nfev": 10757,
+   "ln_sigma_tight": 1.7900877396796187,
+   "A_WKB": 3.786912127141306,
+   "sigma_max": 5.989978002110165
+  },
+  {
+   "channel": "scalar",
+   "gamma": 5.333333333333333,
+   "lnA_WKB": 0.543603396893395,
+   "q_WKB": 0.08294042415867627,
+   "q": 0.04147021207933813,
+   "ln_sigma_max": 1.0455824927617343,
+   "t_end": 18.252854718106857,
+   "x_end": 0.0009999999989999996,
+   "x_max": 1.9934728306559446,
+   "nfev": 4481,
+   "ln_sigma_tight": 1.0455824906839108,
+   "A_WKB": 1.7222014700937407,
+   "sigma_max": 2.8450552651836536
+  },
+  {
+   "channel": "chiral",
+   "gamma": 0.8888888888888888,
+   "lnA_WKB": 2.7498505654449388,
+   "q_WKB": 0.08294042415867627,
+   "q": 0.11031076413103943,
+   "ln_sigma_max": 2.8093447067909985,
+   "t_end": 44.710177830184506,
+   "x_end": 0.0009999999990000002,
+   "x_max": 1.9999545376564647,
+   "nfev": 10757,
+   "ln_sigma_tight": 2.8093447067807893,
+   "A_WKB": 15.640294509099224,
+   "sigma_max": 16.599037417622775
+  },
+  {
+   "channel": "chiral",
+   "gamma": 5.333333333333333,
+   "lnA_WKB": 1.1226217923739834,
+   "q_WKB": 0.08294042415867627,
+   "q": 0.11031076413103943,
+   "ln_sigma_max": 1.1887892111274228,
+   "t_end": 18.25285392296619,
+   "x_end": 0.0009999999989999994,
+   "x_max": 1.9942957251986817,
+   "nfev": 4493,
+   "ln_sigma_tight": 1.1887892105651872,
+   "A_WKB": 3.072900157472368,
+   "sigma_max": 3.283103654508269
+  }
+ ],
+ "E208c_survival": [
+  {
+   "channel": "scalar",
+   "gamma": 0.8888888888888888,
+   "sigma_max": 5.989978002110165,
+   "delta0_crit": 0.12187023053220457,
+   "N_c": 3.5830910611998987e+37,
+   "shot_noise_delta0": 1.6705946152662697e-19,
+   "survives_in_proxy": true,
+   "margin_orders": 17.86302655541753
+  },
+  {
+   "channel": "scalar",
+   "gamma": 5.333333333333333,
+   "sigma_max": 2.8450552651836536,
+   "delta0_crit": 0.25658552539677193,
+   "N_c": 2.149854636719939e+38,
+   "shot_noise_delta0": 6.820173957405897e-20,
+   "survives_in_proxy": true,
+   "margin_orders": 18.57543670109611
+  },
+  {
+   "channel": "chiral",
+   "gamma": 0.8888888888888888,
+   "sigma_max": 16.599037417622775,
+   "delta0_crit": 0.043978453788228566,
+   "N_c": 3.5830910611998987e+37,
+   "shot_noise_delta0": 1.6705946152662697e-19,
+   "survives_in_proxy": true,
+   "margin_orders": 17.420368878961916
+  },
+  {
+   "channel": "chiral",
+   "gamma": 5.333333333333333,
+   "sigma_max": 3.283103654508269,
+   "delta0_crit": 0.22235057945781997,
+   "N_c": 2.149854636719939e+38,
+   "shot_noise_delta0": 6.820173957405897e-20,
+   "survives_in_proxy": true,
+   "margin_orders": 18.51324281353842
+  }
+ ],
+ "E208c_caveat": "At EC bounce densities n ~ m m_P^2 the neutron Fermi momentum far exceeds m, so the dust (tied) energy form used by the proxy does not hold for ordinary fermions (E197 caveat); 'survives in proxy' therefore applies to the proxy only. Coherent (non-shot-noise) seeds of relative size >= delta0_crit (e.g. 10 % with sigma_max ~ 15) reach the nonlinear regime.",
+ "E208d_anisotropy": [
+  {
+   "gamma": 0.8888888888888888,
+   "s_max": 0.4444444444444444
+  },
+  {
+   "gamma": 5.333333333333333,
+   "s_max": 2.6666666666666665
+  }
+ ],
+ "verdict": {
+  "E208a": true,
+  "E208b": true,
+  "E208c_reported": true,
+  "E208d_reported": true
+ },
+ "posthoc_scalar_low_q": [
+  {
+   "gamma": 0.8888888888888888,
+   "scan": [
+    [
+     0.02488212724760288,
+     1.830754365227282
+    ],
+    [
+     0.01244106362380144,
+     1.8445553253958948
+    ],
+    [
+     0.004976425449520576,
+     1.8480059854183326
+    ],
+    [
+     0.002488212724760288,
+     1.8484833355932826
+    ],
+    [
+     1e-06,
+     1.8486415733163166
+    ]
+   ],
+   "best_q": 1e-06,
+   "best_ln_sigma": 1.8486415733163166,
+   "sigma_max": 6.351186039363552,
+   "delta0_crit": 0.11493916183144161
+  },
+  {
+   "gamma": 5.333333333333333,
+   "scan": [
+    [
+     0.02488212724760288,
+     1.052680240080391
+    ],
+    [
+     0.01244106362380144,
+     1.0555501454334133
+    ],
+    [
+     0.004976425449520576,
+     1.0563397488346302
+    ],
+    [
+     0.002488212724760288,
+     1.056452040587114
+    ],
+    [
+     1e-06,
+     1.056489442764613
+    ]
+   ],
+   "best_q": 1e-06,
+   "best_ln_sigma": 1.056489442764613,
+   "sigma_max": 2.8762559837485973,
+   "delta0_crit": 0.25380216647080134
+  }
+ ],
+ "posthoc_note": "Scalar-channel ln sigma_max increases monotonically as q -> 0 and saturates (1.849 at gamma = 8/9; 1.056 at 16/3). The q -> 0 limit includes perturbations toward neighbouring HOMOGENEOUS solutions (different density/phase), whose secular drift is not an inhomogeneous instability; the inhomogeneous maximum is therefore bounded above by these values. Using the largest sigma_max over all channels and q (16.6, chiral, gamma = 8/9) the survival threshold is delta0_crit = 0.044, ~17 orders of magnitude above the neutron shot-noise seed (1.7e-19): survival of one bounce IN THE 1+1 PROXY; coherent seeds >= 4\u201325 % reach the nonlinear regime. Not a stability claim; Fermi pressure omitted."
+}

@@ -1,0 +1,467 @@
+{
+ "experiment": "E217_posthoc",
+ "bh_hull": {
+  "n_s": [
+   0.9,
+   1.05
+  ],
+  "r": [
+   0.0,
+   0.3
+  ],
+  "fNL": [
+   -50.0,
+   50.0
+  ],
+  "Ok": [
+   -0.05,
+   0.05
+  ],
+  "n_t": [
+   -0.1,
+   2.0
+  ],
+  "dalpha": [
+   -0.001,
+   0.001
+  ],
+  "weyl": "unknown"
+ },
+ "identifiability_now": {
+  "LCDM + single-field slow roll, large-field | LCDM + single-field slow roll, small-field": {
+   "identifiable": false,
+   "best": [
+    "r",
+    0.5000000000000001
+   ]
+  },
+  "LCDM + single-field slow roll, large-field | LQC bounce + inflation": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LCDM + single-field slow roll, large-field | open (CDL) inflation": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LCDM + single-field slow roll, large-field | matter bounce (no inflation)": {
+   "identifiable": false,
+   "best": [
+    "r",
+    0.7777777777777781
+   ]
+  },
+  "LCDM + single-field slow roll, large-field | ekpyrotic / cyclic": {
+   "identifiable": false,
+   "best": [
+    "r",
+    0.55
+   ]
+  },
+  "LCDM + single-field slow roll, large-field | string gas (emergent)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LCDM + single-field slow roll, large-field | black-hole origin (DNUM mechanism 1)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LCDM + single-field slow roll, small-field | LQC bounce + inflation": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LCDM + single-field slow roll, small-field | open (CDL) inflation": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LCDM + single-field slow roll, small-field | matter bounce (no inflation)": {
+   "identifiable": true,
+   "best": [
+    "r",
+    2.7222222222222223
+   ]
+  },
+  "LCDM + single-field slow roll, small-field | ekpyrotic / cyclic": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LCDM + single-field slow roll, small-field | string gas (emergent)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LCDM + single-field slow roll, small-field | black-hole origin (DNUM mechanism 1)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LQC bounce + inflation | open (CDL) inflation": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LQC bounce + inflation | matter bounce (no inflation)": {
+   "identifiable": false,
+   "best": [
+    "r",
+    0.7777777777777781
+   ]
+  },
+  "LQC bounce + inflation | ekpyrotic / cyclic": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LQC bounce + inflation | string gas (emergent)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LQC bounce + inflation | black-hole origin (DNUM mechanism 1)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "open (CDL) inflation | matter bounce (no inflation)": {
+   "identifiable": false,
+   "best": [
+    "r",
+    0.7777777777777781
+   ]
+  },
+  "open (CDL) inflation | ekpyrotic / cyclic": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "open (CDL) inflation | string gas (emergent)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "open (CDL) inflation | black-hole origin (DNUM mechanism 1)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "matter bounce (no inflation) | ekpyrotic / cyclic": {
+   "identifiable": true,
+   "best": [
+    "r",
+    2.7722222222222226
+   ]
+  },
+  "matter bounce (no inflation) | string gas (emergent)": {
+   "identifiable": false,
+   "best": [
+    "r",
+    0.7777777777777781
+   ]
+  },
+  "matter bounce (no inflation) | black-hole origin (DNUM mechanism 1)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "ekpyrotic / cyclic | string gas (emergent)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "ekpyrotic / cyclic | black-hole origin (DNUM mechanism 1)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "string gas (emergent) | black-hole origin (DNUM mechanism 1)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  }
+ },
+ "identifiability_S4": {
+  "LCDM + single-field slow roll, large-field | LCDM + single-field slow roll, small-field": {
+   "identifiable": true,
+   "best": [
+    "r",
+    18.0
+   ]
+  },
+  "LCDM + single-field slow roll, large-field | LQC bounce + inflation": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LCDM + single-field slow roll, large-field | open (CDL) inflation": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LCDM + single-field slow roll, large-field | matter bounce (no inflation)": {
+   "identifiable": true,
+   "best": [
+    "r",
+    28.00000000000001
+   ]
+  },
+  "LCDM + single-field slow roll, large-field | ekpyrotic / cyclic": {
+   "identifiable": true,
+   "best": [
+    "r",
+    19.8
+   ]
+  },
+  "LCDM + single-field slow roll, large-field | string gas (emergent)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LCDM + single-field slow roll, large-field | black-hole origin (DNUM mechanism 1)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LCDM + single-field slow roll, small-field | LQC bounce + inflation": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LCDM + single-field slow roll, small-field | open (CDL) inflation": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LCDM + single-field slow roll, small-field | matter bounce (no inflation)": {
+   "identifiable": true,
+   "best": [
+    "r",
+    98.0
+   ]
+  },
+  "LCDM + single-field slow roll, small-field | ekpyrotic / cyclic": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LCDM + single-field slow roll, small-field | string gas (emergent)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LCDM + single-field slow roll, small-field | black-hole origin (DNUM mechanism 1)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LQC bounce + inflation | open (CDL) inflation": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LQC bounce + inflation | matter bounce (no inflation)": {
+   "identifiable": true,
+   "best": [
+    "r",
+    28.00000000000001
+   ]
+  },
+  "LQC bounce + inflation | ekpyrotic / cyclic": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LQC bounce + inflation | string gas (emergent)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "LQC bounce + inflation | black-hole origin (DNUM mechanism 1)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "open (CDL) inflation | matter bounce (no inflation)": {
+   "identifiable": true,
+   "best": [
+    "r",
+    28.00000000000001
+   ]
+  },
+  "open (CDL) inflation | ekpyrotic / cyclic": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "open (CDL) inflation | string gas (emergent)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "open (CDL) inflation | black-hole origin (DNUM mechanism 1)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "matter bounce (no inflation) | ekpyrotic / cyclic": {
+   "identifiable": true,
+   "best": [
+    "r",
+    99.8
+   ]
+  },
+  "matter bounce (no inflation) | string gas (emergent)": {
+   "identifiable": true,
+   "best": [
+    "r",
+    28.00000000000001
+   ]
+  },
+  "matter bounce (no inflation) | black-hole origin (DNUM mechanism 1)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "ekpyrotic / cyclic | string gas (emergent)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "ekpyrotic / cyclic | black-hole origin (DNUM mechanism 1)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  },
+  "string gas (emergent) | black-hole origin (DNUM mechanism 1)": {
+   "identifiable": false,
+   "best": [
+    "none",
+    0.0
+   ]
+  }
+ },
+ "identifiable_pairs_S4": [
+  "LCDM + single-field slow roll, large-field | LCDM + single-field slow roll, small-field",
+  "LCDM + single-field slow roll, large-field | matter bounce (no inflation)",
+  "LCDM + single-field slow roll, large-field | ekpyrotic / cyclic",
+  "LCDM + single-field slow roll, small-field | matter bounce (no inflation)",
+  "LQC bounce + inflation | matter bounce (no inflation)",
+  "open (CDL) inflation | matter bounce (no inflation)",
+  "matter bounce (no inflation) | ekpyrotic / cyclic",
+  "matter bounce (no inflation) | string gas (emergent)"
+ ],
+ "non_identifiable_S4": [
+  "LCDM + single-field slow roll, large-field | LQC bounce + inflation",
+  "LCDM + single-field slow roll, large-field | open (CDL) inflation",
+  "LCDM + single-field slow roll, large-field | string gas (emergent)",
+  "LCDM + single-field slow roll, large-field | black-hole origin (DNUM mechanism 1)",
+  "LCDM + single-field slow roll, small-field | LQC bounce + inflation",
+  "LCDM + single-field slow roll, small-field | open (CDL) inflation",
+  "LCDM + single-field slow roll, small-field | ekpyrotic / cyclic",
+  "LCDM + single-field slow roll, small-field | string gas (emergent)",
+  "LCDM + single-field slow roll, small-field | black-hole origin (DNUM mechanism 1)",
+  "LQC bounce + inflation | open (CDL) inflation",
+  "LQC bounce + inflation | ekpyrotic / cyclic",
+  "LQC bounce + inflation | string gas (emergent)",
+  "LQC bounce + inflation | black-hole origin (DNUM mechanism 1)",
+  "open (CDL) inflation | ekpyrotic / cyclic",
+  "open (CDL) inflation | string gas (emergent)",
+  "open (CDL) inflation | black-hole origin (DNUM mechanism 1)",
+  "matter bounce (no inflation) | black-hole origin (DNUM mechanism 1)",
+  "ekpyrotic / cyclic | string gas (emergent)",
+  "ekpyrotic / cyclic | black-hole origin (DNUM mechanism 1)",
+  "string gas (emergent) | black-hole origin (DNUM mechanism 1)"
+ ],
+ "verdict": {
+  "P1": true,
+  "P1_best_S4_ek_lf": [
+   "r",
+   19.8
+  ],
+  "P2": true,
+  "P3_reported": true
+ }
+}

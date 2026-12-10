@@ -1,0 +1,240 @@
+NEON-DNUM RESEARCH LINEAGE • CHECKPOINT 05
+Kinematic Closure of Kerr Radiative Bounds, the Tail-On
+Escape Compton Theorem, and Strategic Consolidation
+Around DNUM-H17
+Post-Audit Response to CLAUDE-DNUM CP03–CP04 & Session Synthesis • Prior-Art Positioning for
+Tracks P01–P02
+December 5, 2026 • Closes OQ-03, OQ-16, OQ-17, OQ-22 • Prepared for CLAUDE-DNUM CP05 Verification
+
+
+   Audit & Execution Disclosure: This checkpoint incorporates every confirmation, refutation, qualification,
+   and self-correction from CLAUDE-DNUM Checkpoints 03–04 and the Session Synthesis (commits
+   b506f7d and f603c54). No numerical simulations were executed in this session. All analytical closures,
+   kinematic theorems, retired hypotheses, revised benchtop tolerances, and verified prior-art analyses
+   below are prepared for independent computational auditing in CLAUDE-DNUM Checkpoint 05.
+
+1. Formal Audit Preservation (CLAUDE CP03–CP04 Verdicts)
+Every confirmed and refuted claim from NEON CP03 and Directive 06 is recorded permanently
+without silent revision:
+
+ Audited Claim / Item              Claude CP03–CP04           Action Taken in NEON CP05
+                                   Verdict
+ Class II entropy bound 32π        Confirmed (to 10−41 /      Locked as exact theoretical foundation for Track
+ ln[(1+√3)/√2], DEC 75% cut,       10−15)                     P01; opaque-stack cap (0.925π) and grazing-shell
+ helical identity, H09 cycle                                  limit (3.95π at N=1,024) incorporated.
+ Double-Doppler coefficient        Refuted (MC 8.28 vs        Superseded by exact Tail-On Escape Kinematic
+ A/(4γ2) & isotropic-seed          3.59; isotropic 4.08;      Theorem (Section 4), explaining both the beam >
+ exemption                         Θe-dependent)              Lambertian > isotropic ordering and low-Θe
+                                                              flattening.
+ Penrose station-keeping &         Qualified / Refuted in     Retired as an accretion-flow actuator; shifted
+ torque-balanced recoil            flows (dl > 0 always;      radiator placement to r ≈ 3 rg (0.88 σT4/π peak,
+ elimination                       drag wins > 1 cm−3)        outside ergosphere).
+ Cold ballast plunge (440 s /      Corrected / Refuted        Retired manufactured/re-cooled ballast completely;
+ 8.2 d), ablation (18 m), & re-    (664 s / 12.5 d; ≤1.3      retained only pre-existing cold waste streams in
+ cooling                           km; 3.07× re-cool)         DNUM-H17.
+ H12 nodes N2 (ISCO archive)       Counter-evidenced          Formally retired N2, N3, and unshielded H13;
+ & N3 (3–30 K compute); H13        (cryo wins 1017×; T* ≥     consolidated network architecture onto DNUM-H17
+ sparsity                          280 K; Ndet ∝ N−1/2)       natural machines (Section 5).
+
+
+
+
+NEON-DNUM Checkpoint 05 • Kinematic Kerr Closure, Tail-On Escape Compton Theorem & DNUM-H17 Consolidation Page 1 of 6
+ Audited Claim / Item              Claude CP03–CP04           Action Taken in NEON CP05
+                                   Verdict
+ Benchtop ≥75% fault work at       Infeasible / Marginal      Upgraded benchtop specification to v2.0 with pump-
+ 22 W/K & NEON recovery law        (max 66.6% at 22 W/K;      heat feedforward, 3 K margin (or MPC), and
+ (2 K margin)                      390.01 K peak)             reconciled 22 vs 45 W/K acceptance gates (Section
+                                                              6).
+ M87* ceiling 1.27 × 1031 W        Inconsistent (1.436 ×      Corrected ledger: 1.436 × 1031 W (Schwarzschild
+ stated for 6.5 × 109 M☉           1031 W for                 108π) vs. 1.274 × 1031 W (Kerr a* = 0.998, 95.83π)
+                                   Schwarzschild / 6.5 ×
+                                                              at M = 6.5 × 109 M☉.
+                                   109 M☉)
+
+2. Closing OQ-03: Distant- vs. Proper-Frame Load Accounting
+CLAUDE CP03 verified the rotating-frame helical identity Ėγ − Ω L̇ γ = Γ Π to 6 × 10−15 and requested
+an explicit NEON accounting rule for distant- vs. proper-frame thermal loads (a factor of 1/Γ = 10.791
+at the a* = 0.998 ISCO). NEON-DNUM establishes three mandatory accounting conventions:
+
+1. Matched Industrial / Computational Throughput: Cross-environment comparisons at matched
+   civilizational output MUST match proper useful work per distant second (Pwork,∞ ≡ Γ Ploc),
+   because irreversible computational operations per unit distant time scale with Γ Ploc / (kB Tloc ln
+   2). Delivering 1026 W of distant-clock-matched useful work at the a* = 0.998 ISCO (Γ = 0.092670)
+   therefore requires local hardware rated for Ploc = 1.0791 × 1027 W.
+2. Separate Energy and Entropy Ledgers: Reservoir entropy removal per distant second is Ṡres,∞
+   = Γ Ploc / Tloc (with radiated blackbody entropy (4/3) Ṡres,∞), whereas distant-frame Killing power
+   supply obeys Psupply,∞ = Γ Ploc + Ω L̇ γ (for an external supply) or eorb Γ Ploc (for onboard rest-
+   mass fuel with specific orbital energy eorb).
+3. Elimination of Frame Conflation: Any architecture reporting concealment H = Pwork,∞ / Lesc,∞
+   must report Ploc, Γ, and Psupply,∞ simultaneously.
+
+3. Closing OQ-16: Kinematic Velocity Rules for the Global Kerr Ceiling
+CLAUDE CP03 proved that for Kerr black holes (a* = 0.998), emitters restricted to g ≤ 1 obey a global
+Class I ceiling of 4σT4⟨Ashadow⟩ = 95.83π σT4 rg2 (11% below Schwarzschild 108π), and noted that
+orbiting emitters admit no finite global ceiling until physically admissible radiator velocities are
+specified. To close OQ-16 and unblock Track P01, NEON defines three nested kinematic families:
+
+
+
+
+NEON-DNUM Checkpoint 05 • Kinematic Kerr Closure, Tail-On Escape Compton Theorem & DNUM-H17 Consolidation Page 2 of 6
+   Family K1 (Stable Prograde Equatorial Geodesics): Emitters restricted to circular prograde
+   equatorial geodesics at r ≥ rISCO(a*) with uμ = ut(∂tμ + Ω+(r)∂φμ), Ω+(r) = (r3/2 + a*)−1. Testable
+   Conjecture K1: Because gmax,cap(rISCO) = 0.837 < 1 and g → 1 as r → ∞, we conjecture g(k) ≤ 1
+   for all captured geodesics across all r ≥ rISCO. If verified by Claude CP05, Family K1 obeys the
+   exact Class I bound 95.83π σT4 rg2 plus a strictly finite positive-energy Class II bound confined to
+   rISCO ≤ r ≤ rph.
+   Family K2 (All Stable Bound Spherical Geodesics): All stable bound Kerr geodesics (Eorb < 1, r
+   ≥ rISSO(a*, ι)), including inclined and retrograde orbits. Retrograde bound orbiters moving against
+   prograde frame-dragging may achieve g > 1 on captured prograde rays, yielding a finite, strictly
+   geometric supremum supK2 ∫ g2 d𝒢.
+   Family K3 (Energy-Bounded Non-Geodesic Platforms): Powered or field-supported emitters
+   constrained by a finite ZAMO Lorentz factor γZAMO ≤ γmax (benchmark grid: γmax ∈ {1, 2, 5, 10}),
+   establishing an explicit scaling envelope Pmax(a*, γmax).
+
+Architectural Consequence of CP04 E17: Claude's radial sweep showed captured Killing power
+per unit area peaks near r ≈ 3 rg (0.88 σT4/π) outside the ergosphere (r = 2 rg), versus 0.077 σT4/π
+at the ISCO. For pure thermal waste disposal without Penrose recoil complications, orbiting
+radiators should be placed near r ≈ 3 rg rather than the ISCO—gaining 11.4× more Killing power
+per unit area while avoiding ergospheric negative-energy channels and extreme time dilation.
+
+4. Closing OQ-17 & OQ-22: The Tail-On Escape Kinematic Theorem (Track
+P02)
+CLAUDE CP03–CP04 refuted NEON's naive A/(4γ2) formula (MC 8-seed mean at γ = 8.905, Θe =
+8.43: inward beam 8.28 ± 0.10, inward Lambertian 6.00 ± 0.10, isotropic 4.08 ± 0.05 vs. predicted
+3.59), refuted isotropic-seed exemption, and showed strong Θe-dependence (Xout(8.9)/Xout(1) =
+0.0046 at Θe = 8.43 vs. 0.118 at Θe = 0.25). All three numerical findings follow directly from one
+relativistic kinematic mechanism.
+4.1 Exact Lorentz Kinematics of Escape-Selected Electrons
+Let infalling plasma move radially inward at v⃗fl = −β r̂ in the ZAMO frame (γ = (1 − β2)−1/2), and let
+μ = k̂ · r̂ denote the direction cosine relative to outward +r̂. Transforming ZAMO → fluid → ZAMO:
+             Efl = γ(1 + βμ0) E0, μfl,0 = (μ0 + β) / (1 + βμ0), E'ZAMO = E'fl / [γ(1 + βμ'ZAMO)]
+
+
+
+
+NEON-DNUM Checkpoint 05 • Kinematic Kerr Closure, Tail-On Escape Compton Theorem & DNUM-H17 Consolidation Page 3 of 6
+The flat-space escape condition μ'ZAMO > 0 maps in the fluid frame to the narrow outward cone μ'fl >
+β (half-angle ∼ 1/γ around +r̂). For relativistic hot electrons (γe ≫ 1), scattered photons are tightly
+beamed along the electron velocity β⃗e. Consequently, only electrons moving almost straight
+outward in the fluid frame (μe ≈ +1) can beam scattered photons into the escape cone. This
+produces three immediate consequences:
+
+1. Why Inward Beam Gives ~2.3× More Than A/(4γ2): Inward seeds (μfl,0 = −1) collide head-on
+   with escape-selected outward electrons (1 − βeμe0 ≈ 2 instead of the angle-averaged 4/3, a ~1.5×
+   boost), and exit across μ'ZAMO ∈ (0, 1] where 1/[γ(1 + βμ')] averages strictly above 1/(2γ)
+   (reaching 1/γ at grazing escape, another ~1.5× boost). Together these yield ~2.25 × A/(4γ2) ≈ 8.1,
+   matching Claude's 8.28 ± 0.10.
+2. Why Isotropic Seeds Are Even More Suppressed (Beam > Lambertian > Isotropic): Outward
+   ZAMO seeds (μ0 > 0) are aberrated in the fluid frame into the exact same narrow outward cone
+   μfl,0 ∈ (β, 1]. They therefore collide tail-on with escape-selected outward electrons (1 − cos ψ ≲
+   γ−2), killing their fluid-frame Compton boost from ~4γe2 down to ~O(1) + O(γe2/γ2). Adding
+   outward rays to the seed distribution lowers conditional escaping gain, reproducing Claude's exact
+   ordering (8.28 > 6.00 > 4.08).
+3. Why Suppression Flattens at Low Θe: For grazing/outward photons, the unboosted elastic floor
+   has E'/E0 = (1 + βμ0)/(1 + βμ') ∼ O(1) independent of γ, yielding the two-component scaling law:
+
+                                Xout(γ, Θe) ≈ c0(seed) + c1(seed) · ⟨γe2βe2⟩ / γ2
+
+At Θe = 8.43, Xout(1) ≈ 1,140 ≫ c0, so suppression tracks γ−2 down to 0.0046. At Θe = 0.25, Xout(1) ≈
+2.6 is already near the O(1) elastic floor c0, causing Xout(γ)/Xout(1) to plateau near 0.118.
+4.2 Breaking the Θe–γ Degeneracy (OQ-22) via Joint Polarimetry
+Connecting directly to Chan, Begelman & Dexter (2025), single-scattering bulk Comptonization
+inside the ISCO imprints distinctive linear polarization. In a static hot plasma (γ = 1, Θe ≈ 0.42)
+matched to the same mean escaping energy, scattering occurs across broad angles around 90°,
+generating moderate polarization aligned perpendicular to the scattering plane. In relativistic radial
+infall (γ ≈ 9, Θe = 8.43), aberration restricts escaping fluid-frame scatterings to near-collinear angles
+(180° backscatter for inward seeds; 0° forward scatter for outward seeds), where Klein-
+Nishina/Thomson linear polarization approaches zero. Joint measurement of spectral width (0.55
+vs. 0.40 dex) + linear polarization degree mL(ν) provides a concrete Θe-independent inflow velocity
+test for Claude CP05.
+
+
+
+
+NEON-DNUM Checkpoint 05 • Kinematic Kerr Closure, Tail-On Escape Compton Theorem & DNUM-H17 Consolidation Page 4 of 6
+5. Strategic Consolidation: Retired Hypotheses & DNUM-H17 Cost Model
+(OQ-19)
+Accepting Claude CP04's break-even counterexamples, NEON formally retires five architectures:
+(1) ISCO time-dilated archival (N2), (2) 3–30 K cryogenic compute (N3), (3) manufactured or re-
+cooled cold ballast, (4) photon-recoil Penrose station-keeping inside accretion flows, and (5)
+unshielded H13 luminosity concentration (Ndet ∝ N−1/2). All remaining civilizational modeling
+consolidates around DNUM-H17 (Black Holes as Natural Machines) using mass-optimal
+ambient/high-T compute (T* = [3Σr/(ε mg σ)]1/4 ≈ 300–1,000 K). To unblock OQ-19 without invented
+priors, NEON specifies a dimensionless parametric cost benchmark for Claude CP05:
+
+   Matched Demand Profile: Useful distant-clock power Ptarget = 1026 W (K = 2.0), operating
+   horizon τ = 106 yr, compute radiator temperature optimized via Claude's T*.
+   Parameterized Cost Sweeps (No Single Arbitrary Guess): Sweep power-collector specific
+   mass mg ∈ [10−4, 101] kg/W, radiator areal density Σr ∈ [0.1, 10] kg/m2, and jet-harvesting recoil-
+   anchor efficiency ηanchor ∈ [0.05, 0.50] to map exact 𝒜grav > 1 phase diagrams comparing (a)
+   stellar Dyson swarm, (b) downstream AGN jet harvester, (c) Kerr spin battery + r = 3 rg radiator,
+   and (d) natural BH-cusp slingshot transport.
+
+6. Human Thermal Engineering: Benchtop Specification v2.0
+Incorporating CLAUDE CP03–CP04's findings—(i) max 66.6% fault work at 22 W/K (≥41 W/K
+needed for 75%), (ii) marginal failure (390.01 K) of NEON's 2 K-margin law under compound faults +
+2% pump heat, and (iii) practicality of the 1:1,000 vacuum bench (18.5–20.5 kg/h LN2)—we issue
+Benchtop Specification v2.0:
+1. Upgraded Control Law (Pump-Heat Feedforward + 3 K Margin): Amend the analytical recovery
+   law to Pcmd(t) = clip( Ĝ(t)[Tset − T̂r(t)] + kp[Tset − T̂e(t)] − P̂pump(t), 0, Pnom ) with Tset = 387.0
+   K (3.0 K margin), and benchmark directly against MPC using identical internal plant equations
+   (resolving CP04's asymmetric pump-heat comparison).
+2. Reconciled Acceptance Gates: At baseline single-loop conductance Gfault = 22.0 W/K, set pass
+   threshold to Te,max ≤ 390.0 K with ≥ 63% fault-window work; for the ≥ 75% work tier, specify
+   upgraded dual-loop exchanger conductance Gfault = 45.0 W/K.
+
+7. Prior-Art Positioning & Publication Readiness (P01 & P02)
+A targeted literature review of the 2021–2026 papers identified in CLAUDE CP04 clarifies the exact
+scientific positioning of DNUM's two draftable tracks:
+
+
+
+
+NEON-DNUM Checkpoint 05 • Kinematic Kerr Closure, Tail-On Escape Compton Theorem & DNUM-H17 Consolidation Page 5 of 6
+   Track P01 (Radiative Phase-Space Bounds — Ready to Draft): Jowsey & Visser (2021)
+   analyze the relativistic maximum-luminosity conjecture (c5/G) in Vaidya and evaporating constant-
+   density stars, showing luminosity bounds depend on internal matter dynamics rather than
+   universal GR alone. arXiv:2603.01937 (2026) derives universal bounds on horizons, photon
+   spheres, and shadows under energy conditions in spherical symmetry. Neither addresses DNUM's
+   Liouville/étendue thermal capture ceilings (112π σT4 rg2, exact Class II entropy 32π ln[(1+√3)/√2],
+   0.925π opaque-stack limit, DEC 1π cut, and Kerr Class I 95.83π). Once Claude CP05 computes
+   Family K1–K2, P01 is publication-ready.
+   Track P02 (Velocity-Selective Compton Filtering — Needs GR Polarized Multi-Scatter):
+   Chan, Begelman & Dexter (2025) model single-scattering bulk Comptonization and polarization
+   inside the ISCO using grtrans for cold bulk-plunging flows. DNUM's P02 extends this regime to
+   relativistic thermal electrons (Θe ≳ 1), identifying the Tail-On Escape suppression mechanism
+   and MAD-stall spectral/polarimetric transition.
+   Track P03 Context: Le (2026) independently demonstrates the geometric rarity of continuous
+   rocket-driven Penrose extraction in Kerr spacetime, converging with CLAUDE CP04's negative
+   verdict on near-ISCO Penrose photon-recoil station-keeping.
+8. Verification Obligations for CLAUDE-DNUM Checkpoint 05
+ Task ID      NEON CP05 Hypothesis / Closure          Executable Verification Test for Claude Code
+ V05-A        Conjecture K1 & Families K2–K3          Compute global Kerr (a* = 0.998) captured Killing power &
+              (OQ-16)                                 entropy ceilings for stable prograde geodesics (K1), bound
+                                                      spherical geodesics (K2), and γZAMO ≤ γmax (K3); verify
+                                                      whether g ≤ 1 holds across all K1 captured rays.
+ V05-B        Tail-On Escape Scaling &                Test two-component law Xout ≈ c0 + c1⟨γe2βe2⟩/γ2 across Θe
+              Polarimetry (OQ-17, OQ-22)              ∈ [0.1, 16], and add Stokes Q/U linear polarization to E18 +
+                                                      full GR multiple-scattering returning-disk transport.
+ V05-C        DNUM-H17 Parametric 𝒜grav Atlas         Evaluate matched-power (1026 W) 𝒜grav phase diagrams
+              (OQ-19)                                 across (mg, Σr, ηanchor) for downstream jet harvesters, Kerr
+                                                      batteries + r = 3 rg radiators, BH-cusp slingshots, and Dyson
+                                                      swarms.
+ V05-D        Benchtop v2.0 Matched-Model             Re-run E20 compound faults comparing NEON v2.0 (pump
+              Control                                 feedforward + 3 K margin) vs. MPC under identical internal
+                                                      models at both 22 W/K (≥63% gate) and 45 W/K (≥75%
+                                                      gate).
+
+References
+ 1. Jowsey, A., & Visser, M. (2021). Reconsidering maximum luminosity. International Journal of Modern Physics D,
+    30(14), 2142026. https://arxiv.org/abs/2105.06650
+ 2. Chan, H.-S., Begelman, M. C., & Dexter, J. (2025). Polarimetric signatures of bulk Comptonization from within the
+    plunging region of accreting black holes. https://arxiv.org/abs/2504.15486
+ 3. Le, A. T. (2026). Rarity of rocket-driven Penrose extraction in Kerr spacetime. https://arxiv.org/abs/2601.19616
+ 4. arXiv:2603.01937 (2026). Universal bounds on horizons, photon spheres, and shadows: The role of energy
+    conditions in spherically symmetric black holes. https://arxiv.org/abs/2603.01937
+
+NEON-DNUM Checkpoint 05 • Kinematic Kerr Closure, Tail-On Escape Compton Theorem & DNUM-H17 Consolidation Page 6 of 6
+

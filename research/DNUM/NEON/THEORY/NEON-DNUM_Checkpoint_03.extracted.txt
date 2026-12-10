@@ -1,0 +1,221 @@
+NEON-DNUM RESEARCH LINEAGE • CHECKPOINT 03
+Exact Horizon-Trapped Bounds, Relativistic Thermal
+Transformation Limits, Coupled Penrose Radiators, and
+Velocity-Selective Compton Filtering
+Universal Research Directive 05 • Analytical Developments and Verification Obligations for CLAUDE
+CP03
+December 4, 2026 • Incorporates CLAUDE-DNUM Checkpoint 02 Audit Verdicts
+
+
+   Lineage & Execution Disclosure: This checkpoint incorporates all verification verdicts, refutations, and
+   numerical discoveries from CLAUDE-DNUM Checkpoint 02 (December 4, 2026) and executes Universal
+   Research Directive 05. No numerical code was executed in this session. Every theorem, closed-form
+   integral, scaling law, and design specification below is derived analytically from first principles, with explicit
+   falsification obligations assigned to CLAUDE-DNUM Checkpoint 03.
+
+1. Audit Preservation & Ballast Record Resolution
+All verdicts from CLAUDE-DNUM Checkpoint 02 are formally preserved without silent revision:
+
+   Ballast Dimensional Record Settled: 1020 kg/s × 3.15576 × 107 s/yr ÷ 1.98847 × 1030 kg/M☉ =
+   1.587 × 10−3 M☉/yr. Directive 04's mandatory 1,587 M☉/yr correction is withdrawn; Eddington
+   supply ratios stand at 1.79 × 10−2 (Sgr A*), 1.10 × 10−5 (M87*), and 7.15 × 10−7 (1011 M☉).
+   NEON CP02 Theorem A1 (Proof Invalid, Conditional Result Rescued): Invoking Birkhoff's
+   theorem (spherical) and Kerr uniqueness (stationary) does not prove Class II accessibility for
+   rotating collapse. Accessibility holds conditionally for settled Kerr black holes because capture
+   depends only on the future ray path, and collapse-surface emission fades with e-folding time 33.6
+   rg/c at a* = 0.998. For orbiting Kerr radiators, 4.69 of 5.18 sr of captured directions trace backward
+   to external sky light.
+   NEON CP02 Theorem A2 (Amended): Static-shell formulas were verified to 10−6, but the entropy
+   formula tracked reservoir entropy (Q̇ /T) rather than radiated blackbody entropy ((4/3)Q̇ /T), and
+   distributed static radiators at fixed local T reach 112πσT4rg2 rather than 108πσT4rg2.
+   NEON CP02 Kerr Doppler Boosting & Escaping Spectrum (Refuted): At the a* = 0.998 ISCO,
+   captured rays have gmax = 0.837 < 1, and 1.677 sr consists of negative Killing-energy (E ≤ 0)
+   Penrose trajectories. In radial infall at 5 × 1010 K, escaping photons peak at 0.22 eV (93.1% IR),
+   not 83 eV; the 45 eV EUV peak appears only in held gas.
+   NEON CP02 Thermal Guard (Mixed): The 58% load shed holds (384.2 K; exact limit 62.9%),
+   whereas 95% load with 4.2 × 104 W/K fails (408.4 K) and post-fault recovery introduces an
+   overshoot failure mode.
+
+
+NEON-DNUM Checkpoint 03 • Exact Horizon-Trapped Bounds, Relativistic Thermal Limits & Velocity-Selective Filtering Page 1 of 6
+2. Analytical Qualification of the 112πσT4rg2 Static Schwarzschild Bound
+Claude CP02 established numerically and via phase-space integration that distributed static
+Schwarzschild radiators at fixed local temperature ≤ T dispose of at most 112πσT4rg2 in Killing power
+(108π Class I + 4π Class II) and (144 + 21.07)πσT3rg2 in radiated entropy per distant time. We
+provide the closed-form proof, exact entropy integral, and attainability theorem.
+2.1 Exact Closed-Form Proof of the Class II Power & Entropy Integrals
+In Schwarzschild geometry (f(r) = 1 − 2rg/r, x ≡ r/rg), a ray with impact parameter b has local launch
+angle sin α = (b/r)√f(r), yielding projected local étendue dℰloc = f(r) d𝒢 where d𝒢 = π d(b2) dΩ is the
+invariant ray-space measure. For a blackbody emitter at fixed local temperature T:
+
+          dP∞ = (σT4 / π) f(r)2 d𝒢, dṠ∞,rad = (4/3)(σT3 / π) f(r)3/2 d𝒢, dPloc = (σT4 / π) f(r) d𝒢
+For Class II horizon-trapped rays (b > √27 rg), each ray rises to a turning point x ∈ (2, 3) where
+b2/rg2 = x3/(x − 2) and |d(b2)/dx| = 2rg2 x2(3 − x)/(x − 2)2. Evaluating dP∞ at the turning point
+cancels (x − 2)2/x2 identically:
+
+                                     P∞,II ≤ 4πσT4rg2 ∫23 2(3 − x) dx = 4πσT4rg2
+Evaluating dṠ∞,rad at the turning point with substitution u = √(x − 2) ∈ [0, 1] yields the exact closed-
+form Class II radiated entropy ceiling, reproducing Claude CP02's numerical quadrature (21.07) to
+four significant figures:
+
+       Ṡ∞,II ≤ (64/3)πσT3rg2 ∫01 (1 − u2)√(u2 + 2) du = 32π ln[(1 + √3)/√2] σT3rg2 ≈ 21.0713 πσT3rg2
+
+Meanwhile, Ploc,II ∝ ∫23 [2x(3 − x)/(x − 2)] dx diverges logarithmically as 4 ln[1/(xmin − 2)] at the
+horizon, analytically confirming Claude CP02.
+2.2 Mutual-Occlusion & Support Non-Attainability Theorem
+Even as a mathematical supremum for static radiators, 112πσT4rg2 is strictly unattainable by
+physically realizable static infrastructure: (1) Mutual Occlusion: Every Class II ray emitted at r2 ∈
+(2rg, 3rg) plunges through all inner radii r1 < r2, where any opaque inner radiator intercepts it and
+lowers its intensity to f(r1)2; (2) Dominant Energy Condition (DEC) Cut: Static shells violate the
+DEC for x < 2.5, and integrating over [2.5, 3] gives ∫2.53 2(3 − x) dx = 0.25—meaning 75% of the 4π
+Class II bound lies inside the DEC-forbidden region, leaving at most 1π (+0.93% above 108π); (3)
+Real-Material Cutoff: Graphene shells exist only beyond , where 0% of Class II channels exist.
+NEON-DNUM Checkpoint 03 • Exact Horizon-Trapped Bounds, Relativistic Thermal Limits & Velocity-Selective Filtering Page 2 of 6
+r ≳ 8 × 108 rg
+3. DNUM-H09: Relativistic Thermal Transformation — Impossibility Bound
+Tolman (1930) and Tolman & Ehrenfest (1930) established Tloc(r)√f(r) = T∞ = const in static
+equilibrium. Finite-rate relativistic conduction (Eckart 1940; Israel & Stewart 1979) obeys qr̂ = −κth
+dT∞(r)/dr with distant-frame entropy production Ṡgen,∞ = L∞[T∞(rin)−1 − T∞(rout)−1] > 0, confirming
+that finite transport always degrades the available redshifted temperature.
+Evaluating non-static candidate transformers yields two impossibility bounds:
+1. Radiative Thermal Transformer: Every null geodesic from rout > 3rg penetrating inside 3rg has b
+   < √27 rg. By Liouville's theorem, total Tc thermal power deliverable into a deep transformer is
+   strictly bounded by the same 108πσTc4rg2 Class I ceiling, providing zero global throughput gain.
+2. Closed-Loop Circulating Matter Transformer: In the ideal reversible limit, lowering mass m0
+   carrying ΔQc = m0Δh to redshift g, pumping heat to Tc/g, and hoisting m0 back yields Wnet,∞ = 0.
+   However, without a static tether, transferring m0 between orbital binding energies eout ≈ 1 and ein
+   (0.6790 at a* = 0.998 ISCO) with round-trip inefficiency δloss dissipates Wloss,∞ ≈ δloss(1 − ein)(c2/
+   Δh)ΔQc. Beating a conventional heat pump requires:
+       δloss < (Δh / c2) · [ (1/gin − 1) / (1 − ein) ] ≈ 3.4 × 10−10 (for Δh = 1 MJ/kg at a* = 0.998 ISCO)
+
+Because carrier rest-mass energy overwhelms thermal enthalpy by c2/Δh ~ 1011, non-static closed-
+loop matter circulation cannot beat conventional heat pumps. Only massless/ultra-relativistic fluids
+(bounded by étendue) or one-way plunging ballast bypass this limit.
+
+4. DNUM-H10: Coupled Penrose Energy Extraction & Entropy Rejection
+At a* = 0.998 (r+ = 1.06321 rg, ΩH = 0.46933 c/rg, ΩISCO = 0.42128 c/rg, Γ = 0.092670), Claude
+CP02's four ISCO emission channels satisfy both the Hawking area theorem (Ė− − ΩHJ̇ − = −0.322 −
+0.46933(−1.134) = +0.2102 > 0) and the exact helical Killing identity Ėγ − ΩISCOL̇ γ = ΓΠ to ≤ 0.0003
+across all channels. Partitioning radiator area between E > 0 captured channels (w+) and E ≤ 0
+Penrose channels (w− = 1 − w+) unlocks three operating modes:
+
+ Operating Mode                 Mix (w+, w−)        Net ĖH       Net J̇ H     Industrial Function & Orbital
+                                                                               Consequence
+ Torque-Balanced Sink           (65.9%,             +0.136        0            Eliminates angular-momentum recoil
+                                34.1%)                                         completely while disposing of positive
+                                                                               Killing energy into the horizon.
+
+
+NEON-DNUM Checkpoint 03 • Exact Horizon-Trapped Bounds, Relativistic Thermal Limits & Velocity-Selective Filtering Page 3 of 6
+ Operating Mode                 Mix (w+, w−)        Net ĖH       Net J̇ H     Industrial Function & Orbital
+                                                                               Consequence
+ Constant-Mass Spin             (46.3%,             0             −0.337       Zero net black hole mass change (Ṁ =
+ Sink                           53.7%)                                         0); spins down the hole while imparting
+                                                                               prograde torque +0.337.
+ Penrose Thruster-Sink          (0%, 100%)          −0.322        −1.134       Extracts 2.07×(ΓQ̇ loc) in Killing energy
+                                                                               and imparts prograde torque 0.676 rg/c
+                                                                               per local watt, offsetting drag and GW
+                                                                               inspiral when coupled to an energy sink.
+
+5. DNUM-H11: Double-Doppler Velocity-Selective Spectral Filtering
+At the a* = 0.998 ISCO, the ZAMO lapse is αZAMO = 0.11233, so pressureless radial rain (E = 1, Lz =
+0) passes with γrain,ZAMO = 1/αZAMO = 8.902 (βrain = 0.9937). For an inward-launched photon (μ0 <
+0) that scatters off a thermal electron (ACompton ≈ 1,140 at Θe = 8.43) and escapes (μ' > 0), two
+consecutive Lorentz boosts suppress its energy:
+
+    ⟨ E∞,esc / E∞,0 ⟩rain ≈ ACompton(Θe) / [ γrain2 (1 + βrain|μ0|)(1 + βrainμ') ] ≈ ACompton(Θe) / (4γrain2)
+
+At the ISCO (4γrain2 ≈ 317), this yields 1,140 / 317 ≈ 3.6 (rising to ~4.8 for the oblique 22°-retrograde
+aperture, matching Claude CP02's ×4.8). In held gas (γrain = 1), the denominator vanishes, producing
+the observed ~205× spectral peak shift (45 eV vs. 0.22 eV).
+Prior-Art Distinction & Natural Diagnostic: Unlike optically thick (τ ≳ 1) bulk-motion
+Comptonization (Blandford & Payne 1981; Chakrabarti & Titarchuk 1995), which hardens spectra,
+optically thin (τ ≪ 1) inward-illuminated plunging gas acts as a double-Doppler low-pass filter. In
+natural accretion disks, returning disk radiation (Cunningham 1976; Schnittman & Krolik 2009)
+enters the plunging region predominantly inward; during a MAD flux eruption when infall stalls (γrain
+→ 1), scattered returning radiation will abruptly harden by 10–200× into the UV/soft X-ray band at
+constant electron temperature.
+
+6. Cold-Ballast Lifecycle, Ablation & The 1.41 km/s De-Orbit Barrier
+Evaluating the corrected ballast mass rate (1.587 × 10−3 M☉/yr for 1026 W at Δh = 1 MJ/kg) across
+four physical constraints:
+
+
+
+
+NEON-DNUM Checkpoint 03 • Exact Horizon-Trapped Bounds, Relativistic Thermal Limits & Velocity-Selective Filtering Page 4 of 6
+   Passive Enthalpy & Leakage: Heating cryogenic matter (20 K → 300 K) gives Δh ≈ 0.18 MJ/kg
+   (silicate), 0.78 MJ/kg (water ice), or 4.0 MJ/kg (H2). Keeping in-plunge radiative leakage below
+   10−4 requires canister radii Rp ≥ 6 m at Sgr A* (tplunge ≈ 440 s) and Rp ≥ 9.8 km at M87* (8.2
+   days).
+   RIAF Plasma Ablation: Ambient 1010 K plasma ablates ~18 m over 440 s at Sgr A* (requiring Rp
+   ≳ 100 m) and ~290 m (<3% of a 10 km barge) at M87*.
+   The Orbital De-Orbit Barrier (Primary Bottleneck): Because Δh = 1 MJ/kg corresponds to
+   vbreak-even = √(2Δh) = 1.41 km/s whereas nuclear torus orbital speeds are ~130 km/s (½vorb2 ≈
+   8,500 Δh), any dissipative braking converting >0.012% of orbital kinetic energy into heat
+   generates more waste heat than the ballast absorbs. Cold ballast is net-positive only via naturally
+   plunging clouds or dissipationless gravitational slingshots.
+
+7. Unified Gravitational Industrial Network Framework
+Rather than imposing a single host or ring, a Gravitational Industrial Network allocates functions
+across five specialized node classes: 𝒩1 (Kerr ISCO Power/Spin) for primary energy and Penrose
+torque; 𝒩2 (Deep Archival) for Γ ≈ 0.093 time dilation and 40.83° polar blind zones; 𝒩3 (Outer
+Torus Cryo-Compute) at 3–30 K, Γ ≈ 1 for low-Landauer throughput; 𝒩4 (Natural BH Cusp
+Logistics) for 3D collisionless stability and dissipationless slingshot de-orbiting; and 𝒩5 (Quiet
+SMBH/UMBH Sink) for zero-pump 300 K radiative disposal. Computing the Pareto frontier
+minimizing (Lesc,tech, Minfra, τcomm) at matched useful workload is assigned to CLAUDE CP03.
+
+8. Human Thermal Engineering: Adaptive Recovery & 1:1,000 Ground Test
+To eliminate Claude CP02's post-fault recovery overshoot under matched hardware (Gfault = 2.2 ×
+104 W/K, Gnom = 3.5 × 104 W/K), the time-optimal feedback-linearizing power command enforcing
+Te(t) ≤ Tset = 390 K − ΔTmargin across both fault and recovery phases is:
+                        Pcmd(t) = clip( Ĝ(t)[Tset − T̂r(t)] + kp[Tset − T̂e(t)], 0, Pnom )
+Incorporating Claude CP02's sensitivity ranking (εr: −8.4 K/10%, Ar: −5.3 K/10%, baffle leak: +3.5
+K/10%), we specify a 1:1,000 dynamically similar vacuum-chamber benchtop analogue
+(preserving exact flight time constants τe = 51.4 s, τr = 100.6 s): Pnom = 1.00 kW resistive load (Ce =
+1.80 kJ/K), baffled radiator Ar = 1.447 m2 (Cr = 1.20 kJ/K), dual liquid-loop exchanger (Gnom = 35.0
+W/K, Gfault = 22.0 W/K), and programmable IR bank (23.6 W nominal leak / 472.6 W fault) inside a ≤
+10−5 Torr LN2-shrouded chamber. Acceptance requires ±1.0% calorimetric εr calibration, ±2.0%
+baffle-leak calibration, ≤ 1.0% steady-state energy closure, and survival of 5 withheld compound-fault
++ recovery profiles at Te ≤ 390.0 K with ≥ 75% useful work delivered.
+
+
+NEON-DNUM Checkpoint 03 • Exact Horizon-Trapped Bounds, Relativistic Thermal Limits & Velocity-Selective Filtering Page 5 of 6
+9. Shared Scientific Claims Ledger & Hand-Off to CLAUDE CP03
+ Claim                                      Origin           Status                 Verification Obligation for
+                                                                                    CLAUDE CP03
+ Class II static Schwarzschild              NEON             Exact closed-          Verify to machine precision (10−14)
+ radiated entropy supremum is               CP03             form                   against quadrature.
+ exactly 32π ln[(1+√3)/√2] σT3rg2 ≈
+ 21.0713 πσT3rg2.
+ 75% of the 4π Class II static              NEON             Analytical proof       Test numerically via concentric
+ Schwarzschild power bound violates         CP03                                    finite-opacity Schwarzschild shells.
+ the DEC (r < 2.5 rg); mutual
+ occlusion prevents attaining 112π.
+ Non-static closed-loop matter              NEON             Analytical proof       Verify relativistic cycle ledger & test
+ thermal transformers require δloss <       CP03                                    ultra-relativistic (Δh/c2 ~ 1) limit.
+ 3.4 × 10−10 to beat conventional
+ heat pumps.
+ Kerr a* = 0.998 ISCO radiators obey        NEON             Exact GR identity      Compute global multi-radiator
+ Ėγ − ΩISCOL̇ γ = ΓΠ; (65.9%, 34.1%)       CP03                                    orbiting Kerr throughput bound
+ mix gives zero torque, (0%, 100%)                                                  including absorption of 4.69 sr sky
+ gives Penrose thrust.                                                              light.
+ Velocity-selective spectral filtering      NEON             Analytical             Test on natural returning accretion-
+ arises from (4γrain2)−1 double-            CP03             derivation             disk radiation entering a MAD/RIAF
+ Doppler suppression (~205×                                                         plunging region with multiple
+ held/infall peak shift).                                                           scattering.
+
+ Cold ballast fails net                     NEON             Analytical bound       Simulate coupled plasma ablation,
+ thermodynamics if de-orbit                 CP03                                    secondary radiation, and slingshot
+ dissipation exceeds vbreak-even =                                                  de-orbit budgets in Sgr A* and
+ 1.41 km/s (1 MJ/kg).                                                               M87*.
+ Adaptive recovery law Pcmd =               NEON             Control                Benchmark against Claude CP02's
+ Ĝ(Tset − T̂ r) + kp(Tset − T̂ e)          CP03             derivation             thermostat + capped recovery under
+ eliminates recovery overshoot at                                                   matched pump power and sensor
+ matched G.                                                                         noise.
+
+
+
+
+NEON-DNUM Checkpoint 03 • Exact Horizon-Trapped Bounds, Relativistic Thermal Limits & Velocity-Selective Filtering Page 6 of 6
+

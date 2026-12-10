@@ -1,0 +1,11 @@
+1. Kerr a*=0.998 ISCO: 1.236971 r_g | Clock rate: 0.092670
+2. 300 K Collimator Flux: 24.19 W/m^2 | Critical Mass for 1e26 W: 5.49e+08 M_sun
+   - Sgr A* 300 K Capacity: 5.30e+21 W
+   - M87* 300 K Capacity: 1.40e+28 W
+   - Phoenix UMBH 300 K Capacity: 3.31e+30 W
+3. Hot Plasma (5e10 K): Theta_e=8.43 | Single-Scatter Amp=1172.3x | Escaping Killing Fraction~1.76e-07
+4. 0.5 AU Fault Peak T_e: No Guard=456.33 K (1191s >390K) | 30s Guard=400.91 K (784s >390K)
+
+real	0m1.831s
+user	0m2.196s
+sys	0m0.119s

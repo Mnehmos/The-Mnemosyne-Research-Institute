@@ -1,0 +1,275 @@
+{
+ "experiment": "E120-part1",
+ "rows": [
+  {
+   "M_msun": 10.0,
+   "R0_over_Rs": 5.0,
+   "rho_c_kgm3": 1e+50,
+   "rho0_kgm3": 1474710431023850.5,
+   "a_min_over_a0": 2.4522735696514207e-12,
+   "positive_turning_points_over_a0": [
+    2.4522735696514207e-12,
+    1.0
+   ],
+   "a_max_after_bounce_over_a0": 1.0,
+   "rho_bounce_over_rho_c": 0.9999999999975477,
+   "kretschmann_bounce_m4": 1.0446211025841375e+49,
+   "kretschmann_bounce_over_planck": 7.124005082101677e-91,
+   "R_areal_min_m": 3.6210271529472876e-07,
+   "cycle_period_s": 0.0034599204242344015,
+   "cycle_period_over_tff": 2.0,
+   "GR_freefall_s": 0.0017299602121172008,
+   "fraction_cycle_effective_NEC_violated": 1.6298297465342e-18,
+   "matter_NEC": "satisfied (dust: rho >= 0, p = 0)",
+   "quadratic_factor_min": 0.0,
+   "C1_bounce": true,
+   "C2_growth": false
+  },
+  {
+   "M_msun": 10.0,
+   "R0_over_Rs": 5.0,
+   "rho_c_kgm3": 1e+70,
+   "rho0_kgm3": 1474710431023850.5,
+   "a_min_over_a0": 5.283263247901022e-19,
+   "positive_turning_points_over_a0": [
+    5.283263247901021e-19,
+    1.0
+   ],
+   "a_max_after_bounce_over_a0": 1.0,
+   "rho_bounce_over_rho_c": 1.0,
+   "kretschmann_bounce_m4": 1.0446211025960921e+89,
+   "kretschmann_bounce_over_planck": 7.124005082183204e-51,
+   "R_areal_min_m": 7.801266511850648e-14,
+   "cycle_period_s": 0.0034599204242344015,
+   "cycle_period_over_tff": 2.0,
+   "GR_freefall_s": 0.0017299602121172008,
+   "fraction_cycle_effective_NEC_violated": 1.6298297465334012e-28,
+   "matter_NEC": "satisfied (dust: rho >= 0, p = 0)",
+   "quadratic_factor_min": 0.0,
+   "C1_bounce": true,
+   "C2_growth": false
+  },
+  {
+   "M_msun": 10.0,
+   "R0_over_Rs": 5.0,
+   "rho_c_kgm3": 2.11355e+96,
+   "rho0_kgm3": 1474710431023850.5,
+   "a_min_over_a0": 8.869478294956861e-28,
+   "positive_turning_points_over_a0": [
+    8.869478294956861e-28,
+    1.0
+   ],
+   "a_max_after_bounce_over_a0": 1.0,
+   "rho_bounce_over_rho_c": 1.0,
+   "kretschmann_bounce_m4": 4.666420244443498e+141,
+   "kretschmann_bounce_over_planck": 318.23597526798073,
+   "R_areal_min_m": 1.30966716503333e-22,
+   "cycle_period_s": 0.0034599204242344015,
+   "cycle_period_over_tff": 2.0,
+   "GR_freefall_s": 0.0017299602121172008,
+   "fraction_cycle_effective_NEC_violated": 1.1210783788015892e-41,
+   "matter_NEC": "satisfied (dust: rho >= 0, p = 0)",
+   "quadratic_factor_min": 0.0,
+   "C1_bounce": true,
+   "C2_growth": false
+  },
+  {
+   "M_msun": 4300000.0,
+   "R0_over_Rs": 5.0,
+   "rho_c_kgm3": 1e+50,
+   "rho0_kgm3": 7975.718934688212,
+   "a_min_over_a0": 4.3045056314439313e-16,
+   "positive_turning_points_over_a0": [
+    4.304505631443932e-16,
+    0.9999999999999999
+   ],
+   "a_max_after_bounce_over_a0": 0.9999999999999999,
+   "rho_bounce_over_rho_c": 0.9999999999999996,
+   "kretschmann_bounce_m4": 1.0446211025960901e+49,
+   "kretschmann_bounce_over_planck": 7.12400508218319e-91,
+   "R_areal_min_m": 2.7330941966177467e-05,
+   "cycle_period_s": 1487.7657824207927,
+   "cycle_period_over_tff": 2.0,
+   "GR_freefall_s": 743.8828912103963,
+   "fraction_cycle_effective_NEC_violated": 3.7903017361241894e-24,
+   "matter_NEC": "satisfied (dust: rho >= 0, p = 0)",
+   "quadratic_factor_min": 0.0,
+   "C1_bounce": true,
+   "C2_growth": false
+  },
+  {
+   "M_msun": 4300000.0,
+   "R0_over_Rs": 5.0,
+   "rho_c_kgm3": 1e+70,
+   "rho0_kgm3": 7975.718934688212,
+   "a_min_over_a0": 9.273776255820403e-23,
+   "positive_turning_points_over_a0": [
+    9.273776255820403e-23,
+    0.9999999999999999
+   ],
+   "a_max_after_bounce_over_a0": 0.9999999999999999,
+   "rho_bounce_over_rho_c": 1.0,
+   "kretschmann_bounce_m4": 1.0446211025960921e+89,
+   "kretschmann_bounce_over_planck": 7.124005082183204e-51,
+   "R_areal_min_m": 5.888272948318095e-12,
+   "cycle_period_s": 1487.7657824207927,
+   "cycle_period_over_tff": 2.0,
+   "GR_freefall_s": 743.8828912103963,
+   "fraction_cycle_effective_NEC_violated": 3.790301736124189e-34,
+   "matter_NEC": "satisfied (dust: rho >= 0, p = 0)",
+   "quadratic_factor_min": 0.0,
+   "C1_bounce": true,
+   "C2_growth": false
+  },
+  {
+   "M_msun": 4300000.0,
+   "R0_over_Rs": 5.0,
+   "rho_c_kgm3": 2.11355e+96,
+   "rho0_kgm3": 7975.718934688212,
+   "a_min_over_a0": 1.556870315821642e-31,
+   "positive_turning_points_over_a0": [
+    1.5568703158216421e-31,
+    0.9999999999999999
+   ],
+   "a_max_after_bounce_over_a0": 0.9999999999999999,
+   "rho_bounce_over_rho_c": 1.0,
+   "kretschmann_bounce_m4": 4.666420244443498e+141,
+   "kretschmann_bounce_over_planck": 318.23597526798073,
+   "R_areal_min_m": 9.885161245871616e-21,
+   "cycle_period_s": 1487.7657824207927,
+   "cycle_period_over_tff": 2.0,
+   "GR_freefall_s": 743.8828912103963,
+   "fraction_cycle_effective_NEC_violated": 2.607159020468812e-47,
+   "matter_NEC": "satisfied (dust: rho >= 0, p = 0)",
+   "quadratic_factor_min": 0.0,
+   "C1_bounce": true,
+   "C2_growth": false
+  },
+  {
+   "M_msun": 1000000000.0,
+   "R0_over_Rs": 5.0,
+   "rho_c_kgm3": 1e+50,
+   "rho0_kgm3": 0.14747104310238504,
+   "a_min_over_a0": 1.138244561784848e-17,
+   "positive_turning_points_over_a0": [
+    1.138244561784848e-17,
+    1.0
+   ],
+   "a_max_after_bounce_over_a0": 1.0,
+   "rho_bounce_over_rho_c": 1.0,
+   "kretschmann_bounce_m4": 1.044621102596092e+49,
+   "kretschmann_bounce_over_planck": 7.124005082183203e-91,
+   "R_areal_min_m": 0.00016807319199315065,
+   "cycle_period_s": 345992.04242344014,
+   "cycle_period_over_tff": 2.0,
+   "GR_freefall_s": 172996.02121172007,
+   "fraction_cycle_effective_NEC_violated": 1.6298297465334012e-26,
+   "matter_NEC": "satisfied (dust: rho >= 0, p = 0)",
+   "quadratic_factor_min": 0.0,
+   "C1_bounce": true,
+   "C2_growth": false
+  },
+  {
+   "M_msun": 1000000000.0,
+   "R0_over_Rs": 5.0,
+   "rho_c_kgm3": 1e+70,
+   "rho0_kgm3": 0.14747104310238504,
+   "a_min_over_a0": 2.4522735696494164e-24,
+   "positive_turning_points_over_a0": [
+    2.4522735696494164e-24,
+    1.0
+   ],
+   "a_max_after_bounce_over_a0": 1.0,
+   "rho_bounce_over_rho_c": 1.0,
+   "kretschmann_bounce_m4": 1.0446211025960921e+89,
+   "kretschmann_bounce_over_planck": 7.124005082183204e-51,
+   "R_areal_min_m": 3.6210271529443276e-11,
+   "cycle_period_s": 345992.04242344014,
+   "cycle_period_over_tff": 2.0,
+   "GR_freefall_s": 172996.02121172007,
+   "fraction_cycle_effective_NEC_violated": 1.6298297465334015e-36,
+   "matter_NEC": "satisfied (dust: rho >= 0, p = 0)",
+   "quadratic_factor_min": 0.0,
+   "C1_bounce": true,
+   "C2_growth": false
+  },
+  {
+   "M_msun": 1000000000.0,
+   "R0_over_Rs": 5.0,
+   "rho_c_kgm3": 2.11355e+96,
+   "rho0_kgm3": 0.14747104310238504,
+   "a_min_over_a0": 4.1168471413842674e-33,
+   "positive_turning_points_over_a0": [
+    4.1168471413842674e-33,
+    1.0
+   ],
+   "a_max_after_bounce_over_a0": 1.0,
+   "rho_bounce_over_rho_c": 1.0,
+   "kretschmann_bounce_m4": 4.666420244443498e+141,
+   "kretschmann_bounce_over_planck": 318.23597526798073,
+   "R_areal_min_m": 6.078936488968008e-20,
+   "cycle_period_s": 345992.04242344014,
+   "cycle_period_over_tff": 2.0,
+   "GR_freefall_s": 172996.02121172007,
+   "fraction_cycle_effective_NEC_violated": 1.1210783788015892e-49,
+   "matter_NEC": "satisfied (dust: rho >= 0, p = 0)",
+   "quadratic_factor_min": 0.0,
+   "C1_bounce": true,
+   "C2_growth": false
+  }
+ ],
+ "ode_cross_check": {
+  "M_msun": 10.0,
+  "R0_over_Rs": 5.0,
+  "rho_c_kgm3": 1.4747104310238505e+18,
+  "rho0_kgm3": 1474710431023850.5,
+  "a_min_over_a0": 0.10371325343526734,
+  "positive_turning_points_over_a0": [
+   0.10371325343526734,
+   1.0
+  ],
+  "a_max_after_bounce_over_a0": 1.0,
+  "rho_bounce_over_rho_c": 0.8963904598181679,
+  "kretschmann_bounce_m4": 1.364629412983961e-15,
+  "kretschmann_bounce_over_planck": 9.30636653733515e-155,
+  "R_areal_min_m": 15314.299002251575,
+  "cycle_period_s": 0.003472841780696542,
+  "cycle_period_over_tff": 2.007469163956278,
+  "GR_freefall_s": 0.0017299602121172008,
+  "fraction_cycle_effective_NEC_violated": 0.013589104848448802,
+  "matter_NEC": "satisfied (dust: rho >= 0, p = 0)",
+  "quadratic_factor_min": 0.0,
+  "C1_bounce": true,
+  "C2_growth": false,
+  "ode_check": {
+   "a_min_ode_over_root": 1.0000000000272966,
+   "t_bounce_ode_over_quad": 1.000000000002586
+  }
+ },
+ "radiation_conversion": [
+  {
+   "eps": 0.0,
+   "next_a_max_over_a0": 1.0
+  },
+  {
+   "eps": 0.01,
+   "next_a_max_over_a0": 0.99
+  },
+  {
+   "eps": 0.1,
+   "next_a_max_over_a0": 0.9
+  },
+  {
+   "eps": 0.5,
+   "next_a_max_over_a0": 0.5
+  }
+ ],
+ "verdict": {
+  "C1": "satisfied: bounce with finite Kretschmann in every case scanned",
+  "C2": "NOT satisfied: largest post-bounce maximum a_max/a0 = 1 (closed interior oscillates between a_min and a0; with dust and no rest-mass or vacuum-energy creation it cannot exceed a0; converting rest mass to radiation at the bounce lowers the next maximum because radiation redshifts)",
+  "C3": "NOT satisfied (analytic argument from the OS matching, recalled; not a computation): matched to Schwarzschild (OS), the post-bounce expansion is a white-hole region re-emerging into the SAME exterior unless a different maximal extension (new sheet) is chosen by hand; the effective equations do not select it. White holes are classically unstable to accretion (Eardley 1974, recalled, unread).",
+  "C4": "matter NEC satisfied; the effective geometry violates the NEC near the bounce (rho > rho_c/2), as any bounce in a GR-form description must",
+  "overall": "REJECTED as a child-universe formation mechanism under the pre-set criteria (C2 and C3 fail). What is missing: (i) a growth mechanism (net rest-mass or vacuum-energy creation, inflation) in the child; (ii) a dynamical reason for causal separation from the parent."
+ },
+ "E110_link": "Inner-extremal (kappa_- = 0) geometries: 0/7244 with rho >= 0 in the minimal family (E110), and semiclassical instabilities reported in the literature (L81). Not re-run here."
+}

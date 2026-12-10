@@ -1,0 +1,414 @@
+{
+ "experiment": "E41",
+ "python": "3.13.18",
+ "A": {
+  "M=1e+06|m=10|r=10rg": {
+   "f_GW_Hz": 0.0040862164200917385,
+   "dPsi_full_rad": 398578.43750931515,
+   "delta_for_1rad": 2.5089164538074868e-06,
+   "photon_rocket_W": 1.842324536195991e+33,
+   "energy_exchange_floor_W": 5.825970853228447e+32,
+   "node_bondi_growth_Msun_yr_RIAF": 7.01007866559633e-18,
+   "rocket_u0p1c_W": 9.211622680979956e+31,
+   "rocket_u0p1c_mdot_Msun_yr": 3.252455643345919e-06,
+   "mass_change_Msun_for_1rad": 2.5089164538074866e-05,
+   "mass_change_rate_Msun_yr": 6.2722911345187165e-06,
+   "ecc_kick_J_for_e1e-3": 8.93785012807366e+40,
+   "natural_delta": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": 1.7100148436937586e-17,
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": 1.0058910845257404e-08,
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": 5.419611404649987e-06,
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": 0.0005419611404649988,
+    "third body 10 Msun at 0.01 pc (bound)": 5.4187816467649736e-12,
+    "third body 1000 Msun at 0.01 pc (bound)": 5.418781646764974e-10
+   },
+   "natural_dPsi_rad": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": 6.81575044517194e-12,
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": 0.0040092649677482,
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": 2.1601402455730563,
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": 216.01402455730567,
+    "third body 10 Msun at 0.01 pc (bound)": 2.1598095219717367e-06,
+    "third body 1000 Msun at 0.01 pc (bound)": 0.0002159809521971737
+   },
+   "attribution": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": {
+     "delta_attr": 2.5089164538074868e-06,
+     "photon_rocket_W": 1.842324536195991e+33,
+     "attributable": true
+    },
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": {
+     "delta_attr": 2.5089164538074868e-06,
+     "photon_rocket_W": 1.842324536195991e+33,
+     "attributable": true
+    },
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": {
+     "delta_attr": 1.625883421394996e-05,
+     "photon_rocket_W": 1.1939038128131025e+34,
+     "attributable": true
+    },
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": {
+     "delta_attr": 0.0016258834213949964,
+     "photon_rocket_W": 1.1939038128131031e+36,
+     "attributable": true
+    }
+   }
+  },
+  "M=1e+06|m=10|r=30rg": {
+   "f_GW_Hz": 0.0007863927167023446,
+   "dPsi_full_rad": 946.9932847291506,
+   "delta_for_1rad": 0.0010559736970954445,
+   "photon_rocket_W": 5.526973608587973e+33,
+   "energy_exchange_floor_W": 1.0090877521207074e+33,
+   "node_bondi_growth_Msun_yr_RIAF": 3.642543724160245e-17,
+   "rocket_u0p1c_W": 2.7634868042939867e+32,
+   "rocket_u0p1c_mdot_Msun_yr": 9.757366930037757e-06,
+   "mass_change_Msun_for_1rad": 0.010559736970954445,
+   "mass_change_rate_Msun_yr": 0.0026399342427386114,
+   "ecc_kick_J_for_e1e-3": 2.979283376024554e+40,
+   "natural_delta": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": 7.197253196068135e-15,
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": 4.233678350628316e-06,
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": 0.000760350427120814,
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": 0.0760350427120814,
+    "third body 10 Msun at 0.01 pc (bound)": 2.2807020459384394e-09,
+    "third body 1000 Msun at 0.01 pc (bound)": 2.280702045938439e-07
+   },
+   "natural_dPsi_rad": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": 6.81575044517194e-12,
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": 0.004009264967748201,
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": 0.7200467485243522,
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": 72.00467485243523,
+    "third body 10 Msun at 0.01 pc (bound)": 2.1598095219717367e-06,
+    "third body 1000 Msun at 0.01 pc (bound)": 0.00021598095219717362
+   },
+   "attribution": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": {
+     "delta_attr": 0.0010559736970954445,
+     "photon_rocket_W": 5.526973608587973e+33,
+     "attributable": true
+    },
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": {
+     "delta_attr": 0.0010559736970954445,
+     "photon_rocket_W": 5.526973608587973e+33,
+     "attributable": true
+    },
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": {
+     "delta_attr": 0.002281051281362442,
+     "photon_rocket_W": 1.193903812813103e+34,
+     "attributable": true
+    },
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": {
+     "delta_attr": 0.22810512813624423,
+     "photon_rocket_W": 1.193903812813103e+36,
+     "attributable": true
+    }
+   }
+  },
+  "M=1e+06|m=1000|r=10rg": {
+   "f_GW_Hz": 0.00408823857663818,
+   "dPsi_full_rad": 39917046.70356169,
+   "delta_for_1rad": 2.505195355323651e-08,
+   "photon_rocket_W": 1.840502456984369e+35,
+   "energy_exchange_floor_W": 5.823089165949345e+34,
+   "node_bondi_growth_Msun_yr_RIAF": 6.999681670090744e-14,
+   "rocket_u0p1c_W": 9.202512284921844e+33,
+   "rocket_u0p1c_mdot_Msun_yr": 0.0003249238928973379,
+   "mass_change_Msun_for_1rad": 2.5051953553236508e-05,
+   "mass_change_rate_Msun_yr": 6.262988388309127e-06,
+   "ecc_kick_J_for_e1e-3": 8.946698511216622e+42,
+   "natural_delta": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": 1.707478635828985e-17,
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": 1.0043991975464618e-08,
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": 5.422293421840073e-06,
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": 0.0005422293421840073,
+    "third body 10 Msun at 0.01 pc (bound)": 5.416101366596551e-14,
+    "third body 1000 Msun at 0.01 pc (bound)": 5.416101366596551e-12
+   },
+   "natural_dPsi_rad": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": 6.81575044517194e-10,
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": 0.40092649677482006,
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": 216.44193976000554,
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": 21644.193976000555,
+    "third body 10 Msun at 0.01 pc (bound)": 2.161947712016588e-06,
+    "third body 1000 Msun at 0.01 pc (bound)": 0.00021619477120165883
+   },
+   "attribution": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": {
+     "delta_attr": 2.505195355323651e-08,
+     "photon_rocket_W": 1.840502456984369e+35,
+     "attributable": true
+    },
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": {
+     "delta_attr": 3.0131975926393856e-08,
+     "photon_rocket_W": 2.2137186071525758e+35,
+     "attributable": true
+    },
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": {
+     "delta_attr": 1.626688026552022e-05,
+     "photon_rocket_W": 1.195085765768259e+38,
+     "attributable": true
+    },
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": {
+     "delta_attr": 0.0016266880265520221,
+     "photon_rocket_W": 1.195085765768259e+40,
+     "attributable": true
+    }
+   }
+  },
+  "M=1e+06|m=1000|r=30rg": {
+   "f_GW_Hz": 0.0007867818809111553,
+   "dPsi_full_rad": 94839.99036854411,
+   "delta_for_1rad": 1.054407530108389e-05,
+   "photon_rocket_W": 5.521507370953106e+35,
+   "energy_exchange_floor_W": 1.008588629242814e+35,
+   "node_bondi_growth_Msun_yr_RIAF": 3.637141286821724e-13,
+   "rocket_u0p1c_W": 2.760753685476553e+34,
+   "rocket_u0p1c_mdot_Msun_yr": 0.0009747716786920134,
+   "mass_change_Msun_for_1rad": 0.01054407530108389,
+   "mass_change_rate_Msun_yr": 0.0026360188252709726,
+   "ecc_kick_J_for_e1e-3": 2.9822328370722064e+42,
+   "natural_delta": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": 7.186578592728903e-15,
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": 4.227399172193471e-06,
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": 0.0007607267037140538,
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": 0.07607267037140539,
+    "third body 10 Msun at 0.01 pc (bound)": 2.2795739472508938e-11,
+    "third body 1000 Msun at 0.01 pc (bound)": 2.279573947250893e-09
+   },
+   "natural_dPsi_rad": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": 6.815750445171944e-10,
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": 0.4009264967748201,
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": 72.14731325333517,
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": 7214.731325333518,
+    "third body 10 Msun at 0.01 pc (bound)": 2.1619477120165886e-06,
+    "third body 1000 Msun at 0.01 pc (bound)": 0.00021619477120165878
+   },
+   "attribution": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": {
+     "delta_attr": 1.054407530108389e-05,
+     "photon_rocket_W": 5.521507370953106e+35,
+     "attributable": true
+    },
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": {
+     "delta_attr": 1.2682197516580414e-05,
+     "photon_rocket_W": 6.6411558214577285e+35,
+     "attributable": true
+    },
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": {
+     "delta_attr": 0.0022821801111421614,
+     "photon_rocket_W": 1.1950857657682587e+38,
+     "attributable": true
+    },
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": {
+     "delta_attr": 0.22821801111421616,
+     "photon_rocket_W": 1.1950857657682587e+40,
+     "attributable": true
+    }
+   }
+  },
+  "M=4.3e+06|m=10|r=10rg": {
+   "f_GW_Hz": 0.0009502792419885566,
+   "dPsi_full_rad": 5013.066136029992,
+   "delta_for_1rad": 0.00019947871679026603,
+   "photon_rocket_W": 7.922056302211068e+33,
+   "energy_exchange_floor_W": 2.5051770796993419e+33,
+   "node_bondi_growth_Msun_yr_RIAF": 7.010159362980679e-18,
+   "rocket_u0p1c_W": 3.961028151105534e+32,
+   "rocket_u0p1c_mdot_Msun_yr": 1.3985666597174072e-05,
+   "mass_change_Msun_for_1rad": 0.00199478716790266,
+   "mass_change_rate_Msun_yr": 0.000498696791975665,
+   "ecc_kick_J_for_e1e-3": 8.937781535956276e+40,
+   "natural_delta": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": 3.161853843640891e-16,
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": 1.8599140256711123e-07,
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": 2.3304239617129425e-05,
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": 0.0023304239617129427,
+    "third body 10 Msun at 0.01 pc (bound)": 4.308327255713247e-10,
+    "third body 1000 Msun at 0.01 pc (bound)": 4.3083272557132464e-08
+   },
+   "natural_dPsi_rad": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": 1.5850582430632419e-12,
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": 0.000932387201801907,
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": 0.11682569445056006,
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": 11.682569445056007,
+    "third body 10 Msun at 0.01 pc (bound)": 2.1597929468551108e-06,
+    "third body 1000 Msun at 0.01 pc (bound)": 0.00021597929468551103
+   },
+   "attribution": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": {
+     "delta_attr": 0.00019947871679026603,
+     "photon_rocket_W": 7.922056302211068e+33,
+     "attributable": true
+    },
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": {
+     "delta_attr": 0.00019947871679026603,
+     "photon_rocket_W": 7.922056302211068e+33,
+     "attributable": true
+    },
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": {
+     "delta_attr": 0.00019947871679026603,
+     "photon_rocket_W": 7.922056302211068e+33,
+     "attributable": true
+    },
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": {
+     "delta_attr": 0.006991271885138828,
+     "photon_rocket_W": 2.7764991869467324e+35,
+     "attributable": true
+    }
+   }
+  },
+  "M=4.3e+06|m=10|r=30rg": {
+   "f_GW_Hz": 0.00018288132538913553,
+   "dPsi_full_rad": 11.910679354330505,
+   "delta_for_1rad": 0.08395826721978024,
+   "photon_rocket_W": 2.376616890663321e+34,
+   "energy_exchange_floor_W": 4.339093983996287e+33,
+   "node_bondi_growth_Msun_yr_RIAF": 3.642585655751166e-17,
+   "rocket_u0p1c_W": 1.1883084453316605e+33,
+   "rocket_u0p1c_mdot_Msun_yr": 4.1956999791522225e-05,
+   "mass_change_Msun_for_1rad": 0.8395826721978024,
+   "mass_change_rate_Msun_yr": 0.2098956680494506,
+   "ecc_kick_J_for_e1e-3": 2.9792605119854246e+40,
+   "natural_delta": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": 1.3307874353001904e-13,
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": 7.828161384118767e-05,
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": 0.0032694942909388377,
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": 0.32694942909388375,
+    "third body 10 Msun at 0.01 pc (bound)": 1.813324733714579e-07,
+    "third body 1000 Msun at 0.01 pc (bound)": 1.813324733714579e-05
+   },
+   "natural_dPsi_rad": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": 1.5850582430632419e-12,
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": 0.000932387201801907,
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": 0.038941898150186664,
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": 3.8941898150186662,
+    "third body 10 Msun at 0.01 pc (bound)": 2.1597929468551095e-06,
+    "third body 1000 Msun at 0.01 pc (bound)": 0.00021597929468551098
+   },
+   "attribution": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": {
+     "delta_attr": 0.08395826721978024,
+     "photon_rocket_W": 2.376616890663321e+34,
+     "attributable": true
+    },
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": {
+     "delta_attr": 0.08395826721978024,
+     "photon_rocket_W": 2.376616890663321e+34,
+     "attributable": true
+    },
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": {
+     "delta_attr": 0.08395826721978024,
+     "photon_rocket_W": 2.376616890663321e+34,
+     "attributable": true
+    },
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": {
+     "delta_attr": 0.9808482872816513,
+     "photon_rocket_W": 2.776499186946731e+35,
+     "attributable": true
+    }
+   }
+  },
+  "M=4.3e+06|m=1000|r=10rg": {
+   "f_GW_Hz": 0.0009503886280488895,
+   "dPsi_full_rad": 501479.7488208373,
+   "delta_for_1rad": 1.9940984702799396e-06,
+   "photon_rocket_W": 7.92023281099061e+35,
+   "energy_exchange_floor_W": 2.504888743493397e+35,
+   "node_bondi_growth_Msun_yr_RIAF": 7.007739114762795e-14,
+   "rocket_u0p1c_W": 3.960116405495306e+34,
+   "rocket_u0p1c_mdot_Msun_yr": 0.0013982447390028943,
+   "mass_change_Msun_for_1rad": 0.0019940984702799397,
+   "mass_change_rate_Msun_yr": 0.0004985246175699849,
+   "ecc_kick_J_for_e1e-3": 8.939839299477896e+42,
+   "natural_delta": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": 3.1607622177970194e-16,
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": 1.859271892821776e-07,
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": 2.33069221538493e-05,
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": 0.0023306922153849305,
+    "third body 10 Msun at 0.01 pc (bound)": 4.3078313838864815e-12,
+    "third body 1000 Msun at 0.01 pc (bound)": 4.3078313838864815e-10
+   },
+   "natural_dPsi_rad": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": 1.5850582430632418e-10,
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": 0.0932387201801907,
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": 11.687949467499156,
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": 1168.7949467499157,
+    "third body 10 Msun at 0.01 pc (bound)": 2.1602902003539127e-06,
+    "third body 1000 Msun at 0.01 pc (bound)": 0.00021602902003539128
+   },
+   "attribution": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": {
+     "delta_attr": 1.9940984702799396e-06,
+     "photon_rocket_W": 7.92023281099061e+35,
+     "attributable": true
+    },
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": {
+     "delta_attr": 1.9940984702799396e-06,
+     "photon_rocket_W": 7.92023281099061e+35,
+     "attributable": true
+    },
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": {
+     "delta_attr": 6.99207664615479e-05,
+     "photon_rocket_W": 2.7771384259706115e+37,
+     "attributable": true
+    },
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": {
+     "delta_attr": 0.006992076646154791,
+     "photon_rocket_W": 2.777138425970612e+39,
+     "attributable": true
+    }
+   }
+  },
+  "M=4.3e+06|m=1000|r=30rg": {
+   "f_GW_Hz": 0.00018290237674626182,
+   "dPsi_full_rad": 1191.4792920775983,
+   "delta_for_1rad": 0.0008392928073943163,
+   "photon_rocket_W": 2.3760698432971833e+36,
+   "energy_exchange_floor_W": 4.338594571037928e+35,
+   "node_bondi_growth_Msun_yr_RIAF": 3.6413280578870735e-13,
+   "rocket_u0p1c_W": 1.1880349216485915e+35,
+   "rocket_u0p1c_mdot_Msun_yr": 0.004194734217008683,
+   "mass_change_Msun_for_1rad": 0.8392928073943163,
+   "mass_change_rate_Msun_yr": 0.20982320184857908,
+   "ecc_kick_J_for_e1e-3": 2.979946433159298e+42,
+   "natural_delta": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": 1.3303279827040511e-13,
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": 7.825458721788535e-05,
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": 0.0032698706404200905,
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": 0.326987064042009,
+    "third body 10 Msun at 0.01 pc (bound)": 1.8131160270414654e-09,
+    "third body 1000 Msun at 0.01 pc (bound)": 1.8131160270414655e-07
+   },
+   "natural_dPsi_rad": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": 1.5850582430632424e-10,
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": 0.0932387201801907,
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": 3.8959831558330524,
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": 389.5983155833052,
+    "third body 10 Msun at 0.01 pc (bound)": 2.1602902003539127e-06,
+    "third body 1000 Msun at 0.01 pc (bound)": 0.0002160290200353913
+   },
+   "attribution": {
+    "RIAF (n ~ 1e7 cm^-3 at 10 r_g; assumption)": {
+     "delta_attr": 0.0008392928073943163,
+     "photon_rocket_W": 2.3760698432971833e+36,
+     "attributable": true
+    },
+    "thin AGN disk midplane (rho ~ 1e-5 kg m^-3; assumption)": {
+     "delta_attr": 0.0008392928073943163,
+     "photon_rocket_W": 2.3760698432971833e+36,
+     "attributable": true
+    },
+    "type-I migration, Sigma=100000 kg m^-2, h=0.01 (assumption)": {
+     "delta_attr": 0.009809611921260272,
+     "photon_rocket_W": 2.7771384259706124e+37,
+     "attributable": true
+    },
+    "type-I migration, Sigma=1e+07 kg m^-2, h=0.01 (assumption)": {
+     "delta_attr": 0.9809611921260271,
+     "photon_rocket_W": 2.7771384259706115e+39,
+     "attributable": true
+    }
+   }
+  }
+ }
+}

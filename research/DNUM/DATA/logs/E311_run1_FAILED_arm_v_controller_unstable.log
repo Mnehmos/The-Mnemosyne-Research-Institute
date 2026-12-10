@@ -1,0 +1,15 @@
+i_free {'resid_rel': np.float64(1.5664580732020147e-14), 'W_load': np.float64(0.00103067634244542), 'W_act': np.float64(0.0), 'Q_in': np.float64(0.0), 'amp_last20_mean': 0.00010403157053636702, 'steady': False, 'P_load_steady': np.float64(2.683939899720084e-10)}
+iv_rotating {'resid_rel': np.float64(3.6097475416451434e-14), 'W_load': np.float64(0.0022945676929739148), 'W_act': np.float64(0.0), 'Q_in': np.float64(0.0), 'amp_last20_mean': 0.00035246874101795835, 'steady': False, 'P_load_steady': np.float64(4.634890847909032e-09)}
+ii_tension_pumped {'resid_rel': np.float64(5.7767177648094034e-12), 'W_load': np.float64(0.1601170188572612), 'W_act': np.float64(0.16447848523633768), 'Q_in': np.float64(0.0), 'amp_last20_mean': 0.04078986655860752, 'steady': True, 'P_load_steady': np.float64(8.165672031713364e-05)}
+iii_heat_driven {'resid_rel': np.float64(7.564562869103144e-13), 'W_load': np.float64(5.708758821895046), 'W_act': np.float64(0.0), 'Q_in': np.float64(110.29195116521367), 'amp_last20_mean': 0.3416474623312818, 'steady': True, 'P_load_steady': np.float64(0.0028868607339553225)}
+Traceback (most recent call last):
+  File "/home/user/The-Mnemosyne-Research-Institute/research/DNUM/CLAUDE/EXPERIMENTS/E311_controlled_radiation_shell.py", line 193, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/The-Mnemosyne-Research-Institute/research/DNUM/CLAUDE/EXPERIMENTS/E311_controlled_radiation_shell.py", line 132, in main
+    r, tr = run(A)
+            ~~~^^^
+  File "/home/user/The-Mnemosyne-Research-Institute/research/DNUM/CLAUDE/EXPERIMENTS/E311_controlled_radiation_shell.py", line 88, in run
+    assert sol.success, sol.message
+           ^^^^^^^^^^^
+AssertionError: Required step size is less than spacing between numbers.

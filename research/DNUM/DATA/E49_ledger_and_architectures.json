@@ -1,0 +1,306 @@
+{
+ "experiment": "E49",
+ "python": "3.13.18",
+ "A_ledger": {
+  "r=1.2370": {
+   "isotropic": {
+    "e_esc": 0.6318142917945161,
+    "l_esc": 1.3702640401949262,
+    "e_cap": 0.048203931130700546,
+    "l_cap": 0.023952279198847827,
+    "f_esc": 0.58872,
+    "neg_energy_captured_fraction": 0.171775,
+    "min_first_law_captured": 0.007827526717410382,
+    "anomalous": 0,
+    "E_tot": 0.6800182229252167,
+    "L_tot": 1.3942163193937738,
+    "E_orb": 0.6790058343838,
+    "L_orb": 1.391813163460091,
+    "identity_err_E": 0.00101238854141672,
+    "identity_err_L": 0.002403155933682788,
+    "hole_dM_minus_OmegaH_dJ": 0.036962367164035455,
+    "ledger_rest": 0.6790058343838,
+    "ledger_hole": -0.048203931130700546,
+    "ledger_recoil": -0.001012388541416609
+   },
+   "beamed_max_escape": {
+    "e_esc": 1.7074372678319962,
+    "l_esc": 3.8330508904477196,
+    "e_cap": 0.0,
+    "l_cap": 0.0,
+    "f_esc": 1.0,
+    "neg_energy_captured_fraction": 0.0,
+    "min_first_law_captured": null,
+    "anomalous": 0,
+    "E_tot": 1.7074372678319962,
+    "L_tot": 3.8330508904477196,
+    "axis": [
+     -0.06097919446944675,
+     -0.0021017249089732046,
+     0.9981368245858202
+    ],
+    "ledger_rest": 0.6790058343838,
+    "ledger_hole": -0.0,
+    "ledger_recoil": -1.0284314334481963,
+    "hole_dM_minus_OmegaH_dJ": 0.0
+   },
+   "beamed_max_extraction": {
+    "e_esc": 0.0,
+    "l_esc": 0.0,
+    "e_cap": -0.3410575178750471,
+    "l_cap": -1.0295608420994184,
+    "f_esc": 0.0,
+    "neg_energy_captured_fraction": 1.0,
+    "min_first_law_captured": 0.13830662990922926,
+    "anomalous": 0,
+    "E_tot": -0.3410575178750471,
+    "L_tot": -1.0295608420994184,
+    "axis": [
+     -0.04935020056881307,
+     -0.1346257455326678,
+     -0.9896668461374217
+    ],
+    "hole_dM_minus_OmegaH_dJ": 0.14214802461006742
+   }
+  },
+  "r=1.4000": {
+   "isotropic": {
+    "e_esc": 0.6430101346276965,
+    "l_esc": 1.448375000303061,
+    "e_cap": 0.054692715655491095,
+    "l_cap": -0.009090663073136768,
+    "f_esc": 0.62625,
+    "neg_energy_captured_fraction": 0.13633,
+    "min_first_law_captured": 0.007229734995804926,
+    "anomalous": 0,
+    "E_tot": 0.6977028502831876,
+    "L_tot": 1.4392843372299242,
+    "E_orb": 0.6978965703101355,
+    "L_orb": 1.4397985674946212,
+    "identity_err_E": 0.0001937200269479522,
+    "identity_err_L": 0.000514230264696991,
+    "hole_dM_minus_OmegaH_dJ": 0.05895925202923974,
+    "ledger_rest": 0.6978965703101355,
+    "ledger_hole": -0.054692715655491095,
+    "ledger_recoil": 0.0001937200269479522
+   },
+   "beamed_max_escape": {
+    "e_esc": 1.643035381897489,
+    "l_esc": 3.948671753786126,
+    "e_cap": 0.0,
+    "l_cap": 0.0,
+    "f_esc": 1.0,
+    "neg_energy_captured_fraction": 0.0,
+    "min_first_law_captured": null,
+    "anomalous": 0,
+    "E_tot": 1.643035381897489,
+    "L_tot": 3.948671753786126,
+    "axis": [
+     -0.08789041454168804,
+     0.04169414594656593,
+     0.9952571894869571
+    ],
+    "ledger_rest": 0.6978965703101355,
+    "ledger_hole": -0.0,
+    "ledger_recoil": -0.9451388115873535,
+    "hole_dM_minus_OmegaH_dJ": 0.0
+   },
+   "beamed_max_extraction": {
+    "e_esc": 0.0,
+    "l_esc": 0.0,
+    "e_cap": -0.24520144881165126,
+    "l_cap": -1.0636573304230776,
+    "f_esc": 0.0,
+    "neg_energy_captured_fraction": 1.0,
+    "min_first_law_captured": 0.24734144691464025,
+    "anomalous": 0,
+    "E_tot": -0.24520144881165126,
+    "L_tot": -1.0636573304230776,
+    "axis": [
+     -0.03933284173862665,
+     -0.11256874568916911,
+     -0.9928651494814044
+    ],
+    "hole_dM_minus_OmegaH_dJ": 0.2540066565755984
+   }
+  },
+  "r=1.7000": {
+   "isotropic": {
+    "e_esc": 0.670069715113967,
+    "l_esc": 1.601662886035942,
+    "e_cap": 0.07177153609050999,
+    "l_cap": -0.03381072940034266,
+    "f_esc": 0.676155,
+    "neg_energy_captured_fraction": 0.065675,
+    "min_first_law_captured": 0.006966628406816944,
+    "anomalous": 0,
+    "E_tot": 0.7418412512044769,
+    "L_tot": 1.5678521566355994,
+    "E_orb": 0.7429414049031262,
+    "L_orb": 1.5713886324038824,
+    "identity_err_E": 0.0011001536986493532,
+    "identity_err_L": 0.003536475768282976,
+    "hole_dM_minus_OmegaH_dJ": 0.08763998327076158,
+    "ledger_rest": 0.7429414049031262,
+    "ledger_hole": -0.07177153609050999,
+    "ledger_recoil": 0.0011001536986492422
+   },
+   "beamed_max_escape": {
+    "e_esc": 1.5897768298100357,
+    "l_esc": 4.293565509674715,
+    "e_cap": 0.0,
+    "l_cap": 0.0,
+    "f_esc": 1.0,
+    "neg_energy_captured_fraction": 0.0,
+    "min_first_law_captured": null,
+    "anomalous": 0,
+    "E_tot": 1.5897768298100357,
+    "L_tot": 4.293565509674715,
+    "axis": [
+     0.018078700997627668,
+     -0.007477632507614744,
+     0.9998086044750363
+    ],
+    "ledger_rest": 0.7429414049031262,
+    "ledger_hole": -0.0,
+    "ledger_recoil": -0.8468354249069094,
+    "hole_dM_minus_OmegaH_dJ": 0.0
+   },
+   "beamed_max_extraction": {
+    "e_esc": 0.0,
+    "l_esc": 0.0,
+    "e_cap": -0.09396892271288285,
+    "l_cap": -1.11888373360619,
+    "f_esc": 0.0,
+    "neg_energy_captured_fraction": 1.0,
+    "min_first_law_captured": 0.41665000480954584,
+    "anomalous": 0,
+    "E_tot": -0.09396892271288285,
+    "L_tot": -1.11888373360619,
+    "axis": [
+     0.08368288941187749,
+     -0.12708810347173058,
+     -0.9883550920472045
+    ],
+    "hole_dM_minus_OmegaH_dJ": 0.43115868448368355
+   }
+  },
+  "r=1.9500": {
+   "isotropic": {
+    "e_esc": 0.6930416279695902,
+    "l_esc": 1.7265268192542655,
+    "e_cap": 0.08100562018470499,
+    "l_cap": -0.0473326718931872,
+    "f_esc": 0.709625,
+    "neg_energy_captured_fraction": 0.010375,
+    "min_first_law_captured": 0.007190141971673447,
+    "anomalous": 0,
+    "E_tot": 0.7740472481542953,
+    "L_tot": 1.6791941473610783,
+    "E_orb": 0.772802000713267,
+    "L_orb": 1.6745605482497532,
+    "identity_err_E": 0.0012452474410282743,
+    "identity_err_L": 0.004633599111325104,
+    "hole_dM_minus_OmegaH_dJ": 0.10322034365144003,
+    "ledger_rest": 0.772802000713267,
+    "ledger_hole": -0.08100562018470499,
+    "ledger_recoil": -0.0012452474410282743
+   },
+   "beamed_max_escape": {
+    "e_esc": 1.5509691932279195,
+    "l_esc": 4.570141533119147,
+    "e_cap": 0.0,
+    "l_cap": 0.0,
+    "f_esc": 1.0,
+    "neg_energy_captured_fraction": 0.0,
+    "min_first_law_captured": null,
+    "anomalous": 0,
+    "E_tot": 1.5509691932279195,
+    "L_tot": 4.570141533119147,
+    "axis": [
+     0.05801832604198664,
+     -0.09470570666609399,
+     0.9938132133193649
+    ],
+    "ledger_rest": 0.772802000713267,
+    "ledger_hole": -0.0,
+    "ledger_recoil": -0.7781671925146525,
+    "hole_dM_minus_OmegaH_dJ": 0.0
+   },
+   "beamed_max_extraction": {
+    "e_esc": 0.0,
+    "l_esc": 0.0,
+    "e_cap": -0.004058131900219005,
+    "l_cap": -1.2161568316870397,
+    "f_esc": 0.0,
+    "neg_energy_captured_fraction": 0.6746666666666666,
+    "min_first_law_captured": 0.5490704955750375,
+    "anomalous": 0,
+    "E_tot": -0.004058131900219005,
+    "L_tot": -1.2161568316870397,
+    "axis": [
+     -0.11557733537493442,
+     0.057232774103799816,
+     -0.9916482688514175
+    ],
+    "hole_dM_minus_OmegaH_dJ": 0.5667228239916213
+   }
+  }
+ },
+ "A_Omega_H": 0.4693317021457332,
+ "B_architectures": {
+  "required_energy_J": 3.15576e+42,
+  "fusion_H_to_He": {
+   "fuel_mass_kg": 5.016080772702525e+27,
+   "note": "0.7 % mass-energy; reactor and confinement mass not costed"
+  },
+  "stellar_collector_Sun": {
+   "fuel_mass_kg": 0.0,
+   "fraction_of_L_needed": 0.2612330198537095,
+   "note": "star burns its own fuel; collector area at 1 AU for 26 % of L: ~0.26 x 4 pi AU^2",
+   "collector_area_m2": 7.346849137112241e+22
+  },
+  "accretion_a0": {
+   "efficiency": 0.057,
+   "fuel_mass_kg": 6.160099194546959e+26,
+   "fuel_mass_Mearth": 103.14968510627861,
+   "note": "fuel must be delivered: transport cost not included; luminosity also heats the infrastructure"
+  },
+  "accretion_a0.9": {
+   "efficiency": 0.155,
+   "fuel_mass_kg": 2.265326800575334e+26,
+   "fuel_mass_Mearth": 37.932464845534724,
+   "note": "fuel must be delivered: transport cost not included; luminosity also heats the infrastructure"
+  },
+  "accretion_a0.998": {
+   "efficiency": 0.32,
+   "fuel_mass_kg": 1.0972676690286771e+26,
+   "fuel_mass_Mearth": 18.37353765955588,
+   "note": "fuel must be delivered: transport cost not included; luminosity also heats the infrastructure"
+  },
+  "spin_reservoir_M=10Msun_a=0.9": {
+   "rotational_energy_J": 2.7293003937250247e+47,
+   "lifetime_at_Pu_Gyr": 86486.31054722235,
+   "note": "requires an extraction mechanism (BZ needs plasma + field; radiative Penrose per Part A)"
+  },
+  "spin_reservoir_M=10Msun_a=0.998": {
+   "rotational_energy_J": 4.842231750297279e+47,
+   "lifetime_at_Pu_Gyr": 153441.06491929927,
+   "note": "requires an extraction mechanism (BZ needs plasma + field; radiative Penrose per Part A)"
+  },
+  "spin_reservoir_M=4.15e+06Msun_a=0.9": {
+   "rotational_energy_J": 1.1326596633958852e+53,
+   "lifetime_at_Pu_Gyr": 35891818877.09728,
+   "note": "requires an extraction mechanism (BZ needs plasma + field; radiative Penrose per Part A)"
+  },
+  "radiator_Ts=300K": {
+   "area_m2": 2.1772248201521943e+23,
+   "bits_per_J_at_1000x_Landauer": 3.4831325482652563e+17
+  },
+  "radiator_Ts=30K": {
+   "area_m2": 2.1772248201521943e+27,
+   "bits_per_J_at_1000x_Landauer": 3.4831325482652564e+18
+  }
+ },
+ "B_notes": "Matched output and lifecycle; component costs not optimised in isolation. The hole changes the fuel ledger (no fuel for spin extraction; 8-46x fusion efficiency for accretion) but not the entropy ledger: the sink temperature, hence bits per joule, is set by the radiator, not by the hole."
+}

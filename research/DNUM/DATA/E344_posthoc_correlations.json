@@ -1,0 +1,25 @@
+{
+ "experiment": "E344-PH (post hoc, descriptive)",
+ "rows": {
+  "C200_19": {
+   "corr_ddf_WH": -0.048781372014040904,
+   "corr_ddf_dKint": 0.2700335393836191,
+   "mean_dKint_vs_static": -895390.9913021222
+  },
+  "FRICTION_ONLY": {
+   "corr_ddf_WH": -0.1714357194299122,
+   "corr_ddf_dKint": 0.2560284755097751,
+   "mean_dKint_vs_static": -670778.5260573467
+  },
+  "INVERTED": {
+   "corr_ddf_WH": -0.17247209560471688,
+   "corr_ddf_dKint": 0.07115226942440363,
+   "mean_dKint_vs_static": 1946587.127200964
+  },
+  "CONST_A": {
+   "corr_ddf_WH": null,
+   "corr_ddf_dKint": 0.3529248069140186,
+   "mean_dKint_vs_static": -26184.889978455656
+  }
+ }
+}

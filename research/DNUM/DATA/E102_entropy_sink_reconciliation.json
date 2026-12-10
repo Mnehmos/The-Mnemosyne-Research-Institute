@@ -1,0 +1,408 @@
+{
+ "experiment": "E102",
+ "python": "3.13.18",
+ "A_PR06_widgets": {
+  "M_min_1e26_300K": 17150752.330045592,
+  "table_300K": {
+   "1e16": 171.50752330045592,
+   "1e20": 17150.75233004559,
+   "1e24": 1715075.2330045593,
+   "1e26": 17150752.330045592,
+   "1e28": 171507523.30045593,
+   "1e32": 17150752330.045591,
+   "1e36": 1715075233004.559
+  },
+  "fractions_1e26_300K": {
+   "stellar 10": 3.399645625514836e-13,
+   "IMBH 1e4": 3.399645625514836e-07,
+   "Sgr A* 4.0e6": 0.054394330008237374,
+   "Sgr A* 4.3e6 (PR06)": 0.06285944761576932,
+   "M87* 6.5e9": 1.0
+  },
+  "sagan_K_1e26": 2.0,
+  "erasure_widget": {
+   "E_bit_1K": 9.569929616929079e-24,
+   "P_cap_W": 4.1970933648331325e+19,
+   "Ndot": 4.3857097521475286e+42,
+   "formula_check": 4.3857097521475274e+42,
+   "ratio_to_CMB": 0.36690515501742804
+  },
+  "deposited_mass": {
+   "Mdot_kg_s": 1112650056.0536184,
+   "M_1Gyr_Mearth": 5.879335154368184
+  }
+ },
+ "B_enclosures": {
+  "rows": [
+   {
+    "x": 2.05,
+    "local": 0.40999999999999853,
+    "tolman_in": 689.2100000000022,
+    "tolman_out": 581.2100000000022,
+    "pt_over_sigma": 10.000000000000036,
+    "DEC_static": false,
+    "orbit_exists": false
+   },
+   {
+    "x": 2.2,
+    "local": 1.7600000000000018,
+    "tolman_in": 212.95999999999987,
+    "tolman_out": 104.95999999999988,
+    "pt_over_sigma": 2.499999999999998,
+    "DEC_static": false,
+    "orbit_exists": false
+   },
+   {
+    "x": 2.5,
+    "local": 5.0,
+    "tolman_in": 125.0,
+    "tolman_out": 17.0,
+    "pt_over_sigma": 1.0,
+    "DEC_static": true,
+    "orbit_exists": false
+   },
+   {
+    "x": 2.75,
+    "local": 8.25,
+    "tolman_in": 110.91666666666667,
+    "tolman_out": 2.916666666666668,
+    "pt_over_sigma": 0.6666666666666666,
+    "DEC_static": true,
+    "orbit_exists": false
+   },
+   {
+    "x": 3.0,
+    "local": 12.000000000000002,
+    "tolman_in": 108.0,
+    "tolman_out": 0.0,
+    "pt_over_sigma": 0.5,
+    "DEC_static": true,
+    "orbit_exists": false
+   },
+   {
+    "x": 4.0,
+    "local": 27.0,
+    "tolman_in": 108.0,
+    "tolman_out": 0.0,
+    "pt_over_sigma": 0.25,
+    "DEC_static": true,
+    "orbit_exists": true
+   },
+   {
+    "x": 6.0,
+    "local": 48.00000000000001,
+    "tolman_in": 108.0,
+    "tolman_out": 0.0,
+    "pt_over_sigma": 0.125,
+    "DEC_static": true,
+    "orbit_exists": true
+   },
+   {
+    "x": 10.0,
+    "local": 69.12000000000002,
+    "tolman_in": 108.0,
+    "tolman_out": 0.0,
+    "pt_over_sigma": 0.0625,
+    "DEC_static": true,
+    "orbit_exists": true
+   },
+   {
+    "x": 100.0,
+    "local": 103.72319999999999,
+    "tolman_in": 108.0,
+    "tolman_out": 0.0,
+    "pt_over_sigma": 0.00510204081632653,
+    "DEC_static": true,
+    "orbit_exists": true
+   }
+  ],
+  "units": "pi sigma T^4 r_g^2 (Killing power)",
+  "static_DEC_limit_x": 2.5,
+  "tolman_one_sided_at_limit": 125.0,
+  "tolman_two_sided_at_limit": 142.0,
+  "ratio_one_sided": 1.1574074074074074,
+  "ratio_two_sided": 1.3148148148148149,
+  "local_T_global_bound": 112,
+  "M_min_factor_static_DEC": 0.8721028496007166,
+  "verdict": "CL-152 holds for Class I channels (radiators at x >= 3, static or orbiting, or an enclosure fed at fixed T_inf from outside the photon sphere). At fixed T_inf a static DEC enclosure inside the photon sphere exceeds it by up to 1.157x (one-sided) / 1.315x (two-sided); at fixed local T the global bound is 112 (E08). Without the DEC the Tolman capacity is unbounded but cannot be statically supported."
+ },
+ "B_check_inward_hemisphere": [
+  {
+   "x": 2.2,
+   "direct": 1.760000000000001,
+   "closed": 1.7600000000000018
+  },
+  {
+   "x": 2.6,
+   "direct": 6.240000000000003,
+   "closed": 6.240000000000001
+  },
+  {
+   "x": 2.9,
+   "direct": 10.44,
+   "closed": 10.44
+  }
+ ],
+ "C_kerr": {
+  "rows": [
+   {
+    "a": 0.0,
+    "mean_shadow_area_over_pi": 27.000000000000004,
+    "capacity_over_108pi": 1.0000000000000002,
+    "mean_xi_captured": 0.0,
+    "area_equatorial": 27.0
+   },
+   {
+    "a": 0.5,
+    "mean_shadow_area_over_pi": 26.471137134321182,
+    "capacity_over_108pi": 0.98041248645634,
+    "mean_xi_captured": -0.6804447795765545,
+    "area_equatorial": 26.598093592704103
+   },
+   {
+    "a": 0.9,
+    "mean_shadow_area_over_pi": 24.918269973069812,
+    "capacity_over_108pi": 0.9228988878914746,
+    "mean_xi_captured": -1.3135561587515794,
+    "area_equatorial": 25.3331632259065
+   },
+   {
+    "a": 0.998,
+    "mean_shadow_area_over_pi": 23.957526341825982,
+    "capacity_over_108pi": 0.8873157904379995,
+    "mean_xi_captured": -1.5447881178438354,
+    "area_equatorial": 24.383938859960836
+   },
+   {
+    "a": 0.9999,
+    "mean_shadow_area_over_pi": 23.891815864062167,
+    "capacity_over_108pi": 0.8848820690393396,
+    "mean_xi_captured": -1.5562375157626822,
+    "area_equatorial": 24.292443412547794
+   }
+  ],
+  "note": "capacity = 4 <A> sigma T_inf^4 (r_g units); <xi> = captured L_z per captured energy (units r_g): negative => an isotropic bath spins the hole down (geometric optics; superradiance ignored)"
+ },
+ "D_directional": {
+  "rows": [
+   {
+    "x": 3.0,
+    "sin2_theta_c": 1.0000000000000002,
+    "lambertian_captured_fraction": 1.0000000000000002,
+    "closed_sphere_capacity_local_T": 12.000000000000005,
+    "cpc_aperture_per_radiating_area": 0.9999999999999998,
+    "aperture_area_full_sphere_rg2": 113.09733552923255
+   },
+   {
+    "x": 6.0,
+    "sin2_theta_c": 0.5,
+    "lambertian_captured_fraction": 0.5,
+    "closed_sphere_capacity_local_T": 48.0,
+    "cpc_aperture_per_radiating_area": 2.0,
+    "aperture_area_full_sphere_rg2": 452.3893421169302
+   },
+   {
+    "x": 30.0,
+    "sin2_theta_c": 0.028,
+    "lambertian_captured_fraction": 0.028,
+    "closed_sphere_capacity_local_T": 94.08,
+    "cpc_aperture_per_radiating_area": 35.714285714285715,
+    "aperture_area_full_sphere_rg2": 11309.733552923255
+   },
+   {
+    "x": 300.0,
+    "sin2_theta_c": 0.000298,
+    "lambertian_captured_fraction": 0.000298,
+    "closed_sphere_capacity_local_T": 106.56479999999998,
+    "cpc_aperture_per_radiating_area": 3355.7046979865772,
+    "aperture_area_full_sphere_rg2": 1130973.3552923256
+   },
+   {
+    "x": 30000.0,
+    "sin2_theta_c": 2.9998e-08,
+    "lambertian_captured_fraction": 2.9998e-08,
+    "closed_sphere_capacity_local_T": 107.98560048000002,
+    "cpc_aperture_per_radiating_area": 33335555.703713577,
+    "aperture_area_full_sphere_rg2": 11309733552.923256
+   }
+  ],
+  "statement": "closed sphere of Lambertian panels or of CPCs both give 108 (1-2/x)^2 at local T (etendue); partial coverage f gives f times the capacity only with concentrators; with Lambertian panels the captured fraction of emitted power is sin^2(theta_c) and the rest escapes."
+ },
+ "E_environment": {
+  "rows": [
+   {
+    "environment": "CMB only (intergalactic)",
+    "u_J_m3": 4.1656592483999996e-14,
+    "eps_eff": 0.01,
+    "T_env_floor_K": 0.8614065686926625,
+    "black_equivalent_T_K": 2.724006748499105
+   },
+   {
+    "environment": "CMB only (intergalactic)",
+    "u_J_m3": 4.1656592483999996e-14,
+    "eps_eff": 0.0001,
+    "T_env_floor_K": 0.2724006748499105,
+    "black_equivalent_T_K": 2.724006748499105
+   },
+   {
+    "environment": "CMB only (intergalactic)",
+    "u_J_m3": 4.1656592483999996e-14,
+    "eps_eff": 1e-06,
+    "T_env_floor_K": 0.08614065686926624,
+    "black_equivalent_T_K": 2.724006748499105
+   },
+   {
+    "environment": "Milky Way disc ISRF + CMB",
+    "u_J_m3": 2.0187425588399998e-13,
+    "eps_eff": 0.01,
+    "T_env_floor_K": 1.2780783508139126,
+    "black_equivalent_T_K": 4.041638616723681
+   },
+   {
+    "environment": "Milky Way disc ISRF + CMB",
+    "u_J_m3": 2.0187425588399998e-13,
+    "eps_eff": 0.0001,
+    "T_env_floor_K": 0.4041638616723681,
+    "black_equivalent_T_K": 4.041638616723681
+   },
+   {
+    "environment": "Milky Way disc ISRF + CMB",
+    "u_J_m3": 2.0187425588399998e-13,
+    "eps_eff": 1e-06,
+    "T_env_floor_K": 0.12780783508139126,
+    "black_equivalent_T_K": 4.041638616723681
+   },
+   {
+    "environment": "galactic nucleus, 1e3 eV/cm^3 (order of magnitude)",
+    "u_J_m3": 1.6021766339999998e-10,
+    "eps_eff": 0.01,
+    "T_env_floor_K": 6.7836720181992005,
+    "black_equivalent_T_K": 21.451854477060674
+   },
+   {
+    "environment": "galactic nucleus, 1e3 eV/cm^3 (order of magnitude)",
+    "u_J_m3": 1.6021766339999998e-10,
+    "eps_eff": 0.0001,
+    "T_env_floor_K": 2.1451854477060674,
+    "black_equivalent_T_K": 21.451854477060674
+   },
+   {
+    "environment": "galactic nucleus, 1e3 eV/cm^3 (order of magnitude)",
+    "u_J_m3": 1.6021766339999998e-10,
+    "eps_eff": 1e-06,
+    "T_env_floor_K": 0.67836720181992,
+    "black_equivalent_T_K": 21.451854477060674
+   },
+   {
+    "environment": "galactic nucleus, 1e5 eV/cm^3 (order of magnitude)",
+    "u_J_m3": 1.602176634e-08,
+    "eps_eff": 0.01,
+    "T_env_floor_K": 21.451854477060678,
+    "black_equivalent_T_K": 67.836720181992
+   },
+   {
+    "environment": "galactic nucleus, 1e5 eV/cm^3 (order of magnitude)",
+    "u_J_m3": 1.602176634e-08,
+    "eps_eff": 0.0001,
+    "T_env_floor_K": 6.7836720181992005,
+    "black_equivalent_T_K": 67.836720181992
+   },
+   {
+    "environment": "galactic nucleus, 1e5 eV/cm^3 (order of magnitude)",
+    "u_J_m3": 1.602176634e-08,
+    "eps_eff": 1e-06,
+    "T_env_floor_K": 2.1451854477060674,
+    "black_equivalent_T_K": 67.836720181992
+   }
+  ],
+  "tau_es": [
+   {
+    "M_Msun": 4300000.0,
+    "eddington_ratio": 1e-11,
+    "tau_es_10rg": 2.2407135725694053e-11
+   },
+   {
+    "M_Msun": 4300000.0,
+    "eddington_ratio": 1e-09,
+    "tau_es_10rg": 2.240713572569406e-09
+   },
+   {
+    "M_Msun": 4300000.0,
+    "eddington_ratio": 1e-07,
+    "tau_es_10rg": 2.2407135725694053e-07
+   },
+   {
+    "M_Msun": 6500000000.0,
+    "eddington_ratio": 1e-11,
+    "tau_es_10rg": 2.2407135725694056e-11
+   },
+   {
+    "M_Msun": 6500000000.0,
+    "eddington_ratio": 1e-09,
+    "tau_es_10rg": 2.240713572569406e-09
+   },
+   {
+    "M_Msun": 6500000000.0,
+    "eddington_ratio": 1e-07,
+    "tau_es_10rg": 2.2407135725694056e-07
+   }
+  ],
+  "note": "thermal-IR radiators: free-free and dust opacities of a starved flow are not modelled; the nucleus radiation densities are order-of-magnitude placeholders (sources not recovered)"
+ },
+ "F_attainable": {
+  "p5": 0.38694400666037143,
+  "p50": 0.5870665076887495,
+  "p95": 0.8240150368725105,
+  "model": "fraction of the Class I ideal = coverage x optical efficiency x (1 - leakage) - host load - environmental load",
+  "ranges": {
+   "coverage": [
+    0.5,
+    0.99
+   ],
+   "optical": [
+    0.7,
+    0.98
+   ],
+   "leakage": [
+    0.0001,
+    0.1
+   ],
+   "host": [
+    0.0001,
+    0.1
+   ],
+   "env": [
+    1e-06,
+    0.1
+   ]
+  },
+  "caveat": "ranges are assumptions, not data; the static-inside-photon-sphere bonus (<= 1.315x) is excluded"
+ },
+ "F_local_temperature": [
+  {
+   "x": 3.0,
+   "capacity_fraction_of_108pi": 0.11111111111111113,
+   "M_min_1e26_300K_local": 51452256.99013677,
+   "aperture_area_m2": 6.53167397781269e+23
+  },
+  {
+   "x": 6.0,
+   "capacity_fraction_of_108pi": 0.44444444444444453,
+   "M_min_1e26_300K_local": 25726128.495068386,
+   "aperture_area_m2": 6.53167397781269e+23
+  },
+  {
+   "x": 30.0,
+   "capacity_fraction_of_108pi": 0.8711111111111112,
+   "M_min_1e26_300K_local": 18375806.067905992,
+   "aperture_area_m2": 8.331216808434555e+24
+  },
+  {
+   "x": 300.0,
+   "capacity_fraction_of_108pi": 0.986711111111111,
+   "M_min_1e26_300K_local": 17265858.05038147,
+   "aperture_area_m2": 7.355157400356617e+26
+  }
+ ],
+ "verdict": "PR06 widget arithmetic verified. The 108 pi law is the Class I (photon-sphere-and-outside) capacity: exact for any closed enclosure at x >= 3 at fixed T_inf, and the limit x -> inf at fixed local T. Historical global bounds: 112 pi at fixed local T (E08); unbounded at fixed T_inf without support; 125-142 pi with DEC static support. Kerr reduces the capacity (a = 0.998: see C) and an isotropic bath spins the host down. Optics cannot raise the ceiling; partial coverage needs concentrators to avoid leakage. Environmental radiation in galactic nuclei, not the hole, sets the coldest usable radiator temperature."
+}

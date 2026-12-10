@@ -1,0 +1,797 @@
+{
+ "experiment": "E29",
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "A": {
+  "r2.2|x0": {
+   "r": 2.2,
+   "Tinf_over_T": 0.0,
+   "sky_T_local_over_T": 0.0,
+   "shadow_halfangle_deg": 134.5910380216357,
+   "shadow_sky_fraction": 0.8510208360594265,
+   "q_facing_hole": 1.0,
+   "q_facing_away": 1.0
+  },
+  "r2.2|x0.5": {
+   "r": 2.2,
+   "Tinf_over_T": 0.5,
+   "sky_T_local_over_T": 1.6583123951776997,
+   "shadow_halfangle_deg": 134.5910380216357,
+   "shadow_sky_fraction": 0.8510208360594265,
+   "q_facing_hole": 1.0,
+   "q_facing_away": -2.8352272727272707
+  },
+  "r2.2|x0.8": {
+   "r": 2.2,
+   "Tinf_over_T": 0.8,
+   "sky_T_local_over_T": 2.6532998322843193,
+   "shadow_halfangle_deg": 134.5910380216357,
+   "shadow_sky_fraction": 0.8510208360594265,
+   "q_facing_hole": 1.0,
+   "q_facing_away": -24.134545454545446
+  },
+  "r2.2|x0.9": {
+   "r": 2.2,
+   "Tinf_over_T": 0.9,
+   "sky_T_local_over_T": 2.984962311319859,
+   "shadow_halfangle_deg": 134.5910380216357,
+   "shadow_sky_fraction": 0.8510208360594265,
+   "q_facing_hole": 1.0,
+   "q_facing_away": -39.2606818181818
+  },
+  "r2.5|x0": {
+   "r": 2.5,
+   "Tinf_over_T": 0.0,
+   "sky_T_local_over_T": 0.0,
+   "shadow_halfangle_deg": 111.64050600120858,
+   "shadow_sky_fraction": 0.6843908891458579,
+   "q_facing_hole": 1.0,
+   "q_facing_away": 1.0
+  },
+  "r2.5|x0.5": {
+   "r": 2.5,
+   "Tinf_over_T": 0.5,
+   "sky_T_local_over_T": 1.1180339887498951,
+   "shadow_halfangle_deg": 111.64050600120858,
+   "shadow_sky_fraction": 0.6843908891458579,
+   "q_facing_hole": 1.0,
+   "q_facing_away": -0.3500000000000003
+  },
+  "r2.5|x0.8": {
+   "r": 2.5,
+   "Tinf_over_T": 0.8,
+   "sky_T_local_over_T": 1.7888543819998322,
+   "shadow_halfangle_deg": 111.64050600120858,
+   "shadow_sky_fraction": 0.6843908891458579,
+   "q_facing_hole": 1.0,
+   "q_facing_away": -7.847360000000004
+  },
+  "r2.5|x0.9": {
+   "r": 2.5,
+   "Tinf_over_T": 0.9,
+   "sky_T_local_over_T": 2.012461179749811,
+   "shadow_halfangle_deg": 111.64050600120858,
+   "shadow_sky_fraction": 0.6843908891458579,
+   "q_facing_hole": 1.0,
+   "q_facing_away": -13.17176
+  },
+  "r3|x0": {
+   "r": 3.0,
+   "Tinf_over_T": 0.0,
+   "sky_T_local_over_T": 0.0,
+   "shadow_halfangle_deg": 90.0,
+   "shadow_sky_fraction": 0.49999999999999994,
+   "q_facing_hole": 1.0,
+   "q_facing_away": 1.0
+  },
+  "r3|x0.5": {
+   "r": 3.0,
+   "Tinf_over_T": 0.5,
+   "sky_T_local_over_T": 0.8660254037844385,
+   "shadow_halfangle_deg": 90.0,
+   "shadow_sky_fraction": 0.49999999999999994,
+   "q_facing_hole": 1.0,
+   "q_facing_away": 0.4375000000000001
+  },
+  "r3|x0.8": {
+   "r": 3.0,
+   "Tinf_over_T": 0.8,
+   "sky_T_local_over_T": 1.3856406460551016,
+   "shadow_halfangle_deg": 90.0,
+   "shadow_sky_fraction": 0.49999999999999994,
+   "q_facing_hole": 1.0,
+   "q_facing_away": -2.6864
+  },
+  "r3|x0.9": {
+   "r": 3.0,
+   "Tinf_over_T": 0.9,
+   "sky_T_local_over_T": 1.5588457268119893,
+   "shadow_halfangle_deg": 90.0,
+   "shadow_sky_fraction": 0.49999999999999994,
+   "q_facing_hole": 1.0,
+   "q_facing_away": -4.904899999999999
+  },
+  "r4|x0": {
+   "r": 4.0,
+   "Tinf_over_T": 0.0,
+   "sky_T_local_over_T": 0.0,
+   "shadow_halfangle_deg": 66.71626827889492,
+   "shadow_sky_fraction": 0.3023576462394765,
+   "q_facing_hole": 1.0,
+   "q_facing_away": 1.0
+  },
+  "r4|x0.5": {
+   "r": 4.0,
+   "Tinf_over_T": 0.5,
+   "sky_T_local_over_T": 0.7071067811865475,
+   "shadow_halfangle_deg": 66.71626827889492,
+   "shadow_sky_fraction": 0.3023576462394765,
+   "q_facing_hole": 0.9609375,
+   "q_facing_away": 0.75
+  },
+  "r4|x0.8": {
+   "r": 4.0,
+   "Tinf_over_T": 0.8,
+   "sky_T_local_over_T": 1.131370849898476,
+   "shadow_halfangle_deg": 66.71626827889492,
+   "shadow_sky_fraction": 0.3023576462394765,
+   "q_facing_hole": 0.7440000000000003,
+   "q_facing_away": -0.6384000000000003
+  },
+  "r4|x0.9": {
+   "r": 4.0,
+   "Tinf_over_T": 0.9,
+   "sky_T_local_over_T": 1.2727922061357855,
+   "shadow_halfangle_deg": 66.71626827889492,
+   "shadow_sky_fraction": 0.3023576462394765,
+   "q_facing_hole": 0.5899375000000006,
+   "q_facing_away": -1.6244
+  },
+  "r6|x0": {
+   "r": 6.0,
+   "Tinf_over_T": 0.0,
+   "sky_T_local_over_T": 0.0,
+   "shadow_halfangle_deg": 45.00000000000001,
+   "shadow_sky_fraction": 0.14644660940672627,
+   "q_facing_hole": 1.0,
+   "q_facing_away": 1.0
+  },
+  "r6|x0.5": {
+   "r": 6.0,
+   "Tinf_over_T": 0.5,
+   "sky_T_local_over_T": 0.6123724356957945,
+   "shadow_halfangle_deg": 45.00000000000001,
+   "shadow_sky_fraction": 0.14644660940672627,
+   "q_facing_hole": 0.9296875,
+   "q_facing_away": 0.859375
+  },
+  "r6|x0.8": {
+   "r": 6.0,
+   "Tinf_over_T": 0.8,
+   "sky_T_local_over_T": 0.9797958971132713,
+   "shadow_halfangle_deg": 45.00000000000001,
+   "shadow_sky_fraction": 0.14644660940672627,
+   "q_facing_hole": 0.5392000000000001,
+   "q_facing_away": 0.07840000000000003
+  },
+  "r6|x0.9": {
+   "r": 6.0,
+   "Tinf_over_T": 0.9,
+   "sky_T_local_over_T": 1.1022703842524302,
+   "shadow_halfangle_deg": 45.00000000000001,
+   "shadow_sky_fraction": 0.14644660940672627,
+   "q_facing_hole": 0.2618875000000003,
+   "q_facing_away": -0.4762249999999997
+  },
+  "r10|x0": {
+   "r": 10.0,
+   "Tinf_over_T": 0.0,
+   "sky_T_local_over_T": 0.0,
+   "shadow_halfangle_deg": 27.69456145077677,
+   "shadow_sky_fraction": 0.05728112757642689,
+   "q_facing_hole": 1.0,
+   "q_facing_away": 1.0
+  },
+  "r10|x0.5": {
+   "r": 10.0,
+   "Tinf_over_T": 0.5,
+   "sky_T_local_over_T": 0.5590169943749475,
+   "shadow_halfangle_deg": 27.69456145077677,
+   "shadow_sky_fraction": 0.05728112757642689,
+   "q_facing_hole": 0.9234375,
+   "q_facing_away": 0.90234375
+  },
+  "r10|x0.8": {
+   "r": 10.0,
+   "Tinf_over_T": 0.8,
+   "sky_T_local_over_T": 0.894427190999916,
+   "shadow_halfangle_deg": 27.69456145077677,
+   "shadow_sky_fraction": 0.05728112757642689,
+   "q_facing_hole": 0.49824,
+   "q_facing_away": 0.36
+  },
+  "r10|x0.9": {
+   "r": 10.0,
+   "Tinf_over_T": 0.9,
+   "sky_T_local_over_T": 1.0062305898749053,
+   "shadow_halfangle_deg": 27.69456145077677,
+   "shadow_sky_fraction": 0.05728112757642689,
+   "q_facing_hole": 0.1962775000000001,
+   "q_facing_away": -0.02515624999999977
+  },
+  "r30|x0": {
+   "r": 30.0,
+   "Tinf_over_T": 0.0,
+   "sky_T_local_over_T": 0.0,
+   "shadow_halfangle_deg": 9.632732282697253,
+   "shadow_sky_fraction": 0.007049698245350511,
+   "q_facing_hole": 1.0,
+   "q_facing_away": 1.0
+  },
+  "r30|x0.5": {
+   "r": 30.0,
+   "Tinf_over_T": 0.5,
+   "sky_T_local_over_T": 0.5175491695067657,
+   "shadow_halfangle_deg": 9.632732282697253,
+   "shadow_sky_fraction": 0.007049698245350511,
+   "q_facing_hole": 0.9302614795918367,
+   "q_facing_away": 0.9282525510204082
+  },
+  "r30|x0.8": {
+   "r": 30.0,
+   "Tinf_over_T": 0.8,
+   "sky_T_local_over_T": 0.8280786712108251,
+   "shadow_halfangle_deg": 9.632732282697253,
+   "shadow_sky_fraction": 0.007049698245350511,
+   "q_facing_hole": 0.5429616326530612,
+   "q_facing_away": 0.5297959183673469
+  },
+  "r30|x0.9": {
+   "r": 30.0,
+   "Tinf_over_T": 0.9,
+   "sky_T_local_over_T": 0.9315885051121783,
+   "shadow_halfangle_deg": 9.632732282697253,
+   "shadow_sky_fraction": 0.007049698245350511,
+   "q_facing_hole": 0.2679129081632654,
+   "q_facing_away": 0.24682397959183677
+  },
+  "r100|x0": {
+   "r": 100.0,
+   "Tinf_over_T": 0.0,
+   "sky_T_local_over_T": 0.0,
+   "shadow_halfangle_deg": 2.9485551976780786,
+   "shadow_sky_fraction": 0.0006619381621305043,
+   "q_facing_hole": 1.0,
+   "q_facing_away": 1.0
+  },
+  "r100|x0.5": {
+   "r": 100.0,
+   "Tinf_over_T": 0.5,
+   "sky_T_local_over_T": 0.5050762722761053,
+   "shadow_halfangle_deg": 2.9485551976780786,
+   "shadow_sky_fraction": 0.0006619381621305043,
+   "q_facing_hole": 0.9350951426488963,
+   "q_facing_away": 0.9349229487713453
+  },
+  "r100|x0.8": {
+   "r": 100.0,
+   "Tinf_over_T": 0.8,
+   "sky_T_local_over_T": 0.8081220356417687,
+   "shadow_halfangle_deg": 2.9485551976780786,
+   "shadow_sky_fraction": 0.0006619381621305043,
+   "q_facing_hole": 0.5746395268638067,
+   "q_facing_away": 0.5735110370678882
+  },
+  "r100|x0.9": {
+   "r": 100.0,
+   "Tinf_over_T": 0.9,
+   "sky_T_local_over_T": 0.9091372900969896,
+   "shadow_halfangle_deg": 2.9485551976780786,
+   "shadow_sky_fraction": 0.0006619381621305043,
+   "q_facing_hole": 0.31865476947105364,
+   "q_facing_away": 0.31684714702207406
+  },
+  "r1000|x0": {
+   "r": 1000.0,
+   "Tinf_over_T": 0.0,
+   "sky_T_local_over_T": 0.0,
+   "shadow_halfangle_deg": 0.29742107264462825,
+   "shadow_sky_fraction": 6.736545381025305e-06,
+   "q_facing_hole": 1.0,
+   "q_facing_away": 1.0
+  },
+  "r1000|x0.5": {
+   "r": 1000.0,
+   "Tinf_over_T": 0.5,
+   "sky_T_local_over_T": 0.5005007512521914,
+   "shadow_halfangle_deg": 0.29742107264462825,
+   "shadow_sky_fraction": 6.736545381025305e-06,
+   "q_facing_hole": 0.9372509388767515,
+   "q_facing_away": 0.937249247994988
+  },
+  "r1000|x0.8": {
+   "r": 1000.0,
+   "Tinf_over_T": 0.8,
+   "sky_T_local_over_T": 0.8008012020035064,
+   "shadow_halfangle_deg": 0.29742107264462825,
+   "shadow_sky_fraction": 6.736545381025305e-06,
+   "q_facing_hole": 0.5887677530226785,
+   "q_facing_away": 0.588756671659953
+  },
+  "r1000|x0.9": {
+   "r": 1000.0,
+   "Tinf_over_T": 0.9,
+   "sky_T_local_over_T": 0.9009013522539446,
+   "shadow_halfangle_deg": 0.29742107264462825,
+   "shadow_sky_fraction": 6.736545381025305e-06,
+   "q_facing_hole": 0.3412854559525864,
+   "q_facing_away": 0.3412677057521857
+  },
+  "radius_for_shadow_fraction": {
+   "0.01": 25.047477272184082,
+   "0.1": 7.397489472387968,
+   "0.25": 4.453363193811434,
+   "0.4": 3.4106545968066824
+  },
+  "no_cooling_radius_away_x0.5": 2.6393596310755,
+  "no_cooling_radius_hole_x0.5": null
+ },
+ "B": {
+  "T300|interstellar": {
+   "band_um": [
+    6.281549446619265,
+    41.53210264808616
+   ],
+   "absorbed_over_emitted_black": 2.0913097561656186e-08,
+   "absorbed_over_emitted_selective": 6.011104894282678e-11,
+   "components": [
+    {
+     "T_src": 5000,
+     "CF": 1.0,
+     "inband_radiance_ratio": 5.98609909970128e-11
+    },
+    {
+     "T_src": 20,
+     "CF": 1.0,
+     "inband_radiance_ratio": 2.500579458139719e-13
+    }
+   ],
+   "inband_dark_sky_fraction": 1,
+   "note": "CMB 2.725 K; ISRF starlight ~0.5 eV/cm^3 at 5000 K; dust IR ~0.3 eV/cm^3 at 20 K (assumptions)"
+  },
+  "T300|stellar_1AU": {
+   "band_um": [
+    6.281549446619265,
+    41.53210264808616
+   ],
+   "absorbed_over_emitted_black": 0.7415139392906456,
+   "absorbed_over_emitted_selective": 0.0022612723498541113,
+   "components": [
+    {
+     "T_src": 5772,
+     "CF": 5.411268065124442e-06,
+     "inband_radiance_ratio": 417.88215306278846
+    }
+   ],
+   "inband_dark_sky_fraction": 0.9999945887319349,
+   "note": "Sun 5772 K filling 6.8e-5 sr (directional, CF = Omega/4pi)"
+  },
+  "T300|nuclear_cluster_core": {
+   "band_um": [
+    6.281549446619265,
+    41.53210264808616
+   ],
+   "absorbed_over_emitted_black": 0.00013060538666594612,
+   "absorbed_over_emitted_selective": 1.1164208365545101e-06,
+   "components": [
+    {
+     "T_src": 4000,
+     "CF": 1.0,
+     "inband_radiance_ratio": 1.1164208365545101e-06
+    }
+   ],
+   "inband_dark_sky_fraction": 1,
+   "note": "4e7 Lsun within 4 pc at ~4000 K, energy density L/(4 pi R^2 c) x 3 (assumption)"
+  },
+  "T300|SgrA_RIAF_100rg": {
+   "band_um": [
+    6.281549446619265,
+    41.53210264808616
+   ],
+   "absorbed_over_emitted_black": 10.738242628633358,
+   "absorbed_over_emitted_selective": 0.0020151716758383957,
+   "components": [
+    {
+     "T_src": 8.5,
+     "CF": 0.05,
+     "inband_radiance_ratio": 5.308519886972785e-12
+    },
+    {
+     "T_src": 3000,
+     "CF": 0.05,
+     "inband_radiance_ratio": 0.040303433511459395
+    }
+   ],
+   "inband_dark_sky_fraction": 1,
+   "note": "L ~1e29 W; 99 % submm (spectral-shape proxy: diluted 8.5 K blackbody, peak 5e11 Hz), 1 % IR proxy 3000 K; compact source CF 0.05 (assumptions)"
+  },
+  "T300|AGN_torus_cavity": {
+   "band_um": [
+    6.281549446619265,
+    41.53210264808616
+   ],
+   "absorbed_over_emitted_black": 494.46421132541,
+   "absorbed_over_emitted_selective": 34.12517200362911,
+   "components": [
+    {
+     "T_src": 1500,
+     "CF": 0.5,
+     "inband_radiance_ratio": 68.24139999686261
+    },
+    {
+     "T_src": 30000.0,
+     "CF": 0.001,
+     "inband_radiance_ratio": 4.472005197805958
+    }
+   ],
+   "inband_dark_sky_fraction": 0.499,
+   "note": "1e8 Msun at 0.1 L_Edd; inside dust cavity at R_sub = 0.18 pc: walls 1500 K, CF 0.5; disk UV 3e4 K diluted (assumptions)"
+  },
+  "T300|AGN_above_disk_30rg": {
+   "band_um": [
+    6.281549446619265,
+    41.53210264808616
+   ],
+   "absorbed_over_emitted_black": 153658119.04981452,
+   "absorbed_over_emitted_selective": 1638.5394849495212,
+   "components": [
+    {
+     "T_src": 39720.767525806805,
+     "CF": 0.5,
+     "inband_radiance_ratio": 3277.0789698990425
+    }
+   ],
+   "inband_dark_sky_fraction": 0.5,
+   "note": "radiator just above an optically thick Shakura-Sunyaev disk at 30 r_g (CF 0.5)"
+  },
+  "T300|dusty_enclosed_nucleus": {
+   "band_um": [
+    6.281549446619265,
+    41.53210264808616
+   ],
+   "absorbed_over_emitted_black": 3.1288888888888886,
+   "absorbed_over_emitted_selective": 2.8235622309113406,
+   "components": [
+    {
+     "T_src": 400,
+     "CF": 0.99,
+     "inband_radiance_ratio": 2.8520830615266064
+    }
+   ],
+   "inband_dark_sky_fraction": 0.010000000000000009,
+   "note": "hypothetical buried nucleus: 400 K dust filling 99 % of the sky (assumption; the H35 best case)"
+  },
+  "T1000|interstellar": {
+   "band_um": [
+    1.884464833985781,
+    12.459630794425847
+   ],
+   "absorbed_over_emitted_black": 1.6939609024941513e-10,
+   "absorbed_over_emitted_selective": 1.1559826352614952e-11,
+   "components": [
+    {
+     "T_src": 5000,
+     "CF": 1.0,
+     "inband_radiance_ratio": 1.1559826352614952e-11
+    },
+    {
+     "T_src": 20,
+     "CF": 1.0,
+     "inband_radiance_ratio": 1.8785822414626852e-31
+    }
+   ],
+   "inband_dark_sky_fraction": 1,
+   "note": "CMB 2.725 K; ISRF starlight ~0.5 eV/cm^3 at 5000 K; dust IR ~0.3 eV/cm^3 at 20 K (assumptions)"
+  },
+  "T1000|stellar_1AU": {
+   "band_um": [
+    1.884464833985781,
+    12.459630794425847
+   ],
+   "absorbed_over_emitted_black": 0.00600626290825423,
+   "absorbed_over_emitted_selective": 0.00046496676381552833,
+   "components": [
+    {
+     "T_src": 5772,
+     "CF": 5.411268065124442e-06,
+     "inband_radiance_ratio": 85.92565702154613
+    }
+   ],
+   "inband_dark_sky_fraction": 0.9999945887319349,
+   "note": "Sun 5772 K filling 6.8e-5 sr (directional, CF = Omega/4pi)"
+  },
+  "T1000|nuclear_cluster_core": {
+   "band_um": [
+    1.884464833985781,
+    12.459630794425847
+   ],
+   "absorbed_over_emitted_black": 1.0579036319941636e-06,
+   "absorbed_over_emitted_selective": 1.9127776330620425e-07,
+   "components": [
+    {
+     "T_src": 4000,
+     "CF": 1.0,
+     "inband_radiance_ratio": 1.9127776330620425e-07
+    }
+   ],
+   "inband_dark_sky_fraction": 1,
+   "note": "4e7 Lsun within 4 pc at ~4000 K, energy density L/(4 pi R^2 c) x 3 (assumption)"
+  },
+  "T1000|SgrA_RIAF_100rg": {
+   "band_um": [
+    1.884464833985781,
+    12.459630794425847
+   ],
+   "absorbed_over_emitted_black": 0.0869797652919302,
+   "absorbed_over_emitted_selective": 0.0002814297825151239,
+   "components": [
+    {
+     "T_src": 8.5,
+     "CF": 0.05,
+     "inband_radiance_ratio": 6.525853146730889e-54
+    },
+    {
+     "T_src": 3000,
+     "CF": 0.05,
+     "inband_radiance_ratio": 0.005628595650302478
+    }
+   ],
+   "inband_dark_sky_fraction": 1,
+   "note": "L ~1e29 W; 99 % submm (spectral-shape proxy: diluted 8.5 K blackbody, peak 5e11 Hz), 1 % IR proxy 3000 K; compact source CF 0.05 (assumptions)"
+  },
+  "T1000|AGN_torus_cavity": {
+   "band_um": [
+    1.884464833985781,
+    12.459630794425847
+   ],
+   "absorbed_over_emitted_black": 4.0051601117358215,
+   "absorbed_over_emitted_selective": 2.107023429081066,
+   "components": [
+    {
+     "T_src": 1500,
+     "CF": 0.5,
+     "inband_radiance_ratio": 4.211540536423611
+    },
+    {
+     "T_src": 30000.0,
+     "CF": 0.001,
+     "inband_radiance_ratio": 1.253160869260829
+    }
+   ],
+   "inband_dark_sky_fraction": 0.499,
+   "note": "1e8 Msun at 0.1 L_Edd; inside dust cavity at R_sub = 0.18 pc: walls 1500 K, CF 0.5; disk UV 3e4 K diluted (assumptions)"
+  },
+  "T1000|AGN_above_disk_30rg": {
+   "band_um": [
+    1.884464833985781,
+    12.459630794425847
+   ],
+   "absorbed_over_emitted_black": 1244630.7643034977,
+   "absorbed_over_emitted_selective": 466.9861330336766,
+   "components": [
+    {
+     "T_src": 39720.767525806805,
+     "CF": 0.5,
+     "inband_radiance_ratio": 933.9722660673532
+    }
+   ],
+   "inband_dark_sky_fraction": 0.5,
+   "note": "radiator just above an optically thick Shakura-Sunyaev disk at 30 r_g (CF 0.5)"
+  },
+  "T1000|dusty_enclosed_nucleus": {
+   "band_um": [
+    1.884464833985781,
+    12.459630794425847
+   ],
+   "absorbed_over_emitted_black": 0.025344000000000002,
+   "absorbed_over_emitted_selective": 0.01778810401654536,
+   "components": [
+    {
+     "T_src": 400,
+     "CF": 0.99,
+     "inband_radiance_ratio": 0.017967781834894305
+    }
+   ],
+   "inband_dark_sky_fraction": 1,
+   "note": "hypothetical buried nucleus: 400 K dust filling 99 % of the sky (assumption; the H35 best case)"
+  }
+ },
+ "B_meta": {
+  "R_sub_pc": 0.1774823934929885,
+  "T_disk_30rg_K": 39720.767525806805,
+  "SgrA_flux_100rg_Wm2": 19728.313443279403
+ },
+ "C": {
+  "10Msun|T300|eta0.3": {
+   "P_shadow_W": 30165688347017.9,
+   "P_ext_max_W": 43093840495739.86,
+   "useful_W": 12928152148721.957,
+   "useful_over_Lsun": 3.37726022693886e-14,
+   "stock_lifetime_yr": 3.560626371522122e+26,
+   "open_sky_area_same_waste_m2": 65677480533.00808,
+   "open_sky_area_over_shadow_ring_area": 0.23957602500000005
+  },
+  "10Msun|T300|eta0.6": {
+   "P_shadow_W": 30165688347017.9,
+   "P_ext_max_W": 75414220867544.73,
+   "useful_W": 45248532520526.836,
+   "useful_over_Lsun": 1.1820410794286007e-13,
+   "stock_lifetime_yr": 2.0346436408697843e+26,
+   "open_sky_area_same_waste_m2": 65677480533.00807,
+   "open_sky_area_over_shadow_ring_area": 0.23957602500000003
+  },
+  "10Msun|T1000|eta0.3": {
+   "P_shadow_W": 3724159055187395.5,
+   "P_ext_max_W": 5320227221696280.0,
+   "useful_W": 1596068166508884.0,
+   "useful_over_Lsun": 4.16945707029489e-12,
+   "stock_lifetime_yr": 2.884107360932918e+24,
+   "open_sky_area_same_waste_m2": 65677480533.0081,
+   "open_sky_area_over_shadow_ring_area": 0.23957602500000014
+  },
+  "10Msun|T1000|eta0.6": {
+   "P_shadow_W": 3724159055187395.5,
+   "P_ext_max_W": 9310397637968488.0,
+   "useful_W": 5586238582781093.0,
+   "useful_over_Lsun": 1.4593099746032114e-11,
+   "stock_lifetime_yr": 1.6480613491045248e+24,
+   "open_sky_area_same_waste_m2": 65677480533.008095,
+   "open_sky_area_over_shadow_ring_area": 0.2395760250000001
+  },
+  "10Msun|T3000|eta0.3": {
+   "P_shadow_W": 3.01656883470179e+17,
+   "P_ext_max_W": 4.309384049573986e+17,
+   "useful_W": 1.2928152148721957e+17,
+   "useful_over_Lsun": 3.37726022693886e-10,
+   "stock_lifetime_yr": 3.560626371522122e+22,
+   "open_sky_area_same_waste_m2": 65677480533.00809,
+   "open_sky_area_over_shadow_ring_area": 0.23957602500000008
+  },
+  "10Msun|T3000|eta0.6": {
+   "P_shadow_W": 3.01656883470179e+17,
+   "P_ext_max_W": 7.541422086754474e+17,
+   "useful_W": 4.524853252052684e+17,
+   "useful_over_Lsun": 1.1820410794286008e-09,
+   "stock_lifetime_yr": 2.0346436408697843e+22,
+   "open_sky_area_same_waste_m2": 65677480533.00809,
+   "open_sky_area_over_shadow_ring_area": 0.23957602500000008
+  },
+  "SgrA*|T300|eta0.3": {
+   "P_shadow_W": 5.57763577536361e+24,
+   "P_ext_max_W": 7.9680511076623e+24,
+   "useful_W": 2.39041533229869e+24,
+   "useful_over_Lsun": 0.006244554159609952,
+   "stock_lifetime_yr": 8.280526445400282e+20,
+   "open_sky_area_same_waste_m2": 1.2143766150553195e+22,
+   "open_sky_area_over_shadow_ring_area": 0.239576025
+  },
+  "SgrA*|T300|eta0.6": {
+   "P_shadow_W": 5.57763577536361e+24,
+   "P_ext_max_W": 1.3944089438409024e+25,
+   "useful_W": 8.366453663045414e+24,
+   "useful_over_Lsun": 0.02185593955863483,
+   "stock_lifetime_yr": 4.73172939737159e+20,
+   "open_sky_area_same_waste_m2": 1.2143766150553195e+22,
+   "open_sky_area_over_shadow_ring_area": 0.239576025
+  },
+  "SgrA*|T1000|eta0.3": {
+   "P_shadow_W": 6.885970093041495e+26,
+   "P_ext_max_W": 9.837100132916422e+26,
+   "useful_W": 2.9511300398749263e+26,
+   "useful_over_Lsun": 0.7709326122975252,
+   "stock_lifetime_yr": 6.707226420774227e+18,
+   "open_sky_area_same_waste_m2": 1.2143766150553197e+22,
+   "open_sky_area_over_shadow_ring_area": 0.23957602500000003
+  },
+  "SgrA*|T1000|eta0.6": {
+   "P_shadow_W": 6.885970093041495e+26,
+   "P_ext_max_W": 1.7214925232603736e+27,
+   "useful_W": 1.0328955139562241e+27,
+   "useful_over_Lsun": 2.698264143041338,
+   "stock_lifetime_yr": 3.832700811870988e+18,
+   "open_sky_area_same_waste_m2": 1.2143766150553197e+22,
+   "open_sky_area_over_shadow_ring_area": 0.23957602500000003
+  },
+  "SgrA*|T3000|eta0.3": {
+   "P_shadow_W": 5.57763577536361e+28,
+   "P_ext_max_W": 7.9680511076623e+28,
+   "useful_W": 2.39041533229869e+28,
+   "useful_over_Lsun": 62.44554159609953,
+   "stock_lifetime_yr": 8.280526445400282e+16,
+   "open_sky_area_same_waste_m2": 1.2143766150553195e+22,
+   "open_sky_area_over_shadow_ring_area": 0.239576025
+  },
+  "SgrA*|T3000|eta0.6": {
+   "P_shadow_W": 5.57763577536361e+28,
+   "P_ext_max_W": 1.3944089438409023e+29,
+   "useful_W": 8.366453663045414e+28,
+   "useful_over_Lsun": 218.55939558634833,
+   "stock_lifetime_yr": 4.73172939737159e+16,
+   "open_sky_area_same_waste_m2": 1.2143766150553195e+22,
+   "open_sky_area_over_shadow_ring_area": 0.239576025
+  },
+  "M87*|T300|eta0.3": {
+   "P_shadow_W": 1.2745003326615063e+31,
+   "P_ext_max_W": 1.8207147609450092e+31,
+   "useful_W": 5.462144282835028e+30,
+   "useful_over_Lsun": 14268.924458816688,
+   "stock_lifetime_yr": 5.477886725418648e+17,
+   "open_sky_area_same_waste_m2": 2.7748735525195917e+28,
+   "open_sky_area_over_shadow_ring_area": 0.23957602500000005
+  },
+  "M87*|T300|eta0.6": {
+   "P_shadow_W": 1.2745003326615063e+31,
+   "P_ext_max_W": 3.1862508316537655e+31,
+   "useful_W": 1.9117504989922592e+31,
+   "useful_over_Lsun": 49941.23560585839,
+   "stock_lifetime_yr": 3.1302209859535136e+17,
+   "open_sky_area_same_waste_m2": 2.7748735525195917e+28,
+   "open_sky_area_over_shadow_ring_area": 0.23957602500000005
+  },
+  "M87*|T1000|eta0.3": {
+   "P_shadow_W": 1.5734572008166747e+33,
+   "P_ext_max_W": 2.2477960011666784e+33,
+   "useful_W": 6.743388003500035e+32,
+   "useful_over_Lsun": 1761595.6121995912,
+   "stock_lifetime_yr": 4437088247589104.0,
+   "open_sky_area_same_waste_m2": 2.774873552519592e+28,
+   "open_sky_area_over_shadow_ring_area": 0.23957602500000008
+  },
+  "M87*|T1000|eta0.6": {
+   "P_shadow_W": 1.5734572008166747e+33,
+   "P_ext_max_W": 3.9336430020416866e+33,
+   "useful_W": 2.3601858012250118e+33,
+   "useful_over_Lsun": 6165584.642698568,
+   "stock_lifetime_yr": 2535478998622345.5,
+   "open_sky_area_same_waste_m2": 2.774873552519592e+28,
+   "open_sky_area_over_shadow_ring_area": 0.23957602500000008
+  },
+  "M87*|T3000|eta0.3": {
+   "P_shadow_W": 1.2745003326615065e+35,
+   "P_ext_max_W": 1.820714760945009e+35,
+   "useful_W": 5.462144282835027e+34,
+   "useful_over_Lsun": 142689244.58816686,
+   "stock_lifetime_yr": 54778867254186.484,
+   "open_sky_area_same_waste_m2": 2.7748735525195917e+28,
+   "open_sky_area_over_shadow_ring_area": 0.23957602500000005
+  },
+  "M87*|T3000|eta0.6": {
+   "P_shadow_W": 1.2745003326615065e+35,
+   "P_ext_max_W": 3.186250831653766e+35,
+   "useful_W": 1.9117504989922594e+35,
+   "useful_over_Lsun": 499412356.058584,
+   "stock_lifetime_yr": 31302209859535.13,
+   "open_sky_area_same_waste_m2": 2.7748735525195917e+28,
+   "open_sky_area_over_shadow_ring_area": 0.23957602500000005
+  }
+ },
+ "D": {
+  "shadow_share_remote": {
+   "10": 0.27,
+   "100": 0.0027,
+   "1000": 2.7e-05,
+   "10000": 2.7e-07,
+   "1e+06": 2.7e-11
+  },
+  "heat_per_rest_energy_storage": {
+   "sensible_1MJ_per_kg": 1.1126500560536185e-11,
+   "latent_3MJ_per_kg": 3.3379501681608555e-11
+  },
+  "beaming_aperture_m": {
+   "0.001pc": 5554.9077400079295,
+   "1pc": 175661.60650523496,
+   "1000pc": 5554907.7400079295
+  },
+  "note": "Low-entropy power crosses distance with apertures ~sqrt(lambda d); waste heat cannot: by etendue conservation a remote radiator's share into a hole is its cos-weighted shadow fraction ~27 (r_g/D)^2, and carrying heat in matter moves ~1e-11 of the carrier's rest energy."
+ }
+}

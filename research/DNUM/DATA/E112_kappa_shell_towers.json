@@ -1,0 +1,46 @@
+{
+ "experiment": "E112",
+ "python": "3.13.18",
+ "A_shell_DEC": {
+  "P_minus_sigma": "-(a - b)*(5*a*b - 1)/(2*a*b)",
+  "P_plus_sigma": "(a - b)*(3*a*b + 1)/(2*a*b)",
+  "check_minus": "0",
+  "check_plus": "0"
+ },
+ "B_concavity": {
+  "d2F_db2": "-2*K - 4/(5*b**2*log(5))",
+  "single_shell_F_at_1_5": "0",
+  "single_shell_F_at_1": "0"
+ },
+ "C_saturated": {
+  "R2_min": 1.2,
+  "threshold_sqrt5_kappa0": 1.1114777203765405,
+  "min_T_at_R_6_5": 3.958837020802201e-11,
+  "min_logmean_minus_geomean": 0.0
+ },
+ "D_random": {
+  "towers": 159963,
+  "violations": 0,
+  "min_kappa_minus_kappa0": 5.551115123125783e-17
+ },
+ "E_guarded_optimum": {
+  "2": {
+   "kappa": 0.49706794764775847,
+   "minus_kappa0": 6.900036098045348e-14
+  },
+  "3": {
+   "kappa": 0.4970679476477585,
+   "minus_kappa0": 6.905587213168474e-14
+  },
+  "4": {
+   "kappa": 0.49706794764778794,
+   "minus_kappa0": 9.847678228425139e-14
+  },
+  "5": {
+   "kappa": 0.49706794789997094,
+   "minus_kappa0": 2.522814734895462e-10
+  }
+ },
+ "E_failed_method": "unguarded optimiser (unbounded gaps, no b < a check) returned 0.48477 for n = 2: second shell at R ~ 1.8e14, q- rounds to 1 and q+ above it, R(q- - q+) ~ -0.02 (negative proper mass). Not a counterexample.",
+ "verdict": "Theorem: every finite tower of vacuum-separated DEC thin shells around a flat cavity has M_p >= (4/(5 ln 5)) R_c ln D, with equality only for the single saturated shell. Hybrid configurations with continuous envelopes remain open (E104)."
+}

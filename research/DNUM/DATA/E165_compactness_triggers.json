@@ -1,0 +1,41 @@
+{
+ "experiment": "E165",
+ "schwarzschild": {
+  "K": "48*M**2/r**6",
+  "I": "720*M**2*(-2*M + r)/r**9",
+  "X": "5*sqrt(3)*(-2*M + r)/(4*M)"
+ },
+ "frw": {
+  "K": "12*(a(t)**2*Derivative(a(t), (t, 2))**2 + Derivative(a(t), t)**4)/a(t)**4",
+  "I": "12*(-a(t)**4*Derivative(a(t), (t, 3))**2 + 2*a(t)**3*Derivative(a(t), t)*Derivative(a(t), (t, 2))*Derivative(a(t), (t, 3)) - 9*a(t)**2*Derivative(a(t), t)**2*Derivative(a(t), (t, 2))**2 + 16*a(t)*Derivative(a(t), t)**4*Derivative(a(t), (t, 2)) - 8*Derivative(a(t), t)**6)/a(t)**6"
+ },
+ "K_horizon": [
+  {
+   "M_msun": 1e-38,
+   "K_horizon_planck": 1.0754457738550027
+  },
+  {
+   "M_msun": 1.0,
+   "K_horizon_planck": 1.075445773855002e-152
+  },
+  {
+   "M_msun": 10.0,
+   "K_horizon_planck": 1.0754457738550019e-156
+  },
+  {
+   "M_msun": 4300000.0,
+   "K_horizon_planck": 3.145681114095269e-179
+  },
+  {
+   "M_msun": 1000000000.0,
+   "K_horizon_planck": 1.075445773855002e-188
+  }
+ ],
+ "verdict": {
+  "E165a": false,
+  "E165b": true,
+  "E165c": true,
+  "posthoc_E165a_sign_corrected": true,
+  "E165a_note": "sign convention of I mis-registered"
+ }
+}

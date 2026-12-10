@@ -1,0 +1,79 @@
+{
+ "experiment": "E153",
+ "excess": {
+  "1": "0.0",
+  "2": "0.0"
+ },
+ "c_asym": {
+  "c1": "0.3061862178478972622746605",
+  "c2": "-0.3061862178478972622746605",
+  "sqrt6_over_8": "0.3061862178478972622746605",
+  "err1": 1.7219155529623352e-41,
+  "err2": 2.8698592549372254e-41
+ },
+ "principal_table": [
+  {
+   "z": "0.9",
+   "branch1": "0.82947733",
+   "branch2": "-0.65077023",
+   "combined": "3.3202998"
+  },
+  {
+   "z": "0.99",
+   "branch1": "1.5440786",
+   "branch2": "-1.3546688",
+   "combined": "3.3310024"
+  },
+  {
+   "z": "0.9999",
+   "branch1": "2.9554112",
+   "branch2": "-2.7648532",
+   "combined": "3.3321506"
+  }
+ ],
+ "paired": {
+  "sum": "3.3321622036150359631",
+  "target": "3.3321622036187746853",
+  "err": 3.73872217680952e-12,
+  "last_term_times_j2": "0.1020610874"
+ },
+ "subtracted": {
+  "sum": "3.3321616933095987838",
+  "err_uncorrected_tail": 5.103091759015008e-07
+ },
+ "branch1_partial_sums": [
+  {
+   "N": 1000,
+   "partial_sum_branch1": "2.42723622574",
+   "minus_c1_lnN": "0.312176763052"
+  },
+  {
+   "N": 10000,
+   "partial_sum_branch1": "3.13217376252",
+   "minus_c1_lnN": "0.312094478934"
+  },
+  {
+   "N": 100000,
+   "partial_sum_branch1": "3.8371853547",
+   "minus_c1_lnN": "0.312086250214"
+  },
+  {
+   "N": 200000,
+   "partial_sum_branch1": "4.04941701117",
+   "minus_c1_lnN": "0.312085793061"
+  }
+ ],
+ "verdict": {
+  "E153a": true,
+  "E153b": true,
+  "E153c": true,
+  "E153c_note": "first run compared truncated strings ('3.320299' vs '3.320300') and failed spuriously; rounding comparison used",
+  "E153d": false,
+  "E153e": true,
+  "posthoc_E153d_richardson": true
+ },
+ "paired_richardson": {
+  "sum": "3.3321622036187746719",
+  "err": 1.332951656727292e-17
+ }
+}

@@ -1,0 +1,240 @@
+{
+ "experiment": "E84",
+ "python": "3.13.18",
+ "scaling_table": [
+  {
+   "D": 1,
+   "hardware": 1,
+   "local_power": 1,
+   "escaping_power": 1.0,
+   "input_power_at_infinity": 1.0,
+   "ext_throughput": 1.0,
+   "central_delay": 1,
+   "T_inf_for_300K_hardware": 300.0,
+   "T_loc_min_K": 2.7255,
+   "hardware_300K_possible": true,
+   "entropy_per_op_ratio": 1.0,
+   "min_energy_at_inf_per_bit_over_kTCMBln2": 1.0
+  },
+  {
+   "D": 10,
+   "hardware": 10,
+   "local_power": 10,
+   "escaping_power": 0.1,
+   "input_power_at_infinity": 0.1,
+   "ext_throughput": 1.0,
+   "central_delay": 10,
+   "T_inf_for_300K_hardware": 30.0,
+   "T_loc_min_K": 27.255,
+   "hardware_300K_possible": true,
+   "entropy_per_op_ratio": 1.0,
+   "min_energy_at_inf_per_bit_over_kTCMBln2": 1.0
+  },
+  {
+   "D": 100.0,
+   "hardware": 100.0,
+   "local_power": 100.0,
+   "escaping_power": 0.01,
+   "input_power_at_infinity": 0.01,
+   "ext_throughput": 1.0,
+   "central_delay": 100.0,
+   "T_inf_for_300K_hardware": 3.0,
+   "T_loc_min_K": 272.54999999999995,
+   "hardware_300K_possible": true,
+   "entropy_per_op_ratio": 1.0,
+   "min_energy_at_inf_per_bit_over_kTCMBln2": 1.0
+  },
+  {
+   "D": 1000.0,
+   "hardware": 1000.0,
+   "local_power": 1000.0,
+   "escaping_power": 0.001,
+   "input_power_at_infinity": 0.001,
+   "ext_throughput": 1.0,
+   "central_delay": 1000.0,
+   "T_inf_for_300K_hardware": 0.3,
+   "T_loc_min_K": 2725.5,
+   "hardware_300K_possible": false,
+   "entropy_per_op_ratio": 1.0,
+   "min_energy_at_inf_per_bit_over_kTCMBln2": 1.0
+  },
+  {
+   "D": 10000.0,
+   "hardware": 10000.0,
+   "local_power": 10000.0,
+   "escaping_power": 0.0001,
+   "input_power_at_infinity": 0.0001,
+   "ext_throughput": 1.0,
+   "central_delay": 10000.0,
+   "T_inf_for_300K_hardware": 0.03,
+   "T_loc_min_K": 27254.999999999996,
+   "hardware_300K_possible": false,
+   "entropy_per_op_ratio": 1.0,
+   "min_energy_at_inf_per_bit_over_kTCMBln2": 1.0
+  },
+  {
+   "D": 1000000.0,
+   "hardware": 1000000.0,
+   "local_power": 1000000.0,
+   "escaping_power": 1e-06,
+   "input_power_at_infinity": 1e-06,
+   "ext_throughput": 1.0,
+   "central_delay": 1000000.0,
+   "T_inf_for_300K_hardware": 0.0003,
+   "T_loc_min_K": 2725500.0,
+   "hardware_300K_possible": false,
+   "entropy_per_op_ratio": 1.0,
+   "min_energy_at_inf_per_bit_over_kTCMBln2": 1.0
+  }
+ ],
+ "PR03_widget_D1e3": {
+  "hardware": 1000.0,
+  "local_power": 1000.0,
+  "escaping": 0.001,
+  "delay": 1000.0,
+  "confirmed": true
+ },
+ "material_limit": {
+  "note": "passive rejection needs T_loc > D T_CMB",
+  "D_max_for_T_loc": {
+   "300K": 110.07154650522841,
+   "1000K": 366.905155017428,
+   "2000K": 733.810310034856,
+   "3500K": 1284.1680425609982
+  }
+ },
+ "aperture_comparison": {
+  "P0_W": 1e+26,
+  "T_hardware_K": 300.0,
+  "sheet_kg_m2": 1.0,
+  "rows": [
+   {
+    "D": 1,
+    "feasible": true,
+    "T_inf": 300.0,
+    "L_inf": 1e+26,
+    "A_required_m2": 2.177224674103007e+23,
+    "M_ADM_min_kg": 6.822294888092933e+37,
+    "M_ADM_min_Msun": 34301504.77692885,
+    "cold_sheet_radiator_kg": 2.177224674103007e+23,
+    "mass_ratio_deep_over_sheet": 313348225805113.3,
+    "conventional_300K_sheet_kg": 2.177224674103007e+23
+   },
+   {
+    "D": 3,
+    "feasible": true,
+    "T_inf": 100.0,
+    "L_inf": 3.3333333333333335e+25,
+    "A_required_m2": 5.878509823815916e+24,
+    "M_ADM_min_kg": 3.544969377107511e+38,
+    "M_ADM_min_Msun": 178235895.71765134,
+    "cold_sheet_radiator_kg": 5.878509823815916e+24,
+    "mass_ratio_deep_over_sheet": 60303877740334.63,
+    "conventional_300K_sheet_kg": 2.177224674103007e+23
+   },
+   {
+    "D": 10,
+    "feasible": true,
+    "T_inf": 30.0,
+    "L_inf": 1e+25,
+    "A_required_m2": 2.1773729904872036e+26,
+    "M_ADM_min_kg": 2.1574725532329132e+39,
+    "M_ADM_min_Msun": 1084745768.1721303,
+    "cold_sheet_radiator_kg": 2.1773729904872036e+26,
+    "mass_ratio_deep_over_sheet": 9908603453146.365,
+    "conventional_300K_sheet_kg": 2.177224674103007e+23
+   },
+   {
+    "D": 30,
+    "feasible": true,
+    "T_inf": 10.0,
+    "L_inf": 3.3333333333333333e+24,
+    "A_required_m2": 5.91112439345313e+27,
+    "M_ADM_min_kg": 1.1241232054939972e+40,
+    "M_ADM_min_Msun": 5651927706.966581,
+    "cold_sheet_radiator_kg": 5.91112439345313e+27,
+    "mass_ratio_deep_over_sheet": 1901707916583.5532,
+    "conventional_300K_sheet_kg": 2.177224674103007e+23
+   },
+   {
+    "D": 100,
+    "feasible": true,
+    "T_inf": 3.0,
+    "L_inf": 1e+24,
+    "A_required_m2": 6.830280546170682e+29,
+    "M_ADM_min_kg": 1.2083649925652955e+41,
+    "M_ADM_min_Msun": 60754831394.18858,
+    "cold_sheet_radiator_kg": 6.830280546170682e+29,
+    "mass_ratio_deep_over_sheet": 176912937089.0558,
+    "conventional_300K_sheet_kg": 2.177224674103007e+23
+   }
+  ]
+ },
+ "aperture_small_load": {
+  "P0_W": 10000000000000.0,
+  "rows": [
+   {
+    "D": 1,
+    "feasible": true,
+    "T_inf": 300.0,
+    "L_inf": 10000000000000.0,
+    "A_required_m2": 21772246741.03007,
+    "M_ADM_min_kg": 2.1573990715697217e+31,
+    "M_ADM_min_Msun": 10.847088226624107,
+    "cold_sheet_radiator_kg": 21772246741.03007,
+    "mass_ratio_deep_over_sheet": 9.908940943169067e+20,
+    "conventional_300K_sheet_kg": 21772246741.03007
+   },
+   {
+    "D": 3,
+    "feasible": true,
+    "T_inf": 100.0,
+    "L_inf": 3333333333333.3335,
+    "A_required_m2": 587850982381.5916,
+    "M_ADM_min_kg": 1.1210177467208095e+32,
+    "M_ADM_min_Msun": 56.36313912680296,
+    "cold_sheet_radiator_kg": 587850982381.5916,
+    "mass_ratio_deep_over_sheet": 1.906976053997854e+20,
+    "conventional_300K_sheet_kg": 21772246741.03007
+   },
+   {
+    "D": 10,
+    "feasible": true,
+    "T_inf": 30.0,
+    "L_inf": 1000000000000.0,
+    "A_required_m2": 21773729904872.035,
+    "M_ADM_min_kg": 6.822527257514875e+32,
+    "M_ADM_min_Msun": 343.0267309652915,
+    "cold_sheet_radiator_kg": 21773729904872.035,
+    "mass_ratio_deep_over_sheet": 3.133375534335201e+19,
+    "conventional_300K_sheet_kg": 21772246741.03007
+   },
+   {
+    "D": 30,
+    "feasible": true,
+    "T_inf": 10.0,
+    "L_inf": 333333333333.3333,
+    "A_required_m2": 591112439345313.0,
+    "M_ADM_min_kg": 3.554789700010536e+33,
+    "M_ADM_min_Msun": 1787.2964724627113,
+    "cold_sheet_radiator_kg": 591112439345313.0,
+    "mass_ratio_deep_over_sheet": 6.013728460777522e+18,
+    "conventional_300K_sheet_kg": 21772246741.03007
+   },
+   {
+    "D": 100,
+    "feasible": true,
+    "T_inf": 3.0,
+    "L_inf": 100000000000.0,
+    "A_required_m2": 6.8302805461706824e+16,
+    "M_ADM_min_kg": 3.8211856213187635e+34,
+    "M_ADM_min_Msun": 19212.364606513907,
+    "cold_sheet_radiator_kg": 6.8302805461706824e+16,
+    "mass_ratio_deep_over_sheet": 5.59447828751495e+17,
+    "conventional_300K_sheet_kg": 21772246741.03007
+   }
+  ]
+ },
+ "crossover_area_m2": 2.1377539991032148e+52,
+ "verdict": "PR03.3 scaling confirmed (n F/D, n P/D^2, n \u221d D, P_inf \u221d 1/D). It does not survive complete accounting as an advantage: (i) energy beamed in from infinity is blueshifted symmetrically, so input power at infinity equals escaping power; (ii) entropy per operation is invariant (T and energy redshift together) - the deep facility is thermodynamically a computer at T_inf = T_loc/D; (iii) the CMB is blueshifted to D T_CMB locally, so D <= T_loc/T_CMB (D <= 110 for 300 K hardware, <= 1300 at 3500 K) and the minimum cost per bit at infinity is k T_CMB ln2 as for any computer; (iv) the escaping luminosity must pass the exterior capture cross-section, which for a 1e26 W load at D = 3-100 requires an ADM mass of 2e8-6e10 M_sun - 2e11-6e13 times the mass of an equivalent cold sheet radiator outside (1 kg/m^2). Piping heat to an exterior radiator instead means lifting it out of the potential, i.e. not computing at depth. Reduced escaping power = colder output, not less output per unit of entropy; detectability shifts to the gravitational signature of the required mass."
+}

@@ -1,0 +1,246 @@
+{
+ "experiment": "E127b",
+ "C_principal": "0.824601078729904615658661014449792627161006409557178919298208042487448",
+ "C_series_n1": "0.8246010787299046156586610144497926271610064095571789192982080424874481",
+ "C_agree": 6.338975355178699e-71,
+ "coefficients_over_pi": {
+  "n=1": "0.82460107872990461566",
+  "n=2": "-1.2074905867727574265",
+  "n=3": "0.0",
+  "n=4": "3.3687406583354127957",
+  "n=5": "-6.0041982073524766239",
+  "n=6": "0.0",
+  "n=7": "20.452194556052324599",
+  "n=8": "-38.661396198610099178"
+ },
+ "outer_terms_vanish": {
+  "k=1": "0.0",
+  "k=2": "0.0",
+  "k=3": "0.0"
+ },
+ "series_vs_quadrature": [
+  {
+   "b": "1e-3",
+   "T_quad": "3.14861280166293617811201020997916936011741936",
+   "series_minus_quad": "0.0",
+   "C_eff_natural": "0.706637042756233947"
+  },
+  {
+   "b": "1e-6",
+   "T_quad": "3.14161817995629483584688812062180126104453137",
+   "series_minus_quad": "-3.6223e-71",
+   "C_eff_natural": "0.812529481580919024"
+  },
+  {
+   "b": "1e-9",
+   "T_quad": "3.1415927353905563615217226996755259856310464",
+   "series_minus_quad": "3.6223e-71",
+   "C_eff_natural": "0.823393591505868339"
+  },
+  {
+   "b": "1e-12",
+   "T_quad": "3.14159265384881137313614337976830958955815093",
+   "series_minus_quad": "0.0",
+   "C_eff_natural": "0.82448032967459548"
+  },
+  {
+   "b": "1e-18",
+   "T_quad": "3.14159265358979582901954101980988195183188442",
+   "series_minus_quad": "-3.6223e-71",
+   "C_eff_natural": "0.824599871239317846"
+  },
+  {
+   "b": "1e-24",
+   "T_quad": "3.14159265358979323848854898981095939905483653",
+   "series_minus_quad": "0.0",
+   "C_eff_natural": "0.824601066654998748"
+  },
+  {
+   "b": "1e-30",
+   "T_quad": "3.14159265358979323846264364233557195427143909",
+   "series_minus_quad": "0.0",
+   "C_eff_natural": "0.824601078609155557"
+  }
+ ],
+ "series_vs_quad_b=0.05": "5.5032e-47",
+ "series_vs_quad_b=0.1": "1.2142e-6",
+ "principal_table_by_convention": {
+  "N1_natural(eps=b,T0=pi*A)": [
+   {
+    "e": 6,
+    "C_eff": "0.812529481580919",
+    "diff_vs_principal": "-0.1"
+   },
+   {
+    "e": 9,
+    "C_eff": "0.8233935915058683",
+    "diff_vs_principal": "-0.0316"
+   },
+   {
+    "e": 12,
+    "C_eff": "0.8244803296745955",
+    "diff_vs_principal": "-0.01"
+   },
+   {
+    "e": 18,
+    "C_eff": "0.8245998712393178",
+    "diff_vs_principal": "-0.001"
+   },
+   {
+    "e": 24,
+    "C_eff": "0.8246010666549987",
+    "diff_vs_principal": "-0.0001"
+   },
+   {
+    "e": 30,
+    "C_eff": "0.8246010786091556",
+    "diff_vs_principal": "-1.0e-5"
+   }
+  ],
+  "Pa(eps=b,T0=pi*a_max)": [
+   {
+    "e": 6,
+    "C_eff": "0.9125306941158508",
+    "diff_vs_principal": "2.32e-6"
+   },
+   {
+    "e": 9,
+    "C_eff": "0.8550163690574368",
+    "diff_vs_principal": "2.15e-9"
+   },
+   {
+    "e": 12,
+    "C_eff": "0.83448032967546",
+    "diff_vs_principal": "2.09e-12"
+   },
+   {
+    "e": 18,
+    "C_eff": "0.8255998712393178",
+    "diff_vs_principal": "-1.53e-16"
+   },
+   {
+    "e": 24,
+    "C_eff": "0.8247010666549987",
+    "diff_vs_principal": "-2.52e-16"
+   },
+   {
+    "e": 30,
+    "C_eff": "0.8246110786091556",
+    "diff_vs_principal": "-4.43e-16"
+   }
+  ],
+  "Pb(eps=rho_rest/rho_c,T0=pi*A)": [
+   {
+    "e": 6,
+    "C_eff": "0.8125274502526446",
+    "diff_vs_principal": "-0.1"
+   },
+   {
+    "e": 9,
+    "C_eff": "0.8233935894473844",
+    "diff_vs_principal": "-0.0316"
+   },
+   {
+    "e": 12,
+    "C_eff": "0.8244803296725343",
+    "diff_vs_principal": "-0.01"
+   },
+   {
+    "e": 18,
+    "C_eff": "0.8245998712393178",
+    "diff_vs_principal": "-0.001"
+   },
+   {
+    "e": 24,
+    "C_eff": "0.8246010666549987",
+    "diff_vs_principal": "-0.0001"
+   },
+   {
+    "e": 30,
+    "C_eff": "0.8246010786091556",
+    "diff_vs_principal": "-1.0e-5"
+   }
+  ],
+  "E127(eps=rho_rest/rho_c,T0=pi*sqrt(R0^3/2M))": [
+   {
+    "e": 6,
+    "C_eff": "0.9625289315501561",
+    "diff_vs_principal": "0.05"
+   },
+   {
+    "e": 9,
+    "C_eff": "0.8708277556680102",
+    "diff_vs_principal": "0.0158"
+   },
+   {
+    "e": 12,
+    "C_eff": "0.8394803296737972",
+    "diff_vs_principal": "0.005"
+   },
+   {
+    "e": 18,
+    "C_eff": "0.8260998712393178",
+    "diff_vs_principal": "0.0005"
+   },
+   {
+    "e": 24,
+    "C_eff": "0.8247510666549987",
+    "diff_vs_principal": "5.0e-5"
+   },
+   {
+    "e": 30,
+    "C_eff": "0.8246160786091556",
+    "diff_vs_principal": "5.0e-6"
+   }
+  ]
+ },
+ "physical_convention_expansion": "T/T0 = 1 + C eps^(5/6) + (3/2) eps + C7 eps^(7/6) + O(eps^(11/6)) ... (see C26)",
+ "physical_convention": {
+  "formula": "T/T0 = (1-eps)^(-3/2) * T_hat(eps (1-eps)^3)/pi, eps = rho_rest/rho_c, T0 = pi sqrt(R0^3/2M)",
+  "expansion": "1 + C eps^(5/6) + (3/2) eps + C7 eps^(7/6) + ..., C7 = -1.20749 (pi-normalised n=2 coefficient)",
+  "vs_E120_scan": [
+   {
+    "eps": 0.01,
+    "E120_dT_over_T": 0.02774281478864343,
+    "series": 0.02774281478864343,
+    "rel_diff": 9.82388322655747e-18
+   },
+   {
+    "eps": 0.001,
+    "E120_dT_over_T": 0.0037345819781389013,
+    "series": 0.0037345819781388493,
+    "rel_diff": 1.3946132768876976e-14
+   },
+   {
+    "eps": 0.0001,
+    "E120_dT_over_T": 0.0005068604580665434,
+    "series": 0.0005068604580665105,
+    "rel_diff": 6.483018763964322e-14
+   },
+   {
+    "eps": 1e-05,
+    "E120_dT_over_T": 6.940893187651764e-05,
+    "series": 6.940893187650227e-05,
+    "rel_diff": 2.2139525445768786e-13
+   },
+   {
+    "eps": 1e-06,
+    "E120_dT_over_T": 9.625288686220667e-06,
+    "series": 9.625288686166838e-06,
+    "rel_diff": 5.592476270492019e-12
+   },
+   {
+    "eps": 1e-08,
+    "E120_dT_over_T": 1.920944550965448e-07,
+    "series": 1.9209445511493926e-07,
+    "rel_diff": -9.575735490363305e-11
+   }
+  ],
+  "note": "CP25's two-term fit (0.862 eps^(5/6) + 1.069 eps) was biased by the omitted eps^(7/6) term; correct leading coefficient is C = 0.824601..."
+ },
+ "principal_convention_identified": {
+  "best": "eps = rho(a_max)/rho_c, T0 = pi a_max (A = 1)",
+  "max_abs_diff_C_eff": "3.8e-8 at eps=1e-6, 1.5e-11 at 1e-9, <5e-16 for eps<=1e-18",
+  "H31n_strict_1e-12": "not met at eps>=1e-9: the principal's exact convention differs from all four tested at higher order; irrelevant to C"
+ }
+}

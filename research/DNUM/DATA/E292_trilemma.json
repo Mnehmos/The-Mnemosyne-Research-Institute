@@ -1,0 +1,193 @@
+{
+ "experiment": "E292",
+ "rows": [
+  {
+   "arch": "Cycle (2-regular) switch geometry, normalised H = \u2212K0 A/N (CP37 E251, CP38 E264/E271)",
+   "F": "F",
+   "P": "F",
+   "L": "F",
+   "note": "ground-state P_conn \u221d N^(\u22121/2); split rate K0\u00b2/4; shortcuts (E270)",
+   "checks": [
+    [
+     "E271_273_extensive_geometry.json",
+     [
+      "E271b_fits",
+      "P_conn",
+      "pass",
+      "M2"
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "arch": "Intrinsic-local switch rules (CP38 E267)",
+   "F": "F",
+   "P": "T",
+   "L": "IMP",
+   "note": "component number conserved exactly (theorem): cannot form environments; locality is the definition",
+   "checks": []
+  },
+  {
+   "arch": "Background-local switches + DNUM penalty, N = 128 (CP38 E268/E269)",
+   "F": "F",
+   "P": "T",
+   "L": "IMP",
+   "note": "120/120 ramps end with one component; locality from a fixed embedding ring",
+   "checks": []
+  },
+  {
+   "arch": "Higher-dimensional regular switch graphs (CP39 E283/E284)",
+   "F": "NT",
+   "P": "F",
+   "L": "F",
+   "note": "k_min = L^(d\u22121) but t* shrinks with N; exact dynamics microcanonical; uniform switching destroys distances",
+   "checks": [
+    [
+     "E283_torus_bounds.json",
+     [
+      "E283b"
+     ],
+     true
+    ],
+    [
+     "E284_markov.json",
+     [
+      "E284c"
+     ],
+     true
+    ],
+    [
+     "E284_dynamical_fragmentation.json",
+     [
+      "E284b_protection_any"
+     ],
+     false
+    ]
+   ]
+  },
+  {
+   "arch": "Matter-coupled cycle geometry (BO, HCB-P/HCB-\u03c0/FP) (CP39 E285)",
+   "F": "F",
+   "P": "F",
+   "L": "F",
+   "note": "\u03c0-flux raises P_conn 1.7\u00d7 but N^(\u22121/2) persists",
+   "checks": [
+    [
+     "E285_matter_geometry.json",
+     [
+      "H39_2"
+     ],
+     false
+    ]
+   ]
+  },
+  {
+   "arch": "Relational intrinsic-energy graph model E_loc (CP39 E286/E287)",
+   "F": "F",
+   "P": "T*",
+   "L": "T (torus) / partial (annealed)",
+   "note": "zero-energy set contains fragmented unions (theorem); annealing 0/18 reach E = 0; torus persists 24/24 because min barrier 8 \u226b T (frozen)",
+   "checks": [
+    [
+     "E286_287_locality.json",
+     [
+      "E287a_pass"
+     ],
+     true
+    ],
+    [
+     "E286_287_locality.json",
+     [
+      "E287b_pass"
+     ],
+     false
+    ]
+   ]
+  },
+  {
+   "arch": "QGC17 models (audited, CP38 E266)",
+   "F": "NT",
+   "P": "F",
+   "L": "NT",
+   "note": "corrected survival 0/200",
+   "checks": []
+  },
+  {
+   "arch": "DNUM scalar field, 1+1D quench ecology (CP35 E232, CP38 E280, CP39 E290)",
+   "F": "T (environments)",
+   "P": "F",
+   "L": "IMP",
+   "note": "domains form spontaneously but coarsen; space-time and locality are a fixed lattice background",
+   "checks": [
+    [
+     "E290_291_cycles.json",
+     [
+      "verdict",
+      "E290a_regulation"
+     ],
+     false
+    ]
+   ]
+  },
+  {
+   "arch": "DNUM radial/2D domains (CP38 E276, CP39 E289d)",
+   "F": "NT",
+   "P": "F",
+   "L": "IMP",
+   "note": "curvature collapse t_c \u2248 32 at R0 = 25 regardless of trapped radiation",
+   "checks": [
+    [
+     "E289_radiation_shell.json",
+     [
+      "E289d_any_halted"
+     ],
+     false
+    ]
+   ]
+  },
+  {
+   "arch": "Three-vacuum reflective wall (CP38 E275, CP39 E288)",
+   "F": "NT",
+   "P": "NT",
+   "L": "IMP",
+   "note": "recoil reversal only; no ensemble selection run",
+   "checks": [
+    [
+     "E288_recoil_independent.json",
+     [
+      "n_reversed_above"
+     ],
+     12
+    ]
+   ]
+  },
+  {
+   "arch": "Idealised thin shell + trapped radiation (CP39 E289a/b)",
+   "F": "NT",
+   "P": "T (flat, O(G))",
+   "L": "IMP",
+   "note": "stable radius for a < a_c; not a field-theory or full-GR result; DNUM in-band pressure infeasible (E289c)",
+   "checks": [
+    [
+     "E289_radiation_shell.json",
+     [
+      "E289a"
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "arch": "Gravitating junctions / Nariai (CP37 E259, CP38 E277)",
+   "F": "NT",
+   "P": "F (unstable static wall)",
+   "L": "IMP",
+   "note": "standard GR",
+   "checks": []
+  }
+ ],
+ "check_failures": [],
+ "rows_meeting_criterion": [],
+ "H39_0_stands": true
+}

@@ -1,0 +1,11 @@
+# CLAUDE-DNUM Checkpoint 23 · 2026-12-06
+- Input: DNUM Principal Research Synthesis 08 + Supplemental Verification Order 07A, archived in `PRINCIPAL/DNUM-Principal-Research-Checkpoint-08.md`
+- Report: `REPORTS/CLAUDE-DNUM-CP23.md` (sha256 4e2fce42e2ecdcf2480d41297cc612af956f11cbf20f7586e6d655e2015dd1d2) · PDF `REPORTS/CLAUDE-DNUM_Checkpoint_23.pdf` (sha256 bb95a305eef530305b716f3442f61cac28d6748a0f57e010d168d38656daefd3); figure `FIGURES/CLAUDE-DNUM-CP23_overview.png` (`CLAUDE/EXPERIMENTS/make_figures_cp23.py`)
+- Intake memo: `CLAUDE/COUNTEREXAMPLES/C23_principal_PRS08_intake.md` (sha256 1c56da1f172aa3000f97b410066902943634734cd98acac3f6f71831465a523b) · PDF (sha256 92873278d94196645cc15539721540736744586a3103106f386764db4522ad9b)
+- Closed-form audit: `MATH/kappa_DEC_closed_form_counterexample.md` (sha256 69b16c4c5682a7a4e45ef35a575ce428f6de50fed348016c43fd71c5a47e6548) · PDF (sha256 f09d0d057d0d98e7481fd1036dd8c0a7d09273822cecf153850a5d5174dea50b)
+- Experiments: E112d, E112e/f, E112e-sat, E112f-ext, E113b (first pass); E112b/E104 wording erratum (unresolved ≠ inadmissible); data in `DATA/`
+- **Result: closed-form counterexample verified (CL-167); bracket 0.35355 ≤ κ_DEC ≤ 0.4941679 (3 layers, interval-certified, saturated); strict interior 0.4943742 (CL-168); no barotropic causal fluid realises any candidate (CL-169).**
+- Tests: `TESTS/test_cp23_regressions.py` (5); full suite 177 pass
+- Claims CL-165-NARROW, CL-167–169; OQ-89 updated, OQ-102 opened; MISSING_SOURCES 51; PRIOR_ART L82; P02 §10 updated (private; sha256 PDF fac0594834444f84fd18c9319813ea487f0ff1d04b9e9ff104754b7e6fc3984d)
+- Next: E119 and E120 (critical) before further κ work.
+- No submission made or authorised. P01 and P02 private. No novelty claimed.

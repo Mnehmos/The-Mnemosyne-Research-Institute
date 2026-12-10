@@ -1,0 +1,76 @@
+{
+ "experiment": "E58",
+ "python": "3.13.18",
+ "A_toy_raychaudhuri": {
+  "nC=1e3|Sigma0=0": {
+   "bounced": true,
+   "n_max": 999.9993340368367,
+   "predicted_bounce": true,
+   "n_bounce_pred": 1000.0,
+   "constraint_drift": 2.715340805545065e-08
+  },
+  "nC=1e3|Sigma0=0.0001": {
+   "bounced": true,
+   "n_max": 1111.10876893564,
+   "predicted_bounce": true,
+   "n_bounce_pred": 1111.111111111111,
+   "constraint_drift": 3.084809233943954e-08
+  },
+  "nC=1e3|Sigma0=0.0005": {
+   "bounced": true,
+   "n_max": 1999.9935824002687,
+   "predicted_bounce": true,
+   "n_bounce_pred": 2000.0,
+   "constraint_drift": 5.602783772854142e-08
+  },
+  "nC=1e3|Sigma0=0.0009": {
+   "bounced": true,
+   "n_max": 9999.999692528063,
+   "predicted_bounce": true,
+   "n_bounce_pred": 9999.999999999996,
+   "constraint_drift": 3.0567190507312476e-07
+  },
+  "nC=1e3|Sigma0=0.0011": {
+   "bounced": false,
+   "n_max": 1030438169216098.5,
+   "predicted_bounce": false,
+   "n_bounce_pred": null,
+   "constraint_drift": 9.972274350710419e-11
+  },
+  "nC=1e3|Sigma0=0.01": {
+   "bounced": false,
+   "n_max": 108370004593465.75,
+   "predicted_bounce": false,
+   "n_bounce_pred": null,
+   "constraint_drift": 9.94313185496231e-11
+  }
+ },
+ "B_physical_thresholds": {
+  "10 Msun": {
+   "rho_horizon": 1.842396082755843e+17,
+   "n0": 1.0999379598542347e+44,
+   "Sigma0_threshold": 4.741111895923426e-42,
+   "spin_bound_heuristic_astar": 2.1774094460903363e-21
+  },
+  "4e6 Msun": {
+   "rho_horizon": 1151497.5517224018,
+   "n0": 6.874612249088966e+32,
+   "Sigma0_threshold": 2.963194934952141e-53,
+   "spin_bound_heuristic_astar": 5.443523615225841e-27
+  },
+  "1e9 Msun": {
+   "rho_horizon": 18.423960827558428,
+   "n0": 1.0999379598542346e+28,
+   "Sigma0_threshold": 4.7411118959234254e-58,
+   "spin_bound_heuristic_astar": 2.1774094460903364e-29
+  }
+ },
+ "B_note": "Bounce requires the shear-to-matter energy ratio at horizon formation below ~1e-42 (10 Msun) to ~1e-57 (1e9 Msun). Shear is not damped in Bianchi I (no viscosity), and rotation generates shear (Ellis). With the heuristic Sigma ~ a*^2 the collapsing body must have a* < 1e-21 to 1e-29 \u2014 no astrophysical collapse is that isotropic. Rescue routes not modelled: viscous/particle-production shear damping, quantum effects, non-Weyssenhoff spin averaging.",
+ "C_status": {
+  "EC bounce, isotropic": "conditional (E51)",
+  "EC bounce with Bianchi-I shear": "fine-tuned: exact a^-6 degeneracy; threshold Sigma0 < n0/n_C (computed)",
+  "rotation": "omega^2 \u221d a^-4 subdominant; implies shear (Ellis, recalled)",
+  "inner horizon / mass inflation": "not modelled \u2014 open obstruction for rotating/charged collapse",
+  "comparison": "Standard LCDM needs none of this; black-hole cosmology inherits E51 curvature identity + this fine-tuning"
+ }
+}

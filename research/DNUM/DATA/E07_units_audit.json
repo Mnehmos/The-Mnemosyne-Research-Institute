@@ -1,0 +1,126 @@
+{
+ "experiment": "U-01",
+ "pint": "0.26.2",
+ "results": {
+  "ballast_mdot_kg_s": {
+   "value": 1e+20,
+   "unit": "kilogram / second"
+  },
+  "ballast_Msun_per_yr": {
+   "value": 0.0015870292234733238,
+   "unit": "Msun / julian_year"
+  },
+  "synthesis_formula_evaluated": {
+   "value": 0.0015870292234733236,
+   "unit": "Msun / julian_year"
+  },
+  "eddington": {
+   "SgrA*": {
+    "mdot_edd_Msun_yr": {
+     "value": 0.08879212279337147,
+     "unit": "Msun / julian_year"
+    },
+    "ballast_over_edd": {
+     "value": 0.01787353622760553,
+     "unit": "dimensionless"
+    }
+   },
+   "M87*": {
+    "mdot_edd_Msun_yr": {
+     "value": 144.28719953922862,
+     "unit": "Msun / julian_year"
+    },
+    "ballast_over_edd": {
+     "value": 1.099909921698802e-05,
+     "unit": "dimensionless"
+    }
+   },
+   "1e11 Msun": {
+    "mdot_edd_Msun_yr": {
+     "value": 2219.8030698342864,
+     "unit": "Msun / julian_year"
+    },
+    "ballast_over_edd": {
+     "value": 7.149414491042214e-07,
+     "unit": "dimensionless"
+    }
+   }
+  },
+  "ballast_over_SgrA_supply_1e-8": {
+   "value": 158702.92234733238,
+   "unit": "dimensionless"
+  },
+  "K2.6_power_W": {
+   "value": 1e+32,
+   "unit": "watt"
+  },
+  "K2.6_ballast_over_edd_1e11": {
+   "value": 0.7149414491042214,
+   "unit": "dimensionless"
+  },
+  "ceiling_SgrA_300K_W": {
+   "value": 5.436971898371132e+24,
+   "unit": "watt"
+  },
+  "ceiling_M87_300K_W": {
+   "value": 1.4357003919136276e+31,
+   "unit": "watt"
+  },
+  "Mcrit_1e26W_300K_Msun": {
+   "value": 17154633.624985177,
+   "unit": "Msun"
+  },
+  "T_needed_SgrA_1e26W_K": {
+   "value": 621.2722885838112,
+   "unit": "kelvin"
+  },
+  "neon_cp01_Fcap_W_m2": {
+   "value": 24.19299404367489,
+   "unit": "watt / meter ** 2"
+  },
+  "neon_cp01_capacity_SgrA_W": {
+   "value": 5.303422068855922e+21,
+   "unit": "watt"
+  },
+  "neon_cp01_Mcrit_Msun": {
+   "value": 549264961.5295807,
+   "unit": "Msun"
+  },
+  "wien_peak_300K_Hz": {
+   "value": 17636777272177.363,
+   "unit": "hertz"
+  },
+  "wien_peak_300K_eV": {
+   "value": 0.07293985004238482,
+   "unit": "electron_volt"
+  },
+  "mean_gain_times_peak_eV": {
+   "value": 83.15142904831869,
+   "unit": "electron_volt"
+  },
+  "escaping_power_rain_W": {
+   "value": 1.1800000000000002e+17,
+   "unit": "watt"
+  },
+  "Qsol0_W": {
+   "value": 23632.404000000002,
+   "unit": "watt"
+  },
+  "Qsol_fault_W": {
+   "value": 472648.07999999996,
+   "unit": "watt"
+  },
+  "Tr0_K": {
+   "value": 343.1273309359058,
+   "unit": "kelvin"
+  },
+  "Te0_K": {
+   "value": 371.69875950733433,
+   "unit": "kelvin"
+  },
+  "Tr_eq_fault_60pct_K": {
+   "value": 359.8078194457369,
+   "unit": "kelvin"
+  }
+ }
+}

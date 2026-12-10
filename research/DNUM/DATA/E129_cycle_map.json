@@ -1,0 +1,54 @@
+{
+ "experiment": "E129/E134a",
+ "H129a_max_deviation": 1.1102230246251565e-16,
+ "H129b": {
+  "trials": 2000,
+  "violations": 0,
+  "examples": []
+ },
+ "root_vs_ode": [
+  {
+   "root": 0.4407536453183662,
+   "ode": 0.44075364754378576
+  },
+  {
+   "root": 0.5839075003200812,
+   "ode": 0.5839074984300548
+  },
+  {
+   "root": 0.6585147983992411,
+   "ode": 0.6585147998782883
+  }
+ ],
+ "dust_to_radiation_at_1e-6": {
+  "0.01": 0.99000001010101,
+  "0.1": 0.9000001111110975,
+  "0.5": 0.500000999998
+ },
+ "radiation_to_dust": {
+  "a_max_radiation": 0.001,
+  "a_max_after_full_conversion_at_1em6": 1.0,
+  "note": "rest-mass creation from radiation at high density raises a_max (local energy conserved) but lowers entropy in equilibrium: survives only via freeze-out or asymmetry"
+ },
+ "H134a": {
+  "Lambda_crit_times_A2": 0.4444444444444444,
+  "turnaround_below": 1.473263268646891,
+  "turnaround_above": Infinity,
+  "rho_Lambda_crit_over_rho0": 0.14814814814814814,
+  "holds": true
+ },
+ "H134a_rho_Lambda_crit_kgm3_at_5Rs": {
+  "10": 218501191090002.7,
+  "4300000.0": 1181.7262903731892,
+  "1000000000.0": 0.021850119109000265
+ },
+ "H134a_vs_observed_vacuum": {
+  "observed_rho_Lambda_kgm3": 5.9e-27,
+  "note": "the threshold exceeds the observed dark-energy density by >= 24 orders (24.6 at 1e9 M_sun) for all masses scanned: a child cannot be made to expand by OUR vacuum energy; it needs an interior false vacuum (domain wall at the matching surface; Blau\u2013Guendelman\u2013Guth / Farhi\u2013Guth prior art, L86)"
+ },
+ "verdict": {
+  "H129a": true,
+  "H129b": true,
+  "H134a": true
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "experiment": "E312",
+ "gertsenshtein": {
+  "lab_10T_10m": 8.262717635200013e-34,
+  "lab_45T_1km": 1.6732003211280028e-28,
+  "pulsar_1e8T_1e4m": 8.262717635200015e-14,
+  "magnetar_1e11T_1e4m": 8.262717635200015e-08
+ },
+ "lab_conversion": 8.262717635200013e-34,
+ "H41_7": true,
+ "erratum_E_CP41_1": {
+  "C7_stated": "~1e-29",
+  "computed": 8.262717635200013e-34,
+  "factor": 12102.555649970402
+ },
+ "em_field_mass": {
+  "magnet_10T_1m3": {
+   "E_J": 39788735.75131381,
+   "mass_kg": 4.427093906400193e-10,
+   "g_at_1m": 2.9547752859486806e-20
+  },
+  "laser_1PW_1ps": {
+   "E_J": 1000.0,
+   "mass_kg": 1.1126500560536185e-14,
+   "g_at_1m": 7.426160269118665e-25
+  },
+  "magnet_45T_1m3": {
+   "E_J": 805721898.9641048,
+   "mass_kg": 8.96486516046039e-09,
+   "g_at_1m": 5.983419954046078e-19
+  }
+ },
+ "lensing": {
+  "solar_focal_distance_AU": 547.7409899276704,
+  "r_g_m": 2953.3393820668784,
+  "point_lens_magnification": {
+   "u=1": 1.3416407864998738,
+   "u=0.1": 10.037461005722337,
+   "u=0.001": 1000.0003749999611,
+   "u=1e-06": 1000000.0000003752
+  },
+  "diffraction_limited_gain_recalled": {
+   "lambda=1e-06m": 116593165452.63115,
+   "lambda=0.01m": 11659316.545263115,
+   "lambda=1m": 116593.16545263115
+  },
+  "note": "unbounded geometric magnification needs M_sun-class lens and \u2265548 AU baseline; reported, not a verdict"
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "experiment": "E162",
+ "symbolic": {
+  "E162a_affine_and_raychaudhuri": true,
+  "E162a_vaidya_Gkk": true,
+  "vaidya_Gkk": "2*Derivative(m(v, r), v)/r**2"
+ },
+ "lqc_ray": {
+  "R_prime_i": -0.18028847269132656,
+  "R_prime_f": 1.0314678414974021,
+  "lhs": 1.2117563141887286,
+  "rhs": 1.2117563141904863,
+  "rel": 1.45054337411341e-12,
+  "Q": 6.721207940261077
+ },
+ "ci18_ray": {
+  "t0": 1.4261869687841178,
+  "t1": 4.426186968784117,
+  "chi_end": 5.545942221066263,
+  "R_prime_i": 0.12559442573265228,
+  "R_prime_f": 0.24788898212267896,
+  "lhs": 0.12229455639002668,
+  "rhs": 0.12229455636474518,
+  "rel": 2.067262833496384e-10,
+  "Q": 0.9737259886443416
+ },
+ "Q_invariance": 0.0,
+ "lemma_E": {
+  "n": 2000,
+  "n_untrapped": 241,
+  "all_satisfy": true,
+  "min_ratio": 1.003589855612085
+ },
+ "required_luminosity": [
+  {
+   "M_msun": 10,
+   "rho_c": 1e+70,
+   "rho_c_label": "toy 1e70",
+   "dv_window_s": 1.4660570145480585e-38,
+   "required_power_W": 6.0970138877958264e+85,
+   "over_planck_luminosity": 1.6801391202384102e+33
+  },
+  {
+   "M_msun": 10,
+   "rho_c": 2.11355e+96,
+   "rho_c_label": "rho_LQC = 0.41 rho_P",
+   "dv_window_s": 2.1802337047740592e-57,
+   "required_power_W": 4.0998219403852014e+104,
+   "over_planck_luminosity": 1.1297778477823265e+52
+  },
+  {
+   "M_msun": 4300000.0,
+   "rho_c": 1e+70,
+   "rho_c_label": "toy 1e70",
+   "dv_window_s": 1.942352467768048e-40,
+   "required_power_W": 1.9788298747634886e+93,
+   "over_planck_luminosity": 5.453012812618916e+40
+  },
+  {
+   "M_msun": 4300000.0,
+   "rho_c": 2.11355e+96,
+   "rho_c_label": "rho_LQC = 0.41 rho_P",
+   "dv_window_s": 2.8885522696294463e-59,
+   "required_power_W": 1.3306268094754154e+112,
+   "over_planck_luminosity": 3.6667755694515693e+59
+  },
+  {
+   "M_msun": 1000000000.0,
+   "rho_c": 1e+70,
+   "rho_c_label": "toy 1e70",
+   "dv_window_s": 3.158524089706906e-41,
+   "required_power_W": 2.8299831579975227e+96,
+   "over_planck_luminosity": 7.798514979414625e+43
+  },
+  {
+   "M_msun": 1000000000.0,
+   "rho_c": 2.11355e+96,
+   "rho_c_label": "rho_LQC = 0.41 rho_P",
+   "dv_window_s": 4.697171125941951e-60,
+   "required_power_W": 1.9029687738292688e+115,
+   "over_planck_luminosity": 5.243964242729541e+62
+  },
+  {
+   "M_msun": 10,
+   "rho_c": 5.155822660122509e+96,
+   "rho_c_label": "rho_P (conventional Planck)",
+   "dv_window_s": 8.853906666803391e-58,
+   "required_power_W": 1.0095622547630915e+105,
+   "over_planck_luminosity": 2.782025873253789e+52
+  },
+  {
+   "M_msun": 4300000.0,
+   "rho_c": 5.155822660122509e+96,
+   "rho_c_label": "rho_P (conventional Planck)",
+   "dv_window_s": 1.173038107863424e-59,
+   "required_power_W": 3.2766071833256293e+112,
+   "over_planck_luminosity": 9.029265820402755e+59
+  },
+  {
+   "M_msun": 1000000000.0,
+   "rho_c": 5.155822660122509e+96,
+   "rho_c_label": "rho_P (conventional Planck)",
+   "dv_window_s": 1.9075163665265776e-60,
+   "required_power_W": 4.6859728885453095e+115,
+   "over_planck_luminosity": 1.2913020228116639e+63
+  }
+ ],
+ "source_table": [
+  {
+   "source": "vacuum energy / cosmological constant",
+   "T_kk": "0 (rho + p = 0)",
+   "defocus": false
+  },
+  {
+   "source": "static effective exteriors (DNUM, Hayward, Bardeen, qOS)",
+   "T_kk": "0 for radial rays (rho = -p_r)",
+   "defocus": false
+  },
+  {
+   "source": "canonical scalar field",
+   "T_kk": "(k\u00b7dphi)^2 >= 0",
+   "defocus": false
+  },
+  {
+   "source": "perfect fluid obeying NEC",
+   "T_kk": "(rho+p)(k\u00b7u)^2 >= 0",
+   "defocus": false
+  },
+  {
+   "source": "effective LQC / qOS matter (rho > rho_c/2)",
+   "T_kk": "rho(1 - 2 rho/rho_c)(k\u00b7u)^2 < 0",
+   "defocus": true
+  },
+  {
+   "source": "Einstein\u2013Cartan spin fluid (Weyssenhoff, averaged)",
+   "T_kk": "-2 B a^-6 (k\u00b7u)^2 < 0",
+   "defocus": true
+  },
+  {
+   "source": "quantum (Unruh-state ingoing flux; s-wave)",
+   "T_kk": "< 0 allowed; |d_v m| ~ hbar kappa^2/(48 pi) per mode (bracket)",
+   "defocus": true
+  },
+  {
+   "source": "non-minimally coupled scalar / modified gravity",
+   "T_kk": "effective, can be < 0",
+   "defocus": true
+  }
+ ],
+ "verdict": {
+  "E162a": true,
+  "E162b": true,
+  "E162c": true,
+  "E162d": true
+ }
+}

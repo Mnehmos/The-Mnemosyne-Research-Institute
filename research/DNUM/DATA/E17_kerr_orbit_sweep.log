@@ -1,0 +1,22 @@
+{'r': 1.23697, 'Pi_captured': 3.03151, 'E_captured': 0.07676, 'Pi_negE': 1.64601, 'helical_resid': np.float64(0.0), 'mu_dl_plate': np.float64(4.72655), 'kappa_r2': np.float64(0.0), 'dl_dr': 0.0, 't_dl_equal_l_yr_Sigma1': np.float64(5736238.00173)}
+{'r': 1.3, 'Pi_captured': 2.9905, 'E_captured': 0.13563, 'Pi_negE': 1.54076, 'helical_resid': np.float64(0.0), 'mu_dl_plate': np.float64(4.77), 'kappa_r2': 0.0005, 'dl_dr': 0.29105, 't_dl_equal_l_yr_Sigma1': np.float64(5728356.04535)}
+{'r': 1.5, 'Pi_captured': 2.86575, 'E_captured': 0.3312, 'Pi_negE': 1.1374, 'helical_resid': np.float64(0.0), 'mu_dl_plate': np.float64(4.99178), 'kappa_r2': 0.00223, 'dl_dr': 0.44424, 't_dl_equal_l_yr_Sigma1': np.float64(5788752.9728)}
+{'r': 2.0, 'Pi_captured': 2.5516, 'E_captured': 0.66053, 'Pi_negE': 0.0, 'helical_resid': np.float64(0.0), 'mu_dl_plate': np.float64(5.57362), 'kappa_r2': 0.00517, 'dl_dr': 0.38847, 't_dl_equal_l_yr_Sigma1': np.float64(5921139.54746)}
+{'r': 3.0, 'Pi_captured': 1.99797, 'E_captured': 0.87832, 'Pi_negE': 0.0, 'helical_resid': np.float64(0.0), 'mu_dl_plate': np.float64(6.47686), 'kappa_r2': 0.00533, 'dl_dr': 0.29562, 't_dl_equal_l_yr_Sigma1': np.float64(6106679.08431)}
+{'r': 4.5, 'Pi_captured': 1.3972, 'E_captured': 0.82189, 'Pi_negE': 0.0, 'helical_resid': np.float64(0.0), 'mu_dl_plate': np.float64(7.72391), 'kappa_r2': 0.0032, 'dl_dr': 0.23166, 't_dl_equal_l_yr_Sigma1': np.float64(6102603.90237)}
+{'r': 6.0, 'Pi_captured': 1.00822, 'E_captured': 0.68292, 'Pi_negE': 0.0, 'helical_resid': np.float64(0.0), 'mu_dl_plate': np.float64(8.67083), 'kappa_r2': 0.00187, 'dl_dr': 0.19789, 't_dl_equal_l_yr_Sigma1': np.float64(6155116.02512)}
+{'r': 10.0, 'Pi_captured': 0.49598, 'E_captured': 0.39688, 'Pi_negE': 0.0, 'helical_resid': np.float64(0.0), 'mu_dl_plate': np.float64(10.71572), 'kappa_r2': 0.00059, 'dl_dr': 0.15233, 't_dl_equal_l_yr_Sigma1': np.float64(6230890.64452)}
+{
+ "P_rad_scale_Pa": 1.5320609831318705e-06,
+ "drag_pressure_Pa|n=1e+07cc|vrel=0.01c": 0.15032776126687195,
+ "drag_pressure_Pa|n=1e+07cc|vrel=0.1c": 15.03277612668719,
+ "drag_pressure_Pa|n=1000cc|vrel=0.01c": 1.5032776126687193e-05,
+ "drag_pressure_Pa|n=1000cc|vrel=0.1c": 0.001503277612668719,
+ "drag_pressure_Pa|n=1cc|vrel=0.01c": 1.5032776126687195e-08,
+ "drag_pressure_Pa|n=1cc|vrel=0.1c": 1.5032776126687191e-06,
+ "drag_pressure_Pa|n=0.01cc|vrel=0.01c": 1.5032776126687194e-10,
+ "drag_pressure_Pa|n=0.01cc|vrel=0.1c": 1.5032776126687192e-08,
+ "n_max_cc_for_recoil_gt_drag|vrel=0.1c": 1.019147075843199,
+ "n_max_cc_for_recoil_gt_drag|vrel=0.01c": 101.91470758431991,
+ "station_mass_kg_GW_equals_recoil|Sigma=1kg/m2,r=2": 1.856611865886079e+24
+}

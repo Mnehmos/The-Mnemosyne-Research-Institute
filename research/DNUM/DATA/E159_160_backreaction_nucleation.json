@@ -1,0 +1,132 @@
+{
+ "experiment": "E159_E160",
+ "E159": [
+  {
+   "M_msun": 10,
+   "rho_c": 1e+70,
+   "eps0_swave": 1.6162955715655126e-28,
+   "eps0_thermal": 20853292.01104239,
+   "dv_ctrl_s": 1.413304982059894e-38,
+   "dv_star_s": 1.4660570145480585e-38,
+   "kappa_dvstar": 31.996122878631322,
+   "B_max": 31.996122878631322,
+   "rel": 0.0,
+   "thermal_controlled_window": false
+  },
+  {
+   "M_msun": 10,
+   "rho_c": 2.11355e+96,
+   "eps0_swave": 0.03416121505282241,
+   "eps0_thermal": 1.563851467500613e+51,
+   "dv_ctrl_s": 6.935080132225591e-58,
+   "dv_star_s": 2.1802337047740592e-57,
+   "kappa_dvstar": 1.688332170616166,
+   "B_max": 1.688332170616166,
+   "rel": 0.0,
+   "thermal_controlled_window": false
+  },
+  {
+   "M_msun": 4300000.0,
+   "rho_c": 1e+70,
+   "eps0_swave": 1.6162955715655167e-28,
+   "eps0_thermal": 676808647282508.8,
+   "dv_ctrl_s": 1.8724622524037074e-40,
+   "dv_star_s": 1.942352467768048e-40,
+   "kappa_dvstar": 31.99612287863132,
+   "B_max": 31.996122878631322,
+   "rel": 1.1102230246251565e-16,
+   "thermal_controlled_window": false
+  },
+  {
+   "M_msun": 4300000.0,
+   "rho_c": 2.11355e+96,
+   "eps0_swave": 0.0341612150528225,
+   "eps0_thermal": 5.075592840254621e+58,
+   "dv_ctrl_s": 9.188162448886763e-60,
+   "dv_star_s": 2.8885522696294463e-59,
+   "kappa_dvstar": 1.6883321706161647,
+   "B_max": 1.6883321706161647,
+   "rel": 0.0,
+   "thermal_controlled_window": false
+  },
+  {
+   "M_msun": 1000000000.0,
+   "rho_c": 1e+70,
+   "eps0_swave": 1.6162955715655234e-28,
+   "eps0_thermal": 9.679240734252201e+17,
+   "dv_ctrl_s": 3.044873280944716e-41,
+   "dv_star_s": 3.158524089706906e-41,
+   "kappa_dvstar": 31.99612287863132,
+   "B_max": 31.99612287863132,
+   "rel": 0.0,
+   "thermal_controlled_window": false
+  },
+  {
+   "M_msun": 1000000000.0,
+   "rho_c": 2.11355e+96,
+   "eps0_swave": 0.03416121505282257,
+   "eps0_thermal": 7.25875550897986e+61,
+   "dv_ctrl_s": 1.494117721501762e-60,
+   "dv_star_s": 4.69717112594195e-60,
+   "kappa_dvstar": 1.6883321706161636,
+   "B_max": 1.6883321706161638,
+   "rel": 1.1102230246251565e-16,
+   "thermal_controlled_window": false
+  }
+ ],
+ "E160": [
+  {
+   "case": "M_crit (Planck rho_c)",
+   "M_kg": 1.8082485325184775e-08,
+   "M_over_mp": 0.8307905056298416,
+   "S_recalled": 8.673470654897121,
+   "log10_S": 0.9381929134696204
+  },
+  {
+   "case": "M_crit (toy 1e70)",
+   "M_kg": 262884.1393386265,
+   "M_over_mp": 12078076830457.57,
+   "S_recalled": 1.833181390265781e+27,
+   "log10_S": 27.263205439808893
+  },
+  {
+   "case": "1 Msun",
+   "M_kg": 1.989e+30,
+   "M_over_mp": 9.138358394773754e+37,
+   "S_recalled": 1.0494125099603582e+77,
+   "log10_S": 77.02094623708203
+  },
+  {
+   "case": "10 Msun",
+   "M_kg": 1.989e+31,
+   "M_over_mp": 9.138358394773754e+38,
+   "S_recalled": 1.0494125099603584e+79,
+   "log10_S": 79.02094623708203
+  },
+  {
+   "case": "4.3e6 Msun",
+   "M_kg": 8.552699999999999e+36,
+   "M_over_mp": 3.929494109752713e+44,
+   "S_recalled": 1.9403637309167018e+90,
+   "log10_S": 90.2878831482412
+  },
+  {
+   "case": "1e9 Msun",
+   "M_kg": 1.989e+39,
+   "M_over_mp": 9.138358394773754e+46,
+   "S_recalled": 1.0494125099603583e+95,
+   "log10_S": 95.02094623708203
+  }
+ ],
+ "verdict": {
+  "E159a": true,
+  "E159b": true,
+  "E160a": true
+ },
+ "missing_theory": [
+  "4-D renormalised stress tensor (state-dependent, all multipoles) on a DYNAMICAL regular-BH / bounce background, through eps ~ 1.",
+  "Self-consistent semiclassical evolution beyond linear response (no controlled small parameter once eps ~ 1).",
+  "A Euclidean / Hamiltonian tunnelling calculation for the DNUM bounce geometry (FGG/FMP unread; their applicability to a torsion-bounce interior with NEC violation at the bounce is not established).",
+  "A measure / interpretation of a nucleation 'rate' for a disconnected child spacetime (FMP-type ambiguities, recalled, unverified)."
+ ]
+}

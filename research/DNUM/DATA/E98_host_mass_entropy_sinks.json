@@ -1,0 +1,2220 @@
+{
+ "experiment": "E98",
+ "python": "3.13.18",
+ "P_waste_W": 1.1e+26,
+ "A_PR05_scaling": [
+  {
+   "M_Msun": 12,
+   "T_K": 600000.0
+  },
+  {
+   "M_Msun": 1000.0,
+   "T_K": 65726.70690061993
+  },
+  {
+   "M_Msun": 100000.0,
+   "T_K": 6572.670690061994
+  },
+  {
+   "M_Msun": 4000000.0,
+   "T_K": 1039.2304845413264
+  },
+  {
+   "M_Msun": 100000000.0,
+   "T_K": 207.84609690826528
+  },
+  {
+   "M_Msun": 1000000000.0,
+   "T_K": 65.72670690061993
+  }
+ ],
+ "B_capture_raytrace": [
+  {
+   "r_over_rg": 2.2,
+   "static": 0.85268,
+   "orbiting": NaN,
+   "analytic_static": null
+  },
+  {
+   "r_over_rg": 3,
+   "static": 0.4995,
+   "orbiting": NaN,
+   "analytic_static": 0.5
+  },
+  {
+   "r_over_rg": 4,
+   "static": 0.30342,
+   "orbiting": 0.19355417211367595,
+   "analytic_static": 0.30235764623947625
+  },
+  {
+   "r_over_rg": 6,
+   "static": 0.146555,
+   "orbiting": 0.10249851709825088,
+   "analytic_static": 0.14644660940672627
+  },
+  {
+   "r_over_rg": 10,
+   "static": 0.0574175,
+   "orbiting": 0.046078611829400734,
+   "analytic_static": 0.05728112757642689
+  },
+  {
+   "r_over_rg": 30,
+   "static": 0.006915,
+   "orbiting": 0.006553482674295325,
+   "analytic_static": 0.007049698245350511
+  },
+  {
+   "r_over_rg": 100,
+   "static": 0.000675,
+   "orbiting": 0.000655799429046447,
+   "analytic_static": 0.0006619381621305043
+  },
+  {
+   "r_over_rg": 1000.0,
+   "static": 5e-06,
+   "orbiting": 7.4928958818797035e-06,
+   "analytic_static": 6.736545381025305e-06
+  }
+ ],
+ "C_enclosure_bound": {
+  "formula": "P_sink <= 108 pi sigma T_inf^4 (GM/c^2)^2",
+  "T_required_K": {
+   "12": 367299.54529504926,
+   "1000": 40235.649263897794,
+   "100000": 4023.5649263897794,
+   "4e+06": 636.1814740479715,
+   "1e+08": 127.23629480959428,
+   "1e+09": 40.23564926389779,
+   "1e+10": 12.72362948095943,
+   "1e+11": 4.0235649263897795
+  },
+  "M_min_Msun": {
+   "T=2.7255K": 217936340802.9124,
+   "T=30K": 1798786079.6526659,
+   "T=60K": 449696519.91316646,
+   "T=300K": 17987860.79652666,
+   "T=1000K": 1618907.4716873993,
+   "T=2000K": 404726.86792184983
+  },
+  "PR05_table_vs_bound": [
+   {
+    "M_Msun": 12,
+    "PR05_T": 600000.0,
+    "enclosure_T": 367299.54529504926,
+    "ratio": 1.6335440859803516
+   },
+   {
+    "M_Msun": 1000.0,
+    "PR05_T": 65726.70690061993,
+    "enclosure_T": 40235.649263897794,
+    "ratio": 1.6335440859803516
+   },
+   {
+    "M_Msun": 100000.0,
+    "PR05_T": 6572.670690061994,
+    "enclosure_T": 4023.5649263897794,
+    "ratio": 1.6335440859803518
+   },
+   {
+    "M_Msun": 4000000.0,
+    "PR05_T": 1039.2304845413264,
+    "enclosure_T": 636.1814740479715,
+    "ratio": 1.6335440859803516
+   },
+   {
+    "M_Msun": 100000000.0,
+    "PR05_T": 207.84609690826528,
+    "enclosure_T": 127.23629480959428,
+    "ratio": 1.6335440859803518
+   },
+   {
+    "M_Msun": 1000000000.0,
+    "PR05_T": 65.72670690061993,
+    "enclosure_T": 40.23564926389779,
+    "ratio": 1.6335440859803518
+   }
+  ]
+ },
+ "D_host_mass": [
+  {
+   "M_Msun": 1.0,
+   "cls": "stellar",
+   "r_g_m": 1477.0038682455495,
+   "hidden_fraction_T300": 3.090586932286215e-15,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 3.815539422575574e-13,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 6.104863076120918e-12,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 1272362.948095943,
+   "R_enclosure_m": 64271387.86363808,
+   "R_over_rg": 43514.7051713429,
+   "enclosure_mass_Mearth": 8.691823064803959e-09,
+   "replacement_1Gyr_Mearth": 1.4486371774673265e-05,
+   "static_accel_m_s2": 32136.43245921121,
+   "tidal_m_s2_per_km": 1.000000000000003,
+   "latency_s": 0.42877254679727855,
+   "orbital_period_s": 280.9925892416286,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    1536392.9021536766,
+    41482608358.14927
+   ],
+   "natural_supply_fraction": [
+    0.001255310070350096,
+    1
+   ],
+   "natural_L_W": [
+    1.26e+19,
+    1.2599999999999999e+25
+   ],
+   "spin_reservoir_yr": 14933447051136.422,
+   "nearest_host_pc": 10.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 1.7782794100389228,
+   "cls": "stellar",
+   "r_g_m": 2626.525567448902,
+   "hidden_fraction_T300": 9.77329401277702e-15,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 1.2065795077502492e-12,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 1.9305272124003987e-11,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 954137.6069463198,
+   "R_enclosure_m": 77866564.05524331,
+   "R_over_rg": 29646.223520631374,
+   "enclosure_mass_Mearth": 1.2757851528819859e-08,
+   "replacement_1Gyr_Mearth": 2.1263085881366437e-05,
+   "static_accel_m_s2": 38934.595356855956,
+   "tidal_m_s2_per_km": 1.000000000000003,
+   "latency_s": 0.5194697997055236,
+   "orbital_period_s": 280.9925892416286,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    4858500.951721832,
+    131179525696.48944
+   ],
+   "natural_supply_fraction": [
+    0.003969638992052503,
+    1
+   ],
+   "natural_L_W": [
+    2.2406320566490427e+19,
+    2.2406320566490427e+25
+   ],
+   "spin_reservoir_yr": 26555841411942.367,
+   "nearest_host_pc": 10.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 3.1622776601683795,
+   "cls": "stellar",
+   "r_g_m": 4670.696336535182,
+   "hidden_fraction_T300": 3.090586932286216e-14,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 3.8155394225755754e-12,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 6.104863076120921e-11,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 715502.2663553718,
+   "R_enclosure_m": 94337496.03530195,
+   "R_over_rg": 20197.736962125746,
+   "enclosure_mass_Mearth": 1.8725965130432897e-08,
+   "replacement_1Gyr_Mearth": 3.1209941884054826e-05,
+   "static_accel_m_s2": 47171.08353927006,
+   "tidal_m_s2_per_km": 1.0000000000000029,
+   "latency_s": 0.629352030165495,
+   "orbital_period_s": 280.99258924162865,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    15363929.02153677,
+    414826083581.49274
+   ],
+   "natural_supply_fraction": [
+    0.012553100703500962,
+    1
+   ],
+   "natural_L_W": [
+    3.984469851812158e+19,
+    3.984469851812158e+25
+   ],
+   "spin_reservoir_yr": 47223705999116.07,
+   "nearest_host_pc": 10.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 5.62341325190349,
+   "cls": "stellar",
+   "r_g_m": 8305.80312580474,
+   "hidden_fraction_T300": 9.77329401277702e-14,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 1.2065795077502493e-11,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 1.9305272124003989e-10,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 536551.0063041418,
+   "R_enclosure_m": 114292485.6925331,
+   "R_over_rg": 13760.558005215113,
+   "enclosure_mass_Mearth": 2.748595790396581e-08,
+   "replacement_1Gyr_Mearth": 4.580992983994301e-05,
+   "static_accel_m_s2": 57150.39620058067,
+   "tidal_m_s2_per_km": 1.000000000000003,
+   "latency_s": 0.7624773915595509,
+   "orbital_period_s": 280.9925892416286,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    48585009.517218344,
+    1311795256964.895
+   ],
+   "natural_supply_fraction": [
+    0.03969638992052505,
+    1
+   ],
+   "natural_L_W": [
+    7.085500697398397e+19,
+    7.085500697398397e+25
+   ],
+   "spin_reservoir_yr": 83976944043959.66,
+   "nearest_host_pc": 10.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 10.0,
+   "cls": "stellar",
+   "r_g_m": 14770.038682455495,
+   "hidden_fraction_T300": 3.0905869322862156e-13,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 3.8155394225755746e-11,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 6.104863076120919e-10,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 402356.49263897794,
+   "R_enclosure_m": 138468507.58991608,
+   "R_over_rg": 9374.959034765094,
+   "enclosure_mass_Mearth": 4.0343868881332056e-08,
+   "replacement_1Gyr_Mearth": 6.723978146888676e-05,
+   "static_accel_m_s2": 69241.63999611784,
+   "tidal_m_s2_per_km": 1.000000000000003,
+   "latency_s": 0.9237624489533761,
+   "orbital_period_s": 280.9925892416286,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    153639290.21536767,
+    4148260835814.927
+   ],
+   "natural_supply_fraction": [
+    0.1255310070350096,
+    1
+   ],
+   "natural_L_W": [
+    1.26e+20,
+    1.26e+26
+   ],
+   "spin_reservoir_yr": 149334470511364.25,
+   "nearest_host_pc": 10.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 17.78279410038923,
+   "cls": "stellar",
+   "r_g_m": 26265.255674489028,
+   "hidden_fraction_T300": 9.773294012777023e-13,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 1.20657950775025e-10,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 1.9305272124004e-09,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 301724.80391728645,
+   "R_enclosure_m": 167758426.79420596,
+   "R_over_rg": 6387.085238128739,
+   "enclosure_mass_Mearth": 5.9216701197059986e-08,
+   "replacement_1Gyr_Mearth": 9.869450199509998e-05,
+   "static_accel_m_s2": 83892.34910992884,
+   "tidal_m_s2_per_km": 1.000000000000003,
+   "latency_s": 1.1191637569094948,
+   "orbital_period_s": 280.9925892416286,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    485850095.17218363,
+    13117952569648.959
+   ],
+   "natural_supply_fraction": [
+    0.39696389920525066,
+    1
+   ],
+   "natural_L_W": [
+    2.2406320566490425e+20,
+    2.2406320566490425e+26
+   ],
+   "spin_reservoir_yr": 265558414119423.62,
+   "nearest_host_pc": 10.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 31.622776601683793,
+   "cls": "stellar",
+   "r_g_m": 46706.96336535182,
+   "hidden_fraction_T300": 3.090586932286216e-12,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 3.815539422575575e-10,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 6.10486307612092e-09,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 226261.6832695438,
+   "R_enclosure_m": 203243974.0291998,
+   "R_over_rg": 4351.47051713429,
+   "enclosure_mass_Mearth": 8.691823064803959e-08,
+   "replacement_1Gyr_Mearth": 0.00014486371774673264,
+   "static_accel_m_s2": 101645.3485495708,
+   "tidal_m_s2_per_km": 1.000000000000003,
+   "latency_s": 1.3558978460305349,
+   "orbital_period_s": 280.9925892416286,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    1536392902.153677,
+    41482608358149.27
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    3.984469851812158e+20,
+    3.9844698518121576e+26
+   ],
+   "spin_reservoir_yr": 472237059991160.7,
+   "nearest_host_pc": 10.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 56.23413251903491,
+   "cls": "stellar",
+   "r_g_m": 83058.0312580474,
+   "hidden_fraction_T300": 9.773294012777022e-12,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 1.2065795077502495e-09,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 1.9305272124003993e-08,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 169672.32607764512,
+   "R_enclosure_m": 246235695.98596606,
+   "R_over_rg": 2964.6223520631374,
+   "enclosure_mass_Mearth": 1.2757851528819861e-07,
+   "replacement_1Gyr_Mearth": 0.0002126308588136644,
+   "static_accel_m_s2": 123159.39803272858,
+   "tidal_m_s2_per_km": 1.0000000000000033,
+   "latency_s": 1.6427077427409202,
+   "orbital_period_s": 280.9925892416286,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    4858500951.721835,
+    131179525696489.55
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    7.085500697398398e+20,
+    7.085500697398398e+26
+   ],
+   "spin_reservoir_yr": 839769440439596.6,
+   "nearest_host_pc": 10.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 100.0,
+   "cls": "stellar",
+   "r_g_m": 147700.38682455497,
+   "hidden_fraction_T300": 3.090586932286216e-11,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 3.815539422575575e-09,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 6.10486307612092e-08,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 127236.2948095943,
+   "R_enclosure_m": 298321356.2286584,
+   "R_over_rg": 2019.7736962125741,
+   "enclosure_mass_Mearth": 1.872596513043289e-07,
+   "replacement_1Gyr_Mearth": 0.0003120994188405482,
+   "static_accel_m_s2": 149234.5831984352,
+   "tidal_m_s2_per_km": 1.0000000000000033,
+   "latency_s": 1.9901858653739606,
+   "orbital_period_s": 280.9925892416286,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    15363929021.53677,
+    414826083581492.7
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    1.26e+21,
+    1.26e+27
+   ],
+   "spin_reservoir_yr": 1493344705113642.0,
+   "nearest_host_pc": 10.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 177.82794100389228,
+   "cls": "intermediate",
+   "r_g_m": 262652.5567448903,
+   "hidden_fraction_T300": 9.773294012777023e-11,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 1.2065795077502498e-08,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 1.9305272124003997e-07,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 95413.76069463196,
+   "R_enclosure_m": 361424574.23061156,
+   "R_over_rg": 1376.055800521511,
+   "enclosure_mass_Mearth": 2.748595790396581e-07,
+   "replacement_1Gyr_Mearth": 0.00045809929839943017,
+   "static_accel_m_s2": 180843.75672239639,
+   "tidal_m_s2_per_km": 1.000000000000003,
+   "latency_s": 2.411165221712226,
+   "orbital_period_s": 280.9925892416286,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    48585009517.218346,
+    13117952569648.951
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    2.2406320566490426e+21,
+    2.2406320566490425e+27
+   ],
+   "spin_reservoir_yr": 2655584141194236.5,
+   "nearest_host_pc": 3000.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 316.2277660168379,
+   "cls": "intermediate",
+   "r_g_m": 467069.6336535181,
+   "hidden_fraction_T300": 3.0905869322862146e-10,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 3.8155394225755734e-08,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 6.104863076120917e-07,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 71550.2266355372,
+   "R_enclosure_m": 437875868.1884473,
+   "R_over_rg": 937.4959034765096,
+   "enclosure_mass_Mearth": 4.034386888133205e-07,
+   "replacement_1Gyr_Mearth": 0.0006723978146888675,
+   "static_accel_m_s2": 219171.84323391574,
+   "tidal_m_s2_per_km": 1.000000000000003,
+   "latency_s": 2.921193355627694,
+   "orbital_period_s": 280.9925892416286,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    153639290215.36768,
+    41482608358149.26
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    3.984469851812158e+21,
+    3.984469851812158e+27
+   ],
+   "spin_reservoir_yr": 4722370599911606.0,
+   "nearest_host_pc": 3000.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 562.341325190349,
+   "cls": "intermediate",
+   "r_g_m": 830580.3125804741,
+   "hidden_fraction_T300": 9.773294012777022e-10,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 1.2065795077502498e-07,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 1.9305272124003997e-06,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 53655.100630414185,
+   "R_enclosure_m": 530498725.35630995,
+   "R_over_rg": 638.7085238128739,
+   "enclosure_mass_Mearth": 5.921670119705998e-07,
+   "replacement_1Gyr_Mearth": 0.0009869450199509998,
+   "static_accel_m_s2": 265665.630690831,
+   "tidal_m_s2_per_km": 1.0000000000000033,
+   "latency_s": 3.53910654654501,
+   "orbital_period_s": 280.9925892416286,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    485850095172.1834,
+    131179525696489.53
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    7.085500697398398e+21,
+    7.085500697398398e+27
+   ],
+   "spin_reservoir_yr": 8397694404395964.0,
+   "nearest_host_pc": 3000.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 1000.0,
+   "cls": "intermediate",
+   "r_g_m": 1477003.8682455495,
+   "hidden_fraction_T300": 3.0905869322862155e-09,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 3.815539422575575e-07,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 6.10486307612092e-06,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 40235.649263897794,
+   "R_enclosure_m": 642713878.6363807,
+   "R_over_rg": 435.14705171342894,
+   "enclosure_mass_Mearth": 8.691823064803954e-07,
+   "replacement_1Gyr_Mearth": 0.001448637177467326,
+   "static_accel_m_s2": 322097.9967398454,
+   "tidal_m_s2_per_km": 1.0000000000000036,
+   "latency_s": 4.287725467972784,
+   "orbital_period_s": 280.99258924162854,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    1536392902153.6765,
+    414826083581492.7
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    1.2599999999999998e+22,
+    1.2599999999999998e+28
+   ],
+   "spin_reservoir_yr": 1.4933447051136424e+16,
+   "nearest_host_pc": 3000.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 1778.2794100389228,
+   "cls": "intermediate",
+   "r_g_m": 2626525.5674489024,
+   "hidden_fraction_T300": 9.77329401277702e-09,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 1.2065795077502494e-06,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 1.930527212400399e-05,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 30172.480391728648,
+   "R_enclosure_m": 778665640.5524331,
+   "R_over_rg": 296.4622352063137,
+   "enclosure_mass_Mearth": 1.2757851528819858e-06,
+   "replacement_1Gyr_Mearth": 0.002126308588136643,
+   "static_accel_m_s2": 390652.7653086882,
+   "tidal_m_s2_per_km": 1.000000000000003,
+   "latency_s": 5.194697997055237,
+   "orbital_period_s": 280.9925892416286,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    4858500951721.835,
+    1311795256964895.2
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    2.240632056649043e+22,
+    2.2406320566490428e+28
+   ],
+   "spin_reservoir_yr": 2.6555841411942364e+16,
+   "nearest_host_pc": 3000.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 3162.2776601683795,
+   "cls": "intermediate",
+   "r_g_m": 4670696.336535182,
+   "hidden_fraction_T300": 3.090586932286216e-08,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 3.815539422575575e-06,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 6.10486307612092e-05,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 22626.16832695438,
+   "R_enclosure_m": 943374960.3530194,
+   "R_over_rg": 201.97736962125742,
+   "enclosure_mass_Mearth": 1.872596513043289e-06,
+   "replacement_1Gyr_Mearth": 0.003120994188405482,
+   "static_accel_m_s2": 474040.3163486359,
+   "tidal_m_s2_per_km": 1.0000000000000033,
+   "latency_s": 6.293520301654949,
+   "orbital_period_s": 280.9925892416286,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    15363929021536.77,
+    4148260835814928.0
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    3.984469851812158e+22,
+    3.984469851812158e+28
+   ],
+   "spin_reservoir_yr": 4.722370599911606e+16,
+   "nearest_host_pc": 3000.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 5623.413251903491,
+   "cls": "intermediate",
+   "r_g_m": 8305803.125804742,
+   "hidden_fraction_T300": 9.773294012777025e-08,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 1.20657950775025e-05,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 0.00019305272124004,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 16967.23260776451,
+   "R_enclosure_m": 1142924856.9253309,
+   "R_over_rg": 137.60558005215105,
+   "enclosure_mass_Mearth": 2.74859579039658e-06,
+   "replacement_1Gyr_Mearth": 0.0045809929839943,
+   "static_accel_m_s2": 575661.1550128837,
+   "tidal_m_s2_per_km": 1.0000000000000038,
+   "latency_s": 7.624773915595507,
+   "orbital_period_s": 280.99258924162854,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    48585009517218.36,
+    1.3117952569648958e+16
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    7.085500697398399e+22,
+    7.085500697398399e+28
+   ],
+   "spin_reservoir_yr": 8.397694404395966e+16,
+   "nearest_host_pc": 3000.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 10000.0,
+   "cls": "intermediate",
+   "r_g_m": 14770038.682455495,
+   "hidden_fraction_T300": 3.090586932286215e-07,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 3.815539422575575e-05,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 0.000610486307612092,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 12723.62948095943,
+   "R_enclosure_m": 1384685075.8991606,
+   "R_over_rg": 93.74959034765094,
+   "enclosure_mass_Mearth": 4.034386888133204e-06,
+   "replacement_1Gyr_Mearth": 0.006723978146888673,
+   "static_accel_m_s2": 699847.8587428007,
+   "tidal_m_s2_per_km": 1.0000000000000036,
+   "latency_s": 9.23762448953376,
+   "orbital_period_s": 280.9925892416286,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    153639290215367.7,
+    4.148260835814926e+16
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    1.26e+23,
+    1.26e+29
+   ],
+   "spin_reservoir_yr": 1.4933447051136422e+17,
+   "nearest_host_pc": 3000.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 17782.794100389227,
+   "cls": "intermediate",
+   "r_g_m": 26265255.674489025,
+   "hidden_fraction_T300": 9.77329401277702e-07,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 0.00012065795077502496,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 0.0019305272124003994,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 9541.376069463196,
+   "R_enclosure_m": 1677584267.9420593,
+   "R_over_rg": 63.870852381287385,
+   "enclosure_mass_Mearth": 5.921670119705996e-06,
+   "replacement_1Gyr_Mearth": 0.009869450199509995,
+   "static_accel_m_s2": 852241.4550125239,
+   "tidal_m_s2_per_km": 1.0000000000000036,
+   "latency_s": 11.191637569094945,
+   "orbital_period_s": 280.99258924162854,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    485850095172183.44,
+    1.3117952569648952e+17
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    2.2406320566490425e+23,
+    2.2406320566490422e+29
+   ],
+   "spin_reservoir_yr": 2.655584141194236e+17,
+   "nearest_host_pc": 3000.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 31622.776601683792,
+   "cls": "intermediate",
+   "r_g_m": 46706963.36535182,
+   "hidden_fraction_T300": 3.0905869322862155e-06,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 0.00038155394225755754,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 0.006104863076120921,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 7155.022663553719,
+   "R_enclosure_m": 2032439740.2919977,
+   "R_over_rg": 43.51470517134289,
+   "enclosure_mass_Mearth": 8.691823064803955e-06,
+   "replacement_1Gyr_Mearth": 0.014486371774673257,
+   "static_accel_m_s2": 1040410.4989812976,
+   "tidal_m_s2_per_km": 1.0000000000000038,
+   "latency_s": 13.558978460305347,
+   "orbital_period_s": 280.99258924162854,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    1536392902153677.2,
+    4.1482608358149286e+17
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    3.984469851812158e+23,
+    3.984469851812158e+29
+   ],
+   "spin_reservoir_yr": 4.7223705999116064e+17,
+   "nearest_host_pc": 3000.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 56234.13251903491,
+   "cls": "intermediate",
+   "r_g_m": 83058031.2580474,
+   "hidden_fraction_T300": 9.773294012777021e-06,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 0.0012065795077502496,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 0.019305272124003993,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 5365.510063041418,
+   "R_enclosure_m": 2462356959.85966,
+   "R_over_rg": 29.646223520631366,
+   "enclosure_mass_Mearth": 1.2757851528819857e-05,
+   "replacement_1Gyr_Mearth": 0.02126308588136643,
+   "static_accel_m_s2": 1274934.2775419594,
+   "tidal_m_s2_per_km": 1.0000000000000038,
+   "latency_s": 16.4270774274092,
+   "orbital_period_s": 280.99258924162854,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    4858500951721836.0,
+    1.3117952569648957e+18
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    7.085500697398398e+23,
+    7.085500697398399e+29
+   ],
+   "spin_reservoir_yr": 8.397694404395965e+17,
+   "nearest_host_pc": 3000.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 100000.0,
+   "cls": "intermediate",
+   "r_g_m": 147700386.82455495,
+   "hidden_fraction_T300": 3.090586932286215e-05,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 0.0038155394225755745,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 0.06104863076120919,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 4023.5649263897794,
+   "R_enclosure_m": 2983213562.2865834,
+   "R_over_rg": 20.19773696212574,
+   "enclosure_mass_Mearth": 1.8725965130432887e-05,
+   "replacement_1Gyr_Mearth": 0.031209941884054813,
+   "static_accel_m_s2": 1571437.1408623627,
+   "tidal_m_s2_per_km": 1.0000000000000036,
+   "latency_s": 19.901858653739605,
+   "orbital_period_s": 280.99258924162854,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    1.536392902153677e+16,
+    4.1482608358149274e+18
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    1.2599999999999998e+24,
+    1.2599999999999998e+30
+   ],
+   "spin_reservoir_yr": 1.493344705113642e+18,
+   "nearest_host_pc": 3000.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 177827.94100389228,
+   "cls": "supermassive",
+   "r_g_m": 262652556.74489024,
+   "hidden_fraction_T300": 9.773294012777021e-05,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 0.012065795077502495,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 0.19305272124003992,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 3017.2480391728645,
+   "R_enclosure_m": 3614245742.306115,
+   "R_over_rg": 13.76055800521511,
+   "enclosure_mass_Mearth": 2.7485957903965802e-05,
+   "replacement_1Gyr_Mearth": 0.04580992983994301,
+   "static_accel_m_s2": 1954752.3367162533,
+   "tidal_m_s2_per_km": 1.0000000000000036,
+   "latency_s": 24.111652217122256,
+   "orbital_period_s": 280.9925892416286,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    13117952569648.951,
+    4.8585009517218336e+17
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    2.2406320566490428e+27,
+    2.2406320566490428e+35
+   ],
+   "spin_reservoir_yr": 2.6555841411942364e+18,
+   "nearest_host_pc": 8200.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 316227.7660168379,
+   "cls": "supermassive",
+   "r_g_m": 467069633.6535181,
+   "hidden_fraction_T300": 0.00030905869322862145,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 0.03815539422575573,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 0.6104863076120917,
+   "L_host_max_W_T2000": 0.0,
+   "eddington_ratio_max_T2000": 0.0,
+   "T_required_K": 2262.616832695438,
+   "R_enclosure_m": 4670696336.535181,
+   "R_over_rg": 10.0,
+   "enclosure_mass_Mearth": 4.590275863757217e-05,
+   "replacement_1Gyr_Mearth": 0.07650459772928694,
+   "static_accel_m_s2": 2151368.3720619674,
+   "tidal_m_s2_per_km": 0.8239638080419034,
+   "latency_s": 31.159531948833624,
+   "orbital_period_s": 309.5571204665812,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    41482608358149.26,
+    1.5363929021536763e+18
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    3.984469851812158e+27,
+    3.984469851812157e+35
+   ],
+   "spin_reservoir_yr": 4.722370599911605e+18,
+   "nearest_host_pc": 8200.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 562341.3251903491,
+   "cls": "supermassive",
+   "r_g_m": 830580312.580474,
+   "hidden_fraction_T300": 0.0009773294012777021,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 0.12065795077502495,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 1.0,
+   "L_host_max_W_T2000": 1.0235799336404391e+26,
+   "eddington_ratio_max_T2000": 1.4446120004141269e-11,
+   "T_required_K": 1696.723260776451,
+   "R_enclosure_m": 8305803125.80474,
+   "R_over_rg": 10.0,
+   "enclosure_mass_Mearth": 0.0001451572681796956,
+   "replacement_1Gyr_Mearth": 0.2419287802994927,
+   "static_accel_m_s2": 1209803.341317931,
+   "tidal_m_s2_per_km": 0.26056023429581776,
+   "latency_s": 55.410354091060825,
+   "orbital_period_s": 550.4790535566598,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    131179525696489.53,
+    4.858500951721836e+18
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    7.085500697398399e+27,
+    7.085500697398399e+35
+   ],
+   "spin_reservoir_yr": 8.397694404395965e+18,
+   "nearest_host_pc": 8200.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 1000000.0,
+   "cls": "supermassive",
+   "r_g_m": 1477003868.2455494,
+   "hidden_fraction_T300": 0.0030905869322862154,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 0.38155394225755745,
+   "L_host_max_W_T1000": 0.0,
+   "eddington_ratio_max_T1000": 0.0,
+   "hidden_fraction_T2000": 1.0,
+   "L_host_max_W_T2000": 5.615349383733011e+26,
+   "eddington_ratio_max_T2000": 4.4566264950261995e-11,
+   "T_required_K": 1272.362948095943,
+   "R_enclosure_m": 14770038682.455494,
+   "R_over_rg": 10.0,
+   "enclosure_mass_Mearth": 0.0004590275863757218,
+   "replacement_1Gyr_Mearth": 0.7650459772928697,
+   "static_accel_m_s2": 680322.4141764373,
+   "tidal_m_s2_per_km": 0.08239638080419033,
+   "latency_s": 98.53509178309945,
+   "orbital_period_s": 978.9055665975217,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    414826083581492.7,
+    1.536392902153677e+19
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    1.26e+28,
+    1.2600000000000001e+36
+   ],
+   "spin_reservoir_yr": 1.4933447051136424e+19,
+   "nearest_host_pc": 8200.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 1778279.410038923,
+   "cls": "supermassive",
+   "r_g_m": 2626525567.4489026,
+   "hidden_fraction_T300": 0.00977329401277702,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 1.0,
+   "L_host_max_W_T1000": 2.2723745852527464e+25,
+   "eddington_ratio_max_T1000": 1.0141667742856343e-12,
+   "hidden_fraction_T2000": 1.0,
+   "L_host_max_W_T2000": 2.0135799336404396e+27,
+   "eddington_ratio_max_T2000": 8.986660383016348e-11,
+   "T_required_K": 954.1376069463197,
+   "R_enclosure_m": 26265255674.489025,
+   "R_over_rg": 10.0,
+   "enclosure_mass_Mearth": 0.0014515726817969563,
+   "replacement_1Gyr_Mearth": 2.4192878029949276,
+   "static_accel_m_s2": 382573.4079446754,
+   "tidal_m_s2_per_km": 0.026056023429581777,
+   "latency_s": 175.2229248841812,
+   "orbital_period_s": 1740.767613452858,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    1311795256964895.5,
+    4.858500951721836e+19
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    2.240632056649043e+28,
+    2.240632056649043e+36
+   ],
+   "spin_reservoir_yr": 2.6555841411942367e+19,
+   "nearest_host_pc": 8200.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 3162277.660168379,
+   "cls": "supermassive",
+   "r_g_m": 4670696336.535181,
+   "hidden_fraction_T300": 0.030905869322862146,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 1.0,
+   "L_host_max_W_T1000": 3.097093364833131e+26,
+   "eddington_ratio_max_T1000": 7.772912031005974e-12,
+   "hidden_fraction_T2000": 1.0,
+   "L_host_max_W_T2000": 6.60534938373301e+27,
+   "eddington_ratio_max_T2000": 1.6577737137925294e-10,
+   "T_required_K": 715.502266355372,
+   "R_enclosure_m": 46706963365.35181,
+   "R_over_rg": 10.0,
+   "enclosure_mass_Mearth": 0.004590275863757217,
+   "replacement_1Gyr_Mearth": 7.650459772928696,
+   "static_accel_m_s2": 215136.83720619683,
+   "tidal_m_s2_per_km": 0.008239638080419037,
+   "latency_s": 311.5953194883362,
+   "orbital_period_s": 3095.571204665812,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    4148260835814925.0,
+    1.5363929021536764e+20
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    3.984469851812158e+28,
+    3.984469851812158e+36
+   ],
+   "spin_reservoir_yr": 4.722370599911606e+19,
+   "nearest_host_pc": 8200.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 5623413.251903491,
+   "cls": "supermassive",
+   "r_g_m": 8305803125.804742,
+   "hidden_fraction_T300": 0.09773294012777024,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 1.0,
+   "L_host_max_W_T1000": 1.217237458525275e+27,
+   "eddington_ratio_max_T1000": 1.7179272298600028e-11,
+   "hidden_fraction_T2000": 1.0,
+   "L_host_max_W_T2000": 2.11257993364044e+28,
+   "eddington_ratio_max_T2000": 2.9815534905191965e-10,
+   "T_required_K": 536.5510063041418,
+   "R_enclosure_m": 83058031258.04742,
+   "R_over_rg": 10.0,
+   "enclosure_mass_Mearth": 0.014515726817969568,
+   "replacement_1Gyr_Mearth": 24.192878029949284,
+   "static_accel_m_s2": 120980.33413179303,
+   "tidal_m_s2_per_km": 0.0026056023429581756,
+   "latency_s": 554.1035409106084,
+   "orbital_period_s": 5504.790535566601,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    1.3117952569648958e+16,
+    4.8585009517218365e+20
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    7.085500697398399e+28,
+    7.0855006973984e+36
+   ],
+   "spin_reservoir_yr": 8.397694404395966e+19,
+   "nearest_host_pc": 8200.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 10000000.0,
+   "cls": "supermassive",
+   "r_g_m": 14770038682.455494,
+   "hidden_fraction_T300": 0.3090586932286215,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 1.0,
+   "L_host_max_W_T1000": 4.087093364833132e+27,
+   "eddington_ratio_max_T1000": 3.2437248927247076e-11,
+   "hidden_fraction_T2000": 1.0,
+   "L_host_max_W_T2000": 6.7043493837330105e+28,
+   "eddington_ratio_max_T2000": 5.320912209311914e-10,
+   "T_required_K": 402.35649263897795,
+   "R_enclosure_m": 147700386824.55493,
+   "R_over_rg": 10.0,
+   "enclosure_mass_Mearth": 0.04590275863757218,
+   "replacement_1Gyr_Mearth": 76.50459772928697,
+   "static_accel_m_s2": 68032.24141764375,
+   "tidal_m_s2_per_km": 0.0008239638080419035,
+   "latency_s": 985.3509178309945,
+   "orbital_period_s": 9789.055665975215,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    4.148260835814926e+16,
+    1.5363929021536765e+21
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    1.26e+29,
+    1.26e+37
+   ],
+   "spin_reservoir_yr": 1.4933447051136424e+20,
+   "nearest_host_pc": 8200.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 17782794.100389227,
+   "cls": "supermassive",
+   "r_g_m": 26265255674.48902,
+   "hidden_fraction_T300": 0.977329401277702,
+   "L_host_max_W_T300": 0.0,
+   "eddington_ratio_max_T300": 0.0,
+   "hidden_fraction_T1000": 1.0,
+   "L_host_max_W_T1000": 1.3162374585252744e+28,
+   "eddington_ratio_max_T1000": 5.874402513430793e-11,
+   "hidden_fraction_T2000": 1.0,
+   "L_host_max_W_T2000": 2.122479933640439e+29,
+   "eddington_ratio_max_T2000": 9.472683956930863e-10,
+   "T_required_K": 301.72480391728647,
+   "R_enclosure_m": 262652556744.8902,
+   "R_over_rg": 10.0,
+   "enclosure_mass_Mearth": 0.14515726817969557,
+   "replacement_1Gyr_Mearth": 241.92878029949264,
+   "static_accel_m_s2": 38257.34079446755,
+   "tidal_m_s2_per_km": 0.0002605602342958179,
+   "latency_s": 1752.2292488418118,
+   "orbital_period_s": 17407.67613452858,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    1.3117952569648949e+17,
+    4.858500951721833e+21
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    2.240632056649043e+29,
+    2.240632056649043e+37
+   ],
+   "spin_reservoir_yr": 2.6555841411942364e+20,
+   "nearest_host_pc": 8200.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 31622776.60168379,
+   "cls": "supermassive",
+   "r_g_m": 46706963365.351814,
+   "hidden_fraction_T300": 1.0,
+   "L_host_max_W_T300": 2.2996456255148362e+26,
+   "eddington_ratio_max_T300": 5.771522212594846e-13,
+   "hidden_fraction_T1000": 1.0,
+   "L_host_max_W_T1000": 4.186093364833132e+28,
+   "eddington_ratio_max_T1000": 1.0506023437294362e-10,
+   "hidden_fraction_T2000": 1.0,
+   "L_host_max_W_T2000": 6.714249383733012e+29,
+   "eddington_ratio_max_T2000": 1.6851048278554138e-09,
+   "T_required_K": 226.2616832695438,
+   "R_enclosure_m": 467069633653.5181,
+   "R_over_rg": 10.0,
+   "enclosure_mass_Mearth": 0.4590275863757218,
+   "replacement_1Gyr_Mearth": 765.0459772928696,
+   "static_accel_m_s2": 21513.683720619676,
+   "tidal_m_s2_per_km": 8.239638080419033e-05,
+   "latency_s": 3115.9531948833624,
+   "orbital_period_s": 30955.712046658122,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    4.1482608358149274e+17,
+    1.5363929021536765e+22
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    3.984469851812158e+29,
+    3.9844698518121576e+37
+   ],
+   "spin_reservoir_yr": 4.722370599911607e+20,
+   "nearest_host_pc": 8200.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 56234132.51903491,
+   "cls": "supermassive",
+   "r_g_m": 83058031258.04741,
+   "hidden_fraction_T300": 1.0,
+   "L_host_max_W_T300": 9.650623414054726e+26,
+   "eddington_ratio_max_T300": 1.3620241993057976e-12,
+   "hidden_fraction_T1000": 1.0,
+   "L_host_max_W_T1000": 1.326137458525275e+29,
+   "eddington_ratio_max_T1000": 1.8716213788705098e-10,
+   "hidden_fraction_T2000": 1.0,
+   "L_host_max_W_T2000": 2.12346993364044e+30,
+   "eddington_ratio_max_T2000": 2.9969229054202475e-09,
+   "T_required_K": 169.6723260776451,
+   "R_enclosure_m": 830580312580.4741,
+   "R_over_rg": 10.0,
+   "enclosure_mass_Mearth": 1.4515726817969565,
+   "replacement_1Gyr_Mearth": 2419.287802994928,
+   "static_accel_m_s2": 12098.033413179308,
+   "tidal_m_s2_per_km": 2.6056023429581767e-05,
+   "latency_s": 5541.0354091060835,
+   "orbital_period_s": 55047.90535566599,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    1.3117952569648955e+18,
+    4.858500951721835e+22
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    7.0855006973984e+29,
+    7.085500697398399e+37
+   ],
+   "spin_reservoir_yr": 8.397694404395967e+20,
+   "nearest_host_pc": 8200.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 100000000.0,
+   "cls": "supermassive",
+   "r_g_m": 147700386824.55496,
+   "hidden_fraction_T300": 1.0,
+   "L_host_max_W_T300": 3.2896456255148374e+27,
+   "eddington_ratio_max_T300": 2.6108298615197122e-12,
+   "hidden_fraction_T1000": 1.0,
+   "L_host_max_W_T1000": 4.195993364833133e+29,
+   "eddington_ratio_max_T1000": 3.33015346415328e-10,
+   "hidden_fraction_T2000": 1.0,
+   "L_host_max_W_T2000": 6.715239383733013e+30,
+   "eddington_ratio_max_T2000": 5.329555066454772e-09,
+   "T_required_K": 127.23629480959428,
+   "R_enclosure_m": 1477003868245.5496,
+   "R_over_rg": 10.0,
+   "enclosure_mass_Mearth": 4.590275863757219,
+   "replacement_1Gyr_Mearth": 7650.459772928698,
+   "static_accel_m_s2": 6803.224141764374,
+   "tidal_m_s2_per_km": 8.239638080419031e-06,
+   "latency_s": 9853.509178309947,
+   "orbital_period_s": 97890.55665975217,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    4.148260835814928e+18,
+    1.536392902153677e+23
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    1.2600000000000001e+30,
+    1.2600000000000002e+38
+   ],
+   "spin_reservoir_yr": 1.493344705113642e+21,
+   "nearest_host_pc": 8200.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 177827941.00389227,
+   "cls": "supermassive",
+   "r_g_m": 262652556744.89026,
+   "hidden_fraction_T300": 1.0,
+   "L_host_max_W_T300": 1.0640623414054725e+28,
+   "eddington_ratio_max_T300": 4.748938310723009e-12,
+   "hidden_fraction_T1000": 1.0,
+   "L_host_max_W_T1000": 1.3271274585252747e+30,
+   "eddington_ratio_max_T1000": 5.923004870822246e-10,
+   "hidden_fraction_T2000": 1.0,
+   "L_host_max_W_T2000": 2.1235689336404394e+31,
+   "eddington_ratio_max_T2000": 9.47754419267001e-09,
+   "T_required_K": 95.41376069463197,
+   "R_enclosure_m": 2626525567448.9023,
+   "R_over_rg": 9.999999999999998,
+   "enclosure_mass_Mearth": 14.51572681796956,
+   "replacement_1Gyr_Mearth": 24192.87802994927,
+   "static_accel_m_s2": 3825.734079446754,
+   "tidal_m_s2_per_km": 2.6056023429581784e-06,
+   "latency_s": 17522.29248841812,
+   "orbital_period_s": 174076.7613452858,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    1.3117952569648951e+19,
+    4.858500951721834e+23
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    2.2406320566490427e+30,
+    2.2406320566490427e+38
+   ],
+   "spin_reservoir_yr": 2.6555841411942365e+21,
+   "nearest_host_pc": 8200.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 316227766.01683795,
+   "cls": "supermassive",
+   "r_g_m": 467069633653.5181,
+   "hidden_fraction_T300": 1.0,
+   "L_host_max_W_T300": 3.3886456255148364e+28,
+   "eddington_ratio_max_T300": 8.50463361888323e-12,
+   "hidden_fraction_T1000": 1.0,
+   "L_host_max_W_T1000": 4.1969833648331316e+30,
+   "eddington_ratio_max_T1000": 1.0533354551357243e-09,
+   "hidden_fraction_T2000": 1.0,
+   "L_host_max_W_T2000": 6.7153383837330105e+31,
+   "eddington_ratio_max_T2000": 1.685378138996042e-08,
+   "T_required_K": 71.5502266355372,
+   "R_enclosure_m": 4670696336535.182,
+   "R_over_rg": 10.0,
+   "enclosure_mass_Mearth": 45.90275863757219,
+   "replacement_1Gyr_Mearth": 76504.597729287,
+   "static_accel_m_s2": 2151.368372061967,
+   "tidal_m_s2_per_km": 8.239638080419031e-07,
+   "latency_s": 31159.531948833628,
+   "orbital_period_s": 309557.1204665813,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    4.1482608358149276e+19,
+    1.5363929021536768e+24
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    3.9844698518121584e+30,
+    3.984469851812158e+38
+   ],
+   "spin_reservoir_yr": 4.722370599911608e+21,
+   "nearest_host_pc": 8200.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 562341325.1903491,
+   "cls": "supermassive",
+   "r_g_m": 830580312580.474,
+   "hidden_fraction_T300": 1.0,
+   "L_host_max_W_T300": 1.0739623414054723e+29,
+   "eddington_ratio_max_T300": 1.5157183483163044e-11,
+   "hidden_fraction_T1000": 1.0,
+   "L_host_max_W_T1000": 1.3272264585252744e+31,
+   "eddington_ratio_max_T1000": 1.873158320360614e-09,
+   "hidden_fraction_T2000": 1.0,
+   "L_host_max_W_T2000": 2.123578833640439e+32,
+   "eddington_ratio_max_T2000": 2.997076599569257e-08,
+   "T_required_K": 53.65510063041419,
+   "R_enclosure_m": 8305803125804.74,
+   "R_over_rg": 10.0,
+   "enclosure_mass_Mearth": 145.15726817969562,
+   "replacement_1Gyr_Mearth": 241928.7802994927,
+   "static_accel_m_s2": 1209.8033413179307,
+   "tidal_m_s2_per_km": 2.6056023429581773e-07,
+   "latency_s": 55410.35409106083,
+   "orbital_period_s": 550479.0535566598,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    1.3117952569648955e+20,
+    4.858500951721835e+24
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    7.085500697398399e+30,
+    7.085500697398399e+38
+   ],
+   "spin_reservoir_yr": 8.397694404395966e+21,
+   "nearest_host_pc": 8200.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 1000000000.0,
+   "cls": "supermassive",
+   "r_g_m": 1477003868245.5496,
+   "hidden_fraction_T300": 1.0,
+   "L_host_max_W_T300": 3.3985456255148374e+29,
+   "eddington_ratio_max_T300": 2.6972584329482837e-11,
+   "hidden_fraction_T1000": 1.0,
+   "L_host_max_W_T1000": 4.197082364833132e+31,
+   "eddington_ratio_max_T1000": 3.3310177498675655e-09,
+   "hidden_fraction_T2000": 1.0,
+   "L_host_max_W_T2000": 6.715348283733013e+32,
+   "eddington_ratio_max_T2000": 5.3296414950262006e-08,
+   "T_required_K": 40.23564926389779,
+   "R_enclosure_m": 14770038682455.496,
+   "R_over_rg": 10.0,
+   "enclosure_mass_Mearth": 459.0275863757219,
+   "replacement_1Gyr_Mearth": 765045.9772928698,
+   "static_accel_m_s2": 680.3224141764374,
+   "tidal_m_s2_per_km": 8.23963808041903e-08,
+   "latency_s": 98535.09178309947,
+   "orbital_period_s": 978905.5665975219,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    4.148260835814927e+20,
+    1.536392902153677e+25
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    1.26e+31,
+    1.26e+39
+   ],
+   "spin_reservoir_yr": 1.493344705113642e+22,
+   "nearest_host_pc": 8200.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 1778279410.0389228,
+   "cls": "ultramassive",
+   "r_g_m": 2626525567448.903,
+   "hidden_fraction_T300": 1.0,
+   "L_host_max_W_T300": 1.0749523414054726e+30,
+   "eddington_ratio_max_T300": 4.7975406681144605e-11,
+   "hidden_fraction_T1000": 1.0,
+   "L_host_max_W_T1000": 1.327236358525275e+32,
+   "eddington_ratio_max_T1000": 5.923490894396162e-09,
+   "hidden_fraction_T2000": 1.0,
+   "L_host_max_W_T2000": 2.1235798236404397e+33,
+   "eddington_ratio_max_T2000": 9.477592795027402e-08,
+   "T_required_K": 30.172480391728644,
+   "R_enclosure_m": 26265255674489.027,
+   "R_over_rg": 10.0,
+   "enclosure_mass_Mearth": 1451.5726817969564,
+   "replacement_1Gyr_Mearth": 2419287.8029949274,
+   "static_accel_m_s2": 382.5734079446753,
+   "tidal_m_s2_per_km": 2.605602342958177e-08,
+   "latency_s": 175222.92488418124,
+   "orbital_period_s": 1740767.6134528583,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    1.3117952569648957e+20,
+    1.0494362055719164e+23
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    2.2406320566490424e+33,
+    2.2406320566490427e+38
+   ],
+   "spin_reservoir_yr": 2.655584141194236e+22,
+   "nearest_host_pc": 16000000.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 3162277660.1683793,
+   "cls": "ultramassive",
+   "r_g_m": 4670696336535.181,
+   "hidden_fraction_T300": 1.0,
+   "L_host_max_W_T300": 3.399535625514835e+30,
+   "eddington_ratio_max_T300": 8.53196473294611e-11,
+   "hidden_fraction_T1000": 1.0,
+   "L_host_max_W_T1000": 4.19709226483313e+32,
+   "eddington_ratio_max_T1000": 1.0533627862497868e-08,
+   "hidden_fraction_T2000": 1.0,
+   "L_host_max_W_T2000": 6.715349273733009e+33,
+   "eddington_ratio_max_T2000": 1.6853808721074478e-07,
+   "T_required_K": 22.62616832695438,
+   "R_enclosure_m": 46706963365351.805,
+   "R_over_rg": 10.0,
+   "enclosure_mass_Mearth": 4590.275863757216,
+   "replacement_1Gyr_Mearth": 7650459.772928693,
+   "static_accel_m_s2": 215.13683720619682,
+   "tidal_m_s2_per_km": 8.239638080419035e-09,
+   "latency_s": 311595.3194883362,
+   "orbital_period_s": 3095571.2046658117,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    4.148260835814926e+20,
+    3.3186086686519404e+23
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    3.984469851812158e+33,
+    3.984469851812158e+38
+   ],
+   "spin_reservoir_yr": 4.722370599911607e+22,
+   "nearest_host_pc": 16000000.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 5623413251.903491,
+   "cls": "ultramassive",
+   "r_g_m": 8305803125804.741,
+   "hidden_fraction_T300": 1.0,
+   "L_host_max_W_T300": 1.0750513414054725e+31,
+   "eddington_ratio_max_T300": 1.5172552898064097e-10,
+   "hidden_fraction_T1000": 1.0,
+   "L_host_max_W_T1000": 1.3272373485252747e+33,
+   "eddington_ratio_max_T1000": 1.8731736897755157e-08,
+   "hidden_fraction_T2000": 1.0,
+   "L_host_max_W_T2000": 2.1235799226404395e+34,
+   "eddington_ratio_max_T2000": 2.9970781365107477e-07,
+   "T_required_K": 16.967232607764508,
+   "R_enclosure_m": 83058031258047.4,
+   "R_over_rg": 10.0,
+   "enclosure_mass_Mearth": 14515.726817969564,
+   "replacement_1Gyr_Mearth": 24192878.029949274,
+   "static_accel_m_s2": 120.98033413179307,
+   "tidal_m_s2_per_km": 2.6056023429581776e-09,
+   "latency_s": 554103.5409106083,
+   "orbital_period_s": 5504790.535566598,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    1.3117952569648955e+21,
+    1.0494362055719165e+24
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    7.085500697398398e+33,
+    7.085500697398399e+38
+   ],
+   "spin_reservoir_yr": 8.397694404395966e+22,
+   "nearest_host_pc": 16000000.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 10000000000.0,
+   "cls": "ultramassive",
+   "r_g_m": 14770038682455.496,
+   "hidden_fraction_T300": 1.0,
+   "L_host_max_W_T300": 3.3996346255148373e+31,
+   "eddington_ratio_max_T300": 2.6981227186625693e-10,
+   "hidden_fraction_T1000": 1.0,
+   "L_host_max_W_T1000": 4.197093254833133e+33,
+   "eddington_ratio_max_T1000": 3.3310263927247086e-08,
+   "hidden_fraction_T2000": 1.0,
+   "L_host_max_W_T2000": 6.715349372733012e+34,
+   "eddington_ratio_max_T2000": 5.329642359311914e-07,
+   "T_required_K": 12.72362948095943,
+   "R_enclosure_m": 147700386824554.97,
+   "R_over_rg": 10.0,
+   "enclosure_mass_Mearth": 45902.758637572195,
+   "replacement_1Gyr_Mearth": 76504597.729287,
+   "static_accel_m_s2": 68.03224141764373,
+   "tidal_m_s2_per_km": 8.239638080419028e-10,
+   "latency_s": 985350.9178309947,
+   "orbital_period_s": 9789055.665975219,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    4.148260835814928e+21,
+    3.318608668651942e+24
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    1.26e+34,
+    1.26e+39
+   ],
+   "spin_reservoir_yr": 1.4933447051136419e+23,
+   "nearest_host_pc": 16000000.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 17782794100.38923,
+   "cls": "ultramassive",
+   "r_g_m": 26265255674489.023,
+   "hidden_fraction_T300": 1.0,
+   "L_host_max_W_T300": 1.0750612414054723e+32,
+   "eddington_ratio_max_T300": 4.798026691688373e-10,
+   "hidden_fraction_T1000": 1.0,
+   "L_host_max_W_T1000": 1.3272374475252742e+34,
+   "eddington_ratio_max_T1000": 5.923495754631897e-08,
+   "hidden_fraction_T2000": 1.0,
+   "L_host_max_W_T2000": 2.123579932540439e+35,
+   "eddington_ratio_max_T2000": 9.477593281050971e-07,
+   "T_required_K": 9.541376069463197,
+   "R_enclosure_m": 262652556744890.25,
+   "R_over_rg": 10.0,
+   "enclosure_mass_Mearth": 145157.26817969562,
+   "replacement_1Gyr_Mearth": 241928780.29949272,
+   "static_accel_m_s2": 38.25734079446753,
+   "tidal_m_s2_per_km": 2.6056023429581777e-10,
+   "latency_s": 1752229.2488418121,
+   "orbital_period_s": 17407676.13452858,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    1.3117952569648953e+22,
+    1.049436205571916e+25
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    2.2406320566490428e+34,
+    2.2406320566490432e+39
+   ],
+   "spin_reservoir_yr": 2.6555841411942364e+23,
+   "nearest_host_pc": 16000000.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 31622776601.683792,
+   "cls": "ultramassive",
+   "r_g_m": 46706963365351.805,
+   "hidden_fraction_T300": 1.0,
+   "L_host_max_W_T300": 3.399644525514835e+32,
+   "eddington_ratio_max_T300": 8.53223804408674e-10,
+   "hidden_fraction_T1000": 1.0,
+   "L_host_max_W_T1000": 4.19709335383313e+34,
+   "eddington_ratio_max_T1000": 1.0533630595609276e-07,
+   "hidden_fraction_T2000": 1.0,
+   "L_host_max_W_T2000": 6.715349382633009e+35,
+   "eddington_ratio_max_T2000": 1.6853808994385622e-06,
+   "T_required_K": 7.15502266355372,
+   "R_enclosure_m": 467069633653518.06,
+   "R_over_rg": 10.0,
+   "enclosure_mass_Mearth": 459027.5863757217,
+   "replacement_1Gyr_Mearth": 765045977.2928696,
+   "static_accel_m_s2": 21.513683720619678,
+   "tidal_m_s2_per_km": 8.239638080419035e-11,
+   "latency_s": 3115953.194883362,
+   "orbital_period_s": 30955712.046658117,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    4.148260835814926e+22,
+    3.3186086686519406e+25
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    3.984469851812158e+34,
+    3.9844698518121577e+39
+   ],
+   "spin_reservoir_yr": 4.722370599911606e+23,
+   "nearest_host_pc": 16000000.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 56234132519.034904,
+   "cls": "ultramassive",
+   "r_g_m": 83058031258047.39,
+   "hidden_fraction_T300": 1.0,
+   "L_host_max_W_T300": 1.075062231405472e+33,
+   "eddington_ratio_max_T300": 1.51727065922131e-09,
+   "hidden_fraction_T1000": 1.0,
+   "L_host_max_W_T1000": 1.3272374574252741e+35,
+   "eddington_ratio_max_T1000": 1.8731738434696637e-07,
+   "hidden_fraction_T2000": 1.0,
+   "L_host_max_W_T2000": 2.1235799335304388e+36,
+   "eddington_ratio_max_T2000": 2.9970781518801614e-06,
+   "T_required_K": 5.365510063041419,
+   "R_enclosure_m": 830580312580473.9,
+   "R_over_rg": 10.0,
+   "enclosure_mass_Mearth": 1451572.6817969556,
+   "replacement_1Gyr_Mearth": 2419287802.994926,
+   "static_accel_m_s2": 12.098033413179312,
+   "tidal_m_s2_per_km": 2.6056023429581792e-11,
+   "latency_s": 5541035.409106081,
+   "orbital_period_s": 55047905.355665974,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    1.311795256964895e+23,
+    1.049436205571916e+26
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    7.085500697398398e+34,
+    7.085500697398398e+39
+   ],
+   "spin_reservoir_yr": 8.397694404395965e+23,
+   "nearest_host_pc": 16000000.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  },
+  {
+   "M_Msun": 100000000000.0,
+   "cls": "ultramassive",
+   "r_g_m": 147700386824554.94,
+   "hidden_fraction_T300": 1.0,
+   "L_host_max_W_T300": 3.399645515514836e+33,
+   "eddington_ratio_max_T300": 2.6981313615197114e-09,
+   "hidden_fraction_T1000": 1.0,
+   "L_host_max_W_T1000": 4.197093363733131e+35,
+   "eddington_ratio_max_T1000": 3.331026479153279e-07,
+   "hidden_fraction_T2000": 1.0,
+   "L_host_max_W_T2000": 6.71534938362301e+36,
+   "eddington_ratio_max_T2000": 5.3296423679547694e-06,
+   "T_required_K": 4.0235649263897795,
+   "R_enclosure_m": 1477003868245549.5,
+   "R_over_rg": 10.0,
+   "enclosure_mass_Mearth": 4590275.863757218,
+   "replacement_1Gyr_Mearth": 7650459772.928698,
+   "static_accel_m_s2": 6.803224141764374,
+   "tidal_m_s2_per_km": 8.239638080419032e-12,
+   "latency_s": 9853509.178309945,
+   "orbital_period_s": 97890556.65975218,
+   "mdot_jet_kg_s": 1223915061.6589804,
+   "bondi_kg_s": [
+    4.1482608358149274e+23,
+    3.318608668651942e+26
+   ],
+   "natural_supply_fraction": [
+    1,
+    1
+   ],
+   "natural_L_W": [
+    1.2599999999999998e+35,
+    1.26e+40
+   ],
+   "spin_reservoir_yr": 1.493344705113642e+24,
+   "nearest_host_pc": 16000000.0,
+   "dark_sink_possible_T300_quiescent": false,
+   "dark_sink_possible_T300_typical": false
+  }
+ ],
+ "D_thresholds_Msun_full_hiding": {
+  "T=300": 17987860.79652666,
+  "T=1000": 1618907.4716873993,
+  "T=2000": 404726.86792184983
+ },
+ "E_observability": {
+  "rows": [
+   {
+    "M_Msun": 1.0,
+    "T": 300.0,
+    "hidden": 3.090586932286215e-15,
+    "P_escape_W": 1.0999999999999966e+26,
+    "W3_1mJy_pc": 5202.623803074045,
+    "nearest_host_pc": 10.0,
+    "detectable_at_nearest_host": true,
+    "escape_over_natural_host": 8730.158730158702,
+    "enclosure_angular_size_arcsec_at_nearest": 8.592499476743241e-05
+   },
+   {
+    "M_Msun": 1.0,
+    "T": 1000.0,
+    "hidden": 3.815539422575574e-13,
+    "P_escape_W": 1.0999999999995803e+26,
+    "W3_1mJy_pc": 2248.2786418908777,
+    "nearest_host_pc": 10.0,
+    "detectable_at_nearest_host": true,
+    "escape_over_natural_host": 8730.1587301554,
+    "enclosure_angular_size_arcsec_at_nearest": 8.592499476743241e-05
+   },
+   {
+    "M_Msun": 10.0,
+    "T": 300.0,
+    "hidden": 3.0905869322862156e-13,
+    "P_escape_W": 1.09999999999966e+26,
+    "W3_1mJy_pc": 5202.623803073248,
+    "nearest_host_pc": 10.0,
+    "detectable_at_nearest_host": true,
+    "escape_over_natural_host": 873.0158730156033,
+    "enclosure_angular_size_arcsec_at_nearest": 0.00018511978946776446
+   },
+   {
+    "M_Msun": 10.0,
+    "T": 1000.0,
+    "hidden": 3.8155394225755746e-11,
+    "P_escape_W": 1.0999999999580291e+26,
+    "W3_1mJy_pc": 2248.2786418484147,
+    "nearest_host_pc": 10.0,
+    "detectable_at_nearest_host": true,
+    "escape_over_natural_host": 873.0158729825629,
+    "enclosure_angular_size_arcsec_at_nearest": 0.00018511978946776446
+   },
+   {
+    "M_Msun": 100.0,
+    "T": 300.0,
+    "hidden": 3.090586932286216e-11,
+    "P_escape_W": 1.0999999999660037e+26,
+    "W3_1mJy_pc": 5202.6238029936585,
+    "nearest_host_pc": 10.0,
+    "detectable_at_nearest_host": true,
+    "escape_over_natural_host": 87.30158729888917,
+    "enclosure_angular_size_arcsec_at_nearest": 0.0003988284962407507
+   },
+   {
+    "M_Msun": 100.0,
+    "T": 1000.0,
+    "hidden": 3.815539422575575e-09,
+    "P_escape_W": 1.0999999958029066e+26,
+    "W3_1mJy_pc": 2248.2786376021086,
+    "nearest_host_pc": 10.0,
+    "detectable_at_nearest_host": true,
+    "escape_over_natural_host": 87.30158696848464,
+    "enclosure_angular_size_arcsec_at_nearest": 0.0003988284962407507
+   },
+   {
+    "M_Msun": 1000.0,
+    "T": 300.0,
+    "hidden": 3.0905869322862155e-09,
+    "P_escape_W": 1.0999999966003544e+26,
+    "W3_1mJy_pc": 5202.623795034474,
+    "nearest_host_pc": 3000.0,
+    "detectable_at_nearest_host": true,
+    "escape_over_natural_host": 8.730158703177416,
+    "enclosure_angular_size_arcsec_at_nearest": 2.864166492247746e-06
+   },
+   {
+    "M_Msun": 1000.0,
+    "T": 1000.0,
+    "hidden": 3.815539422575575e-07,
+    "P_escape_W": 1.0999995802906636e+26,
+    "W3_1mJy_pc": 2248.278212971476,
+    "nearest_host_pc": 3000.0,
+    "detectable_at_nearest_host": false,
+    "escape_over_natural_host": 8.73015539913225,
+    "enclosure_angular_size_arcsec_at_nearest": 2.864166492247746e-06
+   },
+   {
+    "M_Msun": 10000.0,
+    "T": 300.0,
+    "hidden": 3.090586932286215e-07,
+    "P_escape_W": 1.0999996600354375e+26,
+    "W3_1mJy_pc": 5202.622999115934,
+    "nearest_host_pc": 3000.0,
+    "detectable_at_nearest_host": true,
+    "escape_over_natural_host": 0.8730156032027281,
+    "enclosure_angular_size_arcsec_at_nearest": 6.170659648925481e-06
+   },
+   {
+    "M_Msun": 10000.0,
+    "T": 1000.0,
+    "hidden": 3.815539422575575e-05,
+    "P_escape_W": 1.0999580290663516e+26,
+    "W3_1mJy_pc": 2248.2357495032034,
+    "nearest_host_pc": 3000.0,
+    "detectable_at_nearest_host": false,
+    "escape_over_natural_host": 0.8729825627510727,
+    "enclosure_angular_size_arcsec_at_nearest": 6.170659648925481e-06
+   },
+   {
+    "M_Msun": 100000.0,
+    "T": 300.0,
+    "hidden": 3.090586932286215e-05,
+    "P_escape_W": 1.0999660035437449e+26,
+    "W3_1mJy_pc": 5202.543406647171,
+    "nearest_host_pc": 3000.0,
+    "detectable_at_nearest_host": true,
+    "escape_over_natural_host": 0.08729888917013849,
+    "enclosure_angular_size_arcsec_at_nearest": 1.3294283208025021e-05
+   },
+   {
+    "M_Msun": 100000.0,
+    "T": 1000.0,
+    "hidden": 0.0038155394225755745,
+    "P_escape_W": 1.095802906635167e+26,
+    "W3_1mJy_pc": 2243.9853447707414,
+    "nearest_host_pc": 3000.0,
+    "detectable_at_nearest_host": false,
+    "escape_over_natural_host": 0.08696848465358469,
+    "enclosure_angular_size_arcsec_at_nearest": 1.3294283208025021e-05
+   },
+   {
+    "M_Msun": 1000000.0,
+    "T": 300.0,
+    "hidden": 0.0030905869322862154,
+    "P_escape_W": 1.0966003543744852e+26,
+    "W3_1mJy_pc": 5194.578001131134,
+    "nearest_host_pc": 8200.0,
+    "detectable_at_nearest_host": false,
+    "escape_over_natural_host": 8.703177415670516e-07,
+    "enclosure_angular_size_arcsec_at_nearest": 2.4080728243950518e-05
+   },
+   {
+    "M_Msun": 1000000.0,
+    "T": 1000.0,
+    "hidden": 0.38155394225755745,
+    "P_escape_W": 6.802906635166868e+25,
+    "W3_1mJy_pc": 1768.0764824263422,
+    "nearest_host_pc": 8200.0,
+    "detectable_at_nearest_host": false,
+    "escape_over_natural_host": 5.399132250132435e-07,
+    "enclosure_angular_size_arcsec_at_nearest": 2.4080728243950518e-05
+   },
+   {
+    "M_Msun": 10000000.0,
+    "T": 300.0,
+    "hidden": 0.3090586932286215,
+    "P_escape_W": 7.600354374485164e+25,
+    "W3_1mJy_pc": 4324.570705699189,
+    "nearest_host_pc": 8200.0,
+    "detectable_at_nearest_host": false,
+    "escape_over_natural_host": 6.032027281337431e-08,
+    "enclosure_angular_size_arcsec_at_nearest": 0.00024080728243950513
+   },
+   {
+    "M_Msun": 10000000.0,
+    "T": 1000.0,
+    "hidden": 1.0,
+    "P_escape_W": 0.0,
+    "W3_1mJy_pc": 0.0,
+    "nearest_host_pc": 8200.0,
+    "detectable_at_nearest_host": false,
+    "escape_over_natural_host": 0.0,
+    "enclosure_angular_size_arcsec_at_nearest": 0.00024080728243950513
+   },
+   {
+    "M_Msun": 100000000.0,
+    "T": 300.0,
+    "hidden": 1.0,
+    "P_escape_W": 0.0,
+    "W3_1mJy_pc": 0.0,
+    "nearest_host_pc": 8200.0,
+    "detectable_at_nearest_host": false,
+    "escape_over_natural_host": 0.0,
+    "enclosure_angular_size_arcsec_at_nearest": 0.002408072824395052
+   },
+   {
+    "M_Msun": 100000000.0,
+    "T": 1000.0,
+    "hidden": 1.0,
+    "P_escape_W": 0.0,
+    "W3_1mJy_pc": 0.0,
+    "nearest_host_pc": 8200.0,
+    "detectable_at_nearest_host": false,
+    "escape_over_natural_host": 0.0,
+    "enclosure_angular_size_arcsec_at_nearest": 0.002408072824395052
+   },
+   {
+    "M_Msun": 1000000000.0,
+    "T": 300.0,
+    "hidden": 1.0,
+    "P_escape_W": 0.0,
+    "W3_1mJy_pc": 0.0,
+    "nearest_host_pc": 8200.0,
+    "detectable_at_nearest_host": false,
+    "escape_over_natural_host": 0.0,
+    "enclosure_angular_size_arcsec_at_nearest": 0.02408072824395052
+   },
+   {
+    "M_Msun": 1000000000.0,
+    "T": 1000.0,
+    "hidden": 1.0,
+    "P_escape_W": 0.0,
+    "W3_1mJy_pc": 0.0,
+    "nearest_host_pc": 8200.0,
+    "detectable_at_nearest_host": false,
+    "escape_over_natural_host": 0.0,
+    "enclosure_angular_size_arcsec_at_nearest": 0.02408072824395052
+   },
+   {
+    "M_Msun": 10000000000.0,
+    "T": 300.0,
+    "hidden": 1.0,
+    "P_escape_W": 0.0,
+    "W3_1mJy_pc": 0.0,
+    "nearest_host_pc": 16000000.0,
+    "detectable_at_nearest_host": false,
+    "escape_over_natural_host": 0.0,
+    "enclosure_angular_size_arcsec_at_nearest": 0.00012341373225024642
+   },
+   {
+    "M_Msun": 10000000000.0,
+    "T": 1000.0,
+    "hidden": 1.0,
+    "P_escape_W": 0.0,
+    "W3_1mJy_pc": 0.0,
+    "nearest_host_pc": 16000000.0,
+    "detectable_at_nearest_host": false,
+    "escape_over_natural_host": 0.0,
+    "enclosure_angular_size_arcsec_at_nearest": 0.00012341373225024642
+   },
+   {
+    "M_Msun": 100000000000.0,
+    "T": 300.0,
+    "hidden": 1.0,
+    "P_escape_W": 0.0,
+    "W3_1mJy_pc": 0.0,
+    "nearest_host_pc": 16000000.0,
+    "detectable_at_nearest_host": false,
+    "escape_over_natural_host": 0.0,
+    "enclosure_angular_size_arcsec_at_nearest": 0.001234137322502464
+   },
+   {
+    "M_Msun": 100000000000.0,
+    "T": 1000.0,
+    "hidden": 1.0,
+    "P_escape_W": 0.0,
+    "W3_1mJy_pc": 0.0,
+    "nearest_host_pc": 16000000.0,
+    "detectable_at_nearest_host": false,
+    "escape_over_natural_host": 0.0,
+    "enclosure_angular_size_arcsec_at_nearest": 0.001234137322502464
+   }
+  ],
+  "signatures": [
+   "full enclosure: the escaping waste heat vanishes; what remains is a hole whose emission is far below its Bondi prediction ('dark nucleus'); natural radiatively inefficient flows already reach L/(Mdot_B c^2) ~ 1e-6 (Sgr A*-like), so attribution needs emission limits well below natural RIAF levels or a missing jet/variability signature",
+   "partial enclosure: escaping heat at T_max; compare with the host's natural luminosity (confusion) and the W3 horizon",
+   "the enclosure's own mass (<< hole mass) is dynamically invisible; occultation of background sources or lensed rings is the direct geometric signature (not modelled)"
+  ]
+ }
+}

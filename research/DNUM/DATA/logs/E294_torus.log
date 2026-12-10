@@ -1,0 +1,13 @@
+uniform 0.0 0 {'components': 1, 'largest': 1.0, 'mean_d_ratio': 0.3539, 'diam': 8, 'spearman': 0.0541, 'lam2_ratio': 14.5404, 'd_s': 4.7323, 'E_per_N': 7.9209, 'square_order': 0.0, 'prop': 20480, 'accepted': 20287}
+uniform 0.0 1 {'components': 1, 'largest': 1.0, 'mean_d_ratio': 0.3529, 'diam': 8, 'spearman': -0.0415, 'lam2_ratio': 13.8579, 'd_s': 4.6315, 'E_per_N': 7.8877, 'square_order': 0.0005, 'prop': 20480, 'accepted': 20326}
+uniform 0.0 2 {'components': 1, 'largest': 1.0, 'mean_d_ratio': 0.3525, 'diam': 8, 'spearman': 0.0273, 'lam2_ratio': 14.2393, 'd_s': 5.3173, 'E_per_N': 7.877, 'square_order': 0.0, 'prop': 20480, 'accepted': 20318}
+sym 0.5 0 {'components': 1, 'largest': 1.0, 'mean_d_ratio': 0.9865, 'diam': 31, 'spearman': 0.9986, 'lam2_ratio': 0.9989, 'd_s': 2.197, 'E_per_N': 0.0732, 'square_order': 0.981, 'prop': 20480, 'accepted': 3}
+sym 0.5 1 {'components': 1, 'largest': 1.0, 'mean_d_ratio': 0.9956, 'diam': 32, 'spearman': 0.9996, 'lam2_ratio': 0.999, 'd_s': 1.9392, 'E_per_N': 0.0244, 'square_order': 0.9937, 'prop': 20480, 'accepted': 1}
+sym 0.5 2 {'components': 1, 'largest': 1.0, 'mean_d_ratio': 0.9868, 'diam': 31, 'spearman': 0.9982, 'lam2_ratio': 0.9942, 'd_s': 2.0903, 'E_per_N': 0.1006, 'square_order': 0.9746, 'prop': 20480, 'accepted': 4}
+sym 1.0 0 {'components': 1, 'largest': 1.0, 'mean_d_ratio': 0.9154, 'diam': 29, 'spearman': 0.9826, 'lam2_ratio': 0.9967, 'd_s': 1.991, 'E_per_N': 0.5264, 'square_order': 0.856, 'prop': 20480, 'accepted': 24}
+sym 1.0 1 {'components': 1, 'largest': 1.0, 'mean_d_ratio': 0.922, 'diam': 29, 'spearman': 0.9821, 'lam2_ratio': 0.9983, 'd_s': 2.0221, 'E_per_N': 0.4648, 'square_order': 0.8779, 'prop': 20480, 'accepted': 21}
+sym 1.0 2 {'components': 1, 'largest': 1.0, 'mean_d_ratio': 0.918, 'diam': 28, 'spearman': 0.9694, 'lam2_ratio': 1.0046, 'd_s': 2.1777, 'E_per_N': 0.3115, 'square_order': 0.9038, 'prop': 20480, 'accepted': 17}
+sym 2.0 0 {'components': 1, 'largest': 1.0, 'mean_d_ratio': 0.4266, 'diam': 12, 'spearman': 0.3085, 'lam2_ratio': 4.1334, 'd_s': 3.3866, 'E_per_N': 4.2148, 'square_order': 0.1973, 'prop': 20480, 'accepted': 280}
+sym 2.0 1 {'components': 1, 'largest': 1.0, 'mean_d_ratio': 0.4003, 'diam': 11, 'spearman': 0.3218, 'lam2_ratio': 5.5859, 'd_s': 3.3017, 'E_per_N': 4.8838, 'square_order': 0.127, 'prop': 20480, 'accepted': 337}
+sym 2.0 2 {'components': 1, 'largest': 1.0, 'mean_d_ratio': 0.403, 'diam': 11, 'spearman': 0.219, 'lam2_ratio': 5.6875, 'd_s': 3.5544, 'E_per_N': 5.0918, 'square_order': 0.1226, 'prop': 20480, 'accepted': 322}
+E294c True E294d False [('uniform', 0.2334), ('uniform', 0.2183), ('uniform', 0.1368), ('sym', 0.0075), ('sym', 0.0135), ('sym', 0.0056)]

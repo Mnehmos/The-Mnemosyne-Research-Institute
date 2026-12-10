@@ -1,0 +1,326 @@
+{
+ "experiment": "E157",
+ "source": "NEON URD03 CP03 7d344ba (read, not executed)",
+ "hero": {
+  "a0": 1.2529055584973197,
+  "Hdot0": -0.10495282407753237,
+  "neon_a0": 1.252906,
+  "neon_Hdot0": -0.104953,
+  "rel_a0": 3.5238292450667785e-07,
+  "rel_Hdot0": 1.6762023727912023e-06,
+  "n_bounces": 1,
+  "efolds": 55.00000000000001,
+  "stop": "efolds",
+  "max_ham": 7.823741654533478e-11,
+  "a_bounce": 0.29092285712417515,
+  "rho_plus_p_at_bounce": -59.24739572885824,
+  "rho_at_bounce": 35.446683994714334,
+  "w_end": -1.0,
+  "p_over_rho_range_after_10_efolds": [
+   -1.0
+  ],
+  "p_min": -94.69407972357257,
+  "p_max": -0.35,
+  "max_adot_contracting": 0.9486015610611848,
+  "chi_trap_threshold": 0.8117691387520504,
+  "boundaries": [
+   {
+    "chi_b": 0.01,
+    "C_max": 1.0843313007015995e+43,
+    "C_at_turnaround": 9.99966667111108e-05,
+    "C_at_bounce": 9.999898007002466e-05,
+    "trapped_during_contraction": false,
+    "anti_trapped": true,
+    "anti_trapped_at_efold": 5.411240882190376,
+    "ms_law_median_rel": 6.999657032001226e-05,
+    "ms_law_p99_rel": 0.0004266648399860531,
+    "beta_in": 0.9999500004166653
+   },
+   {
+    "chi_b": 0.1,
+    "C_max": 1.0807577036184814e+45,
+    "C_at_turnaround": 0.009966711079379185,
+    "C_at_bounce": 0.009966941652864039,
+    "trapped_during_contraction": false,
+    "anti_trapped": true,
+    "anti_trapped_at_efold": 2.957761434139909,
+    "ms_law_median_rel": 6.999657031978144e-05,
+    "ms_law_p99_rel": 0.00042666484000911857,
+    "beta_in": 0.9950041652780258
+   },
+   {
+    "chi_b": 0.5,
+    "C_max": 2.492406072132307e+46,
+    "C_at_turnaround": 0.22984884706593015,
+    "C_at_bounce": 0.22985416447196666,
+    "trapped_during_contraction": false,
+    "anti_trapped": true,
+    "anti_trapped_at_efold": 1.165281646407636,
+    "ms_law_median_rel": 6.999657032055941e-05,
+    "ms_law_p99_rel": 0.00042666483999438806,
+    "beta_in": 0.8775825618903728
+   },
+   {
+    "chi_b": 1.0,
+    "C_max": 7.678117640130291e+46,
+    "C_at_turnaround": 0.7080734182735712,
+    "C_at_bounce": 0.7080897990991297,
+    "trapped_during_contraction": true,
+    "anti_trapped": true,
+    "anti_trapped_at_efold": -1.3777525847973144,
+    "ms_law_median_rel": 6.999657032098731e-05,
+    "ms_law_p99_rel": 0.0004266648399972593,
+    "beta_in": 0.5403023058681398
+   },
+   {
+    "chi_b": 1.5707963267948966,
+    "C_max": 1.0843674458011886e+47,
+    "C_at_turnaround": 1.0,
+    "C_at_bounce": 1.0000231343602737,
+    "trapped_during_contraction": true,
+    "anti_trapped": true,
+    "anti_trapped_at_efold": -1.4592738114345536,
+    "ms_law_median_rel": 6.999657032143115e-05,
+    "ms_law_p99_rel": 0.0004266648399963837,
+    "beta_in": 6.123233995736766e-17
+   }
+  ],
+  "thin_shell": [
+   {
+    "chi_b": 0.01,
+    "GM": 6.264214572883462e-07,
+    "min_arg": 0.9995693507626625,
+    "passes_R_le_2GM": false,
+    "beta_out_can_change_sign": false,
+    "sigma_same_side_end": -0.6831300510906964,
+    "sigma_same_side_min": -0.6831300517826531,
+    "sigma_far_side_end": 0.6831300510906964,
+    "sigma_same_side_negative_when_anti_trapped": true
+   },
+   {
+    "chi_b": 0.1,
+    "GM": 0.0006233272934375652,
+    "min_arg": 0.9570770040015658,
+    "passes_R_le_2GM": false,
+    "beta_out_can_change_sign": false,
+    "sigma_same_side_end": -0.6831300510906965,
+    "sigma_same_side_min": -0.6832399641467021,
+    "sigma_far_side_end": 0.6831300510906965,
+    "sigma_same_side_negative_when_anti_trapped": true
+   },
+   {
+    "chi_b": 0.5,
+    "GM": 0.06903221916486284,
+    "min_arg": 0.010124697678086702,
+    "passes_R_le_2GM": false,
+    "beta_out_can_change_sign": false,
+    "sigma_same_side_end": -0.6831300510906964,
+    "sigma_same_side_min": -0.7162417127529254,
+    "sigma_far_side_end": 0.6831300510906964,
+    "sigma_same_side_negative_when_anti_trapped": true
+   },
+   {
+    "chi_b": 1.0,
+    "GM": 0.37325512250333603,
+    "min_arg": -2.04941442137673,
+    "passes_R_le_2GM": true,
+    "beta_out_can_change_sign": true,
+    "sigma_same_side_end": -0.6831300510906964,
+    "sigma_same_side_min": -0.7902390098332823,
+    "sigma_far_side_end": 0.6831300510906964,
+    "sigma_same_side_negative_when_anti_trapped": false
+   },
+   {
+    "chi_b": 1.5707963267948966,
+    "GM": 0.6264527792486599,
+    "min_arg": -3.3066359259917286,
+    "passes_R_le_2GM": true,
+    "beta_out_can_change_sign": true,
+    "sigma_same_side_end": -0.6831300510906964,
+    "sigma_same_side_min": -1.060912312388478,
+    "sigma_far_side_end": 0.6831300510906964,
+    "sigma_same_side_negative_when_anti_trapped": false
+   }
+  ],
+  "p_over_rho_late_max": -0.9993294478878967,
+  "p_variation_rel": 269.55451349592164
+ },
+ "pure": {
+  "a0": 1.257670351698328,
+  "Hdot0": -0.10160077805438994,
+  "neon_a0": 1.25767,
+  "neon_Hdot0": -0.101601,
+  "rel_a0": 2.7964277427017237e-07,
+  "rel_Hdot0": 2.184482535194654e-06,
+  "n_bounces": 1,
+  "efolds": 55.0,
+  "stop": "efolds",
+  "max_ham": 4.9197049903941446e-11,
+  "a_bounce": 0.29229611705944286,
+  "rho_plus_p_at_bounce": -50.54614370342313,
+  "rho_at_bounce": 35.24213104880346,
+  "w_end": -0.9999999999997119,
+  "p_over_rho_range_after_10_efolds": [
+   -0.9999999999997119
+  ],
+  "p_min": -86.07250105128264,
+  "p_max": -0.3800000000005238,
+  "max_adot_contracting": 0.9133697900238316,
+  "chi_trap_threshold": 0.8306435140791397,
+  "boundaries": [
+   {
+    "chi_b": 0.01,
+    "C_max": 1.1862453436726025e+43,
+    "C_at_turnaround": 9.99966667111108e-05,
+    "C_at_bounce": 0.00010036274307337057,
+    "trapped_during_contraction": false,
+    "anti_trapped": true,
+    "anti_trapped_at_efold": 5.31990421670481,
+    "ms_law_median_rel": 7.599602828052213e-05,
+    "ms_law_p99_rel": 0.0004399639370822041,
+    "beta_in": 0.9999500004166653
+   },
+   {
+    "chi_b": 0.1,
+    "C_max": 1.1823358716346121e+45,
+    "C_at_turnaround": 0.009966711079379185,
+    "C_at_bounce": 0.01000319806895229,
+    "trapped_during_contraction": false,
+    "anti_trapped": true,
+    "anti_trapped_at_efold": 2.918361925963088,
+    "ms_law_median_rel": 7.599602826616596e-05,
+    "ms_law_p99_rel": 0.00043996393707668163,
+    "beta_in": 0.9950041652780258
+   },
+   {
+    "chi_b": 0.5,
+    "C_max": 2.7266621333306944e+46,
+    "C_at_turnaround": 0.22984884706593015,
+    "C_at_bounce": 0.23069029741193606,
+    "trapped_during_contraction": false,
+    "anti_trapped": true,
+    "anti_trapped_at_efold": 1.2054792693351764,
+    "ms_law_median_rel": 7.599602827378964e-05,
+    "ms_law_p99_rel": 0.0004399639370883574,
+    "beta_in": 0.8775825618903728
+   },
+   {
+    "chi_b": 1.0,
+    "C_max": 8.399767942585218e+46,
+    "C_at_turnaround": 0.7080734182735712,
+    "C_at_bounce": 0.710665594090024,
+    "trapped_during_contraction": true,
+    "anti_trapped": true,
+    "anti_trapped_at_efold": -1.3691718943668714,
+    "ms_law_median_rel": 7.599602827127944e-05,
+    "ms_law_p99_rel": 0.00043996393708233325,
+    "beta_in": 0.5403023058681398
+   },
+   {
+    "chi_b": 1.5707963267948966,
+    "C_max": 1.1862848859749011e+47,
+    "C_at_turnaround": 1.0,
+    "C_at_bounce": 1.0036608856504925,
+    "trapped_during_contraction": true,
+    "anti_trapped": true,
+    "anti_trapped_at_efold": -1.4597727962418856,
+    "ms_law_median_rel": 7.59960282722924e-05,
+    "ms_law_p99_rel": 0.0004399639370795957,
+    "beta_in": 6.123233995736766e-17
+   }
+  ],
+  "thin_shell": [
+   {
+    "chi_b": 0.01,
+    "GM": 6.288037347716012e-07,
+    "min_arg": 0.9995695504456994,
+    "passes_R_le_2GM": false,
+    "beta_out_can_change_sign": false,
+    "sigma_same_side_end": -0.7118052168201887,
+    "sigma_same_side_min": -0.7138743349240255,
+    "sigma_far_side_end": 0.7118052168201887,
+    "sigma_same_side_negative_when_anti_trapped": true
+   },
+   {
+    "chi_b": 0.1,
+    "GM": 0.000625697803832089,
+    "min_arg": 0.957096906496337,
+    "passes_R_le_2GM": false,
+    "beta_out_can_change_sign": false,
+    "sigma_same_side_end": -0.7118052168201887,
+    "sigma_same_side_min": -0.7303221249280843,
+    "sigma_far_side_end": 0.7118052168201887,
+    "sigma_same_side_negative_when_anti_trapped": true
+   },
+   {
+    "chi_b": 0.5,
+    "GM": 0.06929474832861064,
+    "min_arg": 0.010583682135493256,
+    "passes_R_le_2GM": false,
+    "beta_out_can_change_sign": false,
+    "sigma_same_side_end": -0.7118052168201887,
+    "sigma_same_side_min": -0.7715945210086317,
+    "sigma_far_side_end": 0.7118052168201887,
+    "sigma_same_side_negative_when_anti_trapped": true
+   },
+   {
+    "chi_b": 1.0,
+    "GM": 0.3746746097566916,
+    "min_arg": -2.0480004717405262,
+    "passes_R_le_2GM": true,
+    "beta_out_can_change_sign": true,
+    "sigma_same_side_end": -0.7118052168201887,
+    "sigma_same_side_min": -0.8131584836641166,
+    "sigma_far_side_end": 0.7118052168201887,
+    "sigma_same_side_negative_when_anti_trapped": false
+   },
+   {
+    "chi_b": 1.5707963267948966,
+    "GM": 0.628835175849164,
+    "min_arg": -3.3046390290602625,
+    "passes_R_le_2GM": true,
+    "beta_out_can_change_sign": true,
+    "sigma_same_side_end": -0.7118052168201887,
+    "sigma_same_side_min": -0.9785947660263207,
+    "sigma_far_side_end": 0.7118052168201887,
+    "sigma_same_side_negative_when_anti_trapped": false
+   }
+  ],
+  "p_over_rho_late_max": -0.9964029202379094,
+  "p_variation_rel": 225.50658171358947
+ },
+ "verdict": {
+  "hero": {
+   "E157a": true,
+   "E157b": false,
+   "E157c": true,
+   "E157d": true,
+   "E157e": true,
+   "E157f": false,
+   "posthoc_E157b_5pt": true,
+   "E157f_note": "FAILED as registered for chi_b = 1.0 and pi/2: those balls are trapped before the bounce (chi_b > chi_trap ~ 0.81-0.83) and 1 - 2GM/R + Rdot^2 < 0 for the fixed M, i.e. NO real thin-shell Schwarzschild matching exists with that M; the registered sigma test does not apply. For chi_b < chi_trap the registered claim holds (sigma -> -2H < 0)."
+  },
+  "pure": {
+   "E157a": true,
+   "E157b": false,
+   "E157c": true,
+   "E157d": true,
+   "E157e": true,
+   "E157f": false,
+   "posthoc_E157b_5pt": true,
+   "E157f_note": "FAILED as registered for chi_b = 1.0 and pi/2: those balls are trapped before the bounce (chi_b > chi_trap ~ 0.81-0.83) and 1 - 2GM/R + Rdot^2 < 0 for the fixed M, i.e. NO real thin-shell Schwarzschild matching exists with that M; the registered sigma test does not apply. For chi_b < chi_trap the registered claim holds (sigma -> -2H < 0)."
+  }
+ },
+ "posthoc_ms_law_5pt": {
+  "hero": {
+   "median_rel": 4.6655566704809215e-12,
+   "p99_rel": 2.2683132768867108e-11,
+   "max_rel": 5.650575127934749e-10
+  },
+  "pure": {
+   "median_rel": 4.326996579295651e-12,
+   "p99_rel": 1.9767188579082282e-11,
+   "max_rel": 3.256280565637269e-09
+  }
+ }
+}

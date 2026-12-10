@@ -1,0 +1,110 @@
+{
+ "experiment": "E101",
+ "python": "3.13.18",
+ "A_einstein": {
+  "G_tt": "-2*Derivative(m(r), r)/r**2",
+  "G_rr": "-2*Derivative(m(r), r)/r**2",
+  "G_thth": "-Derivative(m(r), (r, 2))/r",
+  "NEC": "2 m' - r m'' >= 0  <=>  d(m'/r^2)/dr <= 0"
+ },
+ "B_FMM": {
+  "r0_solutions": [
+   "2**(1/3)*M**(1/3)*l**(2/3)"
+  ],
+  "condition": "l < r0 < 2M  <=>  l < 2M",
+  "layer_NEC": "m'/r^2: 3/(2 l^2) inside -> 0 outside (decreasing): NEC satisfied by the transition layer",
+  "child": "de Sitter core with horizon at r = l; universal scale l"
+ },
+ "C_hayward": {
+  "rows": [
+   {
+    "M_Msun": 10.0,
+    "l_m": 1.6e-35,
+    "horizons_m": [
+     1.6e-35,
+     29540.07736491099
+    ],
+    "kappa_minus_per_m": 6.25e+34,
+    "efold_time_s": 5.337025523170432e-44,
+    "kappa_plus_per_m": 1.692615743091865e-05
+   },
+   {
+    "M_Msun": 10.0,
+    "l_m": 1.0,
+    "horizons_m": [
+     1.0000169268737067,
+     29540.077331058677
+    ],
+    "kappa_minus_per_m": 0.9999322949405147,
+    "efold_time_s": 3.3358668070421262e-09,
+    "kappa_plus_per_m": 1.6926157392124602e-05
+   },
+   {
+    "M_Msun": 10.0,
+    "l_m": 1000.0,
+    "horizons_m": [
+     1017.6837256761223,
+     29506.14714921326
+    ],
+    "kappa_minus_per_m": 0.0009318450823244963,
+    "efold_time_s": 3.5796089020084033e-06,
+    "kappa_plus_per_m": 1.6887229395369954e-05
+   },
+   {
+    "M_Msun": 4000000.0,
+    "l_m": 1.6e-35,
+    "horizons_m": [
+     1.6e-35,
+     11816030945.964396
+    ],
+    "kappa_minus_per_m": 6.25e+34,
+    "efold_time_s": 5.337025523170432e-44,
+    "kappa_plus_per_m": 4.231539357729663e-11
+   },
+   {
+    "M_Msun": 4000000.0,
+    "l_m": 1.0,
+    "horizons_m": [
+     1.0000000000423155,
+     11816030945.964396
+    ],
+    "kappa_minus_per_m": 0.9999999998307384,
+    "efold_time_s": 3.3356409525461163e-09,
+    "kappa_plus_per_m": 4.231539357729663e-11
+   },
+   {
+    "M_Msun": 4000000.0,
+    "l_m": 1000.0,
+    "horizons_m": [
+     1000.0000423153981,
+     11816030945.964312
+    ],
+    "kappa_minus_per_m": 0.000999999830738423,
+    "efold_time_s": 3.3356415165774636e-06,
+    "kappa_plus_per_m": 4.2315393577296024e-11
+   }
+  ],
+  "d_dr_mprime_over_r2": "-36*M**2*l**2*rr**2/(2*M*l**2 + rr**3)**3",
+  "NEC": "satisfied (derivative <= 0)",
+  "kerr_inner_kappa": "kappa- = (r+ - r-)/(2(r-^2 + a^2)) \u2014 finite, also a Cauchy horizon"
+ },
+ "D_logic": [
+  "Penrose 1965: trapped surface + NEC + non-compact Cauchy surface => null geodesic incompleteness",
+  "FMM and Hayward-type interiors satisfy the NEC (A-C) and avoid the singularity by an inner (Cauchy) horizon: they are not globally hyperbolic",
+  "Borde 1997 (snippet): regular black holes require a Cauchy horizon or topology change",
+  "Rotation (Kerr) and charge add inner horizons with finite kappa-; anisotropy is intrinsic (Kantowski-Sachs interior)",
+  "No conservation law fixes the child's energy: the matching surface is spacelike and the core is de Sitter"
+ ],
+ "E_inheritance": {
+  "stationary_parameters": [
+   "M (sets r0 = (2 M l^2)^(1/3), i.e. where the child history begins)",
+   "J",
+   "Q"
+  ],
+  "universal": [
+   "l (core curvature scale, model input)"
+  ],
+  "perturbations": "enter through the inner horizon with blueshift exp(kappa- v); for l << M the e-folding time is ~ l/c, so the linear transfer operator is undefined (mass inflation) unless the interior is inner-extremal (kappa- = 0)",
+  "verdict": "These models give geometric inheritance of at most (M, J, Q) without causal signalling back to the parent; richer inheritance is blocked by inner-horizon instability. No model here establishes a parent-child cosmology; quantum corrections are only parametrised by l."
+ }
+}

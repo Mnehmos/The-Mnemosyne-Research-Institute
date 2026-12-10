@@ -1,0 +1,135 @@
+{
+ "experiment": "E156",
+ "runs": [
+  {
+   "M0_over_Mcrit": 0.9,
+   "max_compactness": 0.9321405476166443,
+   "predicted": 0.9321697517861578,
+   "trapped": false,
+   "R_bounce": 0.4852895067951174,
+   "max_constraint_residual": 1.5856205237696486e-12,
+   "marginal_sphere_fraction": null,
+   "marginal_sphere_present": false
+  },
+  {
+   "M0_over_Mcrit": 0.9989999999999999,
+   "max_compactness": 0.9992963957443386,
+   "predicted": 0.9993332221728107,
+   "trapped": false,
+   "R_bounce": 0.5024681756323113,
+   "max_constraint_residual": 1.6949774916952265e-12,
+   "marginal_sphere_fraction": null,
+   "marginal_sphere_present": false
+  },
+  {
+   "M0_over_Mcrit": 1.001,
+   "max_compactness": 1.0006353531681074,
+   "predicted": 1.0006665556049095,
+   "trapped": true,
+   "R_bounce": 0.502803266212212,
+   "max_constraint_residual": 1.6958656701149266e-12,
+   "marginal_sphere_fraction": 0.9996824747134604,
+   "marginal_sphere_present": true
+  },
+  {
+   "M0_over_Mcrit": 1.1,
+   "max_compactness": 1.0656000343814511,
+   "predicted": 1.065602236766611,
+   "trapped": true,
+   "R_bounce": 0.5188609176773613,
+   "max_constraint_residual": 1.7998935675223038e-12,
+   "marginal_sphere_fraction": 0.9687303072371795,
+   "marginal_sphere_present": true
+  },
+  {
+   "M0_over_Mcrit": 3.0,
+   "max_compactness": 2.080066860030626,
+   "predicted": 2.0800838230519045,
+   "trapped": true,
+   "R_bounce": 0.7249262330686796,
+   "max_constraint_residual": 3.4414693317330602e-12,
+   "marginal_sphere_fraction": 0.6933641015381395,
+   "marginal_sphere_present": true
+  }
+ ],
+ "exterior_extremal_over_Mcrit": 0.9999999999999991,
+ "M_crit_table": [
+  {
+   "rho_c": "Planck (2.11e96)",
+   "M_crit_kg": 1.8082485325184775e-08,
+   "M_crit_Msun": 9.091244507382995e-39
+  },
+  {
+   "rho_c": "toy 1e70",
+   "M_crit_kg": 262884.13933862647,
+   "M_crit_Msun": 1.321689991647192e-25
+  },
+  {
+   "rho_c": "EC spin-torsion ~1e50 (recalled)",
+   "M_crit_kg": 2628841393386265.0,
+   "M_crit_Msun": 1.321689991647192e-15
+  },
+  {
+   "rho_c": "nuclear 2.3e17",
+   "M_crit_kg": 5.481513227909211e+31,
+   "M_crit_Msun": 27.559141417341433
+  }
+ ],
+ "rho_H_table": [
+  {
+   "M_msun": 3,
+   "rho_H_kg_m3": 2.047106758617603e+18
+  },
+  {
+   "M_msun": 10,
+   "rho_H_kg_m3": 1.8423960827558426e+17
+  },
+  {
+   "M_msun": 4300000.0,
+   "rho_H_kg_m3": 996428.3844001314
+  },
+  {
+   "M_msun": 1000000000.0,
+   "rho_H_kg_m3": 18.423960827558435
+  }
+ ],
+ "posthoc_event_max": [
+  {
+   "M0_over_Mcrit": 0.9,
+   "max_compactness_event": 0.9321697517904206,
+   "predicted": 0.9321697517861578,
+   "err": 4.262812325350751e-12
+  },
+  {
+   "M0_over_Mcrit": 0.9989999999999999,
+   "max_compactness_event": 0.9993332221704814,
+   "predicted": 0.9993332221728107,
+   "err": 2.329358927966041e-12
+  },
+  {
+   "M0_over_Mcrit": 1.001,
+   "max_compactness_event": 1.0006665556095369,
+   "predicted": 1.0006665556049095,
+   "err": 4.6274095666376525e-12
+  },
+  {
+   "M0_over_Mcrit": 1.1,
+   "max_compactness_event": 1.065602236772034,
+   "predicted": 1.065602236766611,
+   "err": 5.42299538608404e-12
+  },
+  {
+   "M0_over_Mcrit": 3.0,
+   "max_compactness_event": 2.0800838230364733,
+   "predicted": 2.0800838230519045,
+   "err": 1.5431211863869976e-11
+  }
+ ],
+ "verdict": {
+  "E156a": false,
+  "E156b": true,
+  "E156c": true,
+  "posthoc_E156a_event_max": true,
+  "E156a_note": "registered check compared the max over solver output steps (error ~3e-5); FAILED as registered. Constraint residual (<2e-12... see runs) and trapped pattern passed."
+ }
+}
