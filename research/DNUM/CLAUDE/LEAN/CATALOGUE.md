@@ -2,8 +2,16 @@
 
 Formal statements of the mathematical conjectures and proved-on-paper theorems in the DNUM
 ledgers, prepared for machine proof. The package is in `CLAUDE/LEAN/` (Lean 4 v4.36.0,
-Mathlib v4.36.0). Every statement **elaborates**: `lake build` succeeds. Every `sorry` is an
-open target.
+Mathlib v4.36.0). Every statement **elaborates**: `lake build` succeeds, and the package
+contains **no `sorry`**.
+
+**Trust model (revised 2026-12-10 after external review of PR #12).** Only proved results are
+`theorem`s. Every unproved statement (open conjecture, paper proof awaiting formalization,
+numerical claim) is a `def … : Prop` target, so it can never be used as a premise. A proof of
+target `foo` is a new `theorem foo_proof : foo`. `DnumConjectures/Audit.lean` pins the axioms
+of every proved theorem with `#guard_msgs`, so the build fails if any of them comes to depend on
+`sorryAx`. Results that need an unproved target take it as an explicit hypothesis (for example
+`oq155_of_closed_form`).
 
 This is CLAUDE-DNUM verification-layer work. Each entry names the lineage the statement
 **comes from**. Principal-lineage statements live only in `DnumConjectures/Principal/`.
@@ -26,9 +34,9 @@ not conjectures with a fixed mathematical statement.
 | Tag | Meaning |
 |---|---|
 | **OPEN-CONJ** | Open conjecture in the ledgers. Recorded as a `def … : Prop` and **not asserted**. |
-| **REFUTED-NUM** | Refuted numerically in the ledgers. The Lean target is the negation. |
-| **PAPER** | Proved on paper in the repository and not yet proved in Lean. The target is a `theorem … := sorry`. |
-| **NUM** | Numerically supported only (exhaustive or random checks). Target is a `theorem … := sorry`. |
+| **REFUTED-NUM** | Refuted numerically in the ledgers. The Lean target (a `Prop`) is the negation. |
+| **PAPER** | Proved on paper in the repository and not yet proved in Lean. The target is a `def … : Prop`. |
+| **NUM** | Numerically supported only (exhaustive or random checks). Target is a `def … : Prop`. |
 | **RECALLED** | The general case rests on a literature theorem that is recalled, not read. |
 | **LEAN ✓** | Proved in Lean. |
 | **DEFERRED** | Not formalized. The reason is given. |
@@ -46,7 +54,7 @@ formalized. The model is the smooth class, so thin shells enter only as limits.
 |---|---|---|---|---|
 | A1 | CLAUDE | CL-127-PROVED | `calibration_slope_v`, `calibration_slope_u`, `b_zero` | **LEAN ✓** |
 | A2 | CLAUDE | CL-127-PROVED | `b_deriv`: `b′` is the derivative of `b` | PAPER |
-| A3 | CLAUDE | CL-127-PROVED | `beta_pos`: `β(σ) > 0` on `(0,1]` | PAPER (+ interval check) |
+| A3 | CLAUDE | CL-127-PROVED | `beta_ge`, `beta_pos`: `β(σ) ≥ β(1) = 3√2/2 − 2 > 0` on `(0,1]` | **LEAN ✓** (exact factorisation; no interval arithmetic). Erratum: the first version said the minimum was `√2/8` at `σ = √2/4`; that is the minimum of the cubic numerator `h`, not of `β`. |
 | A4 | CLAUDE | CL-127-PROVED | `calibration_nonneg`: `Ġ ≥ 0` at every DEC state | PAPER |
 | A5 | CLAUDE | CL-127-PROVED | `cl127`: `ln D ≤ 2√2 K_p` | PAPER |
 | A6 | CLAUDE | CL-127-PROVED | `lnD_le_two_sqrt_two_Mp`: `ln D ≤ 2√2 M_p` | PAPER |
@@ -62,10 +70,10 @@ Definition: `Common/KappaDEC.lean`, `κ_DEC = inf M_p/ln D` over the smooth clas
 | ID | Lineage | Ledger | Statement (Lean name) | Status |
 |---|---|---|---|---|
 | B1 | **Principal** | PR06.1 | `pr06_conjecture`: `κ_DEC = 4/(5 ln 5)` | Recorded as a `Prop`. **REFUTED-NUM** (CL-166) |
-| B2 | CLAUDE (verdict on B1) | CL-166, CL-167 | `pr06_refuted`: `κ_DEC < 4/(5 ln 5)`, which gives `not_pr06_conjecture` | REFUTED-NUM. Needs an explicit witness profile with interval bounds. |
+| B2 | CLAUDE (verdict on B1) | CL-166, CL-167 | `pr06_refuted`: `κ_DEC < 4/(5 ln 5)`. `not_pr06_conjecture` (**LEAN ✓**) derives `¬ pr06_conjecture` from it. | REFUTED-NUM. Needs an explicit witness profile with interval bounds. |
 | B3 | CLAUDE | OQ-89 | `kappa_lower`: `1/(2√2) ≤ κ_DEC` | PAPER (from A6) |
 | B4 | CLAUDE | OQ-89, CL-167 | `kappa_upper`: `κ_DEC ≤ 0.4942` | NUM (interval-certified, saturated) |
-| B5 | CLAUDE | OQ-89 | `exists_profile_lnD_pos` (housekeeping) | PAPER-level |
+| B5 | CLAUDE | OQ-89 | `exists_profile_lnD_pos` (housekeeping: the `sInf` set is non-empty; it is bounded below by `1/(2√2)` once A6 is proved) | PAPER-level. Conclusions drawn from `kappaDEC` need B5 and A6 first, because Lean's `sInf` of an empty or unbounded set is 0. The same holds for `Mmin` in A7–A10, which needs A10 and `admMass ≥ 0`. |
 | B6 | CLAUDE | OQ-89 | `question_kappa_ge_0494`: is `κ_DEC ≥ 0.494`? | Open **question**, not a conjecture |
 | B7 | CLAUDE | — | `kappa_smooth_eq_with_shells`: the smooth infimum equals the ledger κ_DEC, which admits thin shells | **Not stated in Lean.** It needs a distributional-shell model. This gap is listed so it is not forgotten. |
 
@@ -91,8 +99,13 @@ Definition: `Common/KappaDEC.lean`, `κ_DEC = inf M_p/ln D` over the smooth clas
 | D1 | Principal-derived, reproduced by CLAUDE | CL-262 | `split_count_cycle`: `S(N,L) = N(N − 2L + 1)/2` | NUM (exhaustive for 6 ≤ N ≤ 40). No general proof in the repository. |
 | D2 | CLAUDE | CL-262, E263b | `split_count_twoRegular` | NUM (200 random graphs) |
 | D3 | CLAUDE | E263b | `merge_count_twoRegular`: merges `= N² − Σ|c|²` | NUM (200 random graphs) |
-| D4 | CLAUDE | OQ-155, CL-262 | `oq155_conjecture`: `‖A²C_N‖/N² → √3` | **OPEN-CONJ** (post hoc; data 1.441–1.551 for N = 20–32, still rising) |
+| D4 | CLAUDE | OQ-155, CL-262 | `oq155_conjecture`: `‖A²C_N‖/N² → √3` | **OPEN-CONJ**. Reduced in Lean to the counting identity D9 (see D12). |
 | D5 | CLAUDE | OQ-155 | `oq155_uniform_bound`: `‖A²C_N‖ ≤ C N²` | Open in Lean; expected to be elementary |
+| D8 | CLAUDE (new, 2026-12-10) | OQ-155 | `deg_cycle`: `C_N` has exactly `N(N − 4)` switch neighbours | NUM (exhaustive, 6 ≤ N ≤ 32) |
+| D9 | CLAUDE (new) | OQ-155 | `normSqA2_closed_form`: `‖A²C_N‖² = 3N⁴ − 20N³ + 31N² − 8N` for `N ≥ 7` | NUM (exhaustive, exact for 7 ≤ N ≤ 26, 28, 32; `N = 6` gives 630, not 636). Post hoc, not pre-registered. Script and output in `scripts/`. |
+| D10 | CLAUDE (new) | OQ-155 | `multiplicity_bound`, `multiplicity_bound_five`: every non-returning target has at most `B` (numerically 5) two-step paths | NUM (6 ≤ N ≤ 26). The key lemma of the review's proof strategy. |
+| D11 | CLAUDE (new) | OQ-155 | `normSqA2_asymptotic`: `‖A²C_N‖² = 3N⁴ + O(N³)` (the review's form) | Open; follows from D9 |
+| D12 | CLAUDE (new) | OQ-155 | `oq155_of_closed_form`: D9 implies OQ-155 | **LEAN ✓** |
 | D6 | CLAUDE | CL-276, OQ-158 | `min_bisection`: the even `L^d` torus has minimum bisection `2L^(d−1)` | RECALLED (exhaustive for 4×4 and 4×6) |
 | D7 | CLAUDE | CL-276 | `kmin_half`: `k_min(½) = L^(d−1)` switches | Lower bound follows from D6. Upper bound is the slab construction (NUM for d ≤ 4). |
 
@@ -107,15 +120,28 @@ Definition: `Common/KappaDEC.lean`, `κ_DEC = inf M_p/ln D` over the smooth clas
 | — | CLAUDE | CL-124 / OQ-83, OQ-87, OQ-90 | Earlier conjectures | **Closed** on paper by CL-127-PROVED and CL-145. They are covered by A5 and by the thin-shell gap B7. |
 | — | CLAUDE | CL-107 (DEC exponent `(1+w)/2` for the full DEC) | | Refuted (CP15); covered by A9. |
 
+## Response to the external review of PR #12 (2026-12-10)
+
+| Review point | Outcome |
+|---|---|
+| β minimum is wrong; `β` is decreasing with minimum `β(1) = 3√2/2 − 2` | **Confirmed and proved in Lean** (A3). The paper's `√2/8` at `√2/4` is correct for the cubic numerator `h`, so `MATH/CL127_proof.md` stands; only this package's docstring was wrong. |
+| OQ-155: `‖A²C_N‖² = 3N⁴ + O(N³)` via return / independent / exceptional paths | **Strongly supported.** Exhaustive enumeration shows an exact quartic (D9) with leading coefficient 3, a return term of exactly `N²(N − 4)²` (D8), and non-returning multiplicity ≤ 5 (D10). The proof is **not** done: D9 and D10 are numerical. D12 reduces the limit to D9 in Lean. |
+| `sorry` theorems can be used as premises | **Fixed.** All unproved statements are now `Prop` targets, and `Audit.lean` checks every theorem's axioms. |
+| `sInf` needs non-emptiness and lower bounds | Recorded as explicit prerequisites (B5, A10). |
+| Smooth versus thin-shell classes | Still open (B7). A distributional-shell model has not been written. |
+| "Recover E139" | **No such experiment exists in this repository.** `SHARED/EXPERIMENT_REGISTRY.md` lists E139–E143 as "IDs skipped by PRS13; never used". Not acted on. |
+| Generalised stress-cap and chamber investigations | The multi-layer "chambers" are **Principal-lineage** results (PR09, PR11: "three-layer chambers outperform the single shell", interval-certified). They are not yet catalogued here. Adding them needs the Principal statements restated in `Principal/` without mixing lineages. |
+
 ## Suggested solving order
 
 1. **C2–C6** (shell towers): elementary real analysis. The proof is a concavity and induction argument; see `MATH/kappa_DEC_shell_towers_proof.md`.
 2. **A2–A4** (calibration): one-variable and two-variable inequalities. Use `nlinarith` or `polyrith` after substituting `σ = √(1−x)`. A3 has an exact minimum `√2/8` at `σ = √2/4`.
-3. **D5, D3, D1, D2** (finite combinatorics). Check small `N` with `decide` or `native_decide` on a computable reformulation first.
+3. **D8–D10, then D9** (OQ-155 via the review's decomposition; D12 already closes the limit),
+   then **D5, D3, D1, D2** (finite combinatorics). Check small `N` with `decide` or `native_decide` on a computable reformulation first.
 4. **A5–A6, B3** (integrate the calibration): needs `intervalIntegral` and a fundamental-theorem-of-calculus argument for an absolutely continuous `Φ(x(s), z(s))`.
 5. **D6–D7**: needs the torus edge-isoperimetric inequality.
 6. **A7–A9, B2, B4**: need explicit witness profiles and certified numerics. These are the hardest.
-7. **A8, D4**: genuine open conjectures.
+7. **A8**: genuine open conjecture. D4 reduces to D9.
 
 ## Build
 

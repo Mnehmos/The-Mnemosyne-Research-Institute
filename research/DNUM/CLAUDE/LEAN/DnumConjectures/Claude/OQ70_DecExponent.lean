@@ -38,15 +38,15 @@ def FullDEC (_ : Dnum.Profile) : Prop := True
 
 /-- Every `D` is reachable in the `p_r ≥ 0` class (so `Mmin` is an infimum over a non-empty
 set). Housekeeping target; the stiff and isotropic families provide witnesses. -/
-theorem nonnegPr_reachable (D : ℝ) :
-    ∃ P : Dnum.Profile, NonnegPr P ∧ Real.log D ≤ P.lnD := by
-  sorry
+def nonnegPr_reachable : Prop :=
+  ∀ (D : ℝ),
+    ∃ P : Dnum.Profile, NonnegPr P ∧ Real.log D ≤ P.lnD
 
 /-- **Proved on paper (CL-115): `α ≥ ⅓` for `p_r ≥ 0`.**
 Formalized as: `liminf log M_min(D) / log D ≥ ⅓`, in the `∀ ε, eventually` form. -/
-theorem alpha_ge_third (ε : ℝ) (hε : 0 < ε) :
-    ∀ᶠ D in atTop, (1 / 3 - ε) * Real.log D ≤ Real.log (Mmin NonnegPr D) := by
-  sorry
+def alpha_ge_third : Prop :=
+  ∀ (ε : ℝ) (hε : 0 < ε),
+    ∀ᶠ D in atTop, (1 / 3 - ε) * Real.log D ≤ Real.log (Mmin NonnegPr D)
 
 /-- **OQ-70a (open conjecture): `α_DEC = ½` for anisotropic DEC matter with `p_r ≥ 0`.**
 Recorded as a proposition, not asserted. -/
@@ -65,7 +65,7 @@ def oq70a_upper : Prop :=
 
 /-- **CP15: the full-DEC version is false.** With radial tension, `M_min` stays bounded.
 Numerical in the ledger (2M/R_c ≈ 12.6, so `M ≤ 6.3`; stated with margin `M ≤ 7`). -/
-theorem full_dec_Mmin_bounded : ∀ D : ℝ, 1 < D → Mmin FullDEC D ≤ 7 := by
-  sorry
+def full_dec_Mmin_bounded : Prop :=
+  ∀ D : ℝ, 1 < D → Mmin FullDEC D ≤ 7
 
 end Dnum.Claude.OQ70

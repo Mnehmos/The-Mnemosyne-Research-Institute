@@ -21,18 +21,18 @@ namespace Dnum.Claude.OQ89
 open Real
 
 /-- Lower end of the bracket (from CL-127-PROVED). Proved on paper. -/
-theorem kappa_lower : 1 / (2 * Real.sqrt 2) ≤ Dnum.kappaDEC := by
-  sorry
+def kappa_lower : Prop :=
+  1 / (2 * Real.sqrt 2) ≤ Dnum.kappaDEC
 
 /-- Upper end of the bracket (CL-167 interval certificate, saturated). Numerical; needs a
 witness. Stated with the rounded value 0.4942. -/
-theorem kappa_upper : Dnum.kappaDEC ≤ 0.4942 := by
-  sorry
+def kappa_upper : Prop :=
+  Dnum.kappaDEC ≤ 0.4942
 
 /-- The class is non-empty with `D > 1` (so `kappaDEC` is an infimum over a non-empty,
 bounded-below set). Housekeeping target. -/
-theorem exists_profile_lnD_pos : ∃ P : Dnum.Profile, 0 < P.lnD := by
-  sorry
+def exists_profile_lnD_pos : Prop :=
+  ∃ P : Dnum.Profile, 0 < P.lnD
 
 /-- **Open question, not a conjecture** (OQ-89, CP23 note): is `κ_DEC ≥ 0.494`? -/
 def question_kappa_ge_0494 : Prop := (0.494 : ℝ) ≤ Dnum.kappaDEC

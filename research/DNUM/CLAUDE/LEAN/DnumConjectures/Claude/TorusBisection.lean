@@ -35,10 +35,10 @@ noncomputable def boundary (S : Finset (Fin d → ZMod L)) : ℕ :=
 
 /-- **Minimum bisection of the even torus is `2 L^(d−1)`** (recalled literature theorem;
 exhaustive for 4×4, 4×6). -/
-theorem min_bisection (hL : 4 ≤ L) (hEven : Even L) (hd : 1 ≤ d) :
+def min_bisection : Prop :=
+  ∀ (hL : 4 ≤ L) (hEven : Even L) (hd : 1 ≤ d),
     (∀ S : Finset (Fin d → ZMod L), 2 * S.card = L ^ d → 2 * L ^ (d - 1) ≤ boundary L d S) ∧
-    ∃ S : Finset (Fin d → ZMod L), 2 * S.card = L ^ d ∧ boundary L d S = 2 * L ^ (d - 1) := by
-  sorry
+    ∃ S : Finset (Fin d → ZMod L), 2 * S.card = L ^ d ∧ boundary L d S = 2 * L ^ (d - 1)
 
 /-- `H` has a union of components with exactly half the vertices. -/
 def HasHalfCut (H : EdgeSet (Fin d → ZMod L)) : Prop :=
@@ -48,9 +48,9 @@ def HasHalfCut (H : EdgeSet (Fin d → ZMod L)) : Prop :=
 /-- **CL-276: `k_min(½) = L^(d−1)`.** Lower bound: no fewer switches separate half the
 vertices. Upper bound: the slab construction reaches two components of `N/2` with exactly
 `L^(d−1)` switches. -/
-theorem kmin_half (hL : 4 ≤ L) (hEven : Even L) (hd : 1 ≤ d) :
+def kmin_half : Prop :=
+  ∀ (hL : 4 ≤ L) (hEven : Even L) (hd : 1 ≤ d),
     (∀ k H, ReachIn k (torusEdges L d) H → HasHalfCut L d H → L ^ (d - 1) ≤ k) ∧
-    ∃ H, ReachIn (L ^ (d - 1)) (torusEdges L d) H ∧ numComponents H = 2 ∧ HasHalfCut L d H := by
-  sorry
+    ∃ H, ReachIn (L ^ (d - 1)) (torusEdges L d) H ∧ numComponents H = 2 ∧ HasHalfCut L d H
 
 end Dnum.Claude.Torus

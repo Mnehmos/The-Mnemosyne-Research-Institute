@@ -41,9 +41,9 @@ theorem lemmaA_add {a b : ℝ} (ha : a ≠ 0) (hb : b ≠ 0) :
   unfold pressS sigmaS; field_simp; ring
 
 /-- **Lemma A.** For `0 < b < a`, the surface DEC `|𝒫| ≤ σ` holds iff `ab ≥ 1/5`. -/
-theorem shell_dec_iff {a b : ℝ} (hb : 0 < b) (hba : b < a) :
-    |pressS a b| ≤ sigmaS a b ↔ 1 / 5 ≤ a * b := by
-  sorry
+def shell_dec_iff : Prop :=
+  ∀ {a b : ℝ} (hb : 0 < b) (hba : b < a),
+    |pressS a b| ≤ sigmaS a b ↔ 1 / 5 ≤ a * b
 
 /-! ### Towers -/
 
@@ -82,24 +82,25 @@ end Tower
 noncomputable def kappa0 : ℝ := 4 / (5 * Real.log 5)
 
 /-- Step 3 (single shell, `n = 1`): `1 − b ≥ κ₀ ln(1/b)` on `[1/5, 1]`. -/
-theorem single_shell {b : ℝ} (h1 : 1 / 5 ≤ b) (h2 : b ≤ 1) :
-    kappa0 * Real.log (1 / b) ≤ 1 - b := by
-  sorry
+def single_shell : Prop :=
+  ∀ {b : ℝ} (h1 : 1 / 5 ≤ b) (h2 : b ≤ 1),
+    kappa0 * Real.log (1 / b) ≤ 1 - b
 
 /-- Step 4 ingredient: logarithmic mean ≥ geometric mean, `(x − 1)/ln x ≥ √x` for `x > 1`. -/
-theorem log_mean_ge_geom_mean {x : ℝ} (hx : 1 < x) :
-    Real.sqrt x * Real.log x ≤ x - 1 := by
-  sorry
+def log_mean_ge_geom_mean : Prop :=
+  ∀ {x : ℝ} (hx : 1 < x),
+    Real.sqrt x * Real.log x ≤ x - 1
 
 /-- **CL-164.** Every finite tower of vacuum-separated DEC thin shells around a flat cavity
 satisfies `M_p ≥ κ₀ R_c ln D` (`R_c = 1`). -/
-theorem tower_bound (T : Tower) : kappa0 * T.lnD ≤ T.Mp := by
-  sorry
+def tower_bound : Prop :=
+  ∀ (T : Tower),
+    kappa0 * T.lnD ≤ T.Mp
 
 /-- Equality case: only the single saturated shell (`a₁b₁ = 1/5`, `D = 5`) plus vanishing
 shells. Stated in the weak form "equality forces `ln D = ln 5`". -/
-theorem tower_bound_eq (T : Tower) (h : kappa0 * T.lnD = T.Mp) (hD : 0 < T.lnD) :
-    T.lnD = Real.log 5 := by
-  sorry
+def tower_bound_eq : Prop :=
+  ∀ (T : Tower) (h : kappa0 * T.lnD = T.Mp) (hD : 0 < T.lnD),
+    T.lnD = Real.log 5
 
 end Dnum.Claude.ShellTowers
