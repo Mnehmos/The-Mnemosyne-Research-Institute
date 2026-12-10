@@ -52,9 +52,11 @@ if work:
                 errors.append(f"{where}: links to unknown paper '{m.group(1)}'")
 
 # Guard against accidentally publishing private material.
-for dirpath, _, files in os.walk(ROOT):
-    if "/.git" in dirpath or "/lib" in dirpath:
-        continue
+# Skip only the repo's own .git and the top-level vendored lib/ (matched relative to ROOT,
+# so a checkout under e.g. /var/lib/... is still scanned).
+for dirpath, dirnames, files in os.walk(ROOT):
+    rel = os.path.relpath(dirpath, ROOT)
+    dirnames[:] = [d for d in dirnames if d != ".git" and not (rel == "." and d == "lib")]
     for fn in files:
         if "PRIVATE" in fn.upper():
             errors.append(f"{os.path.relpath(os.path.join(dirpath, fn), ROOT)}: file name says PRIVATE")

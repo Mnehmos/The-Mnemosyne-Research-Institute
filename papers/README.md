@@ -25,7 +25,7 @@ No build step is needed. A merge to `gh-pages` publishes the paper.
    ```
 
    Suggested `status` values: `Working note`, `Preprint`, `Submitted`, `Peer-reviewed`.
-4. **Check it**: `python3 tools/check_site.py` must print `OK`.
+4. **Check it**: `python3 tools/check_site.py` must print `OK`. (`bash tools/test_check_site.sh` tests the checker itself.)
 5. **Optional**: add or update a card in `data/work.json`, linking to
    `paper.html?id=<id>`.
 6. Open a pull request into `gh-pages`. Merging it publishes the paper.
