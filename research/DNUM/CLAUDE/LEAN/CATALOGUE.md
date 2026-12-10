@@ -37,6 +37,7 @@ not conjectures with a fixed mathematical statement.
 | **REFUTED-NUM** | Refuted numerically in the ledgers. The Lean target (a `Prop`) is the negation. |
 | **PAPER** | Proved on paper in the repository and not yet proved in Lean. The target is a `def … : Prop`. |
 | **NUM** | Numerically supported only (exhaustive or random checks). Target is a `def … : Prop`. |
+| **CAP** | Computer-assisted proof on paper: a written reduction to finitely many cases, which are checked by exhaustive enumeration. Not kernel-verified, not refereed. Target is a `def … : Prop`. |
 | **RECALLED** | The general case rests on a literature theorem that is recalled, not read. |
 | **LEAN ✓** | Proved in Lean. |
 | **DEFERRED** | Not formalized. The reason is given. |
@@ -99,12 +100,12 @@ Definition: `Common/KappaDEC.lean`, `κ_DEC = inf M_p/ln D` over the smooth clas
 | D1 | Principal-derived, reproduced by CLAUDE | CL-262 | `split_count_cycle`: `S(N,L) = N(N − 2L + 1)/2` | NUM (exhaustive for 6 ≤ N ≤ 40). No general proof in the repository. |
 | D2 | CLAUDE | CL-262, E263b | `split_count_twoRegular` | NUM (200 random graphs) |
 | D3 | CLAUDE | E263b | `merge_count_twoRegular`: merges `= N² − Σ|c|²` | NUM (200 random graphs) |
-| D4 | CLAUDE | OQ-155, CL-262 | `oq155_conjecture`: `‖A²C_N‖/N² → √3` | **OPEN-CONJ**. Reduced in Lean to the counting identity D9 (see D12). |
+| D4 | CLAUDE | OQ-155, CL-262 | `oq155_conjecture`: `‖A²C_N‖/N² → √3` | **CAP** (2026-12-10): it follows from D9 (CAP) via D12 (LEAN ✓). See `notes/OQ155_closed_form_proof.md`. |
 | D5 | CLAUDE | OQ-155 | `oq155_uniform_bound`: `‖A²C_N‖ ≤ C N²` | Open in Lean; expected to be elementary |
-| D8 | CLAUDE (new, 2026-12-10) | OQ-155 | `deg_cycle`: `C_N` has exactly `N(N − 4)` switch neighbours | NUM (exhaustive, 6 ≤ N ≤ 32) |
-| D9 | CLAUDE (new) | OQ-155 | `normSqA2_closed_form`: `‖A²C_N‖² = 3N⁴ − 20N³ + 31N² − 8N` for `N ≥ 7` | NUM (exhaustive, exact for 7 ≤ N ≤ 26, 28, 32; `N = 6` gives 630, not 636). Post hoc, not pre-registered. Script and output in `scripts/`. |
-| D10 | CLAUDE (new) | OQ-155 | `multiplicity_bound`, `multiplicity_bound_five`: every non-returning target has at most `B` (numerically 5) two-step paths | NUM (6 ≤ N ≤ 26). The key lemma of the review's proof strategy. |
-| D11 | CLAUDE (new) | OQ-155 | `normSqA2_asymptotic`: `‖A²C_N‖² = 3N⁴ + O(N³)` (the review's form) | Open; follows from D9 |
+| D8 | CLAUDE (new, 2026-12-10) | OQ-155 | `deg_cycle`: `C_N` has exactly `N(N − 4)` switch neighbours | **PAPER** (short counting proof in `notes/OQ155_closed_form_proof.md`, Step 1). Exhaustive for 6 ≤ N ≤ 33. |
+| D9 | CLAUDE (new) | OQ-155 | `normSqA2_closed_form`: `‖A²C_N‖² = 3N⁴ − 20N³ + 31N² − 8N` for `N ≥ 7` | **CAP** (2026-12-10). The locality lemma is reduced to N ≤ 16 and checked exhaustively; the value is a polynomial of degree ≤ 4 for N ≥ 21; the exact values for 7 ≤ N ≤ 26 are enumerated. The C counter corroborates every N from 6 to 33 and N = 40, 48, 56, 64. `N = 6` gives 630, not 636. The formula was found post hoc, not pre-registered. See `notes/OQ155_closed_form_proof.md`. |
+| D10 | CLAUDE (new) | OQ-155 | `multiplicity_bound`, `multiplicity_bound_five`: every non-returning target has at most `B` (numerically 5) two-step paths | NUM (6 ≤ N ≤ 33). The locality reduction of D9 extends to it (sketch only, PAPER-sketch). |
+| D11 | CLAUDE (new) | OQ-155 | `normSqA2_asymptotic`: `‖A²C_N‖² = 3N⁴ + O(N³)` (the review's form) | CAP (follows from D9) |
 | D12 | CLAUDE (new) | OQ-155 | `oq155_of_closed_form`: D9 implies OQ-155 | **LEAN ✓** |
 | D6 | CLAUDE | CL-276, OQ-158 | `min_bisection`: the even `L^d` torus has minimum bisection `2L^(d−1)` | RECALLED (exhaustive for 4×4 and 4×6) |
 | D7 | CLAUDE | CL-276 | `kmin_half`: `k_min(½) = L^(d−1)` switches | Lower bound follows from D6. Upper bound is the slab construction (NUM for d ≤ 4). |
@@ -125,9 +126,10 @@ Definition: `Common/KappaDEC.lean`, `κ_DEC = inf M_p/ln D` over the smooth clas
 | Review point | Outcome |
 |---|---|
 | β minimum is wrong; `β` is decreasing with minimum `β(1) = 3√2/2 − 2` | **Confirmed and proved in Lean** (A3). The paper's `√2/8` at `√2/4` is correct for the cubic numerator `h`, so `MATH/CL127_proof.md` stands; only this package's docstring was wrong. |
-| OQ-155: `‖A²C_N‖² = 3N⁴ + O(N³)` via return / independent / exceptional paths | **Strongly supported.** Exhaustive enumeration shows an exact quartic (D9) with leading coefficient 3, a return term of exactly `N²(N − 4)²` (D8), and non-returning multiplicity ≤ 5 (D10). The proof is **not** done: D9 and D10 are numerical. D12 reduces the limit to D9 in Lean. |
+| OQ-155: `‖A²C_N‖² = 3N⁴ + O(N³)` via return / independent / exceptional paths | **Strongly supported.** Exhaustive enumeration shows an exact quartic (D9) with leading coefficient 3, a return term of exactly `N²(N − 4)²` (D8), and non-returning multiplicity ≤ 5 (D10). **Update, later on 2026-12-10:** D9 now has a computer-assisted proof (status CAP; see `notes/OQ155_closed_form_proof.md`). With D12 this settles OQ-155 at CAP level. The proof is not kernel-verified. |
 | `sorry` theorems can be used as premises | **Fixed.** All unproved statements are now `Prop` targets, and `Audit.lean` checks every theorem's axioms. |
 | `sInf` needs non-emptiness and lower bounds | Recorded as explicit prerequisites (B5, A10). |
+| Sharp κ_DEC via calibration linear programs (2026-12-10) | **No improvement.** Separable calibrations stop at exactly 1/(2√2). Every apparent improvement (up to 0.4978, above the certified upper bound) failed off-sample checks. Kept as negative results in `notes/KAPPA_DEC_calibration_LP_negative_results.md`. The bracket 0.35355 ≤ κ_DEC ≤ 0.4941679 is unchanged. |
 | Smooth versus thin-shell classes | Still open (B7). A distributional-shell model has not been written. |
 | "Recover E139" | **No such experiment exists in this repository.** `SHARED/EXPERIMENT_REGISTRY.md` lists E139–E143 as "IDs skipped by PRS13; never used". Not acted on. |
 | Generalised stress-cap and chamber investigations | The multi-layer "chambers" are **Principal-lineage** results (PR09, PR11: "three-layer chambers outperform the single shell", interval-certified). They are not yet catalogued here. Adding them needs the Principal statements restated in `Principal/` without mixing lineages. |
