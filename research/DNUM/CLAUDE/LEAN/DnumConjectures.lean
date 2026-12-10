@@ -1,0 +1,10 @@
+import DnumConjectures.Common.StaticSpherical
+import DnumConjectures.Common.KappaDEC
+import DnumConjectures.Common.Switch
+import DnumConjectures.Claude.CL127
+import DnumConjectures.Claude.ShellTowers
+import DnumConjectures.Claude.OQ70_DecExponent
+import DnumConjectures.Claude.OQ89_KappaBracket
+import DnumConjectures.Claude.SwitchCombinatorics
+import DnumConjectures.Claude.TorusBisection
+import DnumConjectures.Principal.PR06_KappaConjecture
