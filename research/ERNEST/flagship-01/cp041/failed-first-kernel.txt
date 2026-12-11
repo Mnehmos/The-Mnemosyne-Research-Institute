@@ -1,0 +1,5 @@
+Reproduction of first-kernel failure: derivative of edge delta was omitted.
+m,pF,b,mu 0.65 0.8 0.7 1.0307764064044151
+direct remainder 0.0018485081424637131
+unsigned tents only 0.0007623476374861656
+signed-edge corrected 0.001848508142463715
