@@ -1,0 +1,2 @@
+Fermion vacuum log cancels matter log; 1200 mixture stationary tests. Max ratio/epsilon=0.99999737; 796 tests below epsilon=.1, min normalized SEC=0.91046901.
+Restored branch verified exactly at epsilon/r^4; epsilon=1.3,r=1.02 gives negative SEC with positive NEC, outside small-loop diagnostic.
