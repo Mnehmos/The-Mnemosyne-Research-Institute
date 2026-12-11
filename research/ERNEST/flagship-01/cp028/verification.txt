@@ -1,0 +1,6 @@
+SymPy 1.14.0, SciPy 1.17.0; normalized trace, constraint propagation and analytic bootstrap constants verified.
+40 exact-theory trajectories, two formulations/tolerances each.
+Worst (closest to zero) D/Q: -0.47896099730546676
+Maximum e for tracking-only: 0.06215662811262175
+Maximum e with seeds: 0.09322122470635424
+Max relative constraint residual in relative runs: 2.1464059116733822e-11
