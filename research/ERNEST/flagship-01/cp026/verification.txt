@@ -1,0 +1,7 @@
+sympy=1.14.0 scipy=1.17.0; symbolic Ward, null stress, threshold and pressure tests passed.
+y0=1e-10 s=0.3 min_s=0.019193831 trap=True x=0.090000012337 y_stop=1.37174174e-07 error=1.75372e-12 residual=1.94901e-11
+y0=1e-07 s=0.3 min_s=0.0606962251 trap=True x=0.090012334987 y_stop=0.000137136618 error=1.75017e-12 residual=1.94538e-11
+y0=1e-05 s=0.3 min_s=0.130766484 trap=True x=0.091217193939 y_stop=0.0133537756 error=4.42618e-13 residual=1.02054e-11
+y0=0.001 s=0.3 min_s=0.281820883 trap=True x=0.15955021428 y_stop=0.43647835 error=2.14162e-13 residual=6.01563e-12
+y0=0.01 s=0.3 min_s=0.414906211 trap=False x=0.34085183864 y_stop=0.499 error=4.5719e-13 residual=4.02811e-12
+y0=0.01 s=0.7 min_s=0.414906211 trap=True x=0.52404363361 y_stop=0.0743137234 error=2.14717e-13 residual=2.74669e-12
