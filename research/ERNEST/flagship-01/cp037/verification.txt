@@ -1,0 +1,9 @@
+Python 3.12.16 NumPy 2.3.5
+96 spectral integrations: max change at 96 to 192 nodes: 3.47499806707674e-14
+24 static controls against CP036: max absolute scalar error: 5.384861901908122e-06
+Debye convergence: [(128, np.float64(0.45310007997628954)), (250, np.float64(0.45311628675907356)), (500, np.float64(0.4531206247048715)), (900, np.float64(0.4531216266695429))] 0.45312210837001404
+vector static Debye limit, numeric/exact: 0.4531216266695429 0.45312210837001404
+scalar q-first limit, numeric/exact: -0.055646415291141525 -0.055646433419182996
+scalar static value: -0.1462708550931858
+matched pair grid 380 lower sampled C, lower V, minimum computed Schur: 15.487431777684082 3.9422309292916666 15.623610250857642
+analytic full-box C,V bounds: 15.057916262994588 3.9422309292916666
