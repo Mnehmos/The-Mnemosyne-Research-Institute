@@ -1,0 +1,9 @@
+check,value
+sublevel_threshold_scan_count,1001
+max_16_vs_32_node_residual,1.1368683772161603e-13
+minimum_normalized_J_over_n_squared,1.0
+minimum_random_occupation_ratio,1.5348633068863404
+massless_example_x,11/10
+massless_example_null_over_n_Lambda,-1/10
+massless_example_energy_over_n_Lambda,1/5
+massless_example_c_sound_squared,23/3
