@@ -1,0 +1,8 @@
+sigma=0.040 affine=-0.2259048881 dephased=1.089808813 error=8.33e-17
+sigma=0.060 affine=-0.1796146602 dephased=1.07669558 error=2.22e-16
+sigma=0.100 affine=-0.04525398785 dephased=1.034432649 error=1.39e-17
+sigma=0.111 affine=-0.001392231339 dephased=1.019092401 error=3.17e-17
+sigma=0.120 affine=+0.03583730365 dephased=1.00539301 error=4.16e-17
+sigma=0.200 affine=+0.3619008321 dephased=0.8499630511 error=1.67e-16
+sigma=0.400 affine=+0.6324495864 dephased=0.6407718263 error=1.11e-16
+NumPy 2.3.5, SciPy 1.17.0, SymPy 1.14.0; local coupling and chiral Fourier checks passed.
