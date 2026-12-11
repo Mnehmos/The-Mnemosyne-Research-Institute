@@ -1,0 +1,7 @@
+Python 3.12.16 NumPy 2.3.5
+precursor screening threshold: 1.0395995427746445
+maximum net drawdown, optimizer A,x, simple upper bound: 0.1516978097415518 0.5106775930116517 0.8597428540109682 0.2075537487102974
+100 analytic/quadrature controls, max scaled error: 3.014965722877082e-11
+large-A negative area/sqrt(A), expected 4/3: 1.3332733356952666
+compact closure extra derivative-square energy at widths 3 and 192: 0.04569485491886405 2.4815107752999174e-07
+12 annular ray proxy controls passed

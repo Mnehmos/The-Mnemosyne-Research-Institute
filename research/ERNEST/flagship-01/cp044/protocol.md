@@ -1,0 +1,2 @@
+# CP044 prior tests
+Use smooth chiral reparametrizations as an exact conserved 1+1 quantum benchmark for CP043. Compare peaks, negative fluence and total energies to independent quadrature; contrast starting before the full pulse with starting at the negative lobe. Check the precursor threshold against optimization and a one-ray annulus model. Separate compactly supported quantum states from the Gaussian limit and exact conservation away from a center from a regular four-dimensional QFT source.
