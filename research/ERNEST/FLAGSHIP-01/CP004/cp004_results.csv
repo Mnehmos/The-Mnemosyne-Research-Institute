@@ -1,0 +1,12 @@
+check,value
+fock_operator_cases,100
+max_gamma_vs_fock_absolute_error,4.440892098500626e-16
+two_occupied_rest_modes_contact,6.0
+one_mode_contact,0.0
+pressure_cases,120
+min_dimensionless_null_stress,0.1451340807452054
+max_scaled_gap_residual,3.1637410179840595e-16
+free_limit_mass_error,0
+max_relative_null_difference_h_0.02,0.0002664734013611003
+max_relative_null_difference_h_0.01,6.661435416477346e-05
+max_relative_null_difference_h_0.005,1.6653338789751615e-05
