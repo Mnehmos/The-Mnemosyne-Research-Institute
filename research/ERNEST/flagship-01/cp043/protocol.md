@@ -1,0 +1,2 @@
+# CP043 prior tests
+Continue CP042 and Issue 14. Obtain necessary one-ray reversal bounds from cumulative affine stress and from a peak/negative-fluence control; test against exact rectangular pulses, smooth compensated forcing, and both pulse orders. For perpetual affine-periodic forcing test whether indefinite positive expansion is possible given nonnegative mean. Check redshifted spatial weighting and endpoint conventions separately. Ray ODE witnesses with prescribed stress are mathematical controls, not a conserved field source or collapse solution.
