@@ -1,0 +1,2 @@
+Exact swap, opposite-null average, individual-null, and action-Hessian checks passed.
+Control: T+ -1/2 T- 9/2 K Matrix([[2, 0], [0, 1]]) G Matrix([[1, 0], [0, 1]]) P(c) Matrix([[(4*c**2 + 5*c - 2)/2, 0], [0, (2*c**2 - 5*c - 2)/2]]) roots [-1.5687293044088437, -0.3507810593582122, 0.3187293044088437, 2.850781059358212]
