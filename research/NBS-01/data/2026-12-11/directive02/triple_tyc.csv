@@ -1,0 +1,2 @@
+id,hip,tyc1,tyc2,tyc3,id_tycho,tyc,ra,dec,ra_deg,de_deg,ra_mdeg,de_mdeg,pm_ra,pm_de,ep_ra1990,ep_de1990,ep_ra_m,ep_de_m,num,e_ra_deg,e_de_deg,corr,e_ra_mdeg,e_de_mdeg,e_pm_ra,e_pm_de,q_ra_mdeg,q_de_mdeg,q_pm_de,q_pm_ra,pflag,posflg,ccdm,prox,bt_mag,vt_mag,e_bt_mag,e_vt_mag,hip_old
+4343-994-1,,4343,994,1,4343009941,T,81.22185278,67.66084889,81.22185278,67.66084889,81.2218507,67.66091121,-0.5,26.7,1.51,1.63,1990.84,1991.12,7,8.5,7.8,0.0,9.0,8.0,1.4,1.4,0.8,0.5,0.6,0.8,,,,999,9.944,9.065,0.02,0.014,

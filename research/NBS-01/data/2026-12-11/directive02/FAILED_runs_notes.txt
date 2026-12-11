@@ -1,0 +1,2 @@
+Background job: first 15 pc extraction (split_query.py, 24 chunks) aborted at range 2017612624293403767-2305842999192461447 with "job ABORTED" (not recognised as a timeout by the splitter). Rows before the abort kept as dr4_15pc_part1.csv; split_query.py fixed to split on ABORTED and resumed (dr4_15pc_part2.csv).
+First triple_fit.py run (14x10 grid, 15 starts, rtol 1e-10) killed after 30 min without output; rerun on a 6x4 grid (triple_fit.log).

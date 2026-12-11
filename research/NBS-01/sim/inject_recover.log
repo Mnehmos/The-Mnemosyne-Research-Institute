@@ -1,0 +1,141 @@
+{
+ "N_null": 20000,
+ "Neff": 162.89020728096023,
+ "thr_orbit_dchi2": 44.09216450244836,
+ "thr_acc_dchi2": 27.631021115928547,
+ "null_acc_frac_above_isf1e3": 0.0009,
+ "n_freqs": 334,
+ "null_orbit_q999": 29.4191288956333
+}
+P/T= 0.02 alpha/sigma= 0.30  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 0.02 alpha/sigma= 0.50  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 0.02 alpha/sigma= 0.70  orbit=0.03 acc=0.00 any=0.03 P-recovered=0.03
+P/T= 0.02 alpha/sigma= 1.00  orbit=0.38 acc=0.00 any=0.38 P-recovered=0.38
+P/T= 0.02 alpha/sigma= 1.50  orbit=0.96 acc=0.01 any=0.96 P-recovered=0.96
+P/T= 0.02 alpha/sigma= 2.00  orbit=1.00 acc=0.01 any=1.00 P-recovered=1.00
+P/T= 0.02 alpha/sigma= 3.00  orbit=1.00 acc=0.16 any=1.00 P-recovered=1.00
+P/T= 0.02 alpha/sigma= 5.00  orbit=1.00 acc=0.35 any=1.00 P-recovered=1.00
+P/T= 0.02 alpha/sigma=10.00  orbit=1.00 acc=0.90 any=1.00 P-recovered=1.00
+P/T= 0.02 alpha/sigma=30.00  orbit=1.00 acc=0.96 any=1.00 P-recovered=1.00
+P/T= 0.02 alpha/sigma=100.00  orbit=1.00 acc=0.99 any=1.00 P-recovered=1.00
+P/T= 0.05 alpha/sigma= 0.30  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 0.05 alpha/sigma= 0.50  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 0.05 alpha/sigma= 0.70  orbit=0.04 acc=0.00 any=0.04 P-recovered=0.04
+P/T= 0.05 alpha/sigma= 1.00  orbit=0.38 acc=0.00 any=0.38 P-recovered=0.38
+P/T= 0.05 alpha/sigma= 1.50  orbit=0.97 acc=0.00 any=0.97 P-recovered=0.97
+P/T= 0.05 alpha/sigma= 2.00  orbit=1.00 acc=0.04 any=1.00 P-recovered=1.00
+P/T= 0.05 alpha/sigma= 3.00  orbit=1.00 acc=0.20 any=1.00 P-recovered=1.00
+P/T= 0.05 alpha/sigma= 5.00  orbit=1.00 acc=0.44 any=1.00 P-recovered=1.00
+P/T= 0.05 alpha/sigma=10.00  orbit=1.00 acc=0.86 any=1.00 P-recovered=1.00
+P/T= 0.05 alpha/sigma=30.00  orbit=1.00 acc=0.98 any=1.00 P-recovered=1.00
+P/T= 0.05 alpha/sigma=100.00  orbit=1.00 acc=0.99 any=1.00 P-recovered=1.00
+P/T= 0.10 alpha/sigma= 0.30  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 0.10 alpha/sigma= 0.50  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 0.10 alpha/sigma= 0.70  orbit=0.03 acc=0.00 any=0.03 P-recovered=0.03
+P/T= 0.10 alpha/sigma= 1.00  orbit=0.38 acc=0.00 any=0.38 P-recovered=0.38
+P/T= 0.10 alpha/sigma= 1.50  orbit=0.97 acc=0.01 any=0.97 P-recovered=0.97
+P/T= 0.10 alpha/sigma= 2.00  orbit=1.00 acc=0.06 any=1.00 P-recovered=1.00
+P/T= 0.10 alpha/sigma= 3.00  orbit=1.00 acc=0.12 any=1.00 P-recovered=1.00
+P/T= 0.10 alpha/sigma= 5.00  orbit=1.00 acc=0.45 any=1.00 P-recovered=1.00
+P/T= 0.10 alpha/sigma=10.00  orbit=1.00 acc=0.92 any=1.00 P-recovered=1.00
+P/T= 0.10 alpha/sigma=30.00  orbit=1.00 acc=0.97 any=1.00 P-recovered=1.00
+P/T= 0.10 alpha/sigma=100.00  orbit=1.00 acc=1.00 any=1.00 P-recovered=1.00
+P/T= 0.30 alpha/sigma= 0.30  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 0.30 alpha/sigma= 0.50  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 0.30 alpha/sigma= 0.70  orbit=0.04 acc=0.00 any=0.04 P-recovered=0.04
+P/T= 0.30 alpha/sigma= 1.00  orbit=0.43 acc=0.00 any=0.43 P-recovered=0.43
+P/T= 0.30 alpha/sigma= 1.50  orbit=0.94 acc=0.03 any=0.94 P-recovered=0.94
+P/T= 0.30 alpha/sigma= 2.00  orbit=1.00 acc=0.21 any=1.00 P-recovered=1.00
+P/T= 0.30 alpha/sigma= 3.00  orbit=1.00 acc=0.53 any=1.00 P-recovered=1.00
+P/T= 0.30 alpha/sigma= 5.00  orbit=1.00 acc=0.82 any=1.00 P-recovered=1.00
+P/T= 0.30 alpha/sigma=10.00  orbit=1.00 acc=0.93 any=1.00 P-recovered=1.00
+P/T= 0.30 alpha/sigma=30.00  orbit=1.00 acc=0.99 any=1.00 P-recovered=1.00
+P/T= 0.30 alpha/sigma=100.00  orbit=1.00 acc=1.00 any=1.00 P-recovered=1.00
+P/T= 0.60 alpha/sigma= 0.30  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 0.60 alpha/sigma= 0.50  orbit=0.01 acc=0.00 any=0.01 P-recovered=0.00
+P/T= 0.60 alpha/sigma= 0.70  orbit=0.02 acc=0.00 any=0.02 P-recovered=0.01
+P/T= 0.60 alpha/sigma= 1.00  orbit=0.36 acc=0.00 any=0.36 P-recovered=0.28
+P/T= 0.60 alpha/sigma= 1.50  orbit=0.93 acc=0.01 any=0.93 P-recovered=0.76
+P/T= 0.60 alpha/sigma= 2.00  orbit=1.00 acc=0.28 any=1.00 P-recovered=0.89
+P/T= 0.60 alpha/sigma= 3.00  orbit=1.00 acc=0.35 any=1.00 P-recovered=0.98
+P/T= 0.60 alpha/sigma= 5.00  orbit=1.00 acc=0.74 any=1.00 P-recovered=1.00
+P/T= 0.60 alpha/sigma=10.00  orbit=1.00 acc=0.97 any=1.00 P-recovered=1.00
+P/T= 0.60 alpha/sigma=30.00  orbit=1.00 acc=0.99 any=1.00 P-recovered=1.00
+P/T= 0.60 alpha/sigma=100.00  orbit=1.00 acc=1.00 any=1.00 P-recovered=1.00
+P/T= 1.00 alpha/sigma= 0.30  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 1.00 alpha/sigma= 0.50  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 1.00 alpha/sigma= 0.70  orbit=0.01 acc=0.02 any=0.03 P-recovered=0.01
+P/T= 1.00 alpha/sigma= 1.00  orbit=0.17 acc=0.24 any=0.28 P-recovered=0.05
+P/T= 1.00 alpha/sigma= 1.50  orbit=0.73 acc=0.69 any=0.76 P-recovered=0.27
+P/T= 1.00 alpha/sigma= 2.00  orbit=0.96 acc=0.84 any=0.97 P-recovered=0.45
+P/T= 1.00 alpha/sigma= 3.00  orbit=1.00 acc=0.94 any=1.00 P-recovered=0.56
+P/T= 1.00 alpha/sigma= 5.00  orbit=1.00 acc=0.98 any=1.00 P-recovered=0.69
+P/T= 1.00 alpha/sigma=10.00  orbit=1.00 acc=0.99 any=1.00 P-recovered=0.86
+P/T= 1.00 alpha/sigma=30.00  orbit=1.00 acc=1.00 any=1.00 P-recovered=1.00
+P/T= 1.00 alpha/sigma=100.00  orbit=1.00 acc=1.00 any=1.00 P-recovered=1.00
+P/T= 1.50 alpha/sigma= 0.30  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 1.50 alpha/sigma= 0.50  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 1.50 alpha/sigma= 0.70  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 1.50 alpha/sigma= 1.00  orbit=0.00 acc=0.02 any=0.02 P-recovered=0.00
+P/T= 1.50 alpha/sigma= 1.50  orbit=0.09 acc=0.28 any=0.28 P-recovered=0.01
+P/T= 1.50 alpha/sigma= 2.00  orbit=0.41 acc=0.59 any=0.60 P-recovered=0.07
+P/T= 1.50 alpha/sigma= 3.00  orbit=0.81 acc=0.83 any=0.85 P-recovered=0.18
+P/T= 1.50 alpha/sigma= 5.00  orbit=0.99 acc=0.97 any=0.99 P-recovered=0.33
+P/T= 1.50 alpha/sigma=10.00  orbit=1.00 acc=1.00 any=1.00 P-recovered=0.70
+P/T= 1.50 alpha/sigma=30.00  orbit=1.00 acc=1.00 any=1.00 P-recovered=0.95
+P/T= 1.50 alpha/sigma=100.00  orbit=1.00 acc=1.00 any=1.00 P-recovered=1.00
+P/T= 2.00 alpha/sigma= 0.30  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 2.00 alpha/sigma= 0.50  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 2.00 alpha/sigma= 0.70  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 2.00 alpha/sigma= 1.00  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 2.00 alpha/sigma= 1.50  orbit=0.00 acc=0.03 any=0.03 P-recovered=0.00
+P/T= 2.00 alpha/sigma= 2.00  orbit=0.04 acc=0.18 any=0.18 P-recovered=0.00
+P/T= 2.00 alpha/sigma= 3.00  orbit=0.39 acc=0.61 any=0.62 P-recovered=0.00
+P/T= 2.00 alpha/sigma= 5.00  orbit=0.84 acc=0.86 any=0.87 P-recovered=0.00
+P/T= 2.00 alpha/sigma=10.00  orbit=0.99 acc=0.98 any=0.99 P-recovered=0.00
+P/T= 2.00 alpha/sigma=30.00  orbit=1.00 acc=0.99 any=1.00 P-recovered=0.00
+P/T= 2.00 alpha/sigma=100.00  orbit=1.00 acc=1.00 any=1.00 P-recovered=0.00
+P/T= 3.00 alpha/sigma= 0.30  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 3.00 alpha/sigma= 0.50  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 3.00 alpha/sigma= 0.70  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 3.00 alpha/sigma= 1.00  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 3.00 alpha/sigma= 1.50  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 3.00 alpha/sigma= 2.00  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 3.00 alpha/sigma= 3.00  orbit=0.00 acc=0.02 any=0.02 P-recovered=0.00
+P/T= 3.00 alpha/sigma= 5.00  orbit=0.15 acc=0.40 any=0.40 P-recovered=0.00
+P/T= 3.00 alpha/sigma=10.00  orbit=0.83 acc=0.88 any=0.88 P-recovered=0.00
+P/T= 3.00 alpha/sigma=30.00  orbit=0.99 acc=0.99 any=0.99 P-recovered=0.00
+P/T= 3.00 alpha/sigma=100.00  orbit=1.00 acc=1.00 any=1.00 P-recovered=0.00
+P/T= 5.00 alpha/sigma= 0.30  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 5.00 alpha/sigma= 0.50  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 5.00 alpha/sigma= 0.70  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 5.00 alpha/sigma= 1.00  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 5.00 alpha/sigma= 1.50  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 5.00 alpha/sigma= 2.00  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 5.00 alpha/sigma= 3.00  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 5.00 alpha/sigma= 5.00  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T= 5.00 alpha/sigma=10.00  orbit=0.01 acc=0.07 any=0.07 P-recovered=0.00
+P/T= 5.00 alpha/sigma=30.00  orbit=0.88 acc=0.92 any=0.92 P-recovered=0.00
+P/T= 5.00 alpha/sigma=100.00  orbit=0.99 acc=0.99 any=0.99 P-recovered=0.00
+P/T=10.00 alpha/sigma= 0.30  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T=10.00 alpha/sigma= 0.50  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T=10.00 alpha/sigma= 0.70  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T=10.00 alpha/sigma= 1.00  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T=10.00 alpha/sigma= 1.50  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T=10.00 alpha/sigma= 2.00  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T=10.00 alpha/sigma= 3.00  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T=10.00 alpha/sigma= 5.00  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T=10.00 alpha/sigma=10.00  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T=10.00 alpha/sigma=30.00  orbit=0.01 acc=0.01 any=0.01 P-recovered=0.00
+P/T=10.00 alpha/sigma=100.00  orbit=0.69 acc=0.82 any=0.82 P-recovered=0.00
+P/T=20.00 alpha/sigma= 0.30  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T=20.00 alpha/sigma= 0.50  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T=20.00 alpha/sigma= 0.70  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T=20.00 alpha/sigma= 1.00  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T=20.00 alpha/sigma= 1.50  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T=20.00 alpha/sigma= 2.00  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T=20.00 alpha/sigma= 3.00  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T=20.00 alpha/sigma= 5.00  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T=20.00 alpha/sigma=10.00  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T=20.00 alpha/sigma=30.00  orbit=0.00 acc=0.00 any=0.00 P-recovered=0.00
+P/T=20.00 alpha/sigma=100.00  orbit=0.00 acc=0.01 any=0.01 P-recovered=0.00

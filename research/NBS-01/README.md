@@ -11,6 +11,28 @@ DR4 table). The first target is a credible candidate within 100 pc; the ambitiou
 until each ordinary explanation (luminous companion, triple system, spurious orbit, contamination) has
 been tested and written down. Refuted candidates and failed runs are kept.
 
+## Directive 02 (2026-12-11) — start here
+
+Summary and status: [`DIRECTIVE02_STATUS_2026-12-11.md`](DIRECTIVE02_STATUS_2026-12-11.md)
+
+| Report | Content |
+|---|---|
+| [`LITERATURE_2026-12-11.md`](LITERATURE_2026-12-11.md) | Critical reading of the DR4 BH paper, the BH27 paper (withdrawn) and Nosirov et al.; erratum to the literature list below |
+| [`NOSIROV_REPRODUCTION_2026-12-11.md`](NOSIROV_REPRODUCTION_2026-12-11.md) | DR3 reproduction (1,071 sources; 6 of 6 recovered); DR4 invalidates all 5 isolated-BH candidates |
+| [`DR4_15PC_EXTENSION_2026-12-11.md`](DR4_15PC_EXTENSION_2026-12-11.md) | DR4 15 pc census (1,066 sources); no unexplained source |
+| [`SIMULATION_2026-12-11.md`](SIMULATION_2026-12-11.md) | Injection and recovery, population model, P(exists) vs P(detectable) per volume, channel combinations, SB1 veto, lens matched filter |
+| [`CANDIDATE_C1_484349582303865088.md`](CANDIDATE_C1_484349582303865088.md) | Dynamical-mass anomaly at 73 pc. Open and unconfirmed; falsification tests listed |
+
+New directories:
+- `sim/`: simulation code and outputs;
+- `data/2026-12-11/directive02/`: raw archive results, including failed-run records;
+- `scripts/gaia_tap_async.sh`, `scripts/split_query.py`: async TAP and source_id-range splitting under
+  the anonymous 60 s limit.
+
+**Erratum.** In the "Literature" section below (first pass), arXiv:2612.05617 is the **Gaia BH27** paper
+(129 pc; withdrawn on 7 Dec 2026), not a BH21 paper. The literature status of each item is now given in
+`LITERATURE_2026-12-11.md`. The first-pass text is left unchanged as a record.
+
 ## Phases
 
 | Phase | Goal | Status |

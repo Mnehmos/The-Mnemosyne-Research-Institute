@@ -1,0 +1,5 @@
+DataLink epoch-astrometry retrieval for Gaia DR4 484349582303865088 from this environment, 2026-12-11:
+  RETRIEVAL_TYPE=EPOCH_ASTROMETRY -> no response (curl 000) after 120 s and again after a 1500 s attempt
+  RETRIEVAL_TYPE=EPOCH_ASTROMETRY_CCD -> HTTP 500 "Unknown retrieval type"
+  datalink/links listing -> no response (000)
+Endpoint: https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=...&ID=Gaia+DR4+<id>&FORMAT=csv&RELEASE=Gaia+DR4

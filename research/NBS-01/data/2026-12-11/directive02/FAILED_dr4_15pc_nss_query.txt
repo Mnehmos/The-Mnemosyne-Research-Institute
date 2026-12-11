@@ -1,0 +1,1 @@
+HTTP 408 Job timeout/aborted (sync TAP) for: SELECT ... FROM gaiadr4.gaia_source WHERE parallax > 66.6666667 AND astrometry_origin LIKE 'nss%' -- replaced by direct NSS-table queries (nss15_*.csv)

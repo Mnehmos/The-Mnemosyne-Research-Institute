@@ -1,0 +1,23 @@
+Tycho offset from Gaia primary (mas): [-171.9 -387.3]  AC-epoch proxy: [ -129. -2683.]
+
+== extra acceleration error 0.0 mas/yr^2 (in quadrature); 12 data points, 3 free + (M,f) ==
+{'M': 9.0, 'f': 0.79, 'chi2': 118.14, 'z_mas': -174.23, 'vz_masyr': 54.88, 'eps': 0.12, 'r3d_AU': 32.49, 'a_AU': 127.54, 'P_yr': 480.13}
+{'M': 12.0, 'f': 0.9, 'chi2': 134.1, 'z_mas': -292.83, 'vz_masyr': 59.41, 'eps': 0.13, 'r3d_AU': 36.49, 'a_AU': 109.85, 'P_yr': 332.37}
+{'M': 7.5, 'f': 0.79, 'chi2': 136.75, 'z_mas': -99.99, 'vz_masyr': 57.36, 'eps': 0.14, 'r3d_AU': 30.9, 'a_AU': inf, 'P_yr': inf}
+{'M': 9.0, 'f': 0.9, 'chi2': 142.48, 'z_mas': -205.99, 'vz_masyr': 57.68, 'eps': 0.14, 'r3d_AU': 33.41, 'a_AU': 573.86, 'P_yr': 4582.35}
+{'M': 12.0, 'f': 0.79, 'chi2': 145.11, 'z_mas': -282.52, 'vz_masyr': 47.76, 'eps': 0.08, 'r3d_AU': 36.08, 'a_AU': 43.82, 'P_yr': 83.74}
+{'M': 7.5, 'f': 0.9, 'chi2': 155.65, 'z_mas': 134.54, 'vz_masyr': -61.15, 'eps': 0.16, 'r3d_AU': 31.54, 'a_AU': inf, 'P_yr': inf}
+{'M': 6.0, 'f': 0.9, 'chi2': 199.28, 'z_mas': -26.01, 'vz_masyr': 68.79, 'eps': 0.17, 'r3d_AU': 30.14, 'a_AU': inf, 'P_yr': inf}
+{'M': 9.0, 'f': 0.5, 'chi2': 215.62, 'z_mas': -9.99, 'vz_masyr': -55.91, 'eps': 0.08, 'r3d_AU': 30.09, 'a_AU': 89.66, 'P_yr': 283.0}
+visible-mass hypothesis (M=2.5, f=0.28): chi2 = 2525.2
+
+== extra acceleration error 0.3 mas/yr^2 (in quadrature); 12 data points, 3 free + (M,f) ==
+{'M': 9.0, 'f': 0.5, 'chi2': 30.78, 'z_mas': -7.46, 'vz_masyr': -55.76, 'eps': 0.07, 'r3d_AU': 30.09, 'a_AU': 87.77, 'P_yr': 274.11}
+{'M': 7.5, 'f': 0.5, 'chi2': 33.39, 'z_mas': 31.49, 'vz_masyr': 49.72, 'eps': 0.06, 'r3d_AU': 30.16, 'a_AU': 91.66, 'P_yr': 320.42}
+{'M': 9.0, 'f': 0.79, 'chi2': 40.68, 'z_mas': 187.26, 'vz_masyr': -53.16, 'eps': 0.11, 'r3d_AU': 32.85, 'a_AU': 102.43, 'P_yr': 345.55}
+{'M': 7.5, 'f': 0.79, 'chi2': 46.34, 'z_mas': -146.83, 'vz_masyr': 49.58, 'eps': 0.11, 'r3d_AU': 31.81, 'a_AU': 129.67, 'P_yr': 539.17}
+{'M': 12.0, 'f': 0.9, 'chi2': 50.3, 'z_mas': -293.05, 'vz_masyr': 59.38, 'eps': 0.13, 'r3d_AU': 36.5, 'a_AU': 109.56, 'P_yr': 331.06}
+{'M': 9.0, 'f': 0.9, 'chi2': 54.38, 'z_mas': -227.81, 'vz_masyr': 53.76, 'eps': 0.13, 'r3d_AU': 34.1, 'a_AU': 150.5, 'P_yr': 615.42}
+{'M': 12.0, 'f': 0.79, 'chi2': 57.99, 'z_mas': -307.46, 'vz_masyr': 45.5, 'eps': 0.06, 'r3d_AU': 37.08, 'a_AU': 42.5, 'P_yr': 79.98}
+{'M': 7.5, 'f': 0.9, 'chi2': 60.63, 'z_mas': -185.14, 'vz_masyr': 50.86, 'eps': 0.13, 'r3d_AU': 32.79, 'a_AU': 272.79, 'P_yr': 1645.19}
+visible-mass hypothesis (M=2.5, f=0.28): chi2 = 1101.6

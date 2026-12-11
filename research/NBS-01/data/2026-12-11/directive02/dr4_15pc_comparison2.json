@@ -1,0 +1,1688 @@
+{
+ "nss": {
+  "308256610357824640": [
+   [
+    "nss_two_body_orbit",
+    "AstroSpectroSB1",
+    "79.0700"
+   ],
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "79.0745"
+   ]
+  ],
+  "3048443305671969152": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "149.327"
+   ],
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "149.327"
+   ]
+  ],
+  "43574131143039104": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "103.598"
+   ]
+  ],
+  "3637980098784983936": [
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "75.7742"
+   ],
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "75.7741"
+   ]
+  ],
+  "6254033894121581952": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "104.646"
+   ]
+  ],
+  "2603090003484152064": [
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "213.926"
+   ],
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "213.926"
+   ]
+  ],
+  "5032683355641241472": [
+   [
+    "nss_two_body_orbit",
+    "AstroSpectroSB1",
+    "83.3070"
+   ],
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "83.2997"
+   ]
+  ],
+  "4540481374832743040": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "79.7417"
+   ],
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "79.7418"
+   ]
+  ],
+  "2616132101175106816": [
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "89.5628"
+   ],
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "89.5628"
+   ]
+  ],
+  "5225863906515477376": [
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "76.9398"
+   ],
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeAcceleration",
+    "76.9444"
+   ]
+  ],
+  "3200303384927512960": [
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "102.596"
+   ],
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "102.595"
+   ]
+  ],
+  "3257243312560240000": [
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "68.3888"
+   ],
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "68.3891"
+   ]
+  ],
+  "6577573677445347584": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "70.3104"
+   ],
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "70.3104"
+   ]
+  ],
+  "2627117287488522240": [
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "113.473"
+   ]
+  ],
+  "3106548406384807680": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "69.6628"
+   ]
+  ],
+  "4996141155411984128": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "81.2930"
+   ],
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "81.2897"
+   ]
+  ],
+  "1073206263054159104": [
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "78.0811"
+   ],
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "78.0811"
+   ]
+  ],
+  "2349916559152267008": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "109.854"
+   ]
+  ],
+  "2541756977144595712": [
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "80.2856"
+   ],
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "80.2855"
+   ]
+  ],
+  "3407785622839603968": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "82.2160"
+   ]
+  ],
+  "4946938113149426944": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "86.4846"
+   ]
+  ],
+  "1586968533013974528": [
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "85.2464"
+   ]
+  ],
+  "6478328150150225664": [
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "74.8885"
+   ],
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "74.8886"
+   ]
+  ],
+  "470826482637310848": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalPoorlyConstrained",
+    "181.232"
+   ]
+  ],
+  "1355264565043431040": [
+   [
+    "nss_two_body_orbit",
+    "AstroSpectroSB1",
+    "132.443"
+   ],
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "132.444"
+   ]
+  ],
+  "76868614540049408": [
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "223.623"
+   ],
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "223.623"
+   ]
+  ],
+  "685103912857072640": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "157.223"
+   ],
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "157.243"
+   ]
+  ],
+  "3668176368871118208": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "71.9103"
+   ]
+  ],
+  "4535928365908540416": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "100.591"
+   ]
+  ],
+  "5522879208777731200": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "72.9263"
+   ],
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "72.9264"
+   ]
+  ],
+  "6558208838138808576": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "67.2770"
+   ]
+  ],
+  "4377160604838377600": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "91.9735"
+   ],
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "91.9738"
+   ]
+  ],
+  "6637963425890391552": [
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "80.9718"
+   ]
+  ],
+  "1175938925836488448": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "76.8894"
+   ]
+  ],
+  "4822636399484228224": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "85.7322"
+   ]
+  ],
+  "6232511606839968256": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "170.438"
+   ]
+  ],
+  "2480523216087975040": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "79.1766"
+   ],
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "79.1677"
+   ]
+  ],
+  "4310275491469537152": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "89.8665"
+   ],
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "89.8614"
+   ]
+  ],
+  "2450599697900838912": [
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "68.0208"
+   ]
+  ],
+  "4805600119646735616": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "95.4031"
+   ],
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "95.4513"
+   ]
+  ],
+  "6245870673116518784": [
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "68.4826"
+   ]
+  ],
+  "946632924007399936": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "165.338"
+   ]
+  ],
+  "274936731203012736": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "70.6020"
+   ]
+  ],
+  "1648484868558988544": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "70.0902"
+   ]
+  ],
+  "5645479806157346688": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "73.3129"
+   ]
+  ],
+  "2051984436005124480": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "69.2843"
+   ]
+  ],
+  "3171631420210205056": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "95.3481"
+   ]
+  ],
+  "4258375617747092864": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "70.0395"
+   ]
+  ],
+  "5682008056323530368": [
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "70.8698"
+   ]
+  ],
+  "1236929488664453376": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "88.3292"
+   ]
+  ],
+  "6018209128388194688": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "71.9324"
+   ]
+  ],
+  "4165561928540617856": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "76.6351"
+   ],
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "76.6325"
+   ]
+  ],
+  "5101578445002061696": [
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "78.2479"
+   ]
+  ],
+  "1411178510887026048": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "126.449"
+   ]
+  ],
+  "1518564478676515712": [
+   [
+    "nss_two_body_orbit",
+    "AstroSpectroSB1",
+    "83.3044"
+   ],
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeAcceleration",
+    "83.2230"
+   ]
+  ],
+  "3545469496823737856": [
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "76.2018"
+   ],
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "76.2005"
+   ]
+  ],
+  "1473166433840438016": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "74.0039"
+   ]
+  ],
+  "5867776696271127424": [
+   [
+    "nss_two_body_orbit",
+    "Orbital",
+    "69.3764"
+   ]
+  ],
+  "746545859566712832": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "66.9971"
+   ]
+  ],
+  "883439489632629120": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "83.6388"
+   ]
+  ],
+  "1037131492704550656": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "72.0394"
+   ]
+  ],
+  "3864228496219589120": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "71.7559"
+   ]
+  ],
+  "6894054664842632448": [
+   [
+    "nss_two_body_orbit",
+    "OrbitalAlternative",
+    "125.661"
+   ]
+  ],
+  "1508886439891508736": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "89.5408"
+   ]
+  ],
+  "283569928616960768": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "74.0695"
+   ]
+  ],
+  "461701979233050624": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "73.5622"
+   ]
+  ],
+  "1510834911934401152": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "70.1132"
+   ]
+  ],
+  "3934198156329809152": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "70.8896"
+   ]
+  ],
+  "4937000898856156288": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "92.9279"
+   ]
+  ],
+  "527956488339113600": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "100.376"
+   ]
+  ],
+  "898506093171335424": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "83.3749"
+   ]
+  ],
+  "2079073928612821760": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "214.656"
+   ]
+  ],
+  "4776266794388393472": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "90.1261"
+   ]
+  ],
+  "5260759175761501696": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "113.064"
+   ]
+  ],
+  "5264749303463625856": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "97.8550"
+   ]
+  ],
+  "385334196532776576": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "280.704"
+   ]
+  ],
+  "1051547052218220160": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "95.0062"
+   ]
+  ],
+  "5243594081269535872": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "153.711"
+   ]
+  ],
+  "2052891361294411520": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "84.2036"
+   ]
+  ],
+  "2492866780297999232": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "80.1025"
+   ]
+  ],
+  "2824770686019004032": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "159.758"
+   ]
+  ],
+  "4776266798684508928": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "90.1275"
+   ]
+  ],
+  "5020179503252128768": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "106.483"
+   ]
+  ],
+  "5140693571158946048": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "370.794"
+   ]
+  ],
+  "6562924609150908416": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "201.334"
+   ]
+  ],
+  "2154880616774131712": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "283.766"
+   ]
+  ],
+  "6171492113110925312": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "68.5382"
+   ]
+  ],
+  "1129149723913123456": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "190.238"
+   ]
+  ],
+  "1022456139210632064": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "157.869"
+   ]
+  ],
+  "1451450048399313792": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "74.0534"
+   ]
+  ],
+  "2886233695250041216": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "115.337"
+   ]
+  ],
+  "4364185165038935040": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "84.0305"
+   ],
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeJerk",
+    "84.2174"
+   ]
+  ],
+  "211810233512673920": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "74.9861"
+   ]
+  ],
+  "385334230892516480": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "280.704"
+   ]
+  ],
+  "425040000962497792": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "168.714"
+   ]
+  ],
+  "1451450048399808384": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "74.0559"
+   ]
+  ],
+  "2109049433075667584": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "88.0374"
+   ]
+  ],
+  "3478127467639543296": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "104.630"
+   ]
+  ],
+  "3530383784971799680": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "70.3159"
+   ]
+  ],
+  "3545469496823737984": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "76.2008"
+   ]
+  ],
+  "5559035514779971456": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "124.411"
+   ]
+  ],
+  "6635966781495628672": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "69.5023"
+   ]
+  ],
+  "266846631637524864": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "72.1378"
+   ]
+  ],
+  "1118916397395366656": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "86.2966"
+   ]
+  ],
+  "2940856402123426176": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "173.577"
+   ]
+  ],
+  "4383790518216171264": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "88.6827"
+   ]
+  ],
+  "2034581091118259328": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "71.7099"
+   ]
+  ],
+  "3637980103080627328": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "75.7563"
+   ]
+  ],
+  "4094679437572611712": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "68.4809"
+   ]
+  ],
+  "5334356223546958464": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "85.5376"
+   ]
+  ],
+  "2034581091125010048": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "71.7062"
+   ]
+  ],
+  "6380214844952702848": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "87.3242"
+   ]
+  ],
+  "6021430250773348736": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "117.483"
+   ]
+  ],
+  "1118916397393675648": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "86.2896"
+   ],
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeJerk",
+    "86.2837"
+   ]
+  ],
+  "1586968533015434624": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "85.3808"
+   ]
+  ],
+  "2109049433075668480": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "88.0451"
+   ]
+  ],
+  "3022956969731332096": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "155.244"
+   ]
+  ],
+  "386653747925624576": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "86.7818"
+   ]
+  ],
+  "3288082758293022848": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "80.5828"
+   ]
+  ],
+  "4015042738059517440": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "83.4130"
+   ]
+  ],
+  "5761985432616501376": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "115.149"
+   ]
+  ],
+  "5853498713190525696": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "768.022"
+   ]
+  ],
+  "3320184202856435840": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "123.181"
+   ]
+  ],
+  "3936909723803146496": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "90.9988"
+   ]
+  ],
+  "6171492074455952128": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "68.5445"
+   ]
+  ],
+  "772430527947893632": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "90.6542"
+   ]
+  ],
+  "1642642957122493824": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "92.8547"
+   ]
+  ],
+  "1669449084967071872": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "91.4571"
+   ]
+  ],
+  "3195919254111315712": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "199.585"
+   ]
+  ],
+  "1187851653287128576": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "100.499"
+   ]
+  ],
+  "4508377078422114944": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "83.1035"
+   ]
+  ],
+  "1237090738916392832": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "148.258"
+   ]
+  ],
+  "660597997696173440": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "194.850"
+   ]
+  ],
+  "3418324583527645440": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "69.8301"
+   ]
+  ],
+  "3936909723803146368": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "91.0037"
+   ]
+  ],
+  "5153091836072107136": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "145.575"
+   ]
+  ],
+  "211810233512673792": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "74.9579"
+   ]
+  ],
+  "461701979229013376": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "73.5745"
+   ]
+  ],
+  "1022456173572112512": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "157.829"
+   ]
+  ],
+  "4725889546721486976": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "99.4279"
+   ]
+  ],
+  "5381537023379295744": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "107.281"
+   ]
+  ],
+  "5946986063684477056": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "103.251"
+   ]
+  ],
+  "6517274496976569344": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "83.9308"
+   ]
+  ],
+  "823773494718931968": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "205.398"
+   ]
+  ],
+  "1071195187567668480": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "84.2615"
+   ]
+  ],
+  "4015042738059517568": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "83.4218"
+   ]
+  ],
+  "5699418131466175488": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "100.980"
+   ]
+  ],
+  "6439125097427143808": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "249.641"
+   ]
+  ],
+  "6746465363619405824": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "88.2491"
+   ]
+  ],
+  "470826482637310080": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "181.230"
+   ]
+  ],
+  "2910909931633597312": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "71.2158"
+   ]
+  ],
+  "6792436799475128960": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "101.327"
+   ]
+  ],
+  "386653851004022144": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "86.7745"
+   ]
+  ],
+  "2824770686019003904": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "159.778"
+   ]
+  ],
+  "5260759175761502976": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "113.076"
+   ]
+  ],
+  "5717278911884264576": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "109.186"
+   ]
+  ],
+  "1508886439891509248": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "89.5397"
+   ]
+  ],
+  "3478127463341507072": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "104.633"
+   ]
+  ],
+  "5315595737654226560": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "77.4500"
+   ],
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeAcceleration",
+    "77.4562"
+   ]
+  ],
+  "6608187792013181312": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "84.3748"
+   ]
+  ],
+  "646818024623804416": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "69.5978"
+   ]
+  ],
+  "660597997697274752": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "194.886"
+   ]
+  ],
+  "898506097466756352": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "83.1838"
+   ]
+  ],
+  "4535928365908541440": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "100.591"
+   ]
+  ],
+  "5975663354131618304": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "138.045"
+   ]
+  ],
+  "6427708902552813824": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "77.7642"
+   ]
+  ],
+  "1473166433840437888": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "73.9384"
+   ]
+  ],
+  "3372159045217009920": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "68.4635"
+   ]
+  ],
+  "5946986063671469824": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "103.199"
+   ]
+  ],
+  "6637963425886794752": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "80.9842"
+   ]
+  ],
+  "778947608243864320": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "203.878"
+   ]
+  ],
+  "1078773262224027648": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "69.0890"
+   ]
+  ],
+  "2154880616774131840": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "283.784"
+   ]
+  ],
+  "5393446658454453632": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "247.141"
+   ]
+  ],
+  "6863535898551993472": [
+   [
+    "nss_acceleration_astro",
+    "JerkColour",
+    "70.8755"
+   ],
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeJerk",
+    "70.6652"
+   ]
+  ],
+  "6137710099384586240": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeJerk",
+    "91.7100"
+   ]
+  ],
+  "6887029163498137856": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeJerk",
+    "80.3542"
+   ]
+  ],
+  "3338162729799839104": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeAcceleration",
+    "77.0939"
+   ]
+  ],
+  "6517274535632335872": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeAcceleration",
+    "83.9385"
+   ]
+  ],
+  "2400808142038361088": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeAcceleration",
+    "112.889"
+   ]
+  ],
+  "3372159045216183552": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeAcceleration",
+    "68.1023"
+   ]
+  ],
+  "4704272495284592512": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeJerk",
+    "123.811"
+   ]
+  ],
+  "5951165616635298816": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeAcceleration",
+    "113.653"
+   ]
+  ],
+  "6364795328246346112": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeAcceleration",
+    "85.5204"
+   ]
+  ],
+  "890663968224294400": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeJerk",
+    "88.4341"
+   ]
+  ],
+  "2202703050388170880": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeAcceleration",
+    "118.051"
+   ]
+  ],
+  "5140693571158739840": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeJerk",
+    "370.693"
+   ]
+  ],
+  "1706907487621403648": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeAcceleration",
+    "72.7534"
+   ]
+  ],
+  "5059349158319689344": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeAcceleration",
+    "71.3964"
+   ]
+  ],
+  "4055584308787727488": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeAcceleration",
+    "70.6873"
+   ]
+  ],
+  "1187851653286799488": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeAcceleration",
+    "99.9435"
+   ]
+  ],
+  "2552928187080872832": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeJerk",
+    "231.748"
+   ]
+  ],
+  "2232348941893483520": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeJerk",
+    "91.8177"
+   ]
+  ],
+  "6109949904688706560": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeJerk",
+    "108.937"
+   ]
+  ],
+  "2400808245117576704": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeAcceleration",
+    "112.908"
+   ]
+  ],
+  "3449170488894369792": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeAcceleration",
+    "68.3187"
+   ]
+  ],
+  "1568219729458240128": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeAcceleration",
+    "67.9597"
+   ]
+  ],
+  "558611490992292480": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeAcceleration",
+    "84.4940"
+   ]
+  ],
+  "2860924621205256704": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeAcceleration",
+    "72.5800"
+   ]
+  ],
+  "5600272629670698880": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeAcceleration",
+    "80.1674"
+   ]
+  ],
+  "1552921051659352960": [
+   [
+    "nss_multiple_orbits",
+    "OrbitalAlternativeJerk",
+    "101.616"
+   ]
+  ]
+ },
+ "kept": 951,
+ "unrel": [
+  "3489874340630661248",
+  "5053399803976245760",
+  "4318384355378007424",
+  "3934198156329808896",
+  "527956488340229632",
+  "6160573275451466752",
+  "981548637301374336",
+  "881250430700478080",
+  "4095396422225930624",
+  "1800808220172866048",
+  "2853900872207888768",
+  "5399148382157293696",
+  "2947050466531873024",
+  "1925025168366253952",
+  "3060788519149063680",
+  "1093918828739878528"
+ ],
+ "nomatch": [
+  "1508886439891508736",
+  "283569928616960768",
+  "470826482637310848",
+  "1510834911934401152",
+  "3934198156329809152",
+  "4937000898856156288",
+  "3320184202856435840",
+  "3936909723803146496",
+  "6171492074455952128",
+  "2616132101175106816",
+  "685103912857072640",
+  "4371611781971072768",
+  "211810233512673792",
+  "5946986063684477056",
+  "823773494718931968",
+  "2492866780297999232",
+  "4776266798684508928",
+  "6562924609150908416",
+  "266846631637524864",
+  "1118916397395366656",
+  "2940856402123426176",
+  "425040000962497792",
+  "385334230892516480",
+  "1451450048399808384",
+  "3478127467639543296",
+  "3530383784971799680",
+  "6305165514134625024",
+  "6635966781495628672",
+  "1586968533015434624",
+  "3022956969731332096",
+  "386653747925624576",
+  "4269379774976572160",
+  "5153091836072107136",
+  "1237090738916392832",
+  "3418324583527645440",
+  "3936909723803146368",
+  "6021430250773348736",
+  "6380214844952702848",
+  "1051547052218220160",
+  "385334196532776576",
+  "4039831777499368960",
+  "1129149723913123456",
+  "2154880616774131712",
+  "6171492113110925312",
+  "2052891361294411520",
+  "898506093171335424",
+  "4776266794388393472",
+  "5260759175761501696",
+  "1022456139210632064",
+  "1451450048399313792",
+  "4937000898856154624",
+  "4094679437572611712",
+  "2034581091118259328",
+  "5334356223546958464",
+  "386653851004022144",
+  "2824770686019003904",
+  "5717278911884264576",
+  "4145132555890838784",
+  "2154880616774131840",
+  "5753687109122994048",
+  "470826482637310080",
+  "6792436799475128960",
+  "4479498508613790464",
+  "646818024623804416",
+  "660597997697274752",
+  "5975663354131618304",
+  "1187851653287128576",
+  "1642642957122493824",
+  "1669449084967071872",
+  "3195919254111315712",
+  "4114677389434590720",
+  "1508886439891509248",
+  "6608187792013181312",
+  "3478127463341507072",
+  "5946986063671469824",
+  "6637963425886794752"
+ ],
+ "other": [
+  "2322561156529549440",
+  "2571309955621962240",
+  "4660766641264343552",
+  "750586216906847104",
+  "3902874650602495232",
+  "3902874650601954816",
+  "5970971561918864768",
+  "4975284381907834752",
+  "6518076316215261568",
+  "3203124697405667712",
+  "558611490995613056",
+  "1099288633074163328",
+  "5260451999700465536",
+  "776067089642433664",
+  "3762231926405726720",
+  "4660766641264343680",
+  "157915536473892224",
+  "1680921595450031232",
+  "1266092694561970432",
+  "2021981409373336448",
+  "5600272625752039296",
+  "6768500538717144064",
+  "6412596012146801152",
+  "5302788969815543936",
+  "3902745286187581312",
+  "4594497838483177984",
+  "5848753805085988352",
+  "2232966828771055744"
+ ]
+}
