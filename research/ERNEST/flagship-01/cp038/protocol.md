@@ -1,0 +1,2 @@
+# CP038 prior tests
+Continue CP037 on Issue 14. Derive the static constrained energy reduction for a passive finite Hamiltonian regulator. Compare direct minimization, Schur identity and full normal modes on randomized finite models; include a zero gap, a negative reduced stiffness, and an inverted transition with no purely imaginary frequency but an oscillatory instability. Positive reduced stiffness must give no exponential modes under the stated passive hypotheses; any failure falsifies the claim. Keep matching to the physical gauge-Higgs continuum as a separate gate.

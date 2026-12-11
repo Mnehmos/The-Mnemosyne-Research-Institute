@@ -1,0 +1,9 @@
+Python 3.12.16 NumPy 2.3.5
+300 passive models; max Schur discrepancy: 3.531896997088779e-14
+max absolute real part of frequency generator: 4.884981308350689e-15
+max conservation matrix error: 5.684341886080802e-14
+positive Gauss-reduced stiffness despite negative unlocked stiffness: 106
+negative stiffness, max growth: 0.7005175296983953
+zero gap free mode: x(5)=5 for p(0)=1
+inverted mode: reduced static curvature 1.04 eigenvalues [-0.09950855+1.00493878j -0.09950855-1.00493878j  0.09950855+1.00493878j
+  0.09950855-1.00493878j]
