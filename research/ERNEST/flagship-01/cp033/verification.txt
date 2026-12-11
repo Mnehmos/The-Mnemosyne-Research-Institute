@@ -1,0 +1,2 @@
+Anomaly, Yukawa, tree matching and hierarchy checks passed; max relative parameter discrepancy 1.11e-15.
+CP031 gate zeta=1.41371669; mirror loop at least .675 for ratio >=1; with loop ≤.1, zeta ≤ 0.20943951.
