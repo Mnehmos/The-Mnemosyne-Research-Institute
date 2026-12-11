@@ -1,0 +1,10 @@
+check,value
+eigenvectors,24000
+max_energy_spin_error,2.842170943040401e-14
+minus_bound_minimum_slack,0.005955334431357651
+plus_bound_minimum_slack,0.16491157462744757
+fixed_field_negative_modes,44
+unit_ball_weight_at_b_equal_cutoff,0.0010145765371243102
+cylinder_lower_threshold_NGcutoff2,50.26548245743669
+finite_ball_lower_threshold_NGcutoff2,52.2894486084477
+massless_gravity_tree_NGcutoff2_comparator,2.5
