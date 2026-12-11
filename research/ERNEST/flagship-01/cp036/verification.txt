@@ -1,0 +1,12 @@
+Python 3.12.16 NumPy 2.3.5 SciPy 1.17.0
+parameter/direct evaluations: 2860 max absolute difference 6.661338147750939e-13
+pair m_light,pF,m_empty 1 0.2 2 predicted and measured q² slopes 0.0261663604373269 0.026166362219331996
+pair m_light,pF,m_empty 1 0.5773502691896258 2 predicted and measured q² slopes -3.749637032066573e-18 5.828670879282069e-10
+pair m_light,pF,m_empty 1 2 2 predicted and measured q² slopes -0.007446820016014337 -0.007446819799694637
+pair m_light,pF,m_empty 0.02 1.0 3 predicted and measured q² slopes -0.008441743452635651 -0.008441721646257163
+pair m_light,pF,m_empty 1.0 7.0 0.02 predicted and measured q² slopes -0.00835770965094385 -0.008357620151500099
+softening witness: q, full stiffness 0.0 15.853729144906815
+softening witness: q, full stiffness 1.0 15.846505073024941
+softening witness: q, full stiffness 2.0 15.827238951966565
+softening witness: q, full stiffness 4.0 15.782790911028101
+softening witness: q, full stiffness 8.0 15.623610250857642
