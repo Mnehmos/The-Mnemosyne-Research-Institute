@@ -1,0 +1,6 @@
+9 rectangular and 9 smooth near-critical checks; sinusoid tolerance convergence: 3.7202685376769296e-11
+24 initially expanding periodic controls; first negative crossing times: 0.5568877950589062 7.0176392233185725
+12 caustic-time checks passed
+24 redshift-weighted integral controls passed; no stellar PDE
+zero proper-distance mean, negative weighted affine integral: -0.10000000000000002
+near saturation: weak rectangular ratio 0.9995835415613132
