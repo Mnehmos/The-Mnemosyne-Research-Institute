@@ -1,0 +1,5 @@
+Python 3.12.16 NumPy 2.3.5
+120 matter and strain controls, max scaled pressure discrepancy 1.8083625347189838e-09
+nonzero formal stationary (b,Z,mu n, rho+Pperp, rho+Pparallel): 0.6 0.00761278901009863 0.0025659163599290142 0.0025659163599346378 0.0025659163591973803
+held, nonstationary vacuum source (b f_b): -0.025107437879934375
+periodic toy winding controls passed
