@@ -1,0 +1,1 @@
+The first smoothing test reached the negative extremum: the numerical expression used f=+cW while the analytic positive extremizer is f=-cW. Its magnitude saturated the bound. After fixing the sign in the implementation, verify the positive extremum without changing the bound. The center and finite-radius fixed-energy tests were unaffected. No tolerances changed.
