@@ -1,0 +1,2 @@
+# CP023 protocol
+Test the proposed identity between full null stress and principal Hamiltonian of first-derivative scalar actions F(B,phi). Verify derivative factors by direct metric and gradient differentiation, including moving backgrounds. Separate directional averages from individual null signs, real characteristics, and integrated optical budgets. Try to construct positive quadratic Hamiltonian with one-sided negative stress; if it exists, check light-cone causality. Compare explicitly with Dubovsky et al. No collapse PDE or microscopic matching.
