@@ -1,0 +1,12 @@
+check,value
+box_R_linear,0
+R2_linear,(1 - y**2)/(24*y**2)
+Ricci2_linear,0
+Riemann2_linear,0
+R2_to_R_ratio_at_reported_Rb_u0,0.9499241772454471
+normalized_fd_error_2001,1.4443371383259273e-05
+both_Jordan_positive_samples_2001,470
+normalized_fd_error_4001,3.6108141668668117e-06
+both_Jordan_positive_samples_4001,941
+normalized_fd_error_8001,9.027033508914314e-07
+both_Jordan_positive_samples_8001,1883
