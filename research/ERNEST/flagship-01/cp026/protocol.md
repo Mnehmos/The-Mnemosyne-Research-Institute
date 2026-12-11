@@ -1,0 +1,3 @@
+# CP026 prospective test
+
+Test the Euler-only (net local R² coefficient zero) homogeneous model with positive spatial curvature. Ordinary matter means positive density and w ≥ −1/3 at a turn. Regular branch means continuous with GR and before the first noninvertible constraint fold. Falsifiers: a positive Hdot at H=0 with ordinary matter, an increase in affine radial expansion through zero at positive areal radius with rest NEC, or a mismatch in the Ward identity. Check round dust surface trapping with analytic criterion, independent bisection and radial focusing; compare to GR as coupling falls. A failed vacuum junction forbids treating the interior as a complete stellar solution. Do not infer physics at the fold or infer novelty of the standard anomaly equations.
