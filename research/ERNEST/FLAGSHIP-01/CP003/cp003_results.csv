@@ -1,0 +1,13 @@
+check,value
+tested_positive_eigenvectors,12000
+max_relative_energy_error,1.9984014443252818e-15
+max_axial_spin_error,2.4424906541753444e-15
+max_group_velocity_component_error,2.6367796834847468e-15
+minimum_normalized_analytic_bound_slack,1.0013468781474179e-11
+fixed_field_negative_axial_modes,69
+maximum_group_speed,0.999999999998815
+mixed_control_axial_density,1/5
+mixed_control_C,5
+mixed_control_null_stress,-427/950
+continuum_CDb2_threshold_over_pi2,81/512
+continuum_CDcutoff2_threshold_over_pi2,9/8
