@@ -1,0 +1,2 @@
+# CP018 protocol
+Couple CP017's finite-band homogeneous regulator to flat Friedmann gravity on its contracting branch. Pre-register failure of two-way expansion if either radial expansion stays nonpositive, even if a near-marginal outgoing ray reverses. Compare the affine-radius equation with directly integrated stress in both directions and independently with the coherence split including dilution, redshift, and radius-weight derivatives. Refine time and momentum grids, enforce the regulator's scope, and do not present this homogeneous test as a finite stellar collapse.
