@@ -1,0 +1,2 @@
+source_id,ra,dec,parallax,parallax_error,pmra,pmra_error,pmdec,pmdec_error,ruwe,astrometric_params,phot_g_mean_mag,bp_rp,ipd_frac_multi_peak,unreliable_astrometry,astrometry_origin,visibility_periods_used
+4557629495620225792,264.28527986781813,24.33983412252217,8.847472413101926,0.42037302,-52.02090362312311,0.16120365,-66.29540579217405,0.2142217,6.1880217,95,17.94822,-0.27492142,0,false,all_source_astrometry,54
