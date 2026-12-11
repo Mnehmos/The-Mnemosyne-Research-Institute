@@ -1,0 +1,2 @@
+NumPy 2.3.5; SymPy 1.14.0; Rumin coefficient and full stationary stress identity passed; mixed-mode quadrature residual 5.6e-16.
+[[np.float64(4.7764153931423305e-05), np.float64(1.8147940719243105e-05), np.float64(2.351938224776859e-05), np.float64(-7.832288997601949e-13), np.float64(-3.330142312026516e-08), np.float64(4.895180623501218e-12), np.float64(2.0813389450165724e-07)]]
