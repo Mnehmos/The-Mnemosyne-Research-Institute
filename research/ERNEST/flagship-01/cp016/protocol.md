@@ -1,0 +1,2 @@
+# CP016 protocol
+Test homogeneous isotropic pure free-Dirac out-states, independent mode phases, with Minkowski-vacuum normal ordering. Minimize smoothly sampled null stress first without and then with a deposited energy ceiling; verify dual/primal agreement. Separately evaluate the prior reproducible pulse over compact Hann windows and actual rectangular intervals, and distinguish a state bound from reachability by a single source. Test Gaussian asymptotics and look for failure of the bound when the sampling regularity is relaxed.
