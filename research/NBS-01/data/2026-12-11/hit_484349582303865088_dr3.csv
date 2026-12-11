@@ -1,7 +1,0 @@
-source_id,phot_g_mean_mag,bp_rp,parallax,parallax_error,ruwe,non_single_star,radial_velocity,radial_velocity_error,rv_amplitude_robust,hip,angular_distance
-484349582303865088,8.767831,1.0017376,14.180394244711009,0.17747094,8.277303,2,,,,,
-
-source_id,nss_solution_type,period,eccentricity,semi_amplitude_primary,semi_amplitude_secondary,mass_ratio,significance,goodness_of_fit
-484349582303865088,SB2,3.65869224733245,0.018602811431829278,76.25612604665125,72.50963656190918,,179.33481,28.836245
-source_id,solution_type,period,eccentricity,semi_amplitude_primary,semi_amplitude_secondary,mass_ratio,significance,gof
-484349582303865088,SB2,3.658647118526501,0.03349436621181473,70.5231309693491,78.64079467405153,,78.94993,29.825642
