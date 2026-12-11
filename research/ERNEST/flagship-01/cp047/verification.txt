@@ -1,0 +1,1 @@
+Initial double-null quadrature under-resolved the sum-frequency phase at high cutoff and failed the stated 0.2% convergence criterion. Retained criterion unchanged; raised the spatial quadrature order and chunked the same pair-kernel sum. Single-null high-high checks also use more spatial nodes to avoid aliasing oscillations into the shared-coordinate term.
