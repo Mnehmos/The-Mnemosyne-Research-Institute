@@ -1,0 +1,420 @@
+{
+  "physical": [
+    {
+      "q": 2,
+      "energy": 1.3,
+      "dark_dim": 15,
+      "bare_dim": 28,
+      "predicted_min": 0.0026892679493365572,
+      "ferm_predicted_min": -8.019835663941557e-16,
+      "scalar_predicted_min": 0.002612452208983762,
+      "tests": [
+        {
+          "k": 0.009059258178807667,
+          "ferm_error": 0.01132213449876814,
+          "scalar_error": 0.04471500449478902,
+          "minimum_scaled": 0.0026901233559260117,
+          "full_minimum": 2.2077336689415717e-07,
+          "subspace_error": 5.962918823688087e-15,
+          "ferm_vac_scaled": -3.6058342306266247,
+          "scalar_vac_scaled": -0.8843462775462355
+        },
+        {
+          "k": 0.002,
+          "ferm_error": 0.0005546598830603301,
+          "scalar_error": 0.0021882311717406795,
+          "minimum_scaled": 0.0026893096988564865,
+          "full_minimum": 1.075722599992645e-08,
+          "subspace_error": 2.7755575615628926e-14,
+          "ferm_vac_scaled": -3.605517191330973,
+          "scalar_vac_scaled": -0.8843670915605061
+        },
+        {
+          "k": 0.001,
+          "ferm_error": 0.00013869252892938265,
+          "scalar_error": 0.0005471410324888615,
+          "minimum_scaled": 0.002689278747890089,
+          "full_minimum": 2.689277983612343e-09,
+          "subspace_error": 3.7969627442276475e-14,
+          "ferm_vac_scaled": -3.6055050089455847,
+          "scalar_vac_scaled": -0.8843678907197648
+        },
+        {
+          "k": 0.00025,
+          "ferm_error": 8.665657980239349e-06,
+          "scalar_error": 3.4172563702062206e-05,
+          "minimum_scaled": 0.0026892726555912457,
+          "full_minimum": 1.6807988841472589e-10,
+          "subspace_error": 1.6220358389773537e-12,
+          "ferm_vac_scaled": -3.605501201957372,
+          "scalar_vac_scaled": -0.8843681404418882
+        }
+      ],
+      "M": 2.0,
+      "ray": 1,
+      "physical_k": 0.009059258178807667,
+      "one_particle_pair_matrix_min_singular_value": 0.07692307692307689
+    },
+    {
+      "q": 2,
+      "energy": 1.3,
+      "dark_dim": 15,
+      "bare_dim": 28,
+      "predicted_min": 0.002689267949336552,
+      "ferm_predicted_min": -1.2909351220609124e-15,
+      "scalar_predicted_min": 0.0026124522089839308,
+      "tests": [
+        {
+          "k": 0.009059258178807667,
+          "ferm_error": 0.011322134500366956,
+          "scalar_error": 0.04471500449440281,
+          "minimum_scaled": 0.002690123355462768,
+          "full_minimum": 2.2077336587273578e-07,
+          "subspace_error": 5.962918823688087e-15,
+          "ferm_vac_scaled": -3.6058342306266233,
+          "scalar_vac_scaled": -0.8843462775462355
+        },
+        {
+          "k": 0.002,
+          "ferm_error": 0.0005546599568719871,
+          "scalar_error": 0.002188231151849461,
+          "minimum_scaled": 0.002689309687995679,
+          "full_minimum": 1.075722631432127e-08,
+          "subspace_error": 2.7755575615628926e-14,
+          "ferm_vac_scaled": -3.6055171913309723,
+          "scalar_vac_scaled": -0.8843670915605061
+        },
+        {
+          "k": 0.001,
+          "ferm_error": 0.00013869262186528186,
+          "scalar_error": 0.0005471409152942314,
+          "minimum_scaled": 0.0026892783202927275,
+          "full_minimum": 2.689278130947463e-09,
+          "subspace_error": 3.7969627442276475e-14,
+          "ferm_vac_scaled": -3.6055050089455842,
+          "scalar_vac_scaled": -0.8843678907197648
+        },
+        {
+          "k": 0.00025,
+          "ferm_error": 8.668129378452309e-06,
+          "scalar_error": 3.417037456916946e-05,
+          "minimum_scaled": 0.0026892698434635375,
+          "full_minimum": 1.680796331183214e-10,
+          "subspace_error": 1.6220358389773537e-12,
+          "ferm_vac_scaled": -3.605501201957371,
+          "scalar_vac_scaled": -0.8843681404418882
+        }
+      ],
+      "M": 2.0,
+      "ray": -1,
+      "physical_k": 0.009059258178807667,
+      "one_particle_pair_matrix_min_singular_value": 0.07692307692307689
+    },
+    {
+      "q": 2,
+      "energy": 1.3,
+      "dark_dim": 15,
+      "bare_dim": 28,
+      "predicted_min": 0.0008681369803515249,
+      "ferm_predicted_min": -7.518975874655534e-16,
+      "scalar_predicted_min": 0.0008547365299541587,
+      "tests": [
+        {
+          "k": 0.012811725781509187,
+          "ferm_error": 0.000614084717717045,
+          "scalar_error": 0.0006106394296594871,
+          "minimum_scaled": 0.0008685737032348428,
+          "full_minimum": 1.4251937119696883e-07,
+          "subspace_error": 2.7533531010744815e-14,
+          "ferm_vac_scaled": -2.4528661778213112,
+          "scalar_vac_scaled": -0.34283353601012573
+        },
+        {
+          "k": 0.002,
+          "ferm_error": 1.4971698258174403e-05,
+          "scalar_error": 1.4889124053708486e-05,
+          "minimum_scaled": 0.0008681476654649085,
+          "full_minimum": 3.472563036354147e-09,
+          "subspace_error": 1.576516694967774e-14,
+          "ferm_vac_scaled": -2.452728307402736,
+          "scalar_vac_scaled": -0.342853514284886
+        },
+        {
+          "k": 0.001,
+          "ferm_error": 3.74293795117089e-06,
+          "scalar_error": 3.722301559428436e-06,
+          "minimum_scaled": 0.0008681396235431714,
+          "full_minimum": 8.681375668956148e-10,
+          "subspace_error": 5.407379817879099e-15,
+          "ferm_vac_scaled": -2.4527257245932703,
+          "scalar_vac_scaled": -0.3428538884688363
+        },
+        {
+          "k": 0.00025,
+          "ferm_error": 2.37336244325085e-07,
+          "scalar_error": 1.9204416482170701e-07,
+          "minimum_scaled": 0.0008681378836037439,
+          "full_minimum": 5.42583718392126e-11,
+          "subspace_error": 9.409624919788468e-15,
+          "ferm_vac_scaled": -2.452724917465281,
+          "scalar_vac_scaled": -0.34285400540382777
+        }
+      ],
+      "M": 4.0,
+      "ray": 1,
+      "physical_k": 0.012811725781509187,
+      "one_particle_pair_matrix_min_singular_value": 0.07692307692307689
+    },
+    {
+      "q": 2,
+      "energy": 1.3,
+      "dark_dim": 15,
+      "bare_dim": 28,
+      "predicted_min": 0.00086813698035143,
+      "ferm_predicted_min": -6.03550702698506e-16,
+      "scalar_predicted_min": 0.0008547365299542697,
+      "tests": [
+        {
+          "k": 0.012811725781509187,
+          "ferm_error": 0.0006140847201500245,
+          "scalar_error": 0.0006106394287155697,
+          "minimum_scaled": 0.0008685737029386232,
+          "full_minimum": 1.4251937045758205e-07,
+          "subspace_error": 2.7533531010744815e-14,
+          "ferm_vac_scaled": -2.45286617782131,
+          "scalar_vac_scaled": -0.34283353601012573
+        },
+        {
+          "k": 0.002,
+          "ferm_error": 1.4971690404991394e-05,
+          "scalar_error": 1.4889076283259705e-05,
+          "minimum_scaled": 0.0008681476343113297,
+          "full_minimum": 3.47256237451125e-09,
+          "subspace_error": 1.576516694967774e-14,
+          "ferm_vac_scaled": -2.4527283074027353,
+          "scalar_vac_scaled": -0.342853514284886
+        },
+        {
+          "k": 0.001,
+          "ferm_error": 3.7431074067303014e-06,
+          "scalar_error": 3.722270930578969e-06,
+          "minimum_scaled": 0.000868139351634346,
+          "full_minimum": 8.681377651772266e-10,
+          "subspace_error": 5.407379817879099e-15,
+          "ferm_vac_scaled": -2.45272572459327,
+          "scalar_vac_scaled": -0.3428538884688363
+        },
+        {
+          "k": 0.00025,
+          "ferm_error": 2.378959467379417e-07,
+          "scalar_error": 1.9148233122417408e-07,
+          "minimum_scaled": 0.0008681382374002605,
+          "full_minimum": 5.425953059078927e-11,
+          "subspace_error": 9.409624919788468e-15,
+          "ferm_vac_scaled": -2.45272491746528,
+          "scalar_vac_scaled": -0.34285400540382777
+        }
+      ],
+      "M": 4.0,
+      "ray": -1,
+      "physical_k": 0.012811725781509187,
+      "one_particle_pair_matrix_min_singular_value": 0.07692307692307689
+    },
+    {
+      "q": 2,
+      "energy": 1.3,
+      "dark_dim": 15,
+      "bare_dim": 28,
+      "predicted_min": 0.00010558189061596136,
+      "ferm_predicted_min": -1.6675836849859222e-16,
+      "scalar_predicted_min": 0.0001052763904240962,
+      "tests": [
+        {
+          "k": 0.02219055998621399,
+          "ferm_error": 7.403741389305039e-05,
+          "scalar_error": 2.5011007024670872e-05,
+          "minimum_scaled": 0.00010564469879088457,
+          "full_minimum": 5.187738689514977e-08,
+          "subspace_error": 6.439293542970273e-14,
+          "ferm_vac_scaled": -1.0596070657819356,
+          "scalar_vac_scaled": -0.05443981394945585
+        },
+        {
+          "k": 0.002,
+          "ferm_error": 6.015112964527207e-07,
+          "scalar_error": 1.9991896632469654e-07,
+          "minimum_scaled": 0.00010558158356797902,
+          "full_minimum": 4.2231669725910274e-10,
+          "subspace_error": 3.9912792732915754e-14,
+          "ferm_vac_scaled": -1.0595829091201705,
+          "scalar_vac_scaled": -0.054444919636834004
+        },
+        {
+          "k": 0.001,
+          "ferm_error": 1.5010363214717112e-07,
+          "scalar_error": 4.538480477881507e-08,
+          "minimum_scaled": 0.00010558011514227317,
+          "full_minimum": 1.0557973618814002e-10,
+          "subspace_error": 1.5944310253613887e-14,
+          "ferm_vac_scaled": -1.0595827607421506,
+          "scalar_vac_scaled": -0.0544449509956307
+        },
+        {
+          "k": 0.00025,
+          "ferm_error": 1.636127972775475e-08,
+          "scalar_error": 2.3338282904831162e-07,
+          "minimum_scaled": 0.00010553034526229213,
+          "full_minimum": 6.595336961116021e-12,
+          "subspace_error": 2.874523468855558e-14,
+          "ferm_vac_scaled": -1.0595827143740149,
+          "scalar_vac_scaled": -0.05444496079125278
+        }
+      ],
+      "M": 12.0,
+      "ray": 1,
+      "physical_k": 0.02219055998621399,
+      "one_particle_pair_matrix_min_singular_value": 0.07692307692307689
+    },
+    {
+      "q": 2,
+      "energy": 1.3,
+      "dark_dim": 15,
+      "bare_dim": 28,
+      "predicted_min": 0.00010558189061589905,
+      "ferm_predicted_min": -3.428469200534568e-16,
+      "scalar_predicted_min": 0.00010527639042407705,
+      "tests": [
+        {
+          "k": 0.02219055998621399,
+          "ferm_error": 7.403741403625611e-05,
+          "scalar_error": 2.5011006740825083e-05,
+          "minimum_scaled": 0.0001056446986185704,
+          "full_minimum": 5.1877386236039646e-08,
+          "subspace_error": 6.439293542970273e-14,
+          "ferm_vac_scaled": -1.0596070657819352,
+          "scalar_vac_scaled": -0.05443981394945585
+        },
+        {
+          "k": 0.002,
+          "ferm_error": 6.015034355975671e-07,
+          "scalar_error": 1.9997901620538593e-07,
+          "minimum_scaled": 0.00010558155244822343,
+          "full_minimum": 4.2231716201473033e-10,
+          "subspace_error": 3.9912792732915754e-14,
+          "ferm_vac_scaled": -1.0595829091201698,
+          "scalar_vac_scaled": -0.054444919636834004
+        },
+        {
+          "k": 0.001,
+          "ferm_error": 1.5052232120303896e-07,
+          "scalar_error": 4.512466587438936e-08,
+          "minimum_scaled": 0.00010558030546571581,
+          "full_minimum": 1.0557951442235473e-10,
+          "subspace_error": 1.5944310253613887e-14,
+          "ferm_vac_scaled": -1.0595827607421502,
+          "scalar_vac_scaled": -0.0544449509956307
+        },
+        {
+          "k": 0.00025,
+          "ferm_error": 1.7697680709653254e-08,
+          "scalar_error": 2.443083909423979e-07,
+          "minimum_scaled": 0.00010552935245112726,
+          "full_minimum": 6.596456025511663e-12,
+          "subspace_error": 2.874523468855558e-14,
+          "ferm_vac_scaled": -1.0595827143740142,
+          "scalar_vac_scaled": -0.05444496079125278
+        }
+      ],
+      "M": 12.0,
+      "ray": -1,
+      "physical_k": 0.02219055998621399,
+      "one_particle_pair_matrix_min_singular_value": 0.07692307692307689
+    }
+  ],
+  "oscillator_cutoff": [
+    {
+      "q": 2,
+      "energy": 1.3,
+      "dark_dim": 15,
+      "bare_dim": 28,
+      "predicted_min": 0.0026892679493365572,
+      "ferm_predicted_min": -8.019835663941557e-16,
+      "scalar_predicted_min": 0.002612452208983762,
+      "tests": [
+        {
+          "k": 0.008,
+          "ferm_error": 0.008568362206427515,
+          "scalar_error": 0.03234501223845654,
+          "minimum_scaled": 0.0026876354413993323,
+          "full_minimum": 1.7200535383516352e-07,
+          "subspace_error": 5.4178883601711224e-14,
+          "ferm_vac_scaled": -3.6054844977329092,
+          "scalar_vac_scaled": -0.8841720296849319
+        }
+      ]
+    },
+    {
+      "q": 2,
+      "energy": 1.3,
+      "dark_dim": 15,
+      "bare_dim": 28,
+      "predicted_min": 0.0026892679493365572,
+      "ferm_predicted_min": -8.019835663941557e-16,
+      "scalar_predicted_min": 0.002612452208983762,
+      "tests": [
+        {
+          "k": 0.008,
+          "ferm_error": 0.008839685683491819,
+          "scalar_error": 0.0349024484009449,
+          "minimum_scaled": 0.0026899349881543753,
+          "full_minimum": 1.721525094163856e-07,
+          "subspace_error": 1.9539925233500757e-14,
+          "ferm_vac_scaled": -3.6057608464300457,
+          "scalar_vac_scaled": -0.8843510981136804
+        }
+      ]
+    },
+    {
+      "q": 2,
+      "energy": 1.3,
+      "dark_dim": 15,
+      "bare_dim": 28,
+      "predicted_min": 0.0026892679493365572,
+      "ferm_predicted_min": -8.019835663941557e-16,
+      "scalar_predicted_min": 0.002612452208983762,
+      "tests": [
+        {
+          "k": 0.008,
+          "ferm_error": 0.008839685798688903,
+          "scalar_error": 0.03490244109529269,
+          "minimum_scaled": 0.002689935078781229,
+          "full_minimum": 1.7215251632324517e-07,
+          "subspace_error": 5.555046301636733e-15,
+          "ferm_vac_scaled": -3.6057608465539435,
+          "scalar_vac_scaled": -0.8843511057980373
+        }
+      ]
+    }
+  ],
+  "massless": {
+    "q": 2,
+    "energy": 1.2,
+    "dark_dim": 15,
+    "bare_dim": 28,
+    "predicted_min": -1.6420600028687537e-16,
+    "ferm_predicted_min": -9.627848393265474e-16,
+    "scalar_predicted_min": -2.091145314047834e-17,
+    "tests": [
+      {
+        "k": 0.001,
+        "ferm_error": 4.22345410393473e-06,
+        "scalar_error": 3.556961237885931e-06,
+        "minimum_scaled": -1.7179750664065885e-11,
+        "full_minimum": -5.046853338880786e-16,
+        "subspace_error": 2.4135411538919533e-14,
+        "ferm_vac_scaled": -2.721894538006329,
+        "scalar_vac_scaled": -0.3550294264910465
+      }
+    ]
+  }
+}
