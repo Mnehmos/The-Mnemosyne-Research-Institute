@@ -1,0 +1,48 @@
+# CP068: generated coherence in externally prescribed homogeneous contraction
+
+## Hamiltonian and checks
+
+Use independent helicity blocks of the nonstationary counterpart of CP067's correct-sign Hartree-Fock, in signature \(+---\) with \(L_{\rm int}=+gA_\mu A^\mu,\ g=3\pi G/2\). The model is particle-only and finite below a comoving sharp cutoff, with no vacuum subtractions, antiparticle populations, or collisions. Each block at comoving momentum k has a fixed occupied eigenvalue \(0\le f_{ih}\le1\), zero other eigenvalue, and unit Bloch vector \(\mathbf s_{ih}\). Here \(p=k/a\) and an angular-isotropic momentum integral includes \(a^{-3}\) for the mode density. In this representation \(\gamma^5=\tau_x,\ \beta=\tau_z,\ i\beta\gamma^5=-\tau_y\). Use densities \(D_i=\int s_x f,\ Y_i=\int s_y f=-\varpi_i,\ Z_i=\int s_z f,\ n_i=\int f\) and \(D=\sum D_i\). In particular the pseudoscalar is not constrained to vanish away from stationarity.
+
+The scalar and axial shifts are \(M_i=m_i-2gZ_i,\ B_i=g(2D+D_i)\), with vector frequency shift \(V_i=gn_i\). Variation of the same energy functional gives a reduced Hamiltonian field \(\mathbf h_i=(h p-B_i,-2gY_i,M_i)\) and \(\dot{\mathbf s}_i=2\mathbf h_i\times\mathbf s_i\). The identity term \(-V_i\) leaves the precession unchanged, but matters to the complete instantaneous availability of a positive energy \(E_i=|\mathbf h_i|-V_i\). The evolution is not driven by an imposed sign choice for \(\rho+P\). Start with an actual stationary positive-eigenvector solution at \(a=1\) and verify that its complete instantaneous energy is positive over the occupied momentum intervals.
+
+With \(C=D^2+\sum[Z_i^2+Y_i^2+(n_i^2+D_i^2)/2]\), \(K_x=\sum\int h p s_x f\) and \(M_z=\sum m_i Z_i\), the stress is
+\[
+ \rho=K_x+M_z-gC,\quad P=K_x/3-gC,\quad \rho+P=\tfrac43 K_x+M_z-2g C.
+\]
+The complete normal kinetic contact correction is included in this formula; it is not a direct potential contraction. This follows by taking the derivative of the energy in a uniformly scaled physical volume at fixed comoving amplitudes; the kinetic momentum rescales once and \(C\) scales with two densities. The Hamiltonian precession makes the energy's derivative with respect to the evolving vectors vanish, since each \(\mathbf h_i\cdot\dot{\mathbf s}_i=0\). At fixed Bloch vectors \((K_x,M_z,C)\propto(a^{-4},a^{-3},a^{-6})\), so exactly
+\[
+ \dot\rho+3H(\rho+P)=0,\qquad d|\mathbf s_i|^2/dt=0.
+\]
+The code integrates the work and compares it to measured density; the changing geometry is prescribed, not solved by Einstein's equations.
+
+## Analytic contraction-leg bound
+
+Define the bare axis \(\mathbf u_0=(h p,0,m_i)/E_p\), \(E_p=\sqrt{p^2+m_i^2}\), and let \(\beta\) be the angle between \(\mathbf s_i\) and \(\mathbf u_0\). Under free evolution precession about the bare axis preserves its instantaneous angle. Motion of the axis changes the angle by at most its arc length, and interaction precession adds at most \(2\int\|\mathbf h_{\mathrm{int}}\|dt\). This follows directly by composing infinitesimal rotations and the triangle inequality on the unit sphere; it avoids differentiating a singular angle at perfect alignment.
+
+Under monotone compression from \(a=1\) to \(a\ge1/\mathcal C\), the bare axis turns by \(\Delta\theta_i=\arctan(p/m_i)-\arctan(k/m_i)\) and \(\Delta\theta_i\le \arcsin[(\mathcal C-1)/(\mathcal C+1)]=\Theta_\mathcal C\) by maximizing over \(k/m_i\). Let \(\delta\) bound the initial misalignment plus the time integral of the interaction torque for all modes. For \(0\le\delta\le\pi/2\) this implies simultaneously
+\[
+ \mathbf h_{0i}\cdot\mathbf s_i\ge E_p\cos(\Theta_\mathcal C+\delta),\qquad
+ h s_x\ge\sin(\theta_i-\beta)\ge-\sin\delta.
+\]
+For a free initially positive state \(\delta=0\): monotone compression preserves strictly positive null stress for any rate, even though it can generate branch coherence. The interacting field obeys \(\|\mathbf h_{\rm int}\|\le2g(n_{\rm tot}+n_i)\), by \((Z_i,Y_i,D_i)\) being an average of unit vectors. Independently \(C\le n_{\rm tot}^2+\sum n_i^2\le(N+1)\sum n_i^2\): maximize the axial cross terms at aligned \(|D_i|=n_i\) and use \(D_i^2+Y_i^2+Z_i^2\le n_i^2\). With \(\mathcal E_{\rm bare}=\sum\int E_p f\), Pauli filling the massless two-helicity ball yields \(g\sum n_i^2/\mathcal E_{\rm bare}\le (2/3\pi)G\Lambda^2\), where \(\Lambda\) is the largest physical cutoff over the cycle. Hence a sufficient, finite-time bound is
+\[
+ \frac{\rho+P}{\mathcal E_{\rm bare}}\ge
+ \cos(\Theta_\mathcal C+\delta)-\frac{\sin\delta}{3}
+ -\frac{4}{3\pi}(1+1/N)\zeta,\qquad \zeta=NG\Lambda^2.
+\]
+This is deliberately conservative. It proves positivity for the compression leg of 60 out of 96 weak-grid cases using the maximal densities in the integrated torque bound (not merely state samples); it does not cover rapid re-expansion or arbitrary long nonlinear phases. Counts use numerical initial field values away from certificate boundaries; the inequality is exact, not an interval-certified integration of all cases.
+
+## Finite cycles and competing explanations
+
+Use \(a=\exp[-\log\mathcal C\,\sin^4(\pi t/T)]\) for \(0\le t\le T\), then a flat hold. Comoving support \(k\in[.15,1]/\mathcal C\), two equal independent flavors, with \(f_+=1,f_-=.2\) on the band. Thus max physical p is exactly 1. Test all \(\mathcal C\in\{2,6\},m\in\{.025,.12,.5\},\zeta\in\{0,.04,.2,.8\},T\in\{.6,4,28,110\}\) (96 weak cases), and compare \(\mathcal C=6,\ m\in\{0,.025,.12,.5\},\zeta\in\{2,5,9,15\},T\in\{.8,5,35\}\) (48 strong). All pass the initial complete-frequency condition. For a radial null direction in the prescribed flat FLRW metric with affine normalization \(k^t=1/a\), the contracted stress history integrates as \(\int T_{kk}\,d\lambda=\int(\rho+P)\,dt/a\). Record both signs and the full cycle plus hold, not only the negative segment; this is not a light-ray integration in a self-consistent collapsing star.
+
+No weak test produced negative sampled null stress or a negative cycle; 23 strong tests did both. All 23 strong negative tests left the nonnegative complete-frequency region somewhere in the cycle. At the sampled minimum, 13 of these runs still had a negative available upper frequency, whereas 10 had positive complete upper frequencies throughout the supported band at that instant; their vectors had already rotated or changed branch labels. This correlation over the cycle is not a theorem about causation by the crossing. In the \(m=.12,\zeta=9,T=5,\mathcal C=6\) test, refined minimum \(\rho+P=-.0147789294\), cycle total \(-.0295365923\), and minimum complete frequency \(-.20831345\); instantaneous adiabatic refitting of the same occupations remains nonnegative in the tested stress samples, so this strong-time negative result cannot be explained by the equilibrium curve alone. It is still outside the weak and positive-frequency regimes, not a controlled bounce. Higher coupling can also give negative adiabatic pressure. Mesh/tolerance refinement from 96 to 144 momentum nodes changes tested cycle integrals by at most \(8\times10^{-12}\) in these inputs. Scan maxima: relative work error below \(3\times10^{-9}\), Bloch norm error below \(10^{-8}\). Local minima and sign counts are numerical searches, not interval proof.
+
+Massless control: while \(s_y=s_z=0\) and \(s_x=h\) initially, fields and vectors are all parallel to x and no Bloch rotation occurs, even across \(h p=B\). Then \(\rho+P=(4/3)K_{x0}a^{-4}-2g C_0a^{-6}\); apparent instantaneous negative-branch projection can grow purely by relabeling axes. At \(\mathcal C=6\) the exact model formula with the chosen occupations gives instantaneous threshold \(\zeta\simeq6.540631\) and net-cycle threshold \(\zeta\simeq7.845185\) (the latter uses one numerical smooth quadrature). Thus net negative stress in the strong runs does not require coherence as an explanation; one exact zero-rotation control already has it. A frozen instantaneous projection at a general time changes the interaction energy; when reported it is a diagnostic, **not** a physical energy-conserving phase-scrambling evolution.
+
+## Free in/out occupation countercheck
+
+At \(g=0\) and equal initial/final geometry, each block's free energy is \(E_p\). If \(P_{\mathrm{tr}}\) is its in-to-out positive-to-negative transition probability, a particle-only initial matrix \(fP_+\) gives endpoint work \(-2E_p f P_{\mathrm{tr}}\). For the *same* free unitary, fill the negative branch initially and subtract its static endpoint vacuum: \(P_-+fP_+\) gives \(+2E_p(1-f)P_{\mathrm{tr}}\). Unitarity of a two-level system fixes the reverse transition probability equal to the forward one. It is a sharp example of opposite-sign particle energy accounting without Pauli-blocked sea; it does not prescribe a renormalized stress during curvature or an interacting vacuum prescription. The refined \(m=.5,\mathcal C=6,T=4\) free test gives endpoint energy \(-5.51453\times10^{-5}\) particle-only vs \(+3.67636\times10^{-5}\) filled-negative with endpoint subtraction. Accordingly a projection onto an instantaneous negative eigenstate in these runs is a **projection**, not a physical produced-antiparticle count.
+
+For context, [Herranen, Kainulainen and Rahkila](https://arxiv.org/abs/0912.2490) derive quantum kinetic coherence and particle production using dynamical propagators. [Lucat and Prokopec](https://arxiv.org/abs/1512.06074) include renormalized fermion production and backreaction in generalized Einstein-Cartan cosmology. Neither is reproduced or ruled out by this particle-only externally prescribed cycle. No demonstrated onset of sustained two-way expansion or initially untrapped stellar collapse reversal.
