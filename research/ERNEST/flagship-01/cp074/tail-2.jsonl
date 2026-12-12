@@ -1,0 +1,7 @@
+{"R": 480.0, "zeta": 0.01, "Kmax": 594, "n": 390, "upper_finite": 8.17382799003216, "omitted_bound": 6.29475244818143e-18, "upper_with_tail": 8.17382799003216}
+{"R": 320.0, "zeta": 0.003, "Kmax": 415, "n": 233, "upper_finite": 2.550329213515145, "omitted_bound": 3.457899955119476e-17, "upper_with_tail": 2.550329213515145}
+{"R": 320.0, "zeta": 0.003, "Kmax": 423, "n": 273, "upper_finite": 2.5503292135152065, "omitted_bound": 4.9476224512765696e-20, "upper_with_tail": 2.5503292135152065}
+{"R": 640.0, "zeta": 0.003, "Kmax": 756, "n": 467, "upper_finite": 7.111032623677094, "omitted_bound": 2.0833300308504692e-15, "upper_with_tail": 7.1110326236770955}
+{"R": 640.0, "zeta": 0.003, "Kmax": 764, "n": 507, "upper_finite": 7.111032623678623, "omitted_bound": 1.2014270659406675e-17, "upper_with_tail": 7.111032623678623}
+{"R": 640.0, "zeta": 0.01, "Kmax": 756, "n": 467, "upper_finite": 11.675091631078455, "omitted_bound": 6.579318431443085e-15, "upper_with_tail": 11.675091631078462}
+{"R": 640.0, "zeta": 0.01, "Kmax": 764, "n": 507, "upper_finite": 11.675091631091446, "omitted_bound": 3.79515324600294e-17, "upper_with_tail": 11.675091631091446}
