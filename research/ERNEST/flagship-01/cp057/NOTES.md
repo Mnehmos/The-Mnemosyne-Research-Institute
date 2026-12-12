@@ -1,0 +1,1 @@
+The first scan stopped when the horizon root finder evaluated a single radius in vacuum. The interior mask was empty, so SciPy's dense evaluator received an empty array. Added an explicit empty-interior guard and reran the entire scan. The partial output is retained only as a failed-run record; its rows do not enter the final analysis.
