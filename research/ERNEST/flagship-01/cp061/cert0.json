@@ -1,0 +1,22 @@
+{
+  "R": "6",
+  "Lam": "1",
+  "s": "373/50",
+  "start": "0",
+  "t": "13/40",
+  "u": "433/1000",
+  "raw": "169/200",
+  "guard": "1/250",
+  "p_panels": 96,
+  "r_panels": 32,
+  "rank": 576,
+  "r_nodes": 192,
+  "residual_receipt": "848355272791/2251799813685248000",
+  "residual_upper": 3.7674542276588947e-07,
+  "arithmetic_upper": 2.8453470215954674e-05,
+  "momentum_frame_error_upper": 9.92575872463304e-07,
+  "radial_quadrature_error": 1.1990140596616929e-11,
+  "functional_loss_upper": 0.00013754723663002893,
+  "final_bound_display": 0.8451375472366299,
+  "final_bound_upper": "[0.8451375472366300289315501311350638401, 0.8451375472366300289315501311350638401]"
+}
