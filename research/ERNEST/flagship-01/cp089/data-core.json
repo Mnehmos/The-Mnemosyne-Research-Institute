@@ -1,0 +1,206 @@
+{
+  "base_check": 5.285485590866834e-19,
+  "base_ratio": 3.800465635582929e-05,
+  "candidates": [
+    {
+      "R": 48.0,
+      "K": 1,
+      "T": 0.5026052785636762,
+      "lambda_opt": 0.0006000519969680162,
+      "direct": [
+        0.0006000519969679755,
+        0.0006000519969679756
+      ],
+      "nystrom_norm": 0.9999999999999607,
+      "occupation_norm": 5.236118555424801,
+      "energy_fraction_at_R": 0.48673293855461947,
+      "energy_fraction_2R": 0.9508119096844552,
+      "integrated_E_frac": 0.9926868467042961,
+      "min_mass_frac": 0.0,
+      "max_compactness_per_GE": 0.029828319014619686,
+      "r_at_max": 54.5,
+      "weak_cap_gain_fraction": 0.002120502805875349,
+      "ward": [
+        1.9794183401284374e-14,
+        1.9550662234688852e-14
+      ],
+      "flux_time_zero_scaled": 0.0,
+      "frequency_convergence": 6.245004513516506e-17
+    },
+    {
+      "R": 48.0,
+      "K": 5,
+      "T": 0.57353928297753,
+      "lambda_opt": 0.0011785520463597808,
+      "direct": [
+        0.001178552046359725,
+        0.0011785520463597247
+      ],
+      "nystrom_norm": 0.9999999999999725,
+      "occupation_norm": 5.343891173869049,
+      "energy_fraction_at_R": 0.4773919531174016,
+      "energy_fraction_2R": 0.9718450139905801,
+      "integrated_E_frac": 0.995522024066833,
+      "min_mass_frac": -3.4662100087380073e-16,
+      "max_compactness_per_GE": 0.03279494589584549,
+      "r_at_max": 54.0,
+      "weak_cap_gain_fraction": 0.0037880926524325544,
+      "ward": [
+        3.216020955402674e-14,
+        2.8990356250539867e-14
+      ],
+      "flux_time_zero_scaled": 0.0,
+      "frequency_convergence": 6.852157730108388e-17
+    },
+    {
+      "R": 96.0,
+      "K": 1,
+      "T": 0.4792172395672789,
+      "lambda_opt": 0.0002439737316293152,
+      "direct": [
+        0.0002439737316293106,
+        0.0002439737316293106
+      ],
+      "nystrom_norm": 0.9999999999999903,
+      "occupation_norm": 4.721439881748441,
+      "energy_fraction_at_R": 0.5286918055010894,
+      "energy_fraction_2R": 0.991782447101775,
+      "integrated_E_frac": 0.9983743395231098,
+      "min_mass_frac": 0.0,
+      "max_compactness_per_GE": 0.01698120156944608,
+      "r_at_max": 108.10000000000001,
+      "weak_cap_gain_fraction": 0.0015144446209025744,
+      "ward": [
+        4.887652445113265e-14,
+        4.471460336525173e-14
+      ],
+      "flux_time_zero_scaled": 0.0,
+      "frequency_convergence": 3.848917712323541e-18
+    },
+    {
+      "R": 96.0,
+      "K": 10,
+      "T": 0.575765035621541,
+      "lambda_opt": 0.0006133690147010266,
+      "direct": [
+        0.0006133690147009983,
+        0.0006133690147009983
+      ],
+      "nystrom_norm": 0.9999999999999737,
+      "occupation_norm": 5.496298246913591,
+      "energy_fraction_at_R": 0.48660449032225495,
+      "energy_fraction_2R": 0.9862127067742833,
+      "integrated_E_frac": 0.9954389644268341,
+      "min_mass_frac": -1.167874727323203e-25,
+      "max_compactness_per_GE": 0.01768284214478536,
+      "r_at_max": 106.7,
+      "weak_cap_gain_fraction": 0.003656356289234013,
+      "ward": [
+        7.823969703066752e-14,
+        5.426051296336315e-14
+      ],
+      "flux_time_zero_scaled": 0.0,
+      "frequency_convergence": 3.935653886122381e-17
+    },
+    {
+      "R": 192.0,
+      "K": 1,
+      "T": 0.48068618620806225,
+      "lambda_opt": 0.00012136964070779926,
+      "direct": [
+        0.0001213696407078065,
+        0.00012136964070780647
+      ],
+      "nystrom_norm": 1.0000000000000204,
+      "occupation_norm": 4.807945826489341,
+      "energy_fraction_at_R": 0.5267180079748037,
+      "energy_fraction_2R": 0.9974017640856625,
+      "integrated_E_frac": 0.9989961342396381,
+      "min_mass_frac": -4.952443766538548e-06,
+      "max_compactness_per_GE": 0.008961506663383861,
+      "r_at_max": 204.63806511627902,
+      "weak_cap_gain_fraction": 0.0014276040768945576,
+      "ward": [
+        3.059704679381503e-14,
+        3.0648394563953474e-14
+      ],
+      "flux_time_zero_scaled": 0.0,
+      "frequency_convergence": 4.607859233063394e-18
+    },
+    {
+      "R": 192.0,
+      "K": 19,
+      "T": 0.5778475457885234,
+      "lambda_opt": 0.00030831624826680815,
+      "direct": [
+        0.00030831624826682495,
+        0.00030831624826682495
+      ],
+      "nystrom_norm": 1.000000000000024,
+      "occupation_norm": 5.71150228581322,
+      "energy_fraction_at_R": 0.47317176119538185,
+      "energy_fraction_2R": 0.9854734400566995,
+      "integrated_E_frac": 0.9904961519591374,
+      "min_mass_frac": -2.6345514983659983e-42,
+      "max_compactness_per_GE": 0.009113968977478144,
+      "r_at_max": 203.1377860465116,
+      "weak_cap_gain_fraction": 0.0035658872900502783,
+      "ward": [
+        5.081290075271574e-14,
+        4.6141785652324506e-14
+      ],
+      "flux_time_zero_scaled": 0.0,
+      "frequency_convergence": 8.7061434450586e-17
+    },
+    {
+      "R": 384.0,
+      "K": 1,
+      "T": 0.4796785407392036,
+      "lambda_opt": 6.071018012131175e-05,
+      "direct": [
+        6.071018012131211e-05,
+        6.071018012131211e-05
+      ],
+      "nystrom_norm": 0.9999999999999817,
+      "occupation_norm": 4.839595815924405,
+      "energy_fraction_at_R": 0.5102453490999374,
+      "energy_fraction_2R": 0.9976156614048143,
+      "integrated_E_frac": 0.9987496496323968,
+      "min_mass_frac": -9.170132783158175e-08,
+      "max_compactness_per_GE": 0.004640693198030986,
+      "r_at_max": 407.93794065668305,
+      "weak_cap_gain_fraction": 0.0013789782269588477,
+      "ward": [
+        1.9305462955565493e-13,
+        1.8216991491536923e-13
+      ],
+      "flux_time_zero_scaled": 0.0,
+      "frequency_convergence": 3.3068166260807885e-18
+    },
+    {
+      "R": 384.0,
+      "K": 38,
+      "T": 0.5788904290000081,
+      "lambda_opt": 0.00015626347830233553,
+      "direct": [
+        0.00015626347830230091,
+        0.00015626347830230097
+      ],
+      "nystrom_norm": 0.9999999999998698,
+      "occupation_norm": 5.765142070933827,
+      "energy_fraction_at_R": 0.47528728293369854,
+      "energy_fraction_2R": 0.9904210507818704,
+      "integrated_E_frac": 0.9937220274021162,
+      "min_mass_frac": -3.2395332884314185e-75,
+      "max_compactness_per_GE": 0.0047096663158943,
+      "r_at_max": 395.33676867268156,
+      "weak_cap_gain_fraction": 0.0034974063510473993,
+      "ward": [
+        3.381700030100883e-13,
+        2.580326454222793e-13
+      ],
+      "flux_time_zero_scaled": 0.0,
+      "frequency_convergence": 1.3758525568841051e-16
+    }
+  ]
+}
