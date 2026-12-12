@@ -1,0 +1,1 @@
+Before interpreting data, matched scalar directional signs to physical Dirac flux. For k=(1,-1), the Dirac contribution is rho+Pr+2J and the scalar contribution is (phi_t-phi_r)^2. The first draft paired the opposite scalar sign; that run was discarded, without using its results.
