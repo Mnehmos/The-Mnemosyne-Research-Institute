@@ -1,0 +1,55 @@
+{
+  "calculation_units": "multiply scaled massless moments by 1/(2*pi^2)",
+  "positive_full_energy_anisotropic": {
+    "n_scaled": "217/10000",
+    "D_scaled": "217/15000",
+    "V": "1",
+    "B": "2",
+    "equatorial_halfwidth": "7750/118431",
+    "radial_upper": [
+      "151/50",
+      "61/20"
+    ],
+    "radial_lower": [
+      "4/5",
+      "9/10"
+    ],
+    "min_physical_freq": "1/50",
+    "rho_scaled": "557644601/21054400000",
+    "K_direction_scaled": "-178834032494348327101/106310500573247424000000",
+    "K_transverse_scaled": "6058893503431968091741/212621001146494848000000",
+    "zeta_interval": "[1795.67838156799088176950783858418283135134093, 1795.6783815679908817695078385841828313515055]"
+  },
+  "weak_bounds": [
+    {
+      "N": 1,
+      "NEC_weak_sufficient": "2*pi/5",
+      "SEC_weak_sufficient": "3*pi/10",
+      "anisotropic_even_NEC_weak_sufficient": "3*pi/14"
+    },
+    {
+      "N": 2,
+      "NEC_weak_sufficient": "12*pi/23",
+      "SEC_weak_sufficient": "3*pi/7",
+      "anisotropic_even_NEC_weak_sufficient": "3*pi/11"
+    },
+    {
+      "N": 5,
+      "NEC_weak_sufficient": "30*pi/47",
+      "SEC_weak_sufficient": "15*pi/26",
+      "anisotropic_even_NEC_weak_sufficient": "15*pi/46"
+    },
+    {
+      "N": 10,
+      "NEC_weak_sufficient": "20*pi/29",
+      "SEC_weak_sufficient": "15*pi/23",
+      "anisotropic_even_NEC_weak_sufficient": "15*pi/43"
+    },
+    {
+      "N": 100,
+      "NEC_weak_sufficient": "200*pi/269",
+      "SEC_weak_sufficient": "150*pi/203",
+      "anisotropic_even_NEC_weak_sufficient": "150*pi/403"
+    }
+  ]
+}
