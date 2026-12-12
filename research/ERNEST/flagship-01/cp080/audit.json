@@ -1,0 +1,129 @@
+{
+  "dirac_axial_is_minus_sum_Weyl_currents": true,
+  "car": [
+    {
+      "weyl_flavors": 1,
+      "states_checked": 4,
+      "two_particle_rank": 1,
+      "opposite_spin_mixed_diagonal": null
+    },
+    {
+      "weyl_flavors": 2,
+      "states_checked": 16,
+      "two_particle_rank": 3,
+      "opposite_spin_mixed_diagonal": 4.0
+    },
+    {
+      "weyl_flavors": 3,
+      "states_checked": 64,
+      "two_particle_rank": 6,
+      "opposite_spin_mixed_diagonal": 4.0
+    },
+    {
+      "weyl_flavors": 4,
+      "states_checked": 256,
+      "two_particle_rank": 10,
+      "opposite_spin_mixed_diagonal": 4.0
+    },
+    {
+      "weyl_flavors": 6,
+      "states_checked": 66,
+      "two_particle_rank": 21,
+      "opposite_spin_mixed_diagonal": 4.0
+    }
+  ],
+  "ranges": [
+    {
+      "M": 1.35,
+      "pair_p": 0.0,
+      "invariant": 1.6900000000000002,
+      "tree_amplitude_over_contact": 13.754716981132068,
+      "scalar_Tkk_over_local_interaction_magnitude": 350.87504449982157
+    },
+    {
+      "M": 1.35,
+      "pair_p": 1.2,
+      "invariant": 0.2500000000000002,
+      "tree_amplitude_over_contact": 1.1589825119236885,
+      "scalar_Tkk_over_local_interaction_magnitude": 2.4911674978073557
+    },
+    {
+      "M": 2.0,
+      "pair_p": 0.0,
+      "invariant": 1.6900000000000002,
+      "tree_amplitude_over_contact": 1.7316017316017318,
+      "scalar_Tkk_over_local_interaction_magnitude": 2.5336856505687684
+    },
+    {
+      "M": 2.0,
+      "pair_p": 1.2,
+      "invariant": 0.2500000000000002,
+      "tree_amplitude_over_contact": 1.0666666666666667,
+      "scalar_Tkk_over_local_interaction_magnitude": 0.9614222222222223
+    },
+    {
+      "M": 4.0,
+      "pair_p": 0.0,
+      "invariant": 1.6900000000000002,
+      "tree_amplitude_over_contact": 1.1180992313067784,
+      "scalar_Tkk_over_local_interaction_magnitude": 0.26409331948406084
+    },
+    {
+      "M": 4.0,
+      "pair_p": 1.2,
+      "invariant": 0.2500000000000002,
+      "tree_amplitude_over_contact": 1.0158730158730158,
+      "scalar_Tkk_over_local_interaction_magnitude": 0.21800957420005038
+    },
+    {
+      "M": 6.0,
+      "pair_p": 0.0,
+      "invariant": 1.6900000000000002,
+      "tree_amplitude_over_contact": 1.0492567764500147,
+      "scalar_Tkk_over_local_interaction_magnitude": 0.1033660129525226
+    },
+    {
+      "M": 6.0,
+      "pair_p": 1.2,
+      "invariant": 0.2500000000000002,
+      "tree_amplitude_over_contact": 1.0069930069930069,
+      "scalar_Tkk_over_local_interaction_magnitude": 0.09520661157024791
+    },
+    {
+      "M": 12.0,
+      "pair_p": 0.0,
+      "invariant": 1.6900000000000002,
+      "tree_amplitude_over_contact": 1.011875483100274,
+      "scalar_Tkk_over_local_interaction_magnitude": 0.024033020398277892
+    },
+    {
+      "M": 12.0,
+      "pair_p": 1.2,
+      "invariant": 0.2500000000000002,
+      "tree_amplitude_over_contact": 1.0017391304347827,
+      "scalar_Tkk_over_local_interaction_magnitude": 0.023553935727788286
+    },
+    {
+      "M": 24.0,
+      "pair_p": 0.0,
+      "invariant": 1.6900000000000002,
+      "tree_amplitude_over_contact": 1.0029426616287371,
+      "scalar_Tkk_over_local_interaction_magnitude": 0.005902641772396671
+    },
+    {
+      "M": 24.0,
+      "pair_p": 1.2,
+      "invariant": 0.2500000000000002,
+      "tree_amplitude_over_contact": 1.0004342162396873,
+      "scalar_Tkk_over_local_interaction_magnitude": 0.005873152671975933
+    }
+  ],
+  "mass_for_1_percent_amplitude_bound_at_pair_at_rest": 13.064838307457157,
+  "amplitude_vs_single_yukawa_proxy": {
+    "G": 0.01,
+    "match_mass": 7.352870018813558,
+    "minimax": 0.032267489460196266,
+    "proxy_at_1_percent_amplitude": 0.10187308963633356,
+    "lower_bound": 0.03175916327368979
+  }
+}
