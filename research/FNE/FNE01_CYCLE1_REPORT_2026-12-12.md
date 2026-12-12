@@ -213,3 +213,22 @@ Calculus-level picture: the result is ⟨T⟩ = ∫∫ c(a)c(a′) (a + a′)/2 
 - `SHA256SUMS` covers code and results.
 - Runtime: about 10 minutes on 4 cores. E06(3) dominates.
 - Every number in this report traces to a JSON field listed in `REGISTRY.md`.
+
+---
+
+## Addendum: E06(3) direct 4D validation (same day)
+
+The direct (non-frozen) computation uses exact P = 2√(ab), resolves angular channels, and covers a, b on Gauss grids:
+
+| L | b-range | direct Tr Q⁻ (one spin) | frozen-b prediction | ratio | L² × direct |
+|---|---|---|---|---|---|
+| 1.0 | (0, 10] | 1.04096e-4 | 7.92495e-5 | 1.31 | 1.041e-4 |
+| 0.7 | (0, 18] | 1.85001e-4 | 1.63032e-4 | 1.13 | 0.907e-4 |
+| → 0 | — | — | — | → 1 (expected) | 0.858e-4 (frozen asymptote) |
+
+Findings:
+- The direct values are finite.
+- The frozen-b method underestimates the negativity at finite L, by 31% at L = 1 and 13% at L = 0.7. The gap shrinks as L decreases, as it should, because the b-scale ~σ_v/L² over which q varies grows relative to the u-coherence width 1/σ_u.
+- The particle-sector 4D infimum (both spins) is therefore about −2.1e-4/L² at L = 1 and −1.8e-4/L² at L = 0.7, tending to −1.717e-4/(σ_v² L²) for L ≪ √(σ_vσ_u).
+
+Discretization convergence at L = 1 is checked in E06c (`results/e06c_direct4d_convergence.json`). C11 remains limited to the particle sector.
