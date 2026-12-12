@@ -1,0 +1,9 @@
+{
+  "same_flavor_exchange_trace": "-D**2/2 - n**2/2 - pi**2 - sigma**2",
+  "same_flavor_direct": "D**2",
+  "matrix": {
+    "cases": 56,
+    "full_Fock_max_error": 1.0658165080137777e-14,
+    "one_particle_contact_zero_verified": true
+  }
+}

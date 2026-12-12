@@ -1,0 +1,93 @@
+{
+  "random": {
+    "checked": 260,
+    "all_E_nonnegative": 209,
+    "weak_SEC_checked": 164,
+    "weak_NEC_checked": 167,
+    "max_stress_identity_error": 6.938893903907228e-17,
+    "max_gap_residual": 7.57900686654267e-15,
+    "max_pressure_scale_derivative_error": 2.1463315499903324e-11,
+    "balanced_checked": 12,
+    "rows": [
+      {
+        "N": 1,
+        "zeta": 0.05353575689852172,
+        "rho": 0.009377515975570452,
+        "P": 0.0030525447311955498,
+        "rho_plus_P": 0.012430060706766001,
+        "rho_plus_3P": 0.018535150169157102,
+        "min_full_energy": 0.09902776910175919,
+        "hres": 6.938893903907228e-18,
+        "C": 8.419210238310702e-05,
+        "gap_res": 4.336808689942018e-19,
+        "mu_charged": -0.002361633253829411,
+        "jac_lower": 1.3219127736925178
+      },
+      {
+        "N": 5,
+        "zeta": 0.11517841045319552,
+        "rho": 0.07404820730938523,
+        "P": 0.009705919494576316,
+        "rho_plus_P": 0.08375412680396155,
+        "rho_plus_3P": 0.10316596579311418,
+        "min_full_energy": 0.21485987001018006,
+        "hres": 1.3877787807814457e-17,
+        "C": 0.0005978964755429057,
+        "gap_res": 2.445960101127298e-16,
+        "mu_charged": -0.0018410632396247382,
+        "jac_lower": 0.8417257108091558
+      },
+      {
+        "N": 5,
+        "zeta": 22.51154223070851,
+        "rho": 0.058282846005675265,
+        "P": -0.0011413071690717091,
+        "rho_plus_P": 0.057141538836603556,
+        "rho_plus_3P": 0.05485892449846014,
+        "min_full_energy": -0.12416934868774938,
+        "hres": 3.469446951953614e-17,
+        "C": 0.0004921217445788514,
+        "gap_res": 5.898059818321144e-17,
+        "mu_charged": -0.0010284082735784285,
+        "jac_lower": 0.007416450101984261
+      },
+      {
+        "N": 3,
+        "zeta": 0.09158933995991984,
+        "rho": 0.034112433486331785,
+        "P": 0.006119097282610943,
+        "rho_plus_P": 0.04023153076894273,
+        "rho_plus_3P": 0.052469725334164614,
+        "min_full_energy": 0.49096663054819495,
+        "hres": 0.0,
+        "C": 0.0003560001881311185,
+        "gap_res": 1.5959455978986625e-16,
+        "mu_charged": -0.0020133791338987485,
+        "jac_lower": 0.9982016054953622
+      }
+    ]
+  },
+  "contrasts": {
+    "positive_frequency_SEC_negative": {
+      "pF_over_dressed_mass": 1,
+      "vector_shift_over_dressed_mass": 0.9,
+      "zeta_at_min_cut": 5.654866776461628,
+      "zeta_with_5pct_cut_slack": 6.234490621048945,
+      "bare_mass": 2.4386679334545907,
+      "rho": 0.046790460417285684,
+      "P": -0.02942355148909066,
+      "NEC": 0.017366908928195025,
+      "SEC": -0.04148019404998629,
+      "full_energy_min": 0.09999999999999998,
+      "inverse_compressibility_slope_times_n": -1.2652483706048452,
+      "slope_upper_times_n": -0.6642977396044841
+    },
+    "reduced_branch_only_NEC_negative": {
+      "zeta": 7.5398223686155035,
+      "NEC_per_n": -0.19999999999999996,
+      "rho_per_n": 0.15000000000000002,
+      "full_energy_ceiling": -0.19999999999999996
+    },
+    "activity": "exact formula; no inference that every fixed-N state with negative complete frequency is impossible"
+  }
+}
