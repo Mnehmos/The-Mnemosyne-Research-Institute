@@ -231,4 +231,4 @@ Findings:
 - The frozen-b method underestimates the negativity at finite L, by 31% at L = 1 and 13% at L = 0.7. The gap shrinks as L decreases, as it should, because the b-scale ~σ_v/L² over which q varies grows relative to the u-coherence width 1/σ_u.
 - The particle-sector 4D infimum (both spins) is therefore about −2.1e-4/L² at L = 1 and −1.8e-4/L² at L = 0.7, tending to −1.717e-4/(σ_v² L²) for L ≪ √(σ_vσ_u).
 
-Discretization convergence at L = 1 is checked in E06c (`results/e06c_direct4d_convergence.json`). C11 remains limited to the particle sector.
+Discretization and truncation convergence at L = 1 (E06c): four grid/cutoff settings give 1.0371e-4 to 1.0424e-4 (spread 0.5%), so the direct value is converged to well below the 31% frozen-b gap. C11 remains limited to the particle sector.
