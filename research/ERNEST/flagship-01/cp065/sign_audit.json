@@ -1,0 +1,30 @@
+{
+  "R_C": "6*B0**2 - 6*B1**2 - 6*B2**2 - 6*B3**2",
+  "L_C_dirac": "-3/2 B.A",
+  "full_Cartan_Hessian_rank": 24,
+  "linearized_Newtonian_G00_for_laplace1": "2",
+  "L_eff_attractive": "3*pi*A0**2*G/2 - 3*pi*A1**2*G/2 - 3*pi*A2**2*G/2 - 3*pi*A3**2*G/2",
+  "L_eff_reversed_EH": "-3*pi*A0**2*G/2 + 3*pi*A1**2*G/2 + 3*pi*A2**2*G/2 + 3*pi*A3**2*G/2",
+  "cases": {
+    "low": {
+      "mR_squared": "200/81",
+      "d_contact": "-2/3",
+      "z": "10/9",
+      "phase_slope": "-3/16",
+      "K_both": "-2/9",
+      "K_free": "10/9",
+      "ntheta_plus": "9/100",
+      "affine_ingoing_deriv": "-63/20"
+    },
+    "high": {
+      "mR_squared": "72",
+      "d_contact": "-2/3",
+      "z": "6",
+      "phase_slope": "-31/48",
+      "K_both": "-10",
+      "K_free": "-26/3",
+      "ntheta_plus": "5/36",
+      "affine_ingoing_deriv": "1/36"
+    }
+  }
+}
