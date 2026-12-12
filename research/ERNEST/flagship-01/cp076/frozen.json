@@ -1,0 +1,20 @@
+[
+  {
+    "R": 480.0,
+    "zeta": 0.01,
+    "offset": 4.875,
+    "available_whole_star_binding": 6.232323934216454,
+    "required_shell_mass_shift": 324.40262283632154,
+    "shortfall_factor": 52.05163054110511,
+    "maximum_frozen_z_after_allocating_all_binding": 0.11841157146466606
+  },
+  {
+    "R": 640.0,
+    "zeta": 0.003,
+    "offset": 5.125,
+    "available_whole_star_binding": 2.4929295736865815,
+    "required_shell_mass_shift": 424.3900827575619,
+    "shortfall_factor": 170.23749376520394,
+    "maximum_frozen_z_after_allocating_all_binding": 0.08419209076809336
+  }
+]
