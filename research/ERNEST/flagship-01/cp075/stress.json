@@ -1,0 +1,13 @@
+{
+  "random_cases": 600,
+  "spacelike_cases": 535,
+  "timelike_cases": 65,
+  "max_residual": {
+    "L": 2.6645352591003757e-15,
+    "stress": 3.1086244689504383e-15,
+    "flux": 6.661338147750939e-16,
+    "radial_trace": 3.552713678800501e-15,
+    "Ward_vector": 1.2455314557513475e-15,
+    "Ward_axial": 1.7763568394002505e-15
+  }
+}
