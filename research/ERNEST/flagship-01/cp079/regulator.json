@@ -1,0 +1,108 @@
+{
+  "eight_mode": {
+    "retained_modes": 8,
+    "p_max": 0.6,
+    "pair_channels": 10,
+    "kinetic_response_metric": 1.496321734354675e-08,
+    "H_response_norm_squared": 8.042161590657872e-06
+  },
+  "twelve_mode": {
+    "retained_modes": 12,
+    "p_max": 0.848528137423857,
+    "pair_channels": 14,
+    "kinetic_response_metric": 2.196673874524145e-08,
+    "H_response_norm_squared": 1.2063515707645785e-05
+  },
+  "expanding_planar_modes": [
+    {
+      "retained_modes": 10,
+      "p_max": 0.6,
+      "pair_channels": 11,
+      "kinetic_response_metric": 1.7184953161815553e-08,
+      "H_response_norm_squared": 9.31786076643148e-06,
+      "lattice_radius": 1,
+      "relative_to_eight_modes": 1.148479820031952
+    },
+    {
+      "retained_modes": 26,
+      "p_max": 1.2,
+      "pair_channels": 43,
+      "kinetic_response_metric": 4.060381298819073e-08,
+      "H_response_norm_squared": 2.7245320410784694e-05,
+      "lattice_radius": 2,
+      "relative_to_eight_modes": 2.713575032424568
+    },
+    {
+      "retained_modes": 58,
+      "p_max": 1.7999999999999998,
+      "pair_channels": 123,
+      "kinetic_response_metric": 6.826427504414348e-08,
+      "H_response_norm_squared": 6.71922094564037e-05,
+      "lattice_radius": 3,
+      "relative_to_eight_modes": 4.562138841990697
+    },
+    {
+      "retained_modes": 98,
+      "p_max": 2.4,
+      "pair_channels": 227,
+      "kinetic_response_metric": 1.0166339824775553e-07,
+      "H_response_norm_squared": 0.00011886528623152494,
+      "lattice_radius": 4,
+      "relative_to_eight_modes": 6.794220515122059
+    },
+    {
+      "retained_modes": 226,
+      "p_max": 3.5999999999999996,
+      "pair_channels": 579,
+      "kinetic_response_metric": 2.1230847243630123e-07,
+      "H_response_norm_squared": 0.00028922936084635524,
+      "lattice_radius": 6,
+      "relative_to_eight_modes": 14.188691346374409
+    },
+    {
+      "retained_modes": 394,
+      "p_max": 4.8,
+      "pair_channels": 1051,
+      "kinetic_response_metric": 3.629603089603323e-07,
+      "H_response_norm_squared": 0.0005151627770514662,
+      "lattice_radius": 8,
+      "relative_to_eight_modes": 24.25683598834229
+    },
+    {
+      "retained_modes": 882,
+      "p_max": 7.199999999999999,
+      "pair_channels": 2451,
+      "kinetic_response_metric": 8.063019460822382e-07,
+      "H_response_norm_squared": 0.0011778771760972957,
+      "lattice_radius": 12,
+      "relative_to_eight_modes": 53.885600106582395
+    },
+    {
+      "retained_modes": 1594,
+      "p_max": 9.6,
+      "pair_channels": 4523,
+      "kinetic_response_metric": 1.4596945487437103e-06,
+      "H_response_norm_squared": 0.002151324018100069,
+      "lattice_radius": 16,
+      "relative_to_eight_modes": 97.55218515042415
+    },
+    {
+      "retained_modes": 3586,
+      "p_max": 14.399999999999999,
+      "pair_channels": 10371,
+      "kinetic_response_metric": 3.3111416856548817e-06,
+      "H_response_norm_squared": 0.004884914080613876,
+      "lattice_radius": 24,
+      "relative_to_eight_modes": 221.28541005807764
+    },
+    {
+      "retained_modes": 6418,
+      "p_max": 19.2,
+      "pair_channels": 18739,
+      "kinetic_response_metric": 5.963784950125399e-06,
+      "H_response_norm_squared": 0.008782365793634209,
+      "lattice_radius": 32,
+      "relative_to_eight_modes": 398.5630104275286
+    }
+  ]
+}

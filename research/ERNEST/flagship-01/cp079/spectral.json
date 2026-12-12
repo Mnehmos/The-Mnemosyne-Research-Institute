@@ -1,0 +1,74 @@
+[
+  {
+    "zeta": 0.003,
+    "matched_halfwidth_first_zero_in_bracket": 1.3324039550202984,
+    "analytical_leading_halfwidth": 1.3323467750529825,
+    "sampled_avg_at_1": -5.023580152146913e-13,
+    "sampled_avg_at_1p6": 5.084483828957975e-13,
+    "exact_dephased": [
+      {
+        "n": 2,
+        "mean": 0.0005660164236276039,
+        "good_density_mean": 0.0008707883565306792,
+        "groups": 9,
+        "gap_lower_bound": 0.6497884629517655
+      },
+      {
+        "n": 4,
+        "mean": 0.0,
+        "good_density_mean": 0.0,
+        "groups": 21,
+        "gap_lower_bound": 0.6495555960822457
+      }
+    ],
+    "total_long_mean": 0.0005660164236276039
+  },
+  {
+    "zeta": 0.01,
+    "matched_halfwidth_first_zero_in_bracket": 1.3325374491249413,
+    "analytical_leading_halfwidth": 1.3323467750529825,
+    "sampled_avg_at_1": -5.584361935391408e-12,
+    "sampled_avg_at_1p6": 5.6469106069358704e-12,
+    "exact_dephased": [
+      {
+        "n": 2,
+        "mean": 0.0005660210477992863,
+        "good_density_mean": 0.0008707811921751814,
+        "groups": 9,
+        "gap_lower_bound": 0.6492948765058851
+      },
+      {
+        "n": 4,
+        "mean": 0.0,
+        "good_density_mean": 0.0,
+        "groups": 21,
+        "gap_lower_bound": 0.6485186536074881
+      }
+    ],
+    "total_long_mean": 0.0005660210477992863
+  },
+  {
+    "zeta": 0.05,
+    "matched_halfwidth_first_zero_in_bracket": 1.3333022674006738,
+    "analytical_leading_halfwidth": 1.3323467750529825,
+    "sampled_avg_at_1": -1.399819317099155e-10,
+    "sampled_avg_at_1p6": 1.4081166741878525e-10,
+    "exact_dephased": [
+      {
+        "n": 2,
+        "mean": 0.0005660466853877168,
+        "good_density_mean": 0.0008707404237434152,
+        "groups": 9,
+        "gap_lower_bound": 0.6464743825294251
+      },
+      {
+        "n": 4,
+        "mean": 0.0,
+        "good_density_mean": 0.0,
+        "groups": 21,
+        "gap_lower_bound": 0.6425932680374455
+      }
+    ],
+    "total_long_mean": 0.0005660466853877168
+  }
+]
