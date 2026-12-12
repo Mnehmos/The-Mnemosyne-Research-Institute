@@ -1,0 +1,20 @@
+[
+  {
+    "R": 480.0,
+    "zeta": 0.01,
+    "offset": 4.875,
+    "available_whole_budget_2G": 6.695775530387897,
+    "required_2G": 324.40262283632154,
+    "shortfall": 48.44884978059119,
+    "max_frozen_z_even_allocating_entire_budget": 0.11858169272926537
+  },
+  {
+    "R": 640.0,
+    "zeta": 0.003,
+    "offset": 5.125,
+    "available_whole_budget_2G": 2.678310212155159,
+    "required_2G": 424.3900827575619,
+    "shortfall": 158.45441683025487,
+    "max_frozen_z_even_allocating_entire_budget": 0.08422865646379835
+  }
+]
