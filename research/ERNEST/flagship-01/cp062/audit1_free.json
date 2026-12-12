@@ -1,0 +1,23 @@
+{
+  "R": "9",
+  "s": "527/50",
+  "cap": "3/4",
+  "kind": "free",
+  "multipliers": [
+    "39/250",
+    "37/200",
+    "87/500"
+  ],
+  "raw": "971/1000",
+  "guard": "3/1000",
+  "npanel": 112,
+  "mr": 10,
+  "mj": 156,
+  "shift_res_upper": 1.7887259238692672e-06,
+  "entry_error_upper": 5.6796897826194205e-05,
+  "min_majorant_exact_pivot": 1.0530669001339029e-07,
+  "majorant_norm_upper": 4.611344097458641,
+  "interpolation_operator_error_upper": 0.008315932500547884,
+  "total_functional_error_upper": 0.010807062199138595,
+  "outward_ceiling": "[0.9818070621991385971307395298518106168, 0.9818070621991385971307395298518106168]"
+}
