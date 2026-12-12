@@ -1,0 +1,15 @@
+{
+  "caps": [
+    40,
+    70,
+    100
+  ],
+  "per_column_spatial_norm": [
+    0.9999999981505953,
+    0.9999999999911243,
+    0.9999999999997555
+  ],
+  "pair_spectral_norm": 2.0,
+  "radial_stress_Ward_max_abs": 6.938893903907228e-17,
+  "stress_cases": 100
+}
