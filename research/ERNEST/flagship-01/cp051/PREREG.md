@@ -1,0 +1,10 @@
+# CP051 prospective test
+
+Can an inward compact massless-scalar pulse, starting with a spherical low positive-frequency Dirac band, generate a resolved two-way radial null-stress violation at nonzero radius while local total density and effective mass remain positive?
+
+1. Derive the finite-radius trace gate and compare against the directly evaluated stress and both local total-stress Ward identities (separate time/radius finite differences). Record continuum residuals at increasing cutoff; global energy conservation alone is insufficient.
+2. Coarse screen both polarities, widths 1.25, 2, 3, Yukawa couplings 0.5 and 1.5, and free packet focus at 7.3, 8.7, 9.5. Start scalar chi= A bump((r-8)/W) and chi_t=A bump'/W. Choose yA/W= +/-0.25, add separate zero-coupling and zero-incoming-scalar controls. Initial data are not assumed to maintain M>0 globally. Screen t=6 to 11, r=[.05,.08,.12,.2,.35,.55,.8,1.15,1.5].
+3. Admit a point through the search gate only for rho_tot >= .0001, r >= .05 and M >= .15. Candidate negative max(Kin,Kout) must persist on finer sampling and independent box/cutoff changes. Test near-winning cases regardless of sign. Record the minimum monitored core M through t=11 separately; to claim no mass crossing in the monitored history requires establishing that independently. Do not use the local screen to claim all-space sign preservation or a collapse geometry.
+4. Full early entry radius-weighted ingoing and outgoing budgets for any strong witness, and separately late windows; a local sign alone is not a physical reversal. Classical flat-space comparison only.
+
+Prospective narrower-driver follow-up (added before this follow-up runs): a free reflected bump can have both signs in the central mass shift, with magnitude bounded by (2|yA/W|max|b'|). Therefore the principal screen's 0.25 level need not preserve mass even when its local density/mass gate passes. Run a second amplitude at 0.11 with y=0.5 and 1.5, both signs, widths 1.25 and 3 and focus times 7.3 and 9.5. Select the best row with a positive monitored core history for confirmation. The sampled core history is not a global or interval-certified statement.
