@@ -1,0 +1,47 @@
+# CP078 | Finite null averages and a paired dark/bright counterexample
+
+## Optical gate and what this checkpoint tests
+
+For a spherical pre-center **affine** radial null ray, the exact optical equation is r''=−4πG r Tkk. To change r' from −u<0 to zero before the regular center requires
+`−4πG∫ r Tkk dλ ≥ u`
+on that segment. An ingoing ray that merely passes the regular center is not a reversal. A complete flat line average does not by itself address that finite radius-weighted requirement or simultaneous outward expansion. CP078 uses fixed Minkowski free trajectories of positive-frequency band spinors with no sea. It separately evaluates a local contact correction from CP077 at each fixed spatial jet. This is a **prescribed free-trajectory plus on-shell contact-stress proxy**, not actual free stress (which has no contact term), self-consistent interacting time evolution, a conserved interacting stress along the trajectory, or a curved spherical construction. Keep that distinction in both directions of every claimed result.
+
+## Exact free complete-ray and finite sampling statements
+
+Use +--- and k=(1,0,0,1), B=I−α_z=2P_−. On x(λ)=(λ,0,0,λ) put φ(λ)=B^1/2 ψ(x(λ)), so free Tkk=Re φ† i∂_λ φ. All phases have Ω=E−p_z>0; for m>0 and |p|≤Λ, Ω lies in [sqrt(m²+Λ²)−Λ,sqrt(m²+Λ²)+Λ]. For normalizable sufficiently regular profiles Parseval gives ∫Tkk≥Ω_min ∫||φ||² (and add by covariance). For real f, with transform ∫e^(iωλ) f(λ)dλ,
+`∫ f² Tkk_free dλ = ∫ dω/(2π) ω |(fφ)^hat(ω)|²`;
+the extra term from f' is purely imaginary. Dropping positive frequencies and using 0≤Γ≤I bounds the negative quadratic form by its trace:
+`∫ f² Tkk_free ≥ −N∫_(|p|≤Λ) d³p/(2π)^3 [2Ω/E] ∫_0^∞ dν/(2π) ν |f^hat(ν+Ω)|²`.
+The 2Ω/E is Tr(B P_+(p)), with rank-two free particle projector. This is a regulated positive-free-band Pauli estimate and does not address renormalized Hadamard stress without cutoff. Gaussian f=exp(−λ²/(2L²)) gives inner integral `[exp(−x²)−√π x erfc(x)]/2`, x=LΩ. Numeric radial/angular quadrature controls provided.
+
+## Ordinary unpaired Wick proxy stays nonnegative on complete weak rays
+
+At an observed point decompose F into α_z blocks and n_±=Tr(P_± F). Γ0=γ5 commutes with α_z, Γ_z=α_z Γ0, while Γ_x,Γ_y swap the blocks. The direct temporal-minus-longitudinal axial part is at most 4n_+ n_−; subtracting the transverse axial mean can only lower C. The longitudinal-minus-temporal exchange bound is ≤4||F_+-||_HS²; each transverse exchange term ≤2 n_+ n_−+2||F_+-||². Positivity gives ||F_+-||²≤n_+ n_−, so `C_HF≤16 n_+ n_−≤16 nmax n_−`. As ||φ||²=2n_− for the normal covariance, the complete unpaired proxy has
+`∫[Tkk_free−2g C_HF]≥(Ω_min−16g nmax)∫||φ||²`.
+For m/Λ=1/4 and ζ=NGΛ²=.01 the margin is positive, .005311616 Λ. This is neither an interacting ANEC theorem nor finite-segment positivity. Pairing need not be bounded linearly in n_−.
+
+## Explicit finite-norm paired counterexample to the linear suppression
+
+In lightfront coordinates (Ω,p⊥), p_z=(m²+p⊥²−Ω²)/(2Ω), E=p_z+Ω, |dp_z/dΩ|=E/Ω. For unit v in P_- let u(p)=v+(mβ+α⊥·p⊥)v/Ω. It solves the free positive-energy equation and ||u||²=2E/Ω. Choose real nonnegative unit-L² h(Ω) of compact support, and unit-L² transverse profile f(p⊥). The Fourier amplitude `(Ω/E) h f u /sqrt(2)` has exact norm one in d³p. Use the unitary (2π)^(-3/2) spatial Fourier convention. Pick v1,v2 orthonormal in P_- (τ_x and σ_z opposite eigenvalues); their bright and dark modes will have identical Ω support but disjoint transverse support. Bright f_B is even with integral b>0; dark f_D is odd in p_x, even p_y, with integral zero and nonzero positive x moment d. This produces four orthonormal finite-energy positive-band orbitals. The baseline support has |p|≤.847777 Λ. On the positive z ray put H=∫h e^(-iΩλ), J=∫(h/Ω)e^(-iΩλ), c0=(2π)^(-3/2)/√2. Orbitals evaluate to
+`B_j=c0 b(H v_j+m J βv_j)`, `D_j=c0 d J α_x v_j`.
+Thus D is exactly annihilated by B, but its P_+ spinor is nonzero. The opposite ray preserves that dark cancellation in P_- because E+p_z is even in p_x; it sees the P_+ contribution as a good component instead.
+
+For N=1 take a two-mode quasifree pair in each orthogonal group, occupations q_D∈(0,1) fixed and q_B=ε² small, anomalous amplitudes a_D=√[q_D(1−q_D)] and a_B=√[q_B(1−q_B)] with aligned phase convention. The ordinary contribution is O(q_B) because a purely dark covariance cannot make a nonzero boost-invariant quartic. The anomalous self-term of the all-dark wedge also vanishes. Write the skew basis W=(α_x v1)∧(α_x v2) and U=v1∧v2, with convention wedge entries a_i b_j−b_i a_j. The Clifford pair kernel Γ0⊗Γ0−ΣΓi⊗Γi maps U to 2W (verified directly). Only the two-good-component piece of the bright pair couples to the dark pair. Its cross contribution is exactly
+`8 c0^4 b² d² a_D a_B Re(J̄² H²)`.
+For the complete ray ∫Re(J̄²H²)=2π∫(h/Ω*h/Ω)(Ω)(h*h)(Ω)dΩ>0, since the convolutions of the real nonnegative functions have overlapping positive support. Thus with A,B>0 depending only on the fixed packets and q_D, the complete proxy average is
+`I_+(ε)=A ε²−g B ε+O(g ε²)`.
+This gives a strictly negative complete proxy average at sufficiently small ε for **any fixed g>0**. Free control and reversed pair phase do not show this effect. The independent family search is not required for the exact existence argument. This explicitly refutes a full-pairing bound linear in n_− in this frozen-trajectory comparison. It does not contradict Minkowski ANEC theorems for true Lorentz-invariant causal quantum field theory: the trajectories here intentionally omit the evolution that produced the stress correction, and a state bandwidth is imposed.
+
+At q_B=0 the opposite free ray sees D≠0 and its contact term is exactly zero. Positive opposite complete energy thus persists for sufficiently small q_B by continuity for these fixed smooth packets; direct finite-window opposite integrations confirm the sign at the benchmark. This is one-directional, not two-way release and not a rotating or spherical star state. For compact sampling the sign can survive finite windows by dominated convergence, and tested smooth compact windows do show it. Sampling is used here as a controlled ray test, not substituted for the actual unknown r(λ) in gravity.
+
+## Why weak coupling alone does not validate frozen trajectories
+
+For small g the most negative proxy in this family has ε∼g, q_B∼g² and I_+∼−g². CP077's anomalous mean-field source in the actual local orbital equations is O(g) from the *dark pair alone*: the same transverse pair kernel sends W to 2U, so it has a nonzero mixing direction into the good-sector pairing even at q_B=0. It can induce O(g) amplitudes (and O(g²) ordinary flux), exactly the orders used in this apparent small effect. One cannot dismiss the dynamical feedback as a higher-order correction by taking g smaller. A self-consistent first-order quasifree response about the freely propagated dark background, with full O(g²) null-stress accounting and well-defined boundaries, is the next scientific gate; do not infer that the response necessarily cancels or preserves the signal without doing it.
+
+Primary context: [Fewster–Roman on null quantum inequalities and ANEC](https://arxiv.org/abs/gr-qc/0209036) treats a different field/state class, and [Hartman–Kundu–Tajdini](https://arxiv.org/abs/1610.05308) and [Faulkner et al.](https://arxiv.org/abs/1605.08072) give ANEC results under quantum-field-theory assumptions not asserted for this prescribed proxy.
+
+## Numerical checks and scale
+
+Baseline normalized momentum packet groups match orthonormality within 6e−14 and positive Dirac dispersion within 6.7e−16. Independent frequency-domain convolution gives the paired cross coefficient 1.19023672256e−7; direct |λ|Λ≤720 integral agrees, along with the free coefficient 7.84279717286e−4. At m/Λ=.25, N=1, ζ=.01, q_D=.5 the optimized baseline bright probability is 1.27868e−11. In units Λ³, complete proxy −1.002827e−14, free +1.002845e−14, contact −2.005672e−14, reversed-pair phase +3.008481e−14, no anomalous term +1.002838e−14. Weak-coupling cases ζ=.001,.003,.01,.1 support the predicted q_B∝g² and proxy∝−g². A compact positive sampling amplitude of half-width 24/Λ gives −9.35987e−15 under its squared weighting, free control +6.77703e−15; do not confuse a sampling inequality with the actual affine area weight. For the opposite direction, a direct |λ|Λ≤64 integral is +5.32710e−4 (the paired/contact change there is negligible at the benchmark; the analytic small-ε sign follows from the dark contribution). Gaussian trace leakage at LΛ24 is a lower allowance −7.42395e−7 Λ³ for the free term; it is a generally applicable cutoff estimate, not tight for the explicit modes.
+
+A deterministic optimization within the small smooth disjoint-packet family (not a universal limit) improves the complete negative proxy to −6.19619e−13 Λ³ at ζ=.01 (q_B≈2.09041e−11); reverse phase +1.85886e−12. Wave support is still inside the band, pmax≤.994110Λ. Even counting **all** negative parts of that optimized proxy gives only 6.62744e−13 Λ³. For an illustrative spherical affine normalization r'_i=−1 and r≤r_i until the first turn, that specific proxy would require r_iΛ≥1.20e13 before it could meet the integrated credit, since 4πG r_i∫(-Tkk)_+ bounds any gain. This is not a geometry or scale prediction: the actual packets are not spherical and were propagated without self-consistent interaction. No two-way or sustained expansion has been found.
