@@ -1,0 +1,5 @@
+- Exact, stipulated geometry: static tower, post-pulse stress differences, trace and longitudinal flux, all-mode dephasing and sign of the surviving null stress.
+- Exact at first order: excitation spectral threshold and density; no absorption below threshold does not rule out real susceptibility or nonlinear excitation.
+- Numerical: depth and timing of the transient; observed cutoff/grid/tolerance stability, no interval certificate.
+- Excluded inference: no conclusion about self-consistent collapse in stars, finite cavities, or sustained expansion.
+- Correction history: short, broad-spectrum preliminary bump was not cutoff-converged. Its raw data are not used as evidence.
