@@ -1,0 +1,4 @@
+- C127.1 exact finite-rank CAR reduction and joint support function for the specified free positive-frequency pointwise sector.
+- C127.2 exact massless all-angular radius exclusion and matching algebraic pointwise witness with nonnegative dust.
+- E127.3 converged massive numerical Gram results, not interval-certified or spherical solutions.
+- Excludes antiparticle/coherent pair sectors, torsion contact and full curved-space dynamics; no extension of the CP073 low-angular theorem to every radius.

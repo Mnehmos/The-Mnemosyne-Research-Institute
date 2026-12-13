@@ -1,0 +1,1 @@
+Python 3 with NumPy and SciPy. Run OPENBLAS_NUM_THREADS=1 python run.py > result.json. The continuum Gram reduction is analytic; massive radial integrations were repeated at three orders and primal and dual bounds checked numerically. The dimensionless cutoff is one.
