@@ -1,0 +1,4 @@
+- CP139-A (exact): time derivative with a repeated snapshot mask differs from transporting the same masked covariance by i[H,S] on the evaluation vectors; value and radial derivative agree at contact.
+- CP139-B (verified scoped): tested transported-stress Ward identity on the selected smooth metric with independent local continuum controls; compare sparse channels and finite regulators only.
+- CP139-C (observed): attenuating the high flat-past spectrum is not a substitute for converging the Galerkin projection; its continuum conservation property and numerical residual are distinct.
+- CP139-D (open): unfiltered angular continuum limit, absolute Hadamard subtraction, self-consistent collapse.
