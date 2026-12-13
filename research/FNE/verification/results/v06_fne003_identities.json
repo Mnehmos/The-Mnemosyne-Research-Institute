@@ -1,0 +1,8 @@
+{
+ "A1_signed_shell_identity": true,
+ "A1_shell_substitution": true,
+ "A2_moment_corrections": true,
+ "A3_window_product": true,
+ "A4_CAR_1": true,
+ "A4_CAR_2": true
+}

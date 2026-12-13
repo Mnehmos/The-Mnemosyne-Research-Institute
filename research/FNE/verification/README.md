@@ -63,3 +63,17 @@ cd ../lean && lake exe cache get && lake build && lake env lean Check.lean
 
 Versions: Python 3.13.18, numpy 2.5.3, scipy 1.18.1, sympy (see `VERSIONS.txt`), mpmath 1.3.0, Lean 4.36.0,
 Mathlib v4.36.0.
+
+---
+
+## Addendum, 13 Dec 2026: status reclassification and second audit
+
+- **Status labels.** Labels in this file and in `VERIFICATION_RECORDS.md` / `PROOFS.md` ("VERIFIED", "CONFIRMED",
+  "PROVEN (sketch)") are superseded by `CLAIM_LEDGER.md`. It uses the classes ESTABLISHED, PROVEN-INTERNAL,
+  PROOF-DRAFT, NUMERICAL, HYPOTHESIS, EXPERIMENTAL-PROPOSAL, EXTERNALLY-VERIFIED and RETRACTED. For example, Theorem 5
+  and Proposition 4 are PROOF-DRAFT. **Nothing here is peer reviewed.**
+- `VERIFICATION_RECORDS_02.md`: VR-16 … VR-24. These cover FNE-003, -004 and -005, T01, T02, CII-03/04/06, and the
+  Fragoso–Guo v2 text, which has now been read.
+- `REPORT_FNE-V2.md`: technical report plus a plain-language summary, including the interacting-QED scoping (§7).
+- New code: `v06_fne003_identities.py`, `v07_fne005_two_electron.py` (rigorous enclosure, n = 200, about 20 s),
+  `v08_fne005_cii04_constants.py` (about 95 s), `v09_witness_robustness.py`.
