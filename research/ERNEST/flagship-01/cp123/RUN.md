@@ -1,0 +1,1 @@
+Python 3 with NumPy, SciPy and SymPy. Run OPENBLAS_NUM_THREADS=1 python spectrum.py > result.json. Angular integration, power-series identity, CP122 normalization, pulse transform, vacuum static growth and pulse spectral convergence are all checked in the script. README values use the retained tables. The supplied PDF is generated from README.md.

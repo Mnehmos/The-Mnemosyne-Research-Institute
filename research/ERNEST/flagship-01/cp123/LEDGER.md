@@ -1,0 +1,4 @@
+- C123.1 exact free cylinder vacuum spectral weights for the spatially integrated specified Weyl quartet, normalized to the independent CP122 matrix element; no statement about interacting eigenvalues. Exact Haar/FFT coefficient and independent quadrature.
+- C123.2 exact N^8 static perturbative divergence and sandwich for single-mode cutoff. Five local homogeneous linear susceptibility subtractions; finite constants or fully covariant vacuum not fixed. Not a stress resource.
+- E123.3 Bessel transform of compact smooth pulse and independently checked quadrature, numerical convergence and sampled peaks. Excitation energy positive to stated order. No self-consistent semiclassical evolution.
+- Failed inference: multiplying lowest-mode static credit by higher-mode state count and treating the result as regulator-independent reversal pressure.
