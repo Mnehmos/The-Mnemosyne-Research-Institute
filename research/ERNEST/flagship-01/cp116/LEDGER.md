@@ -1,0 +1,5 @@
+- CP116-A exact frozen-coefficient diagnostic: centered scalar Nyquist frequency and SSPRK3 gain criterion. Independent alternating mode check, not a nonlinear stability proof.
+- CP116-B numerical intervention: the reproducible CP115 boundary-following thermal failures disappear with smaller fixed or metric-aware steps, keeping the boundary unchanged. Not an assertion that Neumann/copy is generally physical.
+- CP116-C numerical before the pre-trapping guard: matched R² vs GR shows both sampled affine budgets remain negative; central fluid contraction does not establish horizons or later fate.
+- CP116-D exact flat radial massive DtN formula after homogeneous forced-background subtraction; numeric convergence of the memory implementation. Not deployed in the curved run.
+- Open: horizon-penetrating conservative matched evolution and actual Einstein–Cartan matter. Never infer a physical singularity from the 0.8 polar gauge stop.
