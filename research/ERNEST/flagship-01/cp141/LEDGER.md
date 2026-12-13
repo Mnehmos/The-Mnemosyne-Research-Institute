@@ -1,0 +1,4 @@
+- CP141-A (derived/calibration): the nonconformal product's Weyl-squared anomaly is +1/(240 pi² b⁴), checked from Dirac spectrum and independent local heat coefficient.
+- CP141-B (derived): covariant determinant and Hamiltonian analytic regulators reproduce the same scale derivative but differ in a finite local term under the stated finite-part conventions.
+- CP141-C (derived): periodic/antiperiodic circle topology gives opposite, scheme-independent longitudinal null-stress shifts, exponentially screened for long circles in this neutral ungauged model.
+- CP141-D (scope): the exact compact product is not self-sourced by this stress alone in the tested Einstein plus local-curvature setting; stellar collapse and nonhomogeneous vacuum stress remain open.
