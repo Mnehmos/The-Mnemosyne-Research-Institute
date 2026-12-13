@@ -167,3 +167,23 @@ inverse-square law then follows as stated.
   instance of Rumin's argument. Whether a sharp semiclassical constant (H-LT1) is known for this operator is unresolved.
 - **Originality status:** no prior statement of the √(expected momentum) law, of the energy-weighted response bound
   2√(⟨H⟩⟨Ω,TH⁻¹TΩ⟩), or of the antiparticle factor was found. This is NOT yet a full literature audit.
+
+### 7a. Literature read in full text (13 Dec; pdftotext of the arXiv PDFs)
+
+**Fewster, Lectures on QEIs (arXiv:1208.5399), §5.1, READ.** For the nonminimally coupled scalar:
+- one-particle states with negative energy density exist;
+- the overall energy "grows more rapidly than the scales characterising the negative energy density";
+- the QEIs are *state-dependent*, i.e. bounded using the Hamiltonian. Ref. [29] there is Fewster–Osterbrink (J. Phys. A
+  41 (2008) 025402); its full text has not been read yet.
+
+**Consequence for originality.** Energy-dependent (state-dependent) QEIs are prior art as a concept. Theorems A–D must
+be framed as follows:
+- **New:** the Dirac null-projected case; the exact √P coefficient in the DSNEC geometry; the antiparticle doubling;
+  the pair-sector identity 2√(⟨H⟩⟨Ω,TH⁻¹TΩ⟩).
+- **Not new:** "energy budgets restore bounds".
+- **Must cite:** Fewster–Osterbrink 2008 and Fewster–Kontou (state-dependent QEIs used in singularity theorems).
+  Both still to be read.
+
+**Casini–Martinek (arXiv:2310.06961), §5, READ (section 5).** This is a 2D chiral fermion, with smeared energy density
+bounded below by a boundary-localised operator coming from twist-generator positivity. It is a different mechanism and
+a different conclusion, so it is not prior art for Theorems A–D. Cite it as a related operator-bounded inequality.
