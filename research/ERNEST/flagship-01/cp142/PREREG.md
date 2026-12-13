@@ -1,0 +1,3 @@
+# Initialization audit
+
+Extend CP140 (nonstationary conformally flat) and CP141 (stationary nonconformal) using an exact conformal image of their curved product benchmark. Trace and conservation predict density but cannot fix directional pressure separately. Vary the full auxiliary lapse, longitudinal, and sphere factors in the finite Weyl anomaly functional, then independently test those derivatives against a nonlinear path-integral computation. Compare a nontrivial crest and trough, check affine averaging and finite R-squared scheme dependence, and distinguish the sign of a vacuum effect from its ability to satisfy the semiclassical null equation. No inference about general stellar collapse is allowed from this prescribed family.

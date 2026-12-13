@@ -1,0 +1,4 @@
+- CP142-A (derived): all orthonormal components of the Dirac conformal-image vacuum on a breathing R^(1,1) x S² product in a specified trace scheme. Independent auxiliary metric variations fix the longitudinal pressure.
+- CP142-B (derived): zero-box-R anomaly contribution integrates to strictly negative longitudinal null stress for any nonconstant compact breathing history. Renormalization-scheme qualification is essential; the R-squared term can shift the integral.
+- CP142-C (derived, scoped): at a regular turning point the anomaly supplies only GN*kappa/(36*pi) of the longitudinal source required by Einstein gravity. The anomaly-only longitudinal equation cannot depart smoothly from rest away from degeneracy in this model.
+- CP142-D (open): non-conformally-related in-vacuum on CP138, physical finite gravity coefficients, matter-supported formation and general collapse reversal.
