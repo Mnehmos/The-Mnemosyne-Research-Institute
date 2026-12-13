@@ -1,0 +1,14 @@
+log_chartG512.txt: RuntimeError: compactness/total energy stop: tE=0.270751589 C_max=0.800022569 at r=2.3625; min_E=0.00113171596
+log_chartGfine1024.txt: Guard: compactness/total energy stop: tE=0.270920388 C_max=0.800051084 at r=2.35703125; min_E=0.00113020646
+log_chartR512.txt: RuntimeError: compactness/total energy stop: tE=0.270751589 C_max=0.800022569 at r=2.3625; min_E=0.00113171596
+log_chartRfine1024.txt: Guard: compactness/total energy stop: tE=0.270898813 C_max=0.800053012 at r=2.35703125; min_E=0.00113046265
+log_dlate512.txt: RuntimeError: compactness/total energy stop
+log_dlateGR512.txt: RuntimeError: compactness/total energy stop
+log_fix1024.txt: RuntimeError: thermal sector outside EOS tE~0.762987805 r=5.55898437 heat_ratio=-0.023413265 rhoJ=0.0041117612 phi=0.0042456268 scalar_fraction=0.087900536 Courant=1.1669919 age_peak=1.1669919
+log_fix512.txt: RuntimeError: thermal sector outside EOS tE~0.812804878 r=5.49609375 heat_ratio=-0.016390475 rhoJ=0.00424798 phi=0.004428182 scalar_fraction=0.073103068 Courant=1.27315 age_peak=1.27315
+log_fixwide1280.txt: RuntimeError: thermal sector outside EOS tE~0.689573171 r=6.96445312 heat_ratio=-0.012461754 rhoJ=0.0039488457 phi=0.0041142437 scalar_fraction=0.066785885 Courant=1.1455163 age_peak=1.1455163
+log_fixwide1480.txt: RuntimeError: thermal sector outside EOS tE~0.652865854 r=7.98164062 heat_ratio=-0.011980271 rhoJ=0.003933333 phi=0.0040349129 scalar_fraction=0.061195168 Courant=1.1354287 age_peak=1.1354287
+log_ncap512.txt: Guard: compactness/total energy stop: tE=1.14700656 C_max=0.800072089 at r=1.7390625; min_E=0.00826604861
+log_ncapGR512.txt: Guard: compactness/total energy stop: tE=1.14719523 C_max=0.800021004 at r=1.7609375; min_E=0.00830579918
+log_nlate512.txt: RuntimeError: compactness/total energy stop
+log_nlateGR512.txt: RuntimeError: compactness/total energy stop

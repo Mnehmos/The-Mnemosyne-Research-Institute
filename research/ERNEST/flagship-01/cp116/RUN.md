@@ -1,0 +1,2 @@
+# Reproduce CP116
+Python 3, NumPy and SciPy. Run bash run.sh, bash continue.sh, bash align.sh and bash cap.sh. Some cases intentionally terminate at a heat or compactness guard; inspect logs and status. Run python summarize.py, OPENBLAS_NUM_THREADS=1 python klein.py and python frozen.py; redirect numerical records to the matching output filenames. Raw time histories are in the private ZIP. PDF uses Pandoc and XeLaTeX.
