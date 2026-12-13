@@ -1,0 +1,4 @@
+- CP140-A (calibrated, established result independently reproduced): fourth-order spinor adiabatic subtraction reproduces both FLRW geometric stress projections and the universal trace in the massless flat-past limit. The finite adiabatic box-R term is isolated explicitly.
+- CP140-B (derived for compact smooth FLRW pulse): exact finite-mass mode remainder after the zeroth/second subtractions tends to zero, with a compact-time O(m²[1+|log m|]) bound.
+- CP140-C (numerical mechanism check): at fixed physical momentum cutoff the surviving signed subtraction vanishes as mass decreases; no physical particles carry the missing anomaly. Finite-mass late energy can be nonzero in the pulse experiment.
+- CP140-D (open): nonconformal point splitting, complete renormalized radial stress on CP138, causal backreaction and collapse reversal.
