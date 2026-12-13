@@ -18,6 +18,10 @@ argument written here; it is not externally refereed. Agreement between AI linea
 U05 *as documents* is not done. When the PDFs arrive, each of their claims gets a row in §3 comparing it against these
 results.
 
+## Update 13 Dec (v1 audit)
+
+See P4_AUDIT_v1.md. The principal's Paper IV v1 W-criterion resolves P4-O1 (γ = 2 / Yukawa: bounded), P4-O2 (sharp-edged windows: bounded) and P4-O3 (H^{1/2} suffices), and removes the m > 0 restriction of P4-L4. My P4-T7 envelope criterion is superseded. The v1 conventions (4T_vv, k = 2ℓ, d⁴P) give a ρ identical to mine.
+
 ## 1. Results and status
 
 | id | Statement (manuscript numbering) | Status | Evidence |
