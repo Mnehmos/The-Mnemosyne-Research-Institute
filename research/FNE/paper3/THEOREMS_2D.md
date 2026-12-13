@@ -229,3 +229,45 @@ and Ψ_μ the corresponding Slater/quasi-free state. These are exactly the near-
 - **B4 (moments):** ⟨P_u^s⟩_{Ψ′} ≤ Λ^s, which gives the lower half. The upper half is Jensen plus A1.
 - **B5 (total energy):** ⟨P_v⟩_{Ψ′} ≤ ⟨P_v⟩_Ψ/‖Π_δΨ‖² = O(μ⁻¹) = O(√P), because each orbital has a-profile equal to an
   eigenvector of M, with finite ⟨a⟩. So ⟨H⟩ = P(1 + o(1)). The upper half follows from H ≥ P_u.
+
+---
+
+# REVISION R1 (13 Dec, after the principal's synthesis)
+
+## R1.1 Claim strength (corrects §3 A2 wording)
+
+What is proven:
+- the √P exponent;
+- the attainable coefficient 2√S_tot as a **lower bound** on the attainable negativity, i.e. lim inf |𝒩|/√P ≥ 2√S_tot;
+- the upper bound lim sup |𝒩|/√P ≤ 2√(3S_tot).
+
+The exact coefficient 2√S_tot is **conjectural** (it rests on H-LT1). §3 A2's heading "exact leading coefficient" is
+withdrawn.
+
+Evidence for H-LT1 is now stronger: P3-04 ran an adversarial Nelder–Mead search over 1–3 Gaussian bumps (12 restarts).
+The maximum ratio was 0.9997, with no violation (`results/p3_04.json`).
+
+## R1.2 Pair-kernel hypothesis (corrects A1)
+
+The constant C_B = 2‖B̃‖₁ needs B̃ to be trace class. This was **verified only for Gaussian f_v and f_u**, where it is
+numerically 1.07e-2. For bounded integrable f_u alone it is not guaranteed.
+
+**Energy-weighted alternative. PROVEN-INTERNAL.** For any f_u ∈ L² (and Gaussian f_v, or any f_v with
+(a₁−a₂)√(a₁a₂)F(a₁+a₂) Hilbert–Schmidt):
+- |⟨pair⟩| ≤ 2√(J_u ⟨P_u⟩), with J_u = Σ_copies ‖B̃ (b₁+b₂)^{−1/2}‖²_HS.
+- Proof: Cauchy–Schwarz with weight b₁ + b₂, and Σ(b_p+b_q)|α_pq|² ≤ ⟨P_u⟩ via αα† ≤ γ_e and α†α ≤ γ_p.
+- J_u is finite iff ∫|G(β)|² dβ < ∞, i.e. iff f_u ∈ L².
+- At unit Gaussians J_u = 3.79e-5, so 2√J_u = 1.23e-2.
+
+So for general f_u the rigorous bound reads ⟨T⟩ ≥ −2(√(3S_tot) + √J_u)√P. The √P exponent survives, but the rigorous
+coefficient is dominated by the pair estimate. For Gaussian sampling the trace-class constant is better: it is O(1)
+rather than O(√P).
+
+## R1.3 Number-conserving versus full Fock
+
+| result | exact in | full Fock |
+|---|---|---|
+| B1 (particle number) | the number-conserving class (no pair coherence) | only within C_B (Gaussian) or within 2√(J_u⟨P_u⟩) |
+| B2 (per-mode cutoff) | same | same |
+| A1 | full Fock | full Fock |
+| A2 attainability | number-conserving quasi-free states | the construction is valid in full Fock |

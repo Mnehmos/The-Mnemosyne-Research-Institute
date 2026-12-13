@@ -206,3 +206,81 @@ states; "lower energetic order".
   of order ½ in P_u, with an exact coefficient, for the Dirac null stress at a fixed transverse point.
 - Theorem C is an exact characterisation of which moment s gives finiteness.
 - Cite both papers. Compare our √P (order ½) with their exponents in the manuscript.
+
+---
+
+# REVISION R1 (13 Dec, after the principal's synthesis). These items supersede the corresponding statements above.
+
+## R1.1 Energy-normalised particle estimate (Lemma N). PROVEN-INTERNAL (independent check of the synthesis' route)
+
+**Hypothesis (F1′).** Φ(K) := sup_ω |f̂(ω,K)| satisfies ∫ √(1+|K|) Φ(K) d³K < ∞ and ∫ (1+|K|) Φ(K)² d³K < ∞.
+Note Φ ≤ 1.
+
+**Statement.** For every m ≥ 0, ±Q ≤ C_f E as forms on one-particle space, with C_f depending only on these two integrals.
+Consequently |⟨dΓ(Q_particle) + dΓ(Q_antiparticle)⟩| ≤ C_f ⟨H⟩ for every state.
+
+**Proof.**
+1. Use |Q(p,p′)| ≤ (2π)⁻³ ((E+E′)/2) Φ(p−p′), since √(aa′/(EE′)) ≤ 1 and a ≤ E. Set K = E^{−1/2} Q E^{−1/2}, so that
+   |K(p,p′)| ≤ (2π)⁻³ r(p,p′) Φ(p−p′) with r = (E+E′)/(2√(EE′)).
+2. Split at E = 1 and use |E − E′| ≤ |p − p′|. The proof is written for m = 0, which is the worst case.
+3. **HH block** (E, E′ ≥ 1). E/E′ ≤ 1 + |p−p′|, so r ≤ √(1+|p−p′|). The Schur test gives
+   ‖K_HH‖ ≤ (2π)⁻³ ∫ √(1+|K|) Φ.
+4. **LL block** (E, E′ ≤ 1). Hilbert–Schmidt:
+   ‖K_LL‖²_HS ≤ (2π)⁻⁶ ∫_B∫_B (E/E′ + 2 + E′/E)/4 d³p d³p′ < ∞,
+   because ∫_B d³p/|p| = 2π and ∫_B |p| d³p = π.
+5. **LH block** (E ≤ 1 ≤ E′). Here r ≤ √(E′/E) and E′ ≤ 1 + |p−p′|. Hilbert–Schmidt:
+   ‖K_LH‖²_HS ≤ (2π)⁻⁶ ∫_B d³p/|p| · ∫ (1+|K|) Φ(K)² d³K < ∞.
+   The HL block is the adjoint.
+6. Hence ‖K‖ ≤ C_f, i.e. ±Q ≤ C_f E.
+7. For m > 0, E ≥ m. The same blocks apply, with the low region possibly empty.
+8. dΓ is order-preserving, and dΓ(E) summed over both charges is H. ∎
+
+**Consequences.**
+- **Uniformity.** For f_τ = μ_τ(t) w(x) with μ_τ a probability density, Φ ≤ |ŵ| uniformly in τ. So C_f = C_w does not
+  depend on τ.
+- This **closes the particle-sector gap of Corollary D** without the instantaneous-trace input of §6 or Paper II's
+  trace estimate. §6's "Remaining input" is no longer needed.
+- Theorem C's sufficiency (C1) no longer depends on hypothesis F2: the particle part is ≥ −C_f⟨H⟩ ≥ −C_f M^{1/s} for s ≥ 1.
+
+## R1.2 Infrared/ultraviolet split of Theorem C. Corrects C1–C3 (PROVEN-INTERNAL)
+
+**The error in C1/C2 as stated.** For m = 0 the low-frequency part of J_s behaves like ∫₀¹ ω^{7−s} dω, because
+d⁴P ~ ω³dω and a_P⁴ ~ ω⁴. So J_s = ∞ for s ≥ 8 even for smooth 4-D Gaussians whose infimum is finite. "Finite iff
+J_s < ∞" is false as written. The necessity proof C2 was correct, since it only used windows E ≥ E₀. The flawed step was
+the iff statement.
+
+**Corrected definitions.**
+- J_s^{UV} := J_s restricted to pair energy P₀ ≥ 1.
+- J_1^{IR} := J_1 restricted to P₀ < 1, which is finite whenever Φ is bounded: ∫₀¹ ω⁶ dω.
+
+**Theorem C′.** Assume F1′ and s ≥ 1. Then:
+
+  inf{⟨T(f)⟩ : ⟨H^s⟩ ≤ M} > −∞  ⟺  J_s^{UV}(f) < ∞.
+
+Quantitatively, with W(E) = E for E < 1 and E^s for E ≥ 1:
+
+  ⟨T⟩ ≥ −2 √((J_1^{IR} + J_s^{UV}) (M^{1/s} + 2^{s−1} M)) − C_f M^{1/s}.
+
+- Proof. Use Cauchy–Schwarz with weight W(E_p+E_q). Then
+  Σ W |α|² ≤ Σ [(E_p+E_q) + (E_p+E_q)^s] |α|² ≤ ⟨H⟩ + 2^{s−1}⟨H^s⟩,
+  and ⟨H⟩ ≤ ⟨H^s⟩^{1/s} (Jensen). Necessity is C2 unchanged. ∎
+- For product sampling the condition is μ ∈ Ḣ^{(4−s)/2} at high frequency only.
+
+## R1.3 Short-time laws (Corollary D, completed). PROVEN-INTERNAL
+
+Take f_τ = μ_τ w, with μ_τ Gaussian of SD τ and w Schwartz. As τ → 0:
+- J_s^{UV}(τ) = (‖w‖₂² / (3840π²)) ∫₁^∞ ω^{4−s} e^{−τ²ω²} dω (1 + o(1)).
+
+| moment | short-time law |
+|---|---|
+| s < 5 | J_s^{UV} = (‖w‖²/(3840π²)) Γ((5−s)/2) / (2τ^{5−s}) (1 + o(1)); \|inf\| ≍ √M τ^{−(5−s)/2}, constants within 2^{(s−1)/2} |
+| s = 1 | exact: inf = −2√(M J₁(τ)) + O(M), uniformly in τ by Lemma N; hence inf = −(‖w‖₂/(π√1920)) √M τ⁻² (1 + o(1)) |
+| **s = 5 (critical)** | J_5^{UV} = (‖w‖²/(3840π²)) ln(1/τ) (1 + o(1)), so 2√(M J_5^{UV}) − O(M) ≤ \|inf\| ≤ 8√(M J_5^{UV}) + O(M + M^{1/5}). **Square-root-logarithmic law** \|inf\| ≍ √(M ln(1/τ)), coefficient known within a factor 4 |
+| s > 5 | bounded uniformly as τ → 0; instantaneous sampling is admissible |
+
+## R1.4 Measure check requested by the Paper IV thread
+
+Paper IV gives ρ = (ℓ·P)⁴/(120π) with measure d⁴P/(2π)⁴ and ℓ = ½(1,0,0,1). My J_s uses
+(2π)⁻⁶ (π/30) a_P⁴ d⁴P with a_P = ℓ·P. Since (2π)⁻⁶ π/30 = (2π)⁻⁴ /(120π), **the two are identical**, and no slip
+remains in J_s or in the constants of R1.3. Paper IV's Gram-matrix bound |⟨pair⟩| ≤ 2√(J₁⟨H⟩) coincides with C1 at
+s = 1. Recorded as internal agreement only.

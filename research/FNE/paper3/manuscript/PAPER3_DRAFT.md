@@ -1,6 +1,6 @@
 # The resource cost of fermionic negative null stress: energy-constrained bounds for the free Dirac field
 
-*Draft v0.2, 13 December 2026. Not for submission. Status markers in square brackets are removed before release.*
+*Draft v0.3, 13 December 2026. Not for submission. Status markers in square brackets are removed before release.*
 
 **Author:** Levario Ramirez (independent researcher)
 
@@ -8,23 +8,22 @@
 
 For the free Dirac field in four-dimensional Minkowski space, the null stress T_vv sampled at a fixed transverse point
 with double-null smearing is unbounded below. Two-fermion states already violate the published fermionic double-smeared
-null energy bound.
+null energy bound. We determine how physical resources restore a finite bound.
 
-We determine how physical resources restore a finite bound, and at what rate the bound degrades as the resource grows.
-For an expected light-front momentum budget ⟨P_u⟩ ≤ P, the most negative attainable sampled stress is −2√(S P)(1 + o(1)),
-for every mass. Here S is an explicit spectral constant of a one-dimensional operator built from the sampling functions.
-Every state obeys a bound within a factor √3 of this asymptote. The constant receives equal contributions from particles
-and antiparticles.
+For an expected light-front momentum budget ⟨P_u⟩ ≤ P and Gaussian sampling, the most negative attainable sampled stress
+grows exactly like √P, for every mass. Its magnitude lies between 2√S·√P(1 − o(1)) and 2√(3S)·√P + O(1), where S is an
+explicit spectral constant that counts particles and antiparticles equally. The two constants coincide if a
+Lieb–Thirring inequality on the Hardy space holds with semiclassical constant. We conjecture that it does, and support
+the conjecture numerically. For general square-integrable longitudinal profiles the same exponent holds, with an
+energy-weighted pair estimate.
 
-The other resources give different laws:
-- a fixed particle number gives an exact linear law;
-- a cutoff on each mode's momentum gives a linear law in the cutoff;
-- spectral cutoffs, higher moments and total-energy budgets reproduce the √P law.
+Within the number-conserving class, particle number and per-mode cutoffs give exact linear laws. Spectral cutoffs,
+moment budgets and total-energy budgets reproduce the √ law.
 
-For genuinely four-dimensional sampling, an energy-moment budget ⟨H^s⟩ ≤ M (s ≥ 1) yields a finite bound if and only if a
-vacuum response integral J_s is finite. For product sampling this is a Sobolev condition H^{(4−s)/2} on the temporal
-profile. At s = 1, the pair-creation contribution is bounded sharply by 2√(⟨H⟩ ⟨Ω, T H⁻¹ T Ω⟩), which yields an
-inverse-square short-time law.
+For genuinely four-dimensional sampling and s ≥ 1, an energy-moment budget ⟨H^s⟩ ≤ M yields a finite bound if and only if
+the ultraviolet part of a vacuum response integral J_s = ⟨Ω, T H^{−s} T Ω⟩ is finite. At s = 1 the pair-creation
+contribution obeys the sharp bound 2√(⟨H⟩ J₁), and the particle contribution is O(⟨H⟩). Together these give an exact
+inverse-square short-time law. At the critical moment s = 5 the law is square-root logarithmic.
 
 ## 1. Introduction
 
@@ -141,9 +140,13 @@ For Gaussian f_v and f_u with standard deviations σ_v and σ_u:
    of norm one. Each therefore has numerical range of radius ½.
 5. Compression to m > 0 preserves every step. ∎
 
+*Remark 4.1a (non-Gaussian f_u).* The trace-class property of B̃ is verified here only for Gaussian sampling. For general
+f_u ∈ L², replace the last step by Cauchy–Schwarz with weight b₁ + b₂. This gives |⟨pair⟩| ≤ 2√(J_u⟨P_u⟩) with
+J_u = Σ‖B̃(b₁+b₂)^{−1/2}‖²_HS < ∞, so ⟨T(f)⟩ ≥ −2(√(3S) + √J_u)√⟨P_u⟩.
+
 **Theorem 4.2.** For every m ≥ 0,
-  lim_{P→∞} P^{−1/2} inf{⟨T(f)⟩ : ⟨P_u⟩ ≤ P} = −2√S × κ,  with κ ∈ [1, √3],
-and κ = 1 if Conjecture 3.3 holds. The lower bound on the attainable negativity, 2√S, is proven.
+  2√S ≤ liminf_{P→∞} P^{−1/2} |inf{⟨T(f)⟩ : ⟨P_u⟩ ≤ P}| ≤ limsup_{P→∞} (same) ≤ 2√(3S).
+If Conjecture 3.3 holds, the limit exists and equals 2√S.
 
 *Proof of attainability.*
 1. Take the quasi-free states built from the negative spectral subspaces of λ_k G + μD. They have no pair coherence.
