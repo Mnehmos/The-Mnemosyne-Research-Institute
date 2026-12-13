@@ -1,0 +1,6 @@
+# Claims
+- CP130-A: CP129 witness recovered before performing the new integration. The continuous cardinal-polynomial lift preserves particle-mode inner products; tested numerically with Gram and local stress checks. No new covariance search.
+- CP130-B: Misner–Sharp flat-areal constraint with fixed flat-space stress and nonnegative added normal-rest dust. Positive density amplitude tuned in the interior; no tuning of fermion tensor.
+- CP130-C: Radial tail inequality is an analytic continuation criterion; numerical values used for its inputs are not interval certified.
+- Not implied: initial untrapped stellar collapse, legal covariant Dirac preparation, Einstein–Cartan stress renormalization, time evolution, stability, sustained expansion, or geodesic completeness.
+- Numerical corrections: an attempted rank-12 truncation was rejected by its own occupation check; all covariance components are retained. The 220-node Gram check caught a dust-width assignment overwriting the Legendre weights between tail grids; disambiguated variables and reran. The lift uses the Legendre reproducing kernel. The edge Gaussian now has an exactly smooth cutoff near the center, altering the unswitched density only by a relative factor smaller than exp(-400) times the reserve.
