@@ -1,0 +1,1 @@
+Python 3 with NumPy and SciPy. Run OPENBLAS_NUM_THREADS=1 python run.py; then python exterior.py > exterior.json. The first script performs the full optimization and writes result.json. Summary-only readouts omit the recorded radial profiles, which are retained in the reproducibility archive or regenerated from the first script.
