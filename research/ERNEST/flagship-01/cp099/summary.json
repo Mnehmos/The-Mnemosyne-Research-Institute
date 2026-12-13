@@ -1,0 +1,186 @@
+{
+  "core": {
+    "runs": 210,
+    "stops": {
+      "cap": 208,
+      "H_cut": 1,
+      "EF_bounce": 1
+    },
+    "fold_count": 150,
+    "fold_below_density_barrier": 66,
+    "max_J": -0.001,
+    "max_J_post_fold": -0.0011576998469928477,
+    "min_Pi_post_fold": 1.104012854934304e-09,
+    "max_causal_inward_slope": -0.0019999990000006953,
+    "max_relative_constraint": 3.5518328378002695e-10,
+    "rebounds": [
+      {
+        "case": [
+          0.338,
+          0.001,
+          "tangent"
+        ],
+        "term": "EF_bounce",
+        "bounce_t": 0.763581364155407,
+        "t_end": 0.763581364155407,
+        "a_end": 0.9950649394973861,
+        "fold_t": 0.017391673445529828,
+        "cap_t": null,
+        "min_P_post": 0.24572185612562977,
+        "fold_M": 1.9685632881441488,
+        "max_J_post": -0.1436616190700416,
+        "M0": 1.9733780272784387,
+        "M_end": 1.7770083126632794,
+        "Mbad": null,
+        "max_J": -0.14285714285714274,
+        "causal_inward_max": -0.28284271247461884,
+        "constraint": 6.601307619642399e-16,
+        "cross_identity": 4.509205944791906e-16
+      }
+    ]
+  },
+  "unbounded_homogeneous_only": {
+    "runs": 210,
+    "stops": {
+      "a_cut": 176,
+      "H_cut": 32,
+      "EF_bounce": 2
+    },
+    "fold_count": 194,
+    "fold_below_density_barrier": 66,
+    "max_J": -0.001,
+    "max_J_post_fold": -0.0011576998469928477,
+    "min_Pi_post_fold": 1.104012854934304e-09,
+    "max_causal_inward_slope": -0.0019999990000006953,
+    "max_relative_constraint": 4.4626638620868234e-10,
+    "rebounds": [
+      {
+        "case": [
+          0.36,
+          0.005,
+          "tangent"
+        ],
+        "term": "EF_bounce",
+        "bounce_t": 1.4972460425466918,
+        "t_end": 1.4972460425466918,
+        "a_end": 0.971730002486418,
+        "fold_t": 0.09689627922014597,
+        "cap_t": 1.4258587742963147,
+        "min_P_post": 0.2083548428645209,
+        "fold_M": 2.0249578213426167,
+        "max_J_post": -0.13112642181547327,
+        "M0": 2.0470673076923074,
+        "M_end": 1.7272761657620705,
+        "Mbad": null,
+        "max_J": -0.12499999999999992,
+        "causal_inward_max": -0.2480694691784167,
+        "constraint": 7.277966115046664e-16,
+        "cross_identity": 4.68022222296617e-16
+      },
+      {
+        "case": [
+          0.338,
+          0.001,
+          "tangent"
+        ],
+        "term": "EF_bounce",
+        "bounce_t": 0.763581364155407,
+        "t_end": 0.763581364155407,
+        "a_end": 0.9950649394973861,
+        "fold_t": 0.017391673445529828,
+        "cap_t": null,
+        "min_P_post": 0.24572185612562977,
+        "fold_M": 1.9685632881441488,
+        "max_J_post": -0.1436616190700416,
+        "M0": 1.9733780272784387,
+        "M_end": 1.7770083126632794,
+        "Mbad": null,
+        "max_J": -0.14285714285714274,
+        "causal_inward_max": -0.28284271247461884,
+        "constraint": 6.601307619642399e-16,
+        "cross_identity": 4.509205944791906e-16
+      }
+    ]
+  },
+  "refined": {
+    "runs": 10,
+    "stops": {
+      "cap": 9,
+      "H_cut": 1
+    },
+    "fold_count": 10,
+    "fold_below_density_barrier": 5,
+    "max_J": -0.001,
+    "max_J_post_fold": -0.0011576998469928488,
+    "min_Pi_post_fold": 4.691415263354538e-07,
+    "max_causal_inward_slope": -0.0019999990000006953,
+    "max_relative_constraint": 3.1385426746548207e-13,
+    "rebounds": []
+  },
+  "displaced_control": {
+    "term": "cap",
+    "bounce_t": null,
+    "t_end": 0.9192843569489262,
+    "a_end": 0.38853356296624514,
+    "fold_t": null,
+    "cap_t": 0.9192843569489262,
+    "min_P_post": null,
+    "fold_M": null,
+    "max_J_post": null,
+    "M0": 0.0,
+    "M_end": 0.0,
+    "Mbad": null,
+    "max_J": 0.7400580039143188,
+    "causal_inward_max": 0.40935296334914234,
+    "constraint": 2.0353549277573175e-12,
+    "cross_identity": 1.4240441709004729e-15
+  },
+  "post_bounce": [
+    {
+      "case": [
+        0.338,
+        0.001,
+        "tangent"
+      ],
+      "term": "cap",
+      "bounce_t": 0.7635813641554037,
+      "t_end": 1.4270415686141007,
+      "a_end": 1.0120563636579798,
+      "fold_t": 0.017391673445529793,
+      "cap_t": 1.4270415686141007,
+      "min_P_post": 0.24572185612562977,
+      "fold_M": 1.9685632881441488,
+      "max_J_post": -0.08444329463534177,
+      "M0": 1.9733780272784387,
+      "M_end": 1.5843164677616286,
+      "Mbad": null,
+      "max_J": -0.08444329463534177,
+      "causal_inward_max": -0.28284271247461884,
+      "constraint": 5.263869231386743e-16,
+      "cross_identity": 4.4140185183188574e-16
+    },
+    {
+      "case": [
+        0.36,
+        0.005,
+        "tangent"
+      ],
+      "term": "cap",
+      "bounce_t": null,
+      "t_end": 1.4258587742963154,
+      "a_end": 0.9719036171024956,
+      "fold_t": 0.09689627922014664,
+      "cap_t": 1.4258587742963154,
+      "min_P_post": 0.20835484286452088,
+      "fold_M": 2.0249578213426163,
+      "max_J_post": -0.13112642181547318,
+      "M0": 2.0470673076923074,
+      "M_end": 1.745981926238426,
+      "Mbad": null,
+      "max_J": -0.12499999999999992,
+      "causal_inward_max": -0.2480694691784167,
+      "constraint": 6.441056770987524e-16,
+      "cross_identity": 4.272042054535821e-16
+    }
+  ]
+}
