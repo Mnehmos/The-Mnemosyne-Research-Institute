@@ -187,3 +187,22 @@ be framed as follows:
 **Casini–Martinek (arXiv:2310.06961), §5, READ (section 5).** This is a 2D chiral fermion, with smeared energy density
 bounded below by a boundary-localised operator coming from twist-generator positivity. It is a different mechanism and
 a different conclusion, so it is not prior art for Theorems A–D. Cite it as a related operator-bounded inequality.
+
+### 7b. More prior art, READ (abstract and introduction)
+
+**Fewster–Osterbrink, arXiv:0708.2450 (J. Phys. A 41 (2008) 025402).**
+- For the nonminimally coupled scalar, local averages are unbounded below on Hadamard states.
+- They give a state-dependent QEI, ⟨ρ(f)⟩ ≥ −⟨Q(f)⟩.
+- They introduce **"H-bounds"**: Q(f) is bounded by any power of H greater than 2, while ρ(f) cannot be bounded by powers
+  below 3.
+- The language closest to ours is: "states that exhibit large negative energy densities ... necessarily have large
+  positive overall energy".
+
+**Fewster–Kontou, arXiv:1809.05047 (quantum strong energy inequalities).** State-dependent bounds, analysed with KMS
+states; "lower energetic order".
+
+**Positioning.**
+- H-bounds are the established framework for "operator X controlled by powers of H". Our Theorem A is a sharp H-bound
+  of order ½ in P_u, with an exact coefficient, for the Dirac null stress at a fixed transverse point.
+- Theorem C is an exact characterisation of which moment s gives finiteness.
+- Cite both papers. Compare our √P (order ½) with their exponents in the manuscript.
