@@ -65,6 +65,9 @@ factor e^{−K²} gives the same value: (2π)⁻⁴ π^{1/2}/1920 = (2π)⁻⁶ 
 
 ### Reconciliation item: "ρ(P) = (π/30)(k·P)⁴" (energy-moment report, quoted in the principal's synthesis)
 
+**RESOLVED 13 Dec (Paper III thread confirmed its measure):** J_s there uses (2π)⁻⁶ (π/30) a_P⁴ d⁴P with a_P = ℓ·P, and (2π)⁻⁶·π/30 = (2π)⁻⁴/(120π). It is identical to ρ₀ here; there is no slip. Paper III's C1 at s = 1 coincides with Lemma 3 (P4-L3). Paper III items to import: an energy-normalised particle lemma ±Q ≤ C_f E, uniform in the temporal width (route for m = 0 in P4-L4); the IR/UV split (J_s diverges in the infrared for s ≥ 8 when m = 0); the critical s = 5 law. See THEOREMS_ENERGY.md R1 on branch claude/fne-paper3. Original note:
+
+
 - Note that π/30 = 4π² · 1/(120π).
 - It agrees with my ρ₀ if that report writes Var₀ = ∫ d⁴P (2π)⁻⁶ |f̂|² ρ with k ≡ ℓ, or uses an equivalent (2π)
   convention.
