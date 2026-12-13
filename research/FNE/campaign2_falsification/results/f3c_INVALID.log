@@ -1,0 +1,8 @@
+{'mass': 1.5, 'kappa': 2.0, 'n': 60, 'lam_min_per_delta': '-0.00149604203284002', 'lam_max_per_delta': '0.0232317160954535', 'sec': 0.6}
+{'mass': 2.0, 'kappa': 2.0, 'n': 70, 'lam_min_per_delta': '-0.00217927859285614', 'lam_max_per_delta': '0.031192038184261', 'sec': 0.9}
+{'mass': 2.0, 'kappa': 2.0, 'n': 90, 'lam_min_per_delta': '-0.00219566603304936', 'lam_max_per_delta': '0.0312016854314523', 'sec': 1.7}
+{'mass': 2.5, 'kappa': 2.0, 'n': 90, 'lam_min_per_delta': '-0.00284477306213754', 'lam_max_per_delta': '0.0391194177576487', 'sec': 1.8}
+{'mass': 3.0, 'kappa': 2.0, 'n': 100, 'lam_min_per_delta': '-0.00348042277876083', 'lam_max_per_delta': '0.0470194128797287', 'sec': 2.5}
+{'mass': 3.0, 'kappa': 2.0, 'n': 120, 'lam_min_per_delta': '-0.00350368173175586', 'lam_max_per_delta': '0.0470330764844213', 'sec': 4.0}
+{'mass': 3.5, 'kappa': 2.0, 'n': 120, 'lam_min_per_delta': '-0.00412099926558425', 'lam_max_per_delta': '0.054917118142132', 'sec': 4.2}
+{'mass': 4.0, 'kappa': 2.0, 'n': 130, 'lam_min_per_delta': '-0.00473913050141391', 'lam_max_per_delta': '0.0627984487107192', 'sec': 5.2}
