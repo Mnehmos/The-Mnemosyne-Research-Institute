@@ -1,0 +1,4 @@
+- C124.1 exact oscillator emulation of the retained CP123 vacuum poles and static subtraction; exact homogeneous continuity. Not a fermionic UV or vacuum matching claim.
+- C124.2 exact first-turn obstruction for dust plus a nonnegative instantaneous-ground-subtracted sector from rest release; exact radius gate when pre-excited; no stellar or general energy condition conclusion.
+- C124.3 exact prescribed-dust sign from twice integrating the lag kernel; numerical band tests supported, not used as global proof.
+- E124.4 unmatched static counterexample demonstrates dependence on physical matching; root and monotonicity checked. No physical model claim.
