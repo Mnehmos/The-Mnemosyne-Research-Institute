@@ -1,0 +1,5 @@
+# CP113 preregistration
+Question: can CP112's gradient-censored spherical collapse be extended by just accepting a cold, entropy-fixed fluid discontinuity? Rival: an energy-conserving entropy variable is necessary and can preserve the matter trace at fixed baryon density in a controlled comparator. 
+1. Check all three Taub jump relations, not just baryon and momentum. Prove a cold obstruction or exhibit an exact finite compression counterexample. Check weak-shock cancellation with higher precision.
+2. Test a radiation-like thermal term on the CP112 trace-switch and control EOS. Failure signals: no positive thermal root, superluminal states, loss of positivity, lack of entropy growth or noncompressive characteristic ordering in test cases.
+3. Construct a flat-space, translating planar shock as an exact weak-solution control, scored by conservative boundary flux ledger and primitive convergence. Never infer the nature of the CP112 steepening from this control. EOS is phenomenological, not a microscopic Einstein–Cartan model. No claim of a sustained bounce.

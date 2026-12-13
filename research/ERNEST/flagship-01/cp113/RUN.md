@@ -1,0 +1,2 @@
+# Reproduce CP113
+Python 3 with NumPy, SciPy and mpmath. Run bash run.sh (outputs the complete taub.json and 14 planar traces); python precision.py runs the independent 72/96-digit audit. python summarize.py makes summary.csv, checks positive accumulated entropy and thermal pressure, and checks the discrete boundary flux residual. The PDF uses Pandoc/XeLaTeX with ernest_preamble.tex. The prior smooth checkpoint is Ernest CP112 draft PR #130.
