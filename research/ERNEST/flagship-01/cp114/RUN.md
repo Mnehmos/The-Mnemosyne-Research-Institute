@@ -1,0 +1,2 @@
+# Reproduce CP114
+Python 3 with NumPy and SciPy. Use OPENBLAS_NUM_THREADS=1. Run bash run_planar.sh then bash run_sphere.sh and bash late.sh. For the two added resolutions use bash refine.sh. Run python analyze.py to regenerate the spherical CSV and shock extrapolations. Complete time-series and profile arrays are included in the private reproducibility ZIP. The public checkpoint includes diagnostic summaries. Copied prior CP113 EOS and primitive inversion dependencies are shock.py/evolve.py. To regenerate PDF run bash build.sh with Pandoc/XeLaTeX.
