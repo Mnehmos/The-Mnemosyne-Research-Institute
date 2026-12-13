@@ -1,0 +1,21 @@
+{
+  "initial_peak": 0.5217591243365773,
+  "first_AH": 0.8675364234110363,
+  "first_AH_areal": 0.5974645336421278,
+  "first_AH_label": 1.291473475082638,
+  "first_center_focusing": 1.0540925533894598,
+  "fixed_ray_first_cross": 0.8680061393945864,
+  "fixed_ray_cross_r": 0.620916336289404,
+  "pressures": {
+    "switch": {
+      "p": 0.3134868166073753,
+      "Hdot_analytic": -0.9134868166073754,
+      "early_Hdot": -0.9144723783653157
+    },
+    "control": {
+      "p": 0.17322417356591047,
+      "Hdot_analytic": -0.7732241735659106,
+      "early_Hdot": -0.7739058907984093
+    }
+  }
+}
