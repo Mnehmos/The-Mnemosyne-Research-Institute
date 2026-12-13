@@ -1,0 +1,182 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.97in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,fancyhdr,xcolor,hyperref}
+\definecolor{ink}{HTML}{143653}\definecolor{sea}{HTML}{006D70}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,citecolor=sea,pdfauthor={Levario Ramirez}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily\color{sea} FREE DIRAC FIELDS \quad / \quad PAPER IV}
+\fancyhead[R]{\small\sffamily\color{ink}Mathematical draft \quad 13 December 2026}
+\fancyfoot[L]{\small\sffamily Levario Ramirez \quad / \quad For critical review}\fancyfoot[R]{\thepage}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}{Lemma}\newtheorem{prop}{Proposition}
+\newcommand{\R}{\mathbb R}\newcommand{\av}[1]{\langle #1\rangle}
+\newcommand{\bp}{\mathbf p}\newcommand{\bq}{\mathbf q}\newcommand{\bn}{\mathbf n}
+\newcommand{\bk}{\mathbf K}\newcommand{\om}{\omega}\newcommand{\dd}{\,d}
+\newcommand{\hs}{\mathrm{HS}}\newcommand{\tr}{\operatorname{tr}}
+\setlength{\parskip}{3pt}\setlength{\emergencystretch}{2em}\raggedbottom
+\begin{document}
+{\sffamily\bfseries\color{ink}\LARGE Sampling regularity and fluctuations of free Dirac null stress\par}
+\smallskip
+{\large Levario Ramirez}\quad Independent researcher
+\begin{abstract}
+For spatial probability densities obeying an endpoint dyadic condition, the fixed-mean-energy lower bound is equivalent to temporal $H^{3/2}$ regularity. Finite vacuum variance requires precisely $H^2$ for every square-integrable spatial density. We give a spatial sharpness construction, finite-rank nonseparable extensions, and distinguish fixed spectral support from moment control for excited-state noise.
+\end{abstract}
+Energy inequalities \cite{FM,FR,FG} concern a mean. Variance involves the action of the observable in a Hilbert space, a stronger requirement. Spectral approaches to vacuum stress fluctuations include \cite{S}. We use directly the invariant measure of the particle-antiparticle term.
+\section{Conventions and the test domain}
+Use Minkowski signature $+---$, $\hbar=c=1$, $k=(1,\bn)$ with $|\bn|=1$ and
+$E_p=(m^2+|\bp|^2)^{1/2}$, $m\ge0$. Put $\lambda_p=k\cdot p$ for $p=(E_p,\bp)$,
+$M=1-\boldsymbol\alpha\cdot\bn$ and $\widehat F(P)=\int e^{iP\cdot x}dF(x)$.
+The observable is the vacuum-normal-ordered symmetric stress
+\[
+ T(F)=\int :\tfrac i2\{\psi^\dagger M\partial_k\psi-
+ (\partial_k\psi^\dagger)M\psi\}:\,dF,\qquad \partial_k=k^\mu\partial_\mu .
+\]
+Here $F$ is a probability measure. For $\bn=\mathbf e_z$, $v=t+z$, $u=t-z$, this is $4T_{vv}(F)$ because $\partial_v=(\partial_t+\partial_z)/2$.
+Use the vacuum Fock representation, Lebesgue momentum measure, delta-normalized CAR, and field modes $(2\pi)^{-3/2}(U b e^{-ipx}+V d^\dagger e^{ipx})$ summed over spin and integrated over momentum. The unit columns of $U,V$ span the ranges of
+\[
+ UU^\dagger=\tfrac12(1+h(\bp)/E_p),\qquad
+ VV^\dagger=\tfrac12(1-h(-\bp)/E_p),\qquad
+ h(\bp)=\boldsymbol\alpha\cdot\bp+\beta_Dm .
+\]
+Use finite particle vectors with smooth compact momentum amplitudes, in regular spin charts away from the origin, and their finite statistical mixtures. Bounds concern this quadratic form. On bounded momentum bands one may approximate $L^2$ packets by these vectors, since the kernels there are bounded. No pointwise stress operator is presumed.
+
+Since $M/2$ is a projection annihilating the transverse Clifford matrices and $\beta_D$ under compression, both projected spin sums satisfy $M^{1/2}UU^\dagger M^{1/2}=M^{1/2}VV^\dagger M^{1/2}=(\lambda_p/E_p)M/2$. Align the two projected frames by unitary spin choices off the null set $\lambda_p=0$. Direct substitution gives, per spin,
+\begin{align}
+ A(p,q)&=\frac{\lambda_p+\lambda_q}{2(2\pi)^3}
+ \sqrt{\frac{\lambda_p\lambda_q}{E_pE_q}}\,\widehat F(p-q),\label{A}\\
+ B(p,q)&=\frac{\lambda_p-\lambda_q}{2(2\pi)^3}
+ \sqrt{\frac{\lambda_p\lambda_q}{E_pE_q}}\,\widehat F(p+q).\label{B}
+\end{align}
+The positron number term has the same kernel after reordering and exchanging labels. The pair term is $B b^\dagger d^\dagger$ plus its adjoint. The creation phase changes the derivative sign. There is no identical-particle divisor. These are kernels on physical momenta. With the measure included the stress has energy dimension four.
+\section{The pair measure and the energy estimate}
+Write $\om=E_p+E_q$, $P=(\om,\bk)=p+q$, and for an interval $I\subset(0,\infty)$ put
+\[
+ J_s(I)=\sum_{\rm spins}\int_{\om\in I}|B(p,q)|^2\om^{-s}\dd^3p\dd^3q
+ =\int_{\om\in I}|\widehat F(P)|^2\om^{-s}\rho_m(P)\dd^4P.
+\]
+The density vanishes outside $\om>0$, $P^2>4m^2$. Inside, with $b=(1-4m^2/P^2)^{1/2}$,
+\begin{equation}\label{rho}
+ \rho_m(P)=\frac{\pi}{4(2\pi)^6}(k\cdot P)^4 b^3(1/3-b^2/5).
+\end{equation}
+Indeed the spin sum in \eqref{B} gives $(\lambda_p-\lambda_q)^2\lambda_p\lambda_q/2$ against $d^3p\,d^3q/(E_pE_q)$ apart from Fourier factors. At fixed $P$, the four-dimensional delta function in this invariant measure leaves $(b/2)d\Omega$ by differentiating $2E_p$ in the rest frame. There $\lambda_{p,q}=(k\cdot P)(1\pm bx)/2$ for a polar cosine $x$. Its second and fourth moments give \eqref{rho}. Collinear massless pairs have zero volume. In particular $J_1((0,1))$ is uniformly finite since the spatial cone section has volume $O(\om^3)$.
+
+Let $H=d\Gamma(E)$ on both species and $a(p,q)=\av{d_qb_p}$ including spins. Testing each row with an arbitrary unit packet and using $\|d^\dagger(f)\|\le\|f\|$ bounds its squared norm by $\|b_p\Psi\|^2$. Exchange species for columns. Thus for $s\ge1$,
+\begin{equation}\label{car}
+ \int\om^s |a|^2\le 2^{s-1}\av{d\Gamma(E^s)}\le 2^{s-1}\av{H^s}.
+\end{equation}
+This argument works with an auxiliary purifying space, so requires no Wick factorization. The absolute pair mean on $I$ is at most $2\sqrt{J_s(I)}\|\om^{s/2}a\|_{L^2(I)}$. A reference energy written as 1 can be replaced by any fixed positive value.
+\section{Two regularity thresholds}
+Set $J_s=J_s((0,\infty))$ for $s=0,1$, and define
+\[
+ W(h)=\|h\|_{L^2(|z|<1)}+\sup_{j\ge0} 2^{j/2}\|h\|_{L^2(2^j\le|z|<2^{j+1})}.
+\]
+This implies $h\in L^2$. Sobolev spaces use inhomogeneous Fourier weights.
+\begin{theorem}\label{reg}
+Let $F(t,x)=g(t)w(x)$ for nonnegative integrable probability densities.
+\begin{enumerate}
+\item If $w\in L^2$, finite vacuum variance is equivalent to $g\in H^2(\R)$.
+\item If $W(\widehat w)<\infty$, the expectation on $\av H\le U$ has a finite lower bound for every $U>0$ exactly when $g\in H^{3/2}(\R)$.
+\item Both equivalences extend to finite sums $\sum_{j=1}^n g_j(t) w_j(x)$ of total mass one, nonnegative as a whole, with real integrable factors and linearly independent spatial factors satisfying the respective spatial conditions. Require the indicated time regularity of every $g_j$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Acting on the vacuum leaves just the pair vector, with squared norm $J_0$. This interprets finite variance as existence of that vector, equivalently bounded variance along Gaussian mollification by monotone convergence. For fixed spatial momentum $z$ the density $\rho_m(\om,z)/\om^4$ tends to $\pi/[30(2\pi)^6]$ and is uniformly bounded. Thus
+\begin{equation}\label{as}
+ \om^{-4}\int\rho_m(\om,z)|\widehat w(z)|^2d^3z
+ \longrightarrow C_w=\|w\|_2^2/(240\pi^2).
+\end{equation}
+For finite sums apply this to the matrix of cross products by polarization. The limit is a positive multiple of the spatial Gram matrix, positive definite by independence. This remains true with the integral restricted to a sufficiently large fixed ball, since the truncated Gram matrices converge in norm. Consequently convergence of $J_0$ and $J_1$ is respectively equivalent to the two stated Sobolev conditions. Reality of the factors relates the two frequency half-lines.
+
+\paragraph{Number terms.}
+We prove a more general sufficient condition for a nonnegative integrable $F$. Assume
+$\int_\R W(\widehat F(\nu,\cdot))\,d\nu<\infty$.
+In \eqref{A} retain the positive Gram part with derivative multiplier $\sqrt{\lambda_p\lambda_q}$, positive by integrating a modulus squared. The remaining multiplier is
+\[
+ R=\tfrac12(\sqrt{\lambda_p}-\sqrt{\lambda_q})^2
+ \lesssim |\bp-\bq|^2/(E_p+E_q).
+\]
+Indeed $|\nabla\sqrt\lambda|^2\le1/(2E)$ since $|\bp/E-\bn|^2=2\lambda/E-m^2/E^2$. If the distance is at most $(E_p+E_q)/4$, the line segment stays at energies at least $(E_p+E_q)/4$ by comparison with the larger endpoint. Regularize the square root by adding a positive constant inside it and pass to zero. At larger distance use $|\lambda_p-\lambda_q|\le2|\bp-\bq|$.
+
+Conjugate by $E^{-1/2}$ on both legs and disintegrate $d^3p=(E/P)dE\,d\sigma_P$ on spheres of radius $P=|\bp|$, and similarly $Q=|\bq|$. At fixed energies $E,E'$ the kernel with respect to surface measures receives a factor $1/\sqrt{PQ}$ after conjugation and the unitary measure change. The projected spin factors are bounded by two. The difference of the surface measures has density
+\[
+ \int\delta^3(z-\bp+\bq)d\sigma_Pd\sigma_Q=
+ \frac{2\pi PQ}{|z|}\mathbf1_{\{|P-Q|<|z|<P+Q\}},
+\]
+by fixing the polar cosine against $z$ and differentiating the distance. Thus, writing $S=E+E'$, $\nu=E-E'$, the squared Hilbert--Schmidt norm on the angular fibers is at most
+\[
+ \frac C{S^2}\int_{|z|<S}|z|^3|\widehat F(\nu,z)|^2d^3z
+ \le C'W(\widehat F(\nu,\cdot))^2 .
+\]
+For $S<1$ use $|z|^3\le S^3$, otherwise sum $O(2^{2j}W^2)$ to scale $S$. Young's inequality on the energy half-line by zero extension proves the normal lower bound $-C\av H$. No lower bound on radius or on mass was used. For the finite sum, $\widehat g_j\in L^1$ by weighted Cauchy--Schwarz under the proposed time condition. Adding the pair bound gives $-CU-2\sqrt{U J_1}$. This also proves sufficiency for general windows under the displayed integral condition and $J_1<\infty$.
+
+\paragraph{Necessity despite an uncontrolled positive form.}
+If a time factor fails the mean test, $J_1$ diverges already at $|\bk|\le Z$ for a fixed $Z$, by the Gram argument. Restrict to this ball and $\om_0<\om<L$ with $\om_0>2U+4Z+4m+2$, writing $J$ for the restricted integral. Use a neutral pair packet $f=-\sqrt{U/J}\,B/\om$ there and zero elsewhere, with vacuum amplitude $\sqrt{1-\|f\|^2}$. The mean energy is $U$, and the interference equals $-2\sqrt{UJ}\sqrt{1-\|f\|^2}$ with $\|f\|^2\le U/\om_0$. In either number term the spectator momentum agrees on both sides. The active transfer is at most $2Z$, with both energies high since $|E_p-E_q|\le|\bp+\bq|$. Hence the energy-conjugated number kernel restricted to these transfers is bounded by Schur's test, using $|\widehat F|\le1$ and comparable energies. This costs $O_Z(U)$, uniformly in $L$. Compact approximation proves failure on the test domain.
+\end{proof}
+
+The lower estimates extend by continuity for the bounded remainder and the pair term on the form domain of $1+H$. The positive part is kept as a nonnegative integral where defined. No general self-adjoint realization for singular windows is needed. The criterion for arbitrary nonseparable weights above is sufficient. Divergence concentrated exclusively at spatial momenta escaping every ball is outside the necessity argument.
+
+\section{Sharp spatial order and sharp boundaries}
+\begin{prop}
+The index $1/2$ is the least Sobolev order giving a universal spatial guarantee for a Gaussian time density at fixed positive mean budget. It is not necessary for each window.
+\end{prop}
+\begin{proof}
+$H^{1/2}$ implies the dyadic condition, whereas the normalized Yukawa density $e^{-|x|}/(4\pi|x|)$ has transform $(1+|z|^2)^{-1}$, finite $W$ and a logarithmically divergent endpoint Sobolev integral.
+
+For any $\sigma<1/2$ choose $1<\beta<\min(3/2,3/2-\sigma)$ and $\widehat w(z)=(1+|z|^2)^{-(3-\beta)/2}$. This is a positive probability density in position space since with $b=(3-\beta)/2$ it is the transform of a mixture of heat kernels with weight $t^{b-1}e^{-t}/\Gamma(b)$. Direct radial integration gives $w\in H^\sigma\cap L^2$.
+
+Use radial momenta $P=Q+x$ with the same nonnegative unit bump in $0<x<1$ for each packet, including $1/P$ for radial normalization. Use one projected spin. After division by $Q^\beta$ the angular kernel from \eqref{A} tends, up to a positive radial constant, to
+\[
+ \sqrt{f(d)f(d')}\,\frac{f(d)+f(d')}{2}|d-d'|^{\beta-3},
+ \qquad f(d)=1-\bn\cdot d .
+\]
+The factors are $Q^2$ from radial measures, $Q$ from the derivative, $Q^{\beta-3}$ from the spatial weight. The Gaussian time factor tends to its transform at $x-x'$. The inequality $|\bp-\bp'|^2\ge PP'|d-d'|^2$ gives domination by an integrable sphere singularity because $\beta>1$.
+
+Take normalized angular indicators on the annulus $\delta<\angle(d,\bn)<2\delta$ and on $|\bn\cdot d|<1/2$. The small diagonal is $O(\delta^{\beta+3})$ by the $O(\delta^4)$ spin and derivative factor and the cap integral $O(\delta^{\beta-1})$. The other diagonal stays bounded. The cross element is at least $c\delta^2$ from the square root of the small area and one small spin amplitude. Thus the determinant is negative for fixed sufficiently small $\delta$. Approximate smoothly, then take $Q\to\infty$. Mixing the negative electron packet with the vacuum with probability proportional to $1/Q$ gives a deficit growing as $Q^{\beta-1}$ without coherence across charges.
+\end{proof}
+
+\paragraph{Bounded spatial windows.}
+For any bounded integrable $w$ and Schwartz $g$ there is even two-sided mean control. On unit energy bands $j,k\ge1$ the number kernel before the time factor is a sum of bounded spin multipliers, multiplication by $w$ in position space and a single derivative. After energy conjugation its block norm is at most $C\|w\|_\infty(1+|j-k|)$. Insert $\widehat g(\nu)\chi(\nu-j+k)$ where $\chi$ is smooth compact and one on $[-1,1]$. The inverse transform has $L^1$ norm $O_N((1+|j-k|)^{-N})$ by two integrations by parts. Its action averages unitary energy conjugations, proving block summability. The low block is Hilbert--Schmidt by rapid time decay and local integrability of $E^{-1}$. Equation \eqref{as} controls the pair part. Thus even bounded indicators of finite-volume sets work here.
+
+\section{Vacuum and excited-state noise}
+For $g_\alpha(t)=1_{t>0}t^{\alpha-1}e^{-t}/\Gamma(\alpha)$ one has $\widehat g_\alpha=(1-i\om)^{-\alpha}$. The two thresholds are $\alpha>2$ and $\alpha>5/2$ with logarithmic failures at equality. For $9/4$, convolution with an exponential of scale $\epsilon$ multiplies the squared modulus by $1/(1+\epsilon^2\om^2)$. By \eqref{as} the variance is asymptotic to $C_w\pi\epsilon^{-1/2}/\sqrt2$, using $\int_0^\infty x^{-1/2}/(1+x^2)\,dx=\pi/\sqrt2$. These are budgeted and vacuum conclusions only.
+
+\begin{prop}
+For any fixed spectral cap $H\le L$ and product gate with $w\in L^1\cap L^2$, finite variance on capped preparations is equivalent to $g\in H^2$. Failure occurs for every such preparation.
+\end{prop}
+\begin{proof}
+Modes of energy above $L$ start in vacuum. The two-high output of the centered observable is exactly the high-high pair creation vector tensored with the preparation. Its squared norm diverges when $g\notin H^2$, already on a fixed ball of total spatial momenta at high energy, where both legs must be high. This can equivalently be tested by Gaussian time smoothing. For sufficiency the low-low operator is bounded since it is an integral of products of bounded CAR packets with momenta in a fixed ball. A one-high output is controlled by the squared Hilbert--Schmidt norms of the mixed blocks by orthogonality of the high momentum and the CAR norm bound on each low packet. These are finite even using $|\widehat w|\le\|w\|_1$, since for a low leg the radial integral is bounded by a constant times $\int (1+|\nu|)^4|\widehat g(\nu)|^2d\nu$ after a bounded frequency shift. The two-high contribution is bounded by $J_0$. Centering changes only the low output.
+\end{proof}
+
+\begin{prop}
+Let $w$ be Schwartz and $g\in H^{3/2}\cap L^1$ as above. For Gaussian time mollifications $T_\epsilon$ with vacuum variance $V_\epsilon$ and normalized states in $D(H)$,
+\[
+ \left|\operatorname{sd}_\Psi(T_\epsilon)-\sqrt{V_\epsilon}\right|
+ \le C(\sqrt{\av{H^2}}+\sqrt{\av H})
+\]
+uniformly in $\epsilon$. The same holds for exponential mollification when $V_\epsilon$ is finite.
+\end{prop}
+\begin{proof}
+Write $T_\epsilon=d\Gamma(A)+P+P^\dagger$ with $P$ annihilating a pair. The integrals $\int |B|^2/E_p$ and its partner are uniformly bounded. On $|\bp+\bq|\le\om/2$ both energies are at least $\om/4$ so use $J_1$. Else spatial decay beats polynomial growth, with integrable infrared singularities. Integrating the row CAR bound for $d(B_p)b_p\Psi$ and using weighted Cauchy--Schwarz gives $\|P\Psi\|\le C\sqrt{\av H}$. The CAR commutator $[P,P^\dagger]$ is $V_\epsilon$ minus the two second-quantized reduced pair densities (contract one leg at a time). Each subtraction is bounded in mean by $C\av H$ by the same weighted integrals. Hence $\|P^\dagger\Psi\|^2=V_\epsilon+O(\av H)$.
+
+Both $AE^{-1}$ and $E^{-1/2}AE^{-1/2}$ are bounded uniformly. Above unit energies this follows from Schur with rapid spatial transfer decay and $|\widehat g|\le1$, and the low blocks are square integrable even with $E^{-2}$ in three dimensions. Expanding $d\Gamma(A)^2$, the first bound controls each diagonal term by $CE_i^2$, the second controls each distinct-leg form by $CE_iE_j$ via tensor products. Summing gives $\|d\Gamma(A)\Psi\|\le C\|H\Psi\|$. The triangle and reverse triangle inequalities after centering now give the result, since the mean of the pair term is bounded by $2\|P\Psi\|$. Core approximation extends the graph estimate, and purification includes mixed states.
+\end{proof}
+
+A mean budget alone cannot bound variance above even for smooth positive Gaussian sampling. Translate a fixed small nonnegative momentum bump to $Qd$ with $d\ne\bn$. By \eqref{A} its mean grows as $cQ$, $c>0$, by uniform convergence after division by $Q$. A vacuum mixture with probability proportional to $1/Q$ already has classical between-state variance of order $Q$. Conversely the preceding estimate forces a second moment of order at least $V_\epsilon$ to reduce a divergent vacuum standard deviation by a fixed fraction at bounded mean. No sufficiency for that reduction or universal prohibition follows.
+
+\paragraph{What compact support changes.}
+Take a normalized temporal box of width one convolved with itself $n$ times. Its Fourier modulus is $|\sin(\om/2)/(\om/2)|^n$. Integrating on successive periods gives the same power tests as $\alpha=n$, since on a fixed fraction of each period the sine is bounded away from zero. Thus two boxes fail the mean test logarithmically while three pass both tests. A single isolated causal gate with $\alpha=9/4$ passes the mean test but fails the variance test. Nothing in this argument removes the energy constraint.
+
+\paragraph{Mass check.}
+For Gaussian time standard deviation $\tau$ and fixed $w\in L^1\cap L^2$, set $u=\om^2-|z|^2-4m^2$. Substituting $d\om=du/(2\om)$ in \eqref{rho} gives
+\[
+ J_0\sim 2m J_1\sim\frac{\pi\Gamma(5/2)e^{-4m^2\tau^2}}{24(2\pi)^6\tau^5}
+ \int e^{-\tau^2|z|^2}|\widehat w(z)|^2d^3z\qquad(m\to\infty).
+\]
+Indeed $b^3=u^{3/2}/(4m^2+u)^{3/2}$, and $(k\cdot P)^4/[\om(4m^2+u)^{3/2}]\to1$. For $m\ge1$ this ratio is bounded by $16(1+|z|)^3$, giving domination after Gaussian weighting. This is a pair-spectrum asymptotic, independent of any proposed large-mass law for the particle optimum.
+\section*{Authorship and limitations}
+Levario Ramirez is an independent researcher. Generative AI assisted with derivations, checks and drafting. The author's technical expertise is limited, and independent specialist verification of the mathematical arguments is still needed. No publication priority is claimed.
+\begin{thebibliography}{9}
+\bibitem{FM} C. J. Fewster and B. Mistry, \emph{Quantum weak energy inequalities for the Dirac field in flat spacetime}, \href{https://arxiv.org/abs/gr-qc/0307098}{gr-qc/0307098}.
+\bibitem{FR} C. J. Fewster and T. A. Roman, \emph{Null energy conditions in quantum field theory}, \href{https://arxiv.org/abs/gr-qc/0209036}{gr-qc/0209036}.
+\bibitem{FG} D. Fragoso and L. Guo, \emph{The fermionic double smeared null energy condition}, \href{https://arxiv.org/abs/2405.10228}{arXiv:2405.10228}.
+\bibitem{S} E. D. Schiappacasse, C. J. Fewster and L. H. Ford, \emph{Vacuum quantum stress tensor fluctuations: a diagonalization approach}, \href{https://arxiv.org/abs/1711.09477}{arXiv:1711.09477}.
+\end{thebibliography}
+\end{document}
