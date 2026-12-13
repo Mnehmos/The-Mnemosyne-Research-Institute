@@ -1,0 +1,68 @@
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:32: RuntimeWarning: overflow encountered in multiply
+  p=self.alpha*np.where(xx<1e-4,xx*(.5-xx/3+xx*xx/4-xx**3/5),raw)
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:32: RuntimeWarning: overflow encountered in power
+  p=self.alpha*np.where(xx<1e-4,xx*(.5-xx/3+xx*xx/4-xx**3/5),raw)
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:32: RuntimeWarning: invalid value encountered in subtract
+  p=self.alpha*np.where(xx<1e-4,xx*(.5-xx/3+xx*xx/4-xx**3/5),raw)
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:100: RuntimeWarning: overflow encountered in exp
+  DJ=np.exp(d);pa,cs=fluid.rates(DJ);D=DJ/N**4;P=pa*D
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:31: RuntimeWarning: invalid value encountered in divide
+  raw=1-np.log1p(xx)/xx
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:32: RuntimeWarning: invalid value encountered in add
+  p=self.alpha*np.where(xx<1e-4,xx*(.5-xx/3+xx*xx/4-xx**3/5),raw)
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:33: RuntimeWarning: invalid value encountered in divide
+  return p,self.alpha*xx/(1+xx)
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:104: RuntimeWarning: overflow encountered in multiply
+  fpi=(2*G/r+a)*q-(W+2*U/r)*p-Vp+(D-3*P)/rt
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:106: RuntimeWarning: overflow encountered in multiply
+  dq=sY[6]+a*p-W*q
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:107: RuntimeWarning: overflow encountered in multiply
+  du=-r*(H/2+pr)+a*G
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:108: RuntimeWarning: overflow encountered in multiply
+  dS=-W*W+a*a+H+pr-rho-2*pt-fpi/rt-sY[10]+(sY[7]-(dp-fpi))/rt
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:108: RuntimeWarning: invalid value encountered in subtract
+  dS=-W*W+a*a+H+pr-rho-2*pt-fpi/rt-sY[10]+(sY[7]-(dp-fpi))/rt
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:109: RuntimeWarning: overflow encountered in multiply
+  dg=a*U-r*p*q
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:110: RuntimeWarning: overflow encountered in multiply
+  dH=-(3*H+2*pr)*U/r+2*G*p*q/r
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:112: RuntimeWarning: overflow encountered in multiply
+  sUr=G*(W-U/r)/r-p*q
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:117: RuntimeWarning: overflow encountered in multiply
+  db=-cs*sL-sc*L-a*cs*L-W*b
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:117: RuntimeWarning: invalid value encountered in subtract
+  db=-cs*sL-sc*L-a*cs*L-W*b
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:118: RuntimeWarning: overflow encountered in multiply
+  rhs=AE*np.array([U,du,dg,W*B,dS,p,dp,dq,dH,-(1+pa)*L,db])
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:121: RuntimeWarning: invalid value encountered in add
+  rhs[:,:-3]+=ko*(AE/B)[:-3]*W6/(64*h)
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:97: RuntimeWarning: invalid value encountered in multiply
+  N=np.exp(f/rt); A=np.exp(float(fluid.enth(d[0]))-fluid.enth(d));AE=A*N
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:99: RuntimeWarning: overflow encountered in expm1
+  V=3/8*np.expm1(-2*f/rt)**2;Vp=1.5/rt*np.exp(-4*f/rt)*np.expm1(2*f/rt)
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:99: RuntimeWarning: overflow encountered in exp
+  V=3/8*np.expm1(-2*f/rt)**2;Vp=1.5/rt*np.exp(-4*f/rt)*np.expm1(2*f/rt)
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:99: RuntimeWarning: invalid value encountered in multiply
+  V=3/8*np.expm1(-2*f/rt)**2;Vp=1.5/rt*np.exp(-4*f/rt)*np.expm1(2*f/rt)
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:100: RuntimeWarning: invalid value encountered in divide
+  DJ=np.exp(d);pa,cs=fluid.rates(DJ);D=DJ/N**4;P=pa*D
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:104: RuntimeWarning: invalid value encountered in subtract
+  fpi=(2*G/r+a)*q-(W+2*U/r)*p-Vp+(D-3*P)/rt
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:108: RuntimeWarning: invalid value encountered in add
+  dS=-W*W+a*a+H+pr-rho-2*pt-fpi/rt-sY[10]+(sY[7]-(dp-fpi))/rt
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:109: RuntimeWarning: invalid value encountered in subtract
+  dg=a*U-r*p*q
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:110: RuntimeWarning: invalid value encountered in add
+  dH=-(3*H+2*pr)*U/r+2*G*p*q/r
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:118: RuntimeWarning: invalid value encountered in multiply
+  rhs=AE*np.array([U,du,dg,W*B,dS,p,dp,dq,dH,-(1+pa)*L,db])
+/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py:121: RuntimeWarning: invalid value encountered in multiply
+  rhs[:,:-3]+=ko*(AE/B)[:-3]*W6/(64*h)
+Traceback (most recent call last):
+  File "/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/run.py", line 17, in <module>
+    y=simulate((a.eos,ds,dc,v,L,p,a.atm,a.seed),N=a.N,Lout=a.outer,tstop=a.t,order=a.order,ko=a.ko,cfl=a.cfl,flux=a.flux,project=not a.direct)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp112/sphere.py", line 211, in simulate
+    if not np.isfinite(y).all() or min(y[0])<=0:raise RuntimeError('invalid numerical state')
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: invalid numerical state
