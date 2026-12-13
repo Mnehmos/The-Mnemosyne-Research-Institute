@@ -207,3 +207,25 @@ Open in this geometry:
 - Energy-assisted particle bound for genuinely 4-D sampling f = g²: Tr(Q + εH)⁻ < ∞ for every ε > 0, so
   ⟨T⟩_particles ≥ −ε⟨H⟩ − C(ε). This is the 3+1 counterpart of Theorem A. Source: NOTEBOOK_P2.md §3.
   To do: compare C(ε) asymptotics with the √E law, i.e. whether 4-D sampling at fixed energy is bounded uniformly in E.
+
+
+## 8. Concentration argument closing B3–B5 (added 13 Dec). PROOF-DRAFT (complete outline; routine estimates summarized)
+
+**Concentration lemma.** Let γ_μ be the spectral projection onto the negative part of h_μ = ⊕_k (λ_k G + μD) (4 copies),
+and Ψ_μ the corresponding Slater/quasi-free state. These are exactly the near-optimal states of Theorem A2. As μ → 0:
+1. Mean: ⟨P_u⟩ = Tr(γ_μ b) ≍ μ⁻².
+2. Variance: Var(P_u) = ‖(1−γ)bγ‖²_HS ≤ ‖[b,γ]‖²_HS. Since [h_μ, γ] = 0, μ[b,γ] = −Σ_k λ_k[G,γ], so
+   ‖[b,γ]‖_HS ≤ (2Σ|λ_k|/μ)‖Gγ‖_HS. Also ‖Gγ‖²_HS ≤ ‖G‖ Tr(γG) = O(μ⁻¹), because the orbital count is O(μ⁻¹) and
+   ‖G‖ = 2π‖f_u‖_∞. Hence Var(P_u) = O(μ⁻³), i.e. sd/mean = O(μ^{1/2}).
+3. Cutoff: let Π_δ be the spectral projection of P_u onto [0, (1+δ)⟨P_u⟩], and Ψ′ = Π_δΨ/‖Π_δΨ‖. Then
+   - Chebyshev gives ‖(1−Π_δ)Ψ‖² ≤ O(μ)/δ²;
+   - |⟨Ψ′,TΨ′⟩ − ⟨Ψ,TΨ⟩| ≤ 4‖(1−Π_δ)Ψ‖ ‖TΨ‖ / ‖Π_δΨ‖², where ‖TΨ‖ = O(μ⁻¹): the one-body part acts on O(μ⁻¹)
+     orbitals in finitely many bounded channels, and the pair part has norm ≤ ‖B̃‖₁ on Ψ.
+   - The error is therefore O(μ^{−1/2}/δ) = o(⟨T⟩) once δ → 0 slowly, e.g. δ = μ^{1/4}.
+
+**Consequences.**
+- **B3 (hard spectral cutoff):** Ψ′ lies in the spectral subspace P_u ≤ Λ := (1+δ)⟨P_u⟩ and has ⟨T⟩ = −2√(S_tot Λ)(1−o(1)).
+  The upper half is A1.
+- **B4 (moments):** ⟨P_u^s⟩_{Ψ′} ≤ Λ^s, which gives the lower half. The upper half is Jensen plus A1.
+- **B5 (total energy):** ⟨P_v⟩_{Ψ′} ≤ ⟨P_v⟩_Ψ/‖Π_δΨ‖² = O(μ⁻¹) = O(√P), because each orbital has a-profile equal to an
+  eigenvector of M, with finite ⟨a⟩. So ⟨H⟩ = P(1 + o(1)). The upper half follows from H ≥ P_u.

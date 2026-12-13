@@ -127,3 +127,43 @@ Take f_τ = μ_τ(t) w(x), with μ_τ Gaussian of SD τ and w fixed and Schwartz
 2. The particle-sector uniformity in Corollary D.
 3. The sharp constant for s > 1.
 4. Whether the particle sector ever dominates the pair sector at fixed M for wide τ.
+
+
+## 6. Particle-sector uniformity in τ (added 13 Dec)
+
+**Lemma U (time-averaging monotonicity). PROVEN-INTERNAL.**
+- Statement: for f_τ = μ_τ(t) w(x), Q_τ = ∫ μ_τ(t) U_t Q₀ U_t* dt with U_t = e^{iEt}. So for every ε > 0,
+  Tr(Q_τ + εE)⁻ ≤ Tr(Q₀ + εE)⁻.
+- Proof.
+  1. μ̂_τ(E − E′) = ∫ μ_τ(t) e^{i(E−E′)t} dt, and E commutes with U_t.
+  2. X ↦ −Tr X⁻ = inf_{0≤γ≤1} Tr(Xγ) is concave and unitarily invariant.
+  3. Jensen over the probability measure μ_τ. ∎
+- This is the time-direction case of the Paper II convolution monotonicity, proved here directly at the one-body level.
+
+**Remaining input. PROOF-DRAFT.** Tr(Q₀ + εE)⁻ < ∞ for instantaneous (fixed-time) spatial sampling w ∈ 𝒮(ℝ³).
+- Sketch: Q₀ = Re(a^{1/2}·W·a^{1/2}) up to the factor √(1/(EE′)). Write ½{a, W} = a^{1/2}Wa^{1/2} − ½[a^{1/2},[a^{1/2},W]].
+- The double commutator is O(|K|²/E) at momentum scale E. So the negative part of Q₀ at scale E is O(1/E), while the
+  penalty is εE. Only E ≲ ε^{−1/2} contributes, and that phase-space region has finite volume.
+- Gap: making the localisation in E rigorous, e.g. with an IMS-type partition.
+
+Given this input, Corollary D holds with particle-sector term −εM − Tr(Q₀+εE)⁻, which is uniform in τ. The
+inverse-square law then follows as stated.
+
+## 7. Literature and originality notes (searches of 13 Dec; abstracts only unless marked)
+
+- Fragoso–Guo, "The fermionic double smeared null energy condition", arXiv:2405.10228. The latest arXiv version is v2
+  (2 Jul 2025). **It is published as SciPost Phys. Core 8, 045 (2025).** The archive's forensic notes refer to v2; the
+  published text has not been compared.
+- Vollick, gr-qc/9806064: fermionic one-particle negativity unbounded below. Fewster–Mistry, gr-qc/0307098:
+  closed-form Dirac QWEI. Smith (Dawson–Fewster lineage), 0705.2203: absolute Dirac QEI. All are worldline bounds with
+  no energy budget.
+- Casini–Martinek, arXiv:2310.06961: an "operator-bounded" energy inequality for the 2D chiral fermion, where the
+  smeared energy density is bounded below by an operator (a twist generator). This is the closest structural analogue
+  to bounds of the form T ≥ −c√(H)·… found so far. It must be read and cited before the √P theorem is claimed as new.
+- Fewster's lectures (arXiv:1208.5399) note that one-particle negative-energy states carry total energy growing faster
+  than the negativity scale. This is a qualitative precursor of Theorem A; their exact statement still has to be checked.
+- Lieb–Thirring and Rumin: Rumin's direct method (2010/11) and Frank–Hundertmark–Jex–Nam, "The Lieb–Thirring
+  inequality revisited" (arXiv:1808.09017), which builds on it. Lemma H1 is a Hardy-space (half-line, linear dispersion)
+  instance of Rumin's argument. Whether a sharp semiclassical constant (H-LT1) is known for this operator is unresolved.
+- **Originality status:** no prior statement of the √(expected momentum) law, of the energy-weighted response bound
+  2√(⟨H⟩⟨Ω,TH⁻¹TΩ⟩), or of the antiparticle factor was found. This is NOT yet a full literature audit.
