@@ -1,0 +1,1 @@
+Python 3 with NumPy, SciPy and SymPy. Run OPENBLAS_NUM_THREADS=1 python dynamics.py > result.json. This reruns the exact symbolic static-root test, independent dust-history integrals, and three coupled integration tolerances per band. The supplied PDF is built from README.md.
