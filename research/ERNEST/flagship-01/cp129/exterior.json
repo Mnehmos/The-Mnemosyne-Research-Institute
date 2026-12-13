@@ -1,0 +1,374 @@
+[
+  {
+    "R": 50,
+    "m": 0,
+    "mode": "necessary",
+    "dust_filling_fraction": 0.007889290869692906,
+    "checks": [
+      {
+        "width": 0.125,
+        "profile_step": 2,
+        "max_compactness": 1.2844617147091941,
+        "positive_excess": 0.2844617147091941,
+        "end_compactness": 1.2784076809571048,
+        "at_025": 0.999654020570422,
+        "max_location": 60.325
+      },
+      {
+        "width": 0.125,
+        "profile_step": 1,
+        "max_compactness": 1.2844623627427083,
+        "positive_excess": 0.2844623627427083,
+        "end_compactness": 1.2784084180315232,
+        "at_025": 0.9996549627090262,
+        "max_location": 60.325
+      },
+      {
+        "width": 0.25,
+        "profile_step": 2,
+        "max_compactness": 1.2844753456641471,
+        "positive_excess": 0.2844753456641471,
+        "end_compactness": 1.2784209051776352,
+        "at_025": 0.9996660659277268,
+        "max_location": 60.325
+      },
+      {
+        "width": 0.25,
+        "profile_step": 1,
+        "max_compactness": 1.2844759936984247,
+        "positive_excess": 0.2844759936984247,
+        "end_compactness": 1.2784216422526413,
+        "at_025": 0.9996670080666911,
+        "max_location": 60.325
+      },
+      {
+        "width": 0.5,
+        "profile_step": 2,
+        "max_compactness": 1.2845030058385893,
+        "positive_excess": 0.28450300583858934,
+        "end_compactness": 1.2784477399998568,
+        "at_025": 0.9996729989819242,
+        "max_location": 60.325
+      },
+      {
+        "width": 0.5,
+        "profile_step": 1,
+        "max_compactness": 1.284503653873899,
+        "positive_excess": 0.284503653873899,
+        "end_compactness": 1.2784484770758335,
+        "at_025": 0.9996739411209956,
+        "max_location": 60.325
+      }
+    ]
+  },
+  {
+    "R": 50,
+    "m": 0,
+    "mode": "inward",
+    "dust_filling_fraction": 0.11169832278847908,
+    "checks": [
+      {
+        "width": 0.125,
+        "profile_step": 2,
+        "max_compactness": 1.0,
+        "positive_excess": -5.623680555899568e-06,
+        "end_compactness": 0.979141687487607,
+        "at_025": 0.9992831472002407,
+        "max_location": 50.0
+      },
+      {
+        "width": 0.125,
+        "profile_step": 1,
+        "max_compactness": 1.0,
+        "positive_excess": -5.59613858441832e-06,
+        "end_compactness": 0.9791421802911295,
+        "at_025": 0.9992838204639819,
+        "max_location": 50.0
+      },
+      {
+        "width": 0.25,
+        "profile_step": 2,
+        "max_compactness": 1.0,
+        "positive_excess": -5.073437797875613e-06,
+        "end_compactness": 0.9793283501644696,
+        "at_025": 0.9994537512789999,
+        "max_location": 50.0
+      },
+      {
+        "width": 0.25,
+        "profile_step": 1,
+        "max_compactness": 1.0,
+        "positive_excess": -5.045895826616409e-06,
+        "end_compactness": 0.9793288429758663,
+        "at_025": 0.9994544245452783,
+        "max_location": 50.0
+      },
+      {
+        "width": 0.5,
+        "profile_step": 2,
+        "max_compactness": 1.0,
+        "positive_excess": -4.934323652450168e-06,
+        "end_compactness": 0.9797068112182169,
+        "at_025": 0.9995519388232192,
+        "max_location": 50.0
+      },
+      {
+        "width": 0.5,
+        "profile_step": 1,
+        "max_compactness": 1.0,
+        "positive_excess": -4.906781679858696e-06,
+        "end_compactness": 0.9797073040463914,
+        "at_025": 0.9995526120904668,
+        "max_location": 50.0
+      }
+    ]
+  },
+  {
+    "R": 80,
+    "m": 0,
+    "mode": "necessary",
+    "dust_filling_fraction": 0.001325493813934458,
+    "checks": [
+      {
+        "width": 0.125,
+        "profile_step": 2,
+        "max_compactness": 1.3197012425112673,
+        "positive_excess": 0.3197012425112673,
+        "end_compactness": 1.3058424831054651,
+        "at_025": 0.9994745069399401,
+        "max_location": 88.95
+      },
+      {
+        "width": 0.125,
+        "profile_step": 1,
+        "max_compactness": 1.3197022792764135,
+        "positive_excess": 0.3197022792764135,
+        "end_compactness": 1.3058435467026652,
+        "at_025": 0.9994757803862875,
+        "max_location": 88.95
+      },
+      {
+        "width": 0.25,
+        "profile_step": 2,
+        "max_compactness": 1.319702853014201,
+        "positive_excess": 0.319702853014201,
+        "end_compactness": 1.3058440382549479,
+        "at_025": 0.9994757709514366,
+        "max_location": 88.95
+      },
+      {
+        "width": 0.25,
+        "profile_step": 1,
+        "max_compactness": 1.3197038897794156,
+        "positive_excess": 0.31970388977941555,
+        "end_compactness": 1.3058451018522166,
+        "at_025": 0.9994770443978205,
+        "max_location": 88.95
+      },
+      {
+        "width": 0.5,
+        "profile_step": 2,
+        "max_compactness": 1.3197061114357154,
+        "positive_excess": 0.31970611143571537,
+        "end_compactness": 1.3058471846835769,
+        "at_025": 0.999476498284944,
+        "max_location": 88.95
+      },
+      {
+        "width": 0.5,
+        "profile_step": 1,
+        "max_compactness": 1.319707148201062,
+        "positive_excess": 0.31970714820106205,
+        "end_compactness": 1.3058482482809795,
+        "at_025": 0.9994777717313421,
+        "max_location": 88.95
+      }
+    ]
+  },
+  {
+    "R": 80,
+    "m": 0,
+    "mode": "inward",
+    "dust_filling_fraction": 0.027349172263768408,
+    "checks": [
+      {
+        "width": 0.125,
+        "profile_step": 2,
+        "max_compactness": 1.0034388607589955,
+        "positive_excess": 0.0034388607589954656,
+        "end_compactness": 0.9965859791075965,
+        "at_025": 0.9994038364913322,
+        "max_location": 86.8
+      },
+      {
+        "width": 0.125,
+        "profile_step": 1,
+        "max_compactness": 1.003439626974888,
+        "positive_excess": 0.003439626974887977,
+        "end_compactness": 0.9965866023442629,
+        "at_025": 0.9994044882255936,
+        "max_location": 86.8
+      },
+      {
+        "width": 0.25,
+        "profile_step": 2,
+        "max_compactness": 1.0034720670257113,
+        "positive_excess": 0.003472067025711345,
+        "end_compactness": 0.9966169691545295,
+        "at_025": 0.9994299200215991,
+        "max_location": 86.8
+      },
+      {
+        "width": 0.25,
+        "profile_step": 1,
+        "max_compactness": 1.0034728332440586,
+        "positive_excess": 0.0034728332440585596,
+        "end_compactness": 0.9966175923935008,
+        "at_025": 0.9994305717561099,
+        "max_location": 86.8
+      },
+      {
+        "width": 0.5,
+        "profile_step": 2,
+        "max_compactness": 1.0035392327517183,
+        "positive_excess": 0.003539232751718302,
+        "end_compactness": 0.9966796521888633,
+        "at_025": 0.9994449285349837,
+        "max_location": 86.8
+      },
+      {
+        "width": 0.5,
+        "profile_step": 1,
+        "max_compactness": 1.0035399989736065,
+        "positive_excess": 0.003539998973606462,
+        "end_compactness": 0.9966802754312748,
+        "at_025": 0.999445580269592,
+        "max_location": 86.8
+      }
+    ]
+  },
+  {
+    "R": 50,
+    "m": 0.25,
+    "mode": "necessary",
+    "dust_filling_fraction": 1.9135880576607345e-05,
+    "checks": [
+      {
+        "width": 0.125,
+        "profile_step": 2,
+        "max_compactness": 1.231782441393149,
+        "positive_excess": 0.23178244139314907,
+        "end_compactness": 1.2288388230250062,
+        "at_025": 0.9995788712818285,
+        "max_location": 60.8
+      },
+      {
+        "width": 0.125,
+        "profile_step": 1,
+        "max_compactness": 1.2317832693988233,
+        "positive_excess": 0.23178326939882332,
+        "end_compactness": 1.228839750735181,
+        "at_025": 0.9995800074192834,
+        "max_location": 60.8
+      },
+      {
+        "width": 0.25,
+        "profile_step": 2,
+        "max_compactness": 1.2317824741602799,
+        "positive_excess": 0.23178247416027986,
+        "end_compactness": 1.2288388550909584,
+        "at_025": 0.9995789004993032,
+        "max_location": 60.8
+      },
+      {
+        "width": 0.25,
+        "profile_step": 1,
+        "max_compactness": 1.2317833021659554,
+        "positive_excess": 0.23178330216595544,
+        "end_compactness": 1.2288397828011346,
+        "at_025": 0.9995800366367588,
+        "max_location": 60.8
+      },
+      {
+        "width": 0.5,
+        "profile_step": 2,
+        "max_compactness": 1.231782540645596,
+        "positive_excess": 0.231782540645596,
+        "end_compactness": 1.2288389201535668,
+        "at_025": 0.9995789173161594,
+        "max_location": 60.8
+      },
+      {
+        "width": 0.5,
+        "profile_step": 1,
+        "max_compactness": 1.2317833686512747,
+        "positive_excess": 0.2317833686512747,
+        "end_compactness": 1.2288398478637457,
+        "at_025": 0.9995800534536153,
+        "max_location": 60.8
+      }
+    ]
+  },
+  {
+    "R": 50,
+    "m": 0.25,
+    "mode": "inward",
+    "dust_filling_fraction": 0.0025296577895604967,
+    "checks": [
+      {
+        "width": 0.125,
+        "profile_step": 2,
+        "max_compactness": 1.0098210695582546,
+        "positive_excess": 0.00982106955825457,
+        "end_compactness": 0.9996761416760894,
+        "at_025": 0.9994462632035389,
+        "max_location": 59.675
+      },
+      {
+        "width": 0.125,
+        "profile_step": 1,
+        "max_compactness": 1.0098217866984198,
+        "positive_excess": 0.009821786698419821,
+        "end_compactness": 0.9996768034756287,
+        "at_025": 0.9994472024761266,
+        "max_location": 59.675
+      },
+      {
+        "width": 0.25,
+        "profile_step": 2,
+        "max_compactness": 1.0098254771626467,
+        "positive_excess": 0.0098254771626467,
+        "end_compactness": 0.9996803703206455,
+        "at_025": 0.9994501260690962,
+        "max_location": 59.675
+      },
+      {
+        "width": 0.25,
+        "profile_step": 1,
+        "max_compactness": 1.0098261943031577,
+        "positive_excess": 0.009826194303157676,
+        "end_compactness": 0.9996810321205141,
+        "at_025": 0.999451065341746,
+        "max_location": 59.675
+      },
+      {
+        "width": 0.5,
+        "profile_step": 2,
+        "max_compactness": 1.009834417597456,
+        "positive_excess": 0.009834417597456069,
+        "end_compactness": 0.9996889477513313,
+        "at_025": 0.9994523493751041,
+        "max_location": 59.675
+      },
+      {
+        "width": 0.5,
+        "profile_step": 1,
+        "max_compactness": 1.009835134738399,
+        "positive_excess": 0.00983513473839892,
+        "end_compactness": 0.9996896095516529,
+        "at_025": 0.9994532886477802,
+        "max_location": 59.675
+      }
+    ]
+  }
+]

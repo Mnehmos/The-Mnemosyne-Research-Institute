@@ -1,0 +1,3 @@
+- C129.1 exact distinction between necessary operator-absolute relaxation, conditional inward screen, and sufficient all-boost envelope for free stress.
+- E129.2 numerical linear Pauli optimizations, two grids, separate actual-energy primal and shorted-energy dual. Exact variational structure; no interval certification.
+- E129.3 RΛ=50 massless frozen-profile finite exterior ODE passes sampled shells in the expanding flat-slice branch after matching the local dust reserve. Larger and massive controls overshoot. No center, asymptotic match, curved matter conservation, or evolution.
