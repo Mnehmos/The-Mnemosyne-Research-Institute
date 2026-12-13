@@ -1,0 +1,4 @@
+- A: Exact ADM spinor algebra; extrinsic connection drops out of density/flux and principal pressures. Generic spatial off-diagonal shear survives; spherical relative tensor suppresses it.
+- B: Compact local isometric completion and Hadamard occupation-pair construction. Exact local stress difference on a fixed smooth globally hyperbolic geometry, no assertion regarding global constraints after completion.
+- C: Relative stress conserved with zero massless trace; absolute reference stress/anomaly not erased. The one-sided local restart budgets are 0.1116983 q for reference rho+j and 0.0817939 q for reference p+j.
+- CP130 preserved as prescribed-source comparator. No curved renormalized absolute solution, evolution, or natural collapse reversal.
