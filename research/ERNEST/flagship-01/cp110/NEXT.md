@@ -1,0 +1,11 @@
+# Next admissibility gate: source trace reversal in a conserved fluid
+
+Test a smooth Jordan barotrope, not an imposed sign in the scalar forcing. One comparator is
+\(p(\rho)=(2/3)[\rho-\rho_*\log(1+\rho/\rho_*)]\).
+It has \(p/\rho\to0\) at low density, \(p/\rho\to2/3\) at high density, and \(0\le c_s^2=(2/3)\rho/(\rho+\rho_*)<2/3\). Its positive-\(\rho\) trace crossover is \(\rho/\rho_*=2.5128624173\) (unique because \(2\log(1+x)-x\) strictly concave, rising initially and tending to \(-\infty\)). Near crossover \(c_s^2\simeq0.47689\). The null fluid contribution remains nonnegative.
+
+For positive density define the number density by \(d\log n=d\rho/(\rho+p)\), fixing a rest-mass normalization in the dilute limit. Use the resulting conserved number, not the dust energy density, to initialize a proper-mass comparison. In comoving Jordan coordinates with lapse \(A_J\) and radial metric \(B_J\) the exact conservation laws give
+\(\partial_a\log A_J=-p_a/(\rho+p)\) and \(A_J^{-1}\partial_t\rho=-(\rho+p) A_J^{-1}\partial_t\log(B_JR^2)\).
+Acoustic and scalar cones are distinct and lie inside or on the metric cone in the positive-density interior; the Einstein frame shares that metric cone. The vacuum interface has \(c_s\to0\), so a smooth initial taper alone does not prove well-posed interface evolution. Solve and test acoustic characteristic structure and matter/mass constraints, including center, low-density edge and shocks. Then compare with a pressure model lacking trace crossover at matched compactness and conserved number. Trapping before the proposed transition, loss of smoothness, or a turning point dependent on a floor are decisive failures, not demonstrations of reversal.
+
+At low density this EOS has a quadratic pressure law. For the usual physical-vacuum boundary, the inward normal derivative of the sound-speed square should be finite and strictly positive; the infinitely flat dust taper used here does not meet that condition if reused unchanged. Compare a linear low-density edge in proper distance or a controlled fluid atmosphere. See [Ifrim and Tataru, relativistic Euler physical vacuum](https://doi.org/10.1007/s00205-022-01783-3); that fixed-background well-posedness result is not itself a proof for this coupled scalar-fluid model.
