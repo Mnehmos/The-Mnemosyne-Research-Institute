@@ -1,0 +1,61 @@
+{
+  "non_gaussian": {
+    "F_diag": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "anomalous": 0,
+    "expectA": -0.15198177546350664,
+    "expectB": 0.0,
+    "exactA_over_g_over_V": -7.999999999999998,
+    "point_CAR_residual": 5.551115123125783e-17
+  },
+  "arbitrary_fock": [
+    {
+      "mode_count": 4,
+      "N": 2,
+      "Lambda": 1.0,
+      "cutoff_z": 2.0,
+      "max_rel": 0.11398633159762997,
+      "negative_rel": 0.11398633159762997,
+      "estimate": 0.3039635509270134,
+      "contact_min": -0.4559453263905199
+    },
+    {
+      "mode_count": 8,
+      "N": 1,
+      "Lambda": 1.0,
+      "cutoff_z": 1.0,
+      "max_rel": 0.15198177546350683,
+      "negative_rel": 0.15198177546350683,
+      "estimate": 0.6079271018540269,
+      "contact_min": -0.6079271018540277
+    },
+    {
+      "mode_count": 8,
+      "N": 1,
+      "Lambda": 2.0,
+      "cutoff_z": 4.0,
+      "max_rel": 0.11398633159762997,
+      "negative_rel": 0.11398633159762997,
+      "estimate": 0.6079271018540269,
+      "contact_min": -0.6079271018540281
+    },
+    {
+      "mode_count": 8,
+      "N": 2,
+      "Lambda": 1.0,
+      "cutoff_z": 2.0,
+      "max_rel": 0.11398633159763004,
+      "negative_rel": 0.11398633159763004,
+      "estimate": 0.6079271018540269,
+      "contact_min": -0.45594532639051993
+    }
+  ],
+  "zero_mode": {
+    "free_max": 0.0,
+    "contact_min": -0.15198177546350664
+  }
+}

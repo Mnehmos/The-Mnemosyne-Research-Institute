@@ -1,0 +1,146 @@
+[
+  {
+    "zeta_terminal": 0.0,
+    "dfraction": 0.01,
+    "delta": 0.0,
+    "eta": 1.0,
+    "dwell_bound": 0.14106735979665885,
+    "independent_ode": 0.1410673597978067,
+    "simple_bound": 0.1414213562373095
+  },
+  {
+    "zeta_terminal": 0.0,
+    "dfraction": 0.1,
+    "delta": 0.0,
+    "eta": 1.0,
+    "dwell_bound": 0.43588989435406733,
+    "independent_ode": 0.43588989435374137,
+    "simple_bound": 0.4472135954999579
+  },
+  {
+    "zeta_terminal": 0.0,
+    "dfraction": 0.2,
+    "delta": 0.0,
+    "eta": 1.0,
+    "dwell_bound": 0.6,
+    "independent_ode": 0.5999999999999117,
+    "simple_bound": 0.6324555320336759
+  },
+  {
+    "zeta_terminal": 0.0,
+    "dfraction": 0.5,
+    "delta": 0.0,
+    "eta": 1.0,
+    "dwell_bound": 0.8660254037844388,
+    "independent_ode": 0.8660254037846865,
+    "simple_bound": 1.0
+  },
+  {
+    "zeta_terminal": 0.01,
+    "dfraction": 0.01,
+    "delta": 0.052879165734012225,
+    "eta": 0.944168511745396,
+    "dwell_bound": 0.14519187537327952,
+    "independent_ode": 0.14519187537404654,
+    "simple_bound": 0.1455426377370644
+  },
+  {
+    "zeta_terminal": 0.01,
+    "dfraction": 0.1,
+    "delta": 0.052879165734012225,
+    "eta": 0.944168511745396,
+    "dwell_bound": 0.4490228553492692,
+    "independent_ode": 0.449022855348812,
+    "simple_bound": 0.46024623191789804
+  },
+  {
+    "zeta_terminal": 0.01,
+    "dfraction": 0.2,
+    "delta": 0.052879165734012225,
+    "eta": 0.944168511745396,
+    "dwell_bound": 0.618706536912606,
+    "independent_ode": 0.618706536912625,
+    "simple_bound": 0.6508864632094044
+  },
+  {
+    "zeta_terminal": 0.01,
+    "dfraction": 0.5,
+    "delta": 0.052879165734012225,
+    "eta": 0.944168511745396,
+    "dwell_bound": 0.896079546504665,
+    "independent_ode": 0.8960795465046503,
+    "simple_bound": 1.0291418609565535
+  },
+  {
+    "zeta_terminal": 0.05,
+    "dfraction": 0.01,
+    "delta": 0.2643958286700611,
+    "eta": 0.6405732335747288,
+    "dwell_bound": 0.17636120490981283,
+    "independent_ode": 0.17636120490782634,
+    "simple_bound": 0.17669758098758878
+  },
+  {
+    "zeta_terminal": 0.05,
+    "dfraction": 0.1,
+    "delta": 0.2643958286700611,
+    "eta": 0.6405732335747288,
+    "dwell_bound": 0.547987672507633,
+    "independent_ode": 0.5479876725088587,
+    "simple_bound": 0.5587668129628449
+  },
+  {
+    "zeta_terminal": 0.05,
+    "dfraction": 0.2,
+    "delta": 0.2643958286700611,
+    "eta": 0.6405732335747288,
+    "dwell_bound": 0.7592493071641346,
+    "independent_ode": 0.7592493071642203,
+    "simple_bound": 0.7902156050960458
+  },
+  {
+    "zeta_terminal": 0.05,
+    "dfraction": 0.5,
+    "delta": 0.2643958286700611,
+    "eta": 0.6405732335747288,
+    "dwell_bound": 1.1203008450270402,
+    "independent_ode": 1.1203008450270233,
+    "simple_bound": 1.249440577355832
+  },
+  {
+    "zeta_terminal": 0.09,
+    "dfraction": 0.01,
+    "delta": 0.47591249160611,
+    "eta": 0.09192170394485528,
+    "dwell_bound": 0.46598997363908723,
+    "independent_ode": 0.46598997364809724,
+    "simple_bound": 0.4664509315194336
+  },
+  {
+    "zeta_terminal": 0.09,
+    "dfraction": 0.1,
+    "delta": 0.47591249160611,
+    "eta": 0.09192170394485528,
+    "dwell_bound": 1.4602375153977138,
+    "independent_ode": 1.4602375154028215,
+    "simple_bound": 1.4750473603086356
+  },
+  {
+    "zeta_terminal": 0.09,
+    "dfraction": 0.2,
+    "delta": 0.47591249160611,
+    "eta": 0.09192170394485528,
+    "dwell_bound": 2.0433505596397863,
+    "independent_ode": 2.0433505596400123,
+    "simple_bound": 2.086031982091106
+  },
+  {
+    "zeta_terminal": 0.09,
+    "dfraction": 0.5,
+    "delta": 0.47591249160611,
+    "eta": 0.09192170394485528,
+    "dwell_bound": 3.1181153972778413,
+    "independent_ode": 3.118115397278258,
+    "simple_bound": 3.2983061676817345
+  }
+]
