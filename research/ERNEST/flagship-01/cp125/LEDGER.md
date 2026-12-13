@@ -1,0 +1,4 @@
+- C125.1 exact static geometric tensors for the two prescribed covariant operators; operator 2 leaves static tensor unchanged.
+- C125.2 exact first-order order-reduced dust densities/pressures for these two operators, not their full higher-derivative evolution.
+- C125.3 exact weak-band inequality under coefficient assumptions; arbitrary covariant curvature operator families or stellar collapse not excluded.
+- E125.4 formal negative-coefficient roots outside perturbative amplitude control; not proof of bounce or singularity in a UV completion.

@@ -1,0 +1,1 @@
+Python 3 with SymPy, NumPy, SciPy. Run OPENBLAS_NUM_THREADS=1 python check.py > result.json. The code independently varies the scale factor in cosmic time, substitutes the dust solution only afterward, verifies separate conservation, and reproduces the formal roots and static densities. The weak interval maximum is analytic (monotonicity) and numerically cross-checked.
