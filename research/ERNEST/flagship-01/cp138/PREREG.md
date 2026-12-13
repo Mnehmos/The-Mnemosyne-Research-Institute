@@ -1,0 +1,3 @@
+# Initialization audit
+
+CP133 matches the contact geometry only through its low jets. CP137 proves the fourth jets affect radial local subtraction terms. Test whether specifying a genuine smooth comparator and controlling the low-jet neighborhood stabilizes those terms. Competing hypothesis: smoothing at the resolved scales still changes their magnitudes or signs. Sweep radial decimation and smoothing widths, then advance only a documented surrogate that retains the common late-time slab. Verify full-coordinate curvature against spherical formulas and use Minkowski and expanding flat FLRW exact controls. Reinsert both CP137 quartic directions on every surrogate. No in-vacuum absolute stress or self-consistent collapse is being fitted.

@@ -1,0 +1,4 @@
+- CP138-A (constructed): globally smooth prescribed history with quantifiable near-contact match, exact Minkowski past/center, exact shared final slab.
+- CP138-B (checked): fourth-derivative local geometric terms using a four-coordinate Taylor tensor engine, three exact metric controls and 72 quartic perturbation tests.
+- CP138-C (observed): at matched contact, wide smoothing can reverse the sign of three projections. Narrow compensated smoothing substantially improves neighborhood agreement; two grids agree more closely than the coarse third.
+- CP138-D (open): nonlocal absolute vacuum stress, physical curvature-squared coefficients, and causal evolution from admissible collapse.
