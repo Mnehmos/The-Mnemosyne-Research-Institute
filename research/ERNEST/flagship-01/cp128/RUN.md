@@ -1,0 +1,1 @@
+Python 3 with NumPy and SciPy. Run OPENBLAS_NUM_THREADS=1 python run.py > result.json. Executes angular and radial spectral refinements, exact finite-rank forms checked against signed gas traces, primal and dual screens, and reconstructed frozen shell checks at two radial steps. Additional experimental outputs are in result.json.

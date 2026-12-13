@@ -1,0 +1,4 @@
+- C128.1 exact angular block reduction, parity twirl, radial pressure and flux forms, finite-rank CAR variational formulas; flat positive-band only.
+- E128.2 converged local spherical suprema, not interval or uniform; strict pointwise witnesses at two radii with finite total free budget.
+- C128.3 exact necessary exterior mass lower bound along monotone-areal submarginal slices. E128.4 both supplied witness profiles fail it with numerical refinement, not an all-spherical-covariance exclusion.
+- No Einstein–Dirac Cauchy slice, dynamical two-way expansion or geodesic completeness claim.
