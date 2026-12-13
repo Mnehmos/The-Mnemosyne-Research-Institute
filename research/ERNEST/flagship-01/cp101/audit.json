@@ -1,0 +1,224 @@
+{
+  "final": [
+    {
+      "N": 16,
+      "sign": -1,
+      "b": 0.15,
+      "c": 0.35,
+      "min_r": 1.0,
+      "min_outgoing_J": 0.5,
+      "min_ingoing_J": -0.03476475270602535,
+      "max_ingoing_J": 2.0695773561840713e-06,
+      "max_ingoing_E": -0.0845191998087671,
+      "constraints_inner_max": 4.741570945690846e-06,
+      "misner_sharp_compactness_range": [
+        0.7964491643555547,
+        0.8267990583978246
+      ],
+      "max_abs_Jordan_curvature_product": 0.009674166342768025
+    },
+    {
+      "N": 16,
+      "sign": 1,
+      "b": 0.15,
+      "c": 0.35,
+      "min_r": 0.9889630727426127,
+      "min_outgoing_J": 0.46791662687015434,
+      "min_ingoing_J": -0.01252518087273781,
+      "max_ingoing_J": 0.02033660865060745,
+      "max_ingoing_E": -0.08660041684541397,
+      "constraints_inner_max": 4.566933492662628e-06,
+      "misner_sharp_compactness_range": [
+        0.8017446976503493,
+        0.8288158228156364
+      ],
+      "max_abs_Jordan_curvature_product": 0.012635670966147943,
+      "probe_v": 0.03125,
+      "marginal_u": 0.03779269023075601,
+      "marginal_dYdu": 0.16555472338855964,
+      "marginal_outgoing_J": 0.4907346880761967,
+      "marginal_curvature_product": -0.0034583329624514637,
+      "both_positive_probe": [
+        0.010000297229585217,
+        0.4751426927029871
+      ]
+    },
+    {
+      "N": 32,
+      "sign": -1,
+      "b": 0.15,
+      "c": 0.35,
+      "min_r": 1.0,
+      "min_outgoing_J": 0.5,
+      "min_ingoing_J": -0.034765834046636336,
+      "max_ingoing_J": 5.207725242567518e-07,
+      "max_ingoing_E": -0.08452035671996327,
+      "constraints_inner_max": 1.1900894577136778e-06,
+      "misner_sharp_compactness_range": [
+        0.7964467238651858,
+        0.8267959607881608
+      ],
+      "max_abs_Jordan_curvature_product": 0.0096741677200224
+    },
+    {
+      "N": 32,
+      "sign": 1,
+      "b": 0.15,
+      "c": 0.35,
+      "min_r": 0.9889630727426127,
+      "min_outgoing_J": 0.467916488730261,
+      "min_ingoing_J": -0.01252669536004164,
+      "max_ingoing_J": 0.02033463634623328,
+      "max_ingoing_E": -0.08660201286144797,
+      "constraints_inner_max": 1.1463825867752409e-06,
+      "misner_sharp_compactness_range": [
+        0.8017415635823681,
+        0.8288121309341401
+      ],
+      "max_abs_Jordan_curvature_product": 0.012635672381420495,
+      "probe_v": 0.03125,
+      "marginal_u": 0.03778763457240696,
+      "marginal_dYdu": 0.16555796951004575,
+      "marginal_outgoing_J": 0.49073596957685905,
+      "marginal_curvature_product": -0.0034578526073612203,
+      "both_positive_probe": [
+        0.010001250859648122,
+        0.4751427722100303
+      ]
+    },
+    {
+      "N": 64,
+      "sign": -1,
+      "b": 0.15,
+      "c": 0.35,
+      "min_r": 1.0,
+      "min_outgoing_J": 0.5,
+      "min_ingoing_J": -0.03476610139482233,
+      "max_ingoing_J": 1.306149007007651e-07,
+      "max_ingoing_E": -0.08452064288997008,
+      "constraints_inner_max": 2.9814430574717776e-07,
+      "misner_sharp_compactness_range": [
+        0.7964461200934986,
+        0.8267951804729137
+      ],
+      "max_abs_Jordan_curvature_product": 0.009674168064335225
+    },
+    {
+      "N": 64,
+      "sign": 1,
+      "b": 0.15,
+      "c": 0.35,
+      "min_r": 0.9889630727426127,
+      "min_outgoing_J": 0.467916454072994,
+      "min_ingoing_J": -0.012527071067256298,
+      "max_ingoing_J": 0.020334140441859716,
+      "max_ingoing_E": -0.08660240892035631,
+      "constraints_inner_max": 2.87202717347973e-07,
+      "misner_sharp_compactness_range": [
+        0.8017407858759498,
+        0.8288112026383
+      ],
+      "max_abs_Jordan_curvature_product": 0.012635672735238445,
+      "probe_v": 0.03125,
+      "marginal_u": 0.037786369300616074,
+      "marginal_dYdu": 0.1655585818924081,
+      "marginal_outgoing_J": 0.49073629028682225,
+      "marginal_curvature_product": -0.003457732390309257,
+      "both_positive_probe": [
+        0.010001486432971815,
+        0.47514279208683446
+      ]
+    },
+    {
+      "N": 112,
+      "sign": -1,
+      "b": 0.15,
+      "c": 0.35,
+      "min_r": 1.0,
+      "min_outgoing_J": 0.4999999999998863,
+      "min_ingoing_J": -0.034766161087229804,
+      "max_ingoing_J": 4.2708883998821e-08,
+      "max_ingoing_E": -0.08452070680095858,
+      "constraints_inner_max": 9.756682444427012e-08,
+      "misner_sharp_compactness_range": [
+        0.7964459852369021,
+        0.8267950046609197
+      ],
+      "max_abs_Jordan_curvature_product": 0.009674168141629644
+    },
+    {
+      "N": 112,
+      "sign": 1,
+      "b": 0.15,
+      "c": 0.35,
+      "min_r": 0.9889630727426127,
+      "min_outgoing_J": 0.4679164462799738,
+      "min_ingoing_J": -0.012527155093204609,
+      "max_ingoing_J": 0.0203340288103704,
+      "max_ingoing_E": -0.08660249751227411,
+      "constraints_inner_max": 9.425663257886518e-08,
+      "misner_sharp_compactness_range": [
+        0.801740611919854,
+        0.8288109936689689
+      ],
+      "max_abs_Jordan_curvature_product": 0.01263567281466682,
+      "probe_v": 0.03125,
+      "marginal_u": 0.037786085263026244,
+      "marginal_dYdu": 0.16555871820451332,
+      "marginal_outgoing_J": 0.49073636228277456,
+      "marginal_curvature_product": -0.003457705403130211,
+      "both_positive_probe": [
+        0.010001539332118566,
+        0.4751427965517913
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "N": 40,
+      "sign": 1,
+      "b": 0.0,
+      "c": 0.0,
+      "min_r": 0.9375,
+      "min_outgoing_J": 0.49999999999965894,
+      "min_ingoing_J": -0.5000000000002274,
+      "max_ingoing_J": -0.4999999999998863,
+      "max_ingoing_E": -0.4999999999998863,
+      "constraints_inner_max": 1.4779271951224916e-10,
+      "misner_sharp_compactness_range": [
+        -8.384404281969182e-13,
+        6.681322162194192e-13
+      ],
+      "max_abs_Jordan_curvature_product": 0.0,
+      "flat_error": 5.440092820663267e-15
+    },
+    {
+      "N": 40,
+      "sign": 1,
+      "b": 0.15,
+      "c": 0.02,
+      "min_r": 0.9889975901370993,
+      "min_outgoing_J": 0.4686210059474646,
+      "min_ingoing_J": -0.015186714575845278,
+      "max_ingoing_J": 1.3182593280869348e-08,
+      "max_ingoing_E": -0.0866025271958506,
+      "constraints_inner_max": 2.333219268565469e-08,
+      "misner_sharp_compactness_range": [
+        0.8017405614270956,
+        0.8304219463464723
+      ],
+      "max_abs_Jordan_curvature_product": 0.011103613509679075
+    },
+    {
+      "init_log_slope": -0.15,
+      "final_log_slope": -0.18326488864332097,
+      "max_log_slope": 0.046907425858871116,
+      "budget": 0.03326488864332092,
+      "identity_error": 5.551115123125783e-17,
+      "phi_prime_endpoints": [
+        0.0,
+        -0.0
+      ]
+    }
+  ]
+}
