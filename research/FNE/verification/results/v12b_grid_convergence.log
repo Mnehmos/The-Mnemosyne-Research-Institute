@@ -2,3 +2,29 @@ mz -7 done 95 s
 mz -6 done 296 s
 mz -5 done 500 s
 mz -4 done 591 s
+mz -3 done 782 s
+mz -2 done 871 s
+mz -1 done 1016 s
+mz 0 done 1159 s
+mz 1 done 1361 s
+mz 2 done 1503 s
+mz 3 done 1709 s
+mz 4 done 1799 s
+mz 5 done 1940 s
+mz 6 done 2093 s
+mz 7 done 2240 s
+{
+ "mean_Tvv": -7.105427357601002e-15,
+ "mean_Tuu": -6.217248937900877e-15,
+ "mean_T00": -1.9539925233402755e-14,
+ "sd_Tvv": 0.0007211433210464653,
+ "sd_Tuu": 0.0007211433210390637,
+ "sd_T00": 0.00102173319115965,
+ "corr_vv_00": 0.4722746789039574,
+ "corr_vv_uu": 0.04937865499265701,
+ "SNR_vv": 9.85300307196935e-12
+}
+{'mean_Tvv': -0.000146, 'mean_Tuu': -8.5e-05, 'mean_T00': 6e-06, 'H': 0.643146, 'sd_Tvv': 9.1e-05, 'sd_Tuu': 0.000284, 'sd_T00': 0.000889, 'corr_vv_00': np.float64(-0.994385), 'corr_vv_uu': np.float64(0.015967), 'SNR_vv': 1.611558, 'c': 0.1, 'delta': 1e-05, 'sd00_over_vac': 0.870399, 'sd00_over_absmean_vv': 6.071372}
+{'mean_Tvv': -0.000128, 'mean_Tuu': -7.1e-05, 'mean_T00': -2.9e-05, 'H': 0.145624, 'sd_Tvv': 0.000105, 'sd_Tuu': 0.000332, 'sd_T00': 0.000857, 'corr_vv_00': np.float64(-0.906734), 'corr_vv_uu': np.float64(0.048585), 'SNR_vv': 1.21565, 'c': 0.1, 'delta': 0.0001, 'sd00_over_vac': 0.838946, 'sd00_over_absmean_vv': 6.710367}
+{'mean_Tvv': -0.0001, 'mean_Tuu': -6.9e-05, 'mean_T00': -0.000138, 'H': 0.465304, 'sd_Tvv': 0.000287, 'sd_Tuu': 0.000401, 'sd_T00': 0.000287, 'corr_vv_00': np.float64(-0.99954), 'corr_vv_uu': np.float64(0.365714), 'SNR_vv': 0.349795, 'c': 1.0, 'delta': 1e-05, 'sd00_over_vac': 0.280657, 'sd00_over_absmean_vv': 2.854049}
+{'mean_Tvv': -9.3e-05, 'mean_Tuu': -6.5e-05, 'mean_T00': -0.000134, 'H': 0.152119, 'sd_Tvv': 0.000292, 'sd_Tuu': 0.000406, 'sd_T00': 0.000288, 'corr_vv_00': np.float64(-0.986767), 'corr_vv_uu': np.float64(0.346873), 'SNR_vv': 0.320439, 'c': 1.0, 'delta': 0.0001, 'sd00_over_vac': 0.282022, 'sd00_over_absmean_vv': 3.083358}

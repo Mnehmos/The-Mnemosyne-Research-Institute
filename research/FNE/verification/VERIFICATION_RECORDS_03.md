@@ -174,6 +174,12 @@ Cross-grid check: the c = 0, δ = 1e-5 row agrees with v10b on the finer grid to
 Results are in `results/v12b_grid_convergence.{json,log}` (grid 48, 32, 12; MZ = 7). The comparison is in
 `REPORT_FNE-V3.md` §3.3.
 
+**Result.** Refining from (40, 24, 10; MZ 6) to (48, 32, 12; MZ 7) changes every c ∈ {0.1, 1.0} row by at most
+3 × 10⁻⁵ relative. The vacuum sd values agree to 10⁻¹⁰.
+
+**Scope.** The rows are converged in grid and MZ within this discretisation family. This is not a UV or continuum
+certificate: the momentum cutoff scale is similar on both grids.
+
 ## VR-32 Stabilization lemmas S1–S3 (`STABILIZATION_NOTES.md`). **PROVEN-INTERNAL (elementary)**
 
 - **S1.** ρ(A, B) = −1 if and only if ψ is an eigenvector of A + cB with c = σ_A/σ_B. This is standard linear algebra.

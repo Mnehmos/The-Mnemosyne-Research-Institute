@@ -88,7 +88,24 @@ cause is a difference in window or normalisation, but this cannot be checked wit
 
 ### 3.3 Grid convergence (VR-31)
 
-See the table appended below once `v12b` completes.
+| c | δ | SNR_vv (40,24,10; MZ 6) | SNR_vv (48,32,12; MZ 7) | sd₀₀/vac (coarse → fine) | ⟨H⟩ (coarse → fine) |
+|---|---|---|---|---|---|
+| 0.1 | 1e-5 | 1.6115594 | 1.6115581 | 0.87039859 → 0.87039856 | 0.643164 → 0.643146 |
+| 0.1 | 1e-4 | 1.2156495 | 1.2156496 | 0.83894589 → 0.83894591 | 0.145624 → 0.145624 |
+| 1.0 | 1e-5 | 0.3497949 | 0.3497945 | 0.28065693 → 0.28065691 | 0.465317 → 0.465304 |
+| 1.0 | 1e-4 | 0.3204393 | 0.3204392 | 0.28202180 → 0.28202180 | 0.152120 → 0.152119 |
+
+The vacuum sd of T_vv, T_uu and T₀₀ agrees to 10⁻¹⁰ relative. The largest relative change in any reported quantity is
+3 × 10⁻⁵ (⟨H⟩ at c = 1.0, δ = 1e-5).
+
+**Reading.** The c > 0 rows are converged in grid and MZ to about 10⁻⁵ *within this window and discretisation
+family*.
+- This is evidence against grid artefacts.
+- It is **not** a continuum or UV-completeness proof. Both grids cut off momentum at a similar scale relative to the
+  Gaussian window, so leakage beyond the cutoff is not tested by this comparison.
+
+The grid is not stored in the JSON; it is recorded here from the command line:
+`v12_joint_tensor_noise.py ../results/v12b_grid_convergence.json 48,32,12 7 0.1,1.0`.
 
 ## 4. Hypotheses
 

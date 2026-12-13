@@ -28,7 +28,7 @@ This addendum extends `CLAIM_LEDGER.md`, which is left unedited. It uses the sam
 |---|---|---|
 | N-E1 | Energy-penalised quasi-free ground states reach a T_vv SNR of 12.6 at ⟨H⟩ = 1.16 ħc/σ and of 2.7 at ⟨H⟩ = 0.18 ħc/σ (m = 0, σ = 1). | VR-27 |
 | N-E2 | Number-conserving Slater states saturate at SNR 0.147 (electrons only) and 0.368 (electrons and positrons). | VR-27 |
-| N-J1 | With joint T_vv + c·T₀₀ optimisation (c = 0.1) the model reaches SNR_vv of 1.2–1.6, with T₀₀ and T_uu noise below vacuum and finite ⟨H⟩. This includes all channels, pair terms and T_uu. | VR-30, VR-31 |
+| N-J1 | With joint T_vv + c·T₀₀ optimisation (c = 0.1) the model reaches SNR_vv of 1.2–1.6, with T₀₀ and T_uu noise below vacuum and finite ⟨H⟩. This includes all channels, pair terms and T_uu. | VR-30, VR-31 (grid- and MZ-converged to 3 × 10⁻⁵ in the discretisation family) |
 | N-J2 | In the same family, sd T₀₀ is at least 2.85 × \|mean T_vv\|. **The absolute-noise barrier is weakened, not removed.** | VR-30 |
 
 ## Principal-reported (Checkpoints 02, U02, 04; sources not available here)
