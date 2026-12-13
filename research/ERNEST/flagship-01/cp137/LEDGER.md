@@ -1,0 +1,3 @@
+- CP137-A (controlled benchmark): at CP133 contact universal massless four-component Dirac trace / q = +1.4317738650e-7, under fixed ordinary curvature conventions, with removable box-R term left out.
+- CP137-B (exact local algebra): two fourth-jet deformations preserve the final slice's metric 2-jet and leave the anomaly invariant at contact but independently change X,Z of the traceless conserved Weyl-squared variation.
+- CP137-C (open): actual absolute quantum X,Z, physical finite gravity couplings, smooth numerical continuum embedding, self-consistent reversal.

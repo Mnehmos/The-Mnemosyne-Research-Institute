@@ -1,0 +1,1 @@
+Run python verify.py with SymPy. input.json is a minimal export of the CP133 bare geometric stress at r=50 and two radial resolutions. No external numerical dataset is required. result.json records the trace and independent checks. Compile the report with bash make_pdf.sh (pandoc and XeLaTeX); adjust TeX cache setup for a standalone environment.
