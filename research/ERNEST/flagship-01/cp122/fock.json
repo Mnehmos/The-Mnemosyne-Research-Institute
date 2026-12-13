@@ -1,0 +1,15 @@
+{
+  "sphere_C_block": [
+    [
+      0.0,
+      -1.0
+    ],
+    [
+      -1.0,
+      0.0
+    ]
+  ],
+  "exact_zero_charge_block_invariance_error": 0.0,
+  "rotated_haar_rule_error": 4.441434872508011e-16,
+  "W_nonzero_entries": 8
+}
