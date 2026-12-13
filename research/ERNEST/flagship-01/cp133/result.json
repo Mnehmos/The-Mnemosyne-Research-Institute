@@ -1,0 +1,148 @@
+[
+  {
+    "step": 2,
+    "shoot_amplitude": 5.377214534184794,
+    "target_normal_inward_derivative": 0.0008179385546672711,
+    "match_max_over_q": 0.009682145288717952,
+    "alternate_base_curvature_error": 1.7140877698190726e-06,
+    "target_stress_over_q": [
+      3.6189608603299086,
+      1.5371670048631796,
+      0.9850477671499127,
+      -2.6189608603299077
+    ],
+    "time_jet": {
+      "U": 1.0000000000000002,
+      "Ut": -0.025371670048631802,
+      "Lt": 0.026189608603299074,
+      "logLtt": 0.0025779008672981232
+    },
+    "histories": [
+      {
+        "T": 0.25,
+        "early_max_U": 1.0009563519219988,
+        "early_max_t_over_T": -0.3125,
+        "early_max_radius": 52.9,
+        "max_abs_curvature": 1.400016686650441,
+        "min_L": 0.9972021736395335,
+        "max_L": 1.000065846321436,
+        "max_abs_shift": 1.002006555373559,
+        "max_compactness_before_final_quarter": 1.000772494983465,
+        "min_external_rho_over_q": -1.3152352851654017,
+        "negative_added_before_finalquarter": true
+      },
+      {
+        "T": 1.0,
+        "early_max_U": 1.0057700254382909,
+        "early_max_t_over_T": -0.3208333333333333,
+        "early_max_radius": 52.7,
+        "max_abs_curvature": 0.3887359117009559,
+        "min_L": 0.988315444708626,
+        "max_L": 1.0004534361861146,
+        "max_abs_shift": 1.0091052526467428,
+        "max_compactness_before_final_quarter": 1.0069308310448757,
+        "min_external_rho_over_q": -1.4675973293376368,
+        "negative_added_before_finalquarter": true
+      },
+      {
+        "T": 2.0,
+        "early_max_U": 1.0126499621397207,
+        "early_max_t_over_T": -0.3291666666666667,
+        "early_max_radius": 52.6,
+        "max_abs_curvature": 0.23366423587740856,
+        "min_L": 0.9744638327551977,
+        "max_L": 1.0014454098195502,
+        "max_abs_shift": 1.0220718517180307,
+        "max_compactness_before_final_quarter": 1.0173269988995501,
+        "min_external_rho_over_q": -1.8399451715684474,
+        "negative_added_before_finalquarter": true
+      },
+      {
+        "T": 4.0,
+        "early_max_U": 1.0275841918390916,
+        "early_max_t_over_T": -0.3458333333333333,
+        "early_max_radius": 52.4,
+        "max_abs_curvature": 0.1632956458392812,
+        "min_L": 0.9374173873358727,
+        "max_L": 1.005112607704067,
+        "max_abs_shift": 1.059539922764083,
+        "max_compactness_before_final_quarter": 1.0467856518498246,
+        "min_external_rho_over_q": -3.5067601721290584,
+        "negative_added_before_finalquarter": true
+      }
+    ]
+  },
+  {
+    "step": 1,
+    "shoot_amplitude": 5.377215868778907,
+    "target_normal_inward_derivative": 0.0008179385546672538,
+    "match_max_over_q": 0.0005968827283882115,
+    "alternate_base_curvature_error": 7.220435670474146e-07,
+    "target_stress_over_q": [
+      3.618960860329906,
+      1.537167004863183,
+      0.9850477678632305,
+      -2.6189608603299077
+    ],
+    "time_jet": {
+      "U": 0.9999999999999997,
+      "Ut": -0.02537167004863182,
+      "Lt": 0.026189608603299074,
+      "logLtt": 0.002578018564466008
+    },
+    "histories": [
+      {
+        "T": 0.25,
+        "early_max_U": 1.0009564404841391,
+        "early_max_t_over_T": -0.3125,
+        "early_max_radius": 52.9,
+        "max_abs_curvature": 1.4000168496355683,
+        "min_L": 0.9972021740063032,
+        "max_L": 1.0000658469753612,
+        "max_abs_shift": 1.0020065499650166,
+        "max_compactness_before_final_quarter": 1.0007726737424159,
+        "min_external_rho_over_q": -1.3152374027515452,
+        "negative_added_before_finalquarter": true
+      },
+      {
+        "T": 1.0,
+        "early_max_U": 1.0057701205755158,
+        "early_max_t_over_T": -0.3208333333333333,
+        "early_max_radius": 52.7,
+        "max_abs_curvature": 0.3887371571816198,
+        "min_L": 0.9883153535141483,
+        "max_L": 1.0004534390546218,
+        "max_abs_shift": 1.0091052613197333,
+        "max_compactness_before_final_quarter": 1.006930951617967,
+        "min_external_rho_over_q": -1.467729050976592,
+        "negative_added_before_finalquarter": true
+      },
+      {
+        "T": 2.0,
+        "early_max_U": 1.0126501028804564,
+        "early_max_t_over_T": -0.3291666666666667,
+        "early_max_radius": 52.6,
+        "max_abs_curvature": 0.23366131334883403,
+        "min_L": 0.9744634685316326,
+        "max_L": 1.001445460390098,
+        "max_abs_shift": 1.0220719180298814,
+        "max_compactness_before_final_quarter": 1.017327592075348,
+        "min_external_rho_over_q": -1.8405682325752482,
+        "negative_added_before_finalquarter": true
+      },
+      {
+        "T": 4.0,
+        "early_max_U": 1.027584474067675,
+        "early_max_t_over_T": -0.3458333333333333,
+        "early_max_radius": 52.4,
+        "max_abs_curvature": 0.1632926828816313,
+        "min_L": 0.9374180445598879,
+        "max_L": 1.0051122830735162,
+        "max_abs_shift": 1.059540082900282,
+        "max_compactness_before_final_quarter": 1.0467851398843164,
+        "min_external_rho_over_q": -3.506940812279048,
+        "negative_added_before_finalquarter": true
+      }
+    ]
+  }
+]
