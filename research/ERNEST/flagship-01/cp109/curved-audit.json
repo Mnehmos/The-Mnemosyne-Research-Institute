@@ -1,0 +1,54 @@
+[
+  {
+    "C": 0.03,
+    "m": 2.0,
+    "prehistory": "curved-PG linear GR probe",
+    "T": 12.0,
+    "dx": 0.03,
+    "dt": 0.009202453987730062,
+    "L": 27.72,
+    "origin_phi": 0.004647918068417679,
+    "origin_Pi": 0.0018590584100270033,
+    "scalar_gradient_residual": 1.6173075903071557e-06,
+    "rel_to_flat": 0.013779756422606891
+  },
+  {
+    "C": 0.03,
+    "m": 2.0,
+    "prehistory": "curved-PG linear GR probe",
+    "T": 22.0,
+    "dx": 0.019,
+    "dt": 0.005829358770535241,
+    "L": 44.688,
+    "origin_phi": 0.004648655250909788,
+    "origin_Pi": 0.0018602667607344318,
+    "scalar_gradient_residual": 6.654082278577216e-07,
+    "rel_to_flat": 0.013460173039950027
+  },
+  {
+    "C": 0.18,
+    "m": 2.0,
+    "prehistory": "curved-PG linear GR probe",
+    "T": 12.0,
+    "dx": 0.03,
+    "dt": 0.007580543272267846,
+    "L": 29.4,
+    "origin_phi": 0.02749540099221434,
+    "origin_Pi": 0.026912759723973962,
+    "scalar_gradient_residual": 9.675701335082679e-06,
+    "rel_to_flat": 0.07846397400100116
+  },
+  {
+    "C": 0.18,
+    "m": 2.0,
+    "prehistory": "curved-PG linear GR probe",
+    "T": 22.0,
+    "dx": 0.019,
+    "dt": 0.004802444881030343,
+    "L": 47.025,
+    "origin_phi": 0.027496869908868262,
+    "origin_Pi": 0.026922739658086378,
+    "scalar_gradient_residual": 4.087943129994082e-06,
+    "rel_to_flat": 0.0783516598775186
+  }
+]
