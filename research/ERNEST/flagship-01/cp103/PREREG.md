@@ -1,0 +1,2 @@
+# CP103 test plan
+Use exact marginally bound homogeneous GR dust matched to the Schwarzschild exterior in a regular horizon-crossing chart. First distinguish ingoing from outgoing geometric slopes. Test the linear retarded scalaron sourced by the dust trace through the surface's GR crossing, with multiple start times and grid refinement. Track size of the omitted scalar stress; do not treat any postprocessed horizon shift as a self-consistent prediction. Use center regularity and a constant-scalar curved-space control. No evolution to the dust singularity or shell crossing.

@@ -1,0 +1,161 @@
+{
+  "baseline": {
+    "R_at_GR_crossing": 1.0,
+    "inward_surface_at_crossing": -2.0,
+    "outgoing_surface_at_crossing": 0.0
+  },
+  "runs": [
+    {
+      "m": 0.7,
+      "dx": 0.035,
+      "T": 24,
+      "max_optical_inward": -1.0705780187130414,
+      "extra_inward_min": -0.3571034288165893,
+      "help_inward_max": 0.0,
+      "max_abs_phi": 0.3470645892782712,
+      "scalar_mass_proxy_at_most_r34": 0.12682442934658464,
+      "surface_outgoing_zero_t": -0.597347639663996,
+      "last_surface_sample": [
+        -0.5101511879049658,
+        0.836617171528564,
+        -0.05755608042519007,
+        -2.447842722201923,
+        0.1743327018541365
+      ],
+      "flat_scalar_control_error": null
+    },
+    {
+      "m": 0.7,
+      "dx": 0.0175,
+      "T": 24,
+      "max_optical_inward": -1.061249047182367,
+      "extra_inward_min": -0.36768559224431185,
+      "help_inward_max": 0.0,
+      "max_abs_phi": 0.3516260267338553,
+      "scalar_mass_proxy_at_most_r34": 0.1287187231854201,
+      "surface_outgoing_zero_t": -0.5938343473297988,
+      "last_surface_sample": [
+        -0.5050744979486073,
+        0.831057614895686,
+        -0.05953899360844969,
+        -2.460985123059373,
+        0.17591897156721484
+      ],
+      "flat_scalar_control_error": null
+    },
+    {
+      "m": 0.7,
+      "dx": 0.0175,
+      "T": 48,
+      "max_optical_inward": -1.0610161681500287,
+      "extra_inward_min": -0.3635314830031973,
+      "help_inward_max": 0.0,
+      "max_abs_phi": 0.34831062255050116,
+      "scalar_mass_proxy_at_most_r34": 0.12700707781101644,
+      "surface_outgoing_zero_t": -0.5944279501312034,
+      "last_surface_sample": [
+        -0.5101495726495714,
+        0.8366154055800313,
+        -0.055345636610676,
+        -2.4543853586962845,
+        0.17413238684213334
+      ],
+      "flat_scalar_control_error": null
+    },
+    {
+      "m": 1.8,
+      "dx": 0.035,
+      "T": 24,
+      "max_optical_inward": -1.0665815403921022,
+      "extra_inward_min": -0.22992637121427748,
+      "help_inward_max": 0.0,
+      "max_abs_phi": 0.18589642678093307,
+      "scalar_mass_proxy_at_most_r34": 0.05507867794056198,
+      "surface_outgoing_zero_t": -0.5969923562995473,
+      "last_surface_sample": [
+        -0.5101511879049658,
+        0.836617171528564,
+        -0.054554404207604566,
+        -2.3196775307688995,
+        0.07942714554929037
+      ],
+      "flat_scalar_control_error": null
+    },
+    {
+      "m": 1.8,
+      "dx": 0.0175,
+      "T": 48,
+      "max_optical_inward": -1.057615674636971,
+      "extra_inward_min": -0.23427388163457882,
+      "help_inward_max": 0.0,
+      "max_abs_phi": 0.18662622603626933,
+      "scalar_mass_proxy_at_most_r34": 0.055195379454316545,
+      "surface_outgoing_zero_t": -0.5945397879508018,
+      "last_surface_sample": [
+        -0.5101495726495714,
+        0.8366154055800313,
+        -0.05273202232886797,
+        -2.3249078083735197,
+        0.07927747325953861
+      ],
+      "flat_scalar_control_error": null
+    },
+    {
+      "m": 4.0,
+      "dx": 0.035,
+      "T": 24,
+      "max_optical_inward": -1.0639472642741308,
+      "extra_inward_min": -0.11414065296513681,
+      "help_inward_max": 0.0006167935500717643,
+      "max_abs_phi": 0.06945912071916611,
+      "scalar_mass_proxy_at_most_r34": 0.017585233264984595,
+      "surface_outgoing_zero_t": -0.609477216398209,
+      "last_surface_sample": [
+        -0.5101511879049658,
+        0.836617171528564,
+        -0.05911268841277212,
+        -2.2054681931336306,
+        0.028249596475770085
+      ],
+      "flat_scalar_control_error": null
+    },
+    {
+      "m": 4.0,
+      "dx": 0.0175,
+      "T": 48,
+      "max_optical_inward": -1.055374833587566,
+      "extra_inward_min": -0.11789519590743545,
+      "help_inward_max": 0.0002604320304378203,
+      "max_abs_phi": 0.06962985575114622,
+      "scalar_mass_proxy_at_most_r34": 0.01762495643150234,
+      "surface_outgoing_zero_t": -0.6072574107011484,
+      "last_surface_sample": [
+        -0.5101495726495714,
+        0.8366154055800313,
+        -0.057603252988456095,
+        -2.209500448383372,
+        0.028137176394877464
+      ],
+      "flat_scalar_control_error": null
+    }
+  ],
+  "constant_control": {
+    "m": 0.0,
+    "dx": 0.07,
+    "T": 6,
+    "max_optical_inward": -1.0633124739257407,
+    "extra_inward_min": -3.175364217948538e-16,
+    "help_inward_max": 3.822512634881193e-16,
+    "max_abs_phi": 0.010000000000000198,
+    "scalar_mass_proxy_at_most_r34": 4.574353573359593e-31,
+    "surface_outgoing_zero_t": -0.6673882440722988,
+    "last_surface_sample": [
+      -0.49999999999999983,
+      0.8254818122236565,
+      -0.10064241629820916,
+      -2.100642416298209,
+      0.009999999999999962
+    ],
+    "flat_scalar_control_error": 3.6463121690220676e-15
+  }
+}
