@@ -1,0 +1,2 @@
+# CP134 gate
+Derive the normalized radial Dirac Hamiltonian for CP133 and check against exact flat signed Bessel modes. Falsifiers: wrong angular or shift sign, artificial massless cavity zero mode, nonunitary mode transport, or leakage explained by a bad flat control/cutoff. Use genuine Galerkin cavity, independent angular parities and resolution/time/box controls. Track finite positive probe overlaps with transported negative sector, not the renormalized stress or the full selected-mode compression. No claim of naturally prepared collapse.

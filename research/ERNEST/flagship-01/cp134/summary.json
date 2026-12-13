@@ -1,0 +1,278 @@
+{
+  "runs": 96,
+  "last_box_overlap_range": [
+    3.36607969585087e-07,
+    0.0006975827772671921
+  ],
+  "two_probe_top": 0.0006986656913805635,
+  "last_two_box_max_relative": 0.002900011099782113,
+  "parity_max_abs": 4.743384504624082e-18,
+  "flat_error": 4.450361845588161e-11,
+  "unitarity": 1.2458343023880047e-08,
+  "last_box_positive_k": [
+    {
+      "box": 170,
+      "cutoff": 5.5,
+      "quadrature": 300,
+      "tol": 2e-09,
+      "kappa": 1,
+      "duration": 0.25,
+      "leakage": [
+        8.728587558518526e-07,
+        3.3660796958508895e-07
+      ],
+      "two_probe_ritz_range": [
+        2.7599950466389186e-07,
+        9.613570108029027e-07
+      ],
+      "gram_transport_err": 6.235456595504828e-12,
+      "nfev": 194,
+      "flat_basis_error": 1.6653345369377348e-16,
+      "basis_gram_error": 1.9451107391432743e-13,
+      "flat_evolution_error": 1.0360502010033354e-11,
+      "sampled_hermiticity_error": 2.0097183471152322e-13
+    },
+    {
+      "box": 170,
+      "cutoff": 5.5,
+      "quadrature": 300,
+      "tol": 2e-09,
+      "kappa": 1,
+      "duration": 1.0,
+      "leakage": [
+        1.3942808619164064e-05,
+        5.871894452941419e-06
+      ],
+      "two_probe_ritz_range": [
+        4.8001046803712935e-06,
+        1.5474765842758806e-05
+      ],
+      "gram_transport_err": 1.414272032818079e-10,
+      "nfev": 218,
+      "flat_basis_error": 1.6653345369377348e-16,
+      "basis_gram_error": 1.9451107391432743e-13,
+      "flat_evolution_error": 1.0360502010033354e-11,
+      "sampled_hermiticity_error": 2.0097183471152322e-13
+    },
+    {
+      "box": 170,
+      "cutoff": 5.5,
+      "quadrature": 300,
+      "tol": 2e-09,
+      "kappa": 1,
+      "duration": 2.0,
+      "leakage": [
+        5.006195033847349e-05,
+        2.7249232338006794e-05
+      ],
+      "two_probe_ritz_range": [
+        2.142156371688772e-05,
+        5.816811233635714e-05
+      ],
+      "gram_transport_err": 4.316691448735915e-11,
+      "nfev": 194,
+      "flat_basis_error": 1.6653345369377348e-16,
+      "basis_gram_error": 1.9451107391432743e-13,
+      "flat_evolution_error": 1.0360502010033354e-11,
+      "sampled_hermiticity_error": 2.0097183471152322e-13
+    },
+    {
+      "box": 170,
+      "cutoff": 5.5,
+      "quadrature": 300,
+      "tol": 2e-09,
+      "kappa": 1,
+      "duration": 4.0,
+      "leakage": [
+        0.00010120687149608545,
+        0.00017482378200328852
+      ],
+      "two_probe_ritz_range": [
+        7.090380222225627e-05,
+        0.00021990799217306336
+      ],
+      "gram_transport_err": 5.611988651565984e-11,
+      "nfev": 242,
+      "flat_basis_error": 1.6653345369377348e-16,
+      "basis_gram_error": 1.9451107391432743e-13,
+      "flat_evolution_error": 1.0360502010033354e-11,
+      "sampled_hermiticity_error": 2.0097183471152322e-13
+    },
+    {
+      "box": 170,
+      "cutoff": 5.5,
+      "quadrature": 300,
+      "tol": 2e-09,
+      "kappa": 16,
+      "duration": 0.25,
+      "leakage": [
+        1.6540632693908187e-06,
+        6.875742905898535e-07
+      ],
+      "two_probe_ritz_range": [
+        6.632322995794737e-07,
+        1.68273244641814e-06
+      ],
+      "gram_transport_err": 9.974243653387067e-13,
+      "nfev": 170,
+      "flat_basis_error": 8.27463098040937e-16,
+      "basis_gram_error": 7.704947790898586e-14,
+      "flat_evolution_error": 1.06662350307405e-11,
+      "sampled_hermiticity_error": 7.652779469160725e-14
+    },
+    {
+      "box": 170,
+      "cutoff": 5.5,
+      "quadrature": 300,
+      "tol": 2e-09,
+      "kappa": 16,
+      "duration": 1.0,
+      "leakage": [
+        2.5140508769778934e-05,
+        1.1704924222708089e-05
+      ],
+      "two_probe_ritz_range": [
+        1.1410164778005823e-05,
+        2.5484823205622852e-05
+      ],
+      "gram_transport_err": 2.351936423394818e-10,
+      "nfev": 170,
+      "flat_basis_error": 8.27463098040937e-16,
+      "basis_gram_error": 7.704947790898586e-14,
+      "flat_evolution_error": 1.06662350307405e-11,
+      "sampled_hermiticity_error": 7.652779469160725e-14
+    },
+    {
+      "box": 170,
+      "cutoff": 5.5,
+      "quadrature": 300,
+      "tol": 2e-09,
+      "kappa": 16,
+      "duration": 2.0,
+      "leakage": [
+        8.408056835185255e-05,
+        5.487962674060447e-05
+      ],
+      "two_probe_ritz_range": [
+        5.4424375007356087e-05,
+        8.517450423431e-05
+      ],
+      "gram_transport_err": 4.937561470796945e-11,
+      "nfev": 206,
+      "flat_basis_error": 8.27463098040937e-16,
+      "basis_gram_error": 7.704947790898586e-14,
+      "flat_evolution_error": 1.06662350307405e-11,
+      "sampled_hermiticity_error": 7.652779469160725e-14
+    },
+    {
+      "box": 170,
+      "cutoff": 5.5,
+      "quadrature": 300,
+      "tol": 2e-09,
+      "kappa": 16,
+      "duration": 4.0,
+      "leakage": [
+        0.00016077884280493086,
+        0.0003247243843145406
+      ],
+      "two_probe_ritz_range": [
+        0.00012998968314738198,
+        0.00036809048257596905
+      ],
+      "gram_transport_err": 7.008182922874105e-11,
+      "nfev": 242,
+      "flat_basis_error": 8.27463098040937e-16,
+      "basis_gram_error": 7.704947790898586e-14,
+      "flat_evolution_error": 1.06662350307405e-11,
+      "sampled_hermiticity_error": 7.652779469160725e-14
+    },
+    {
+      "box": 170,
+      "cutoff": 5.5,
+      "quadrature": 300,
+      "tol": 2e-09,
+      "kappa": 40,
+      "duration": 0.25,
+      "leakage": [
+        1.337756488439054e-05,
+        4.2154904869916815e-07
+      ],
+      "two_probe_ritz_range": [
+        4.0703205010253555e-07,
+        1.3398974661389794e-05
+      ],
+      "gram_transport_err": 4.731504077426507e-11,
+      "nfev": 158,
+      "flat_basis_error": 9.992007221626409e-16,
+      "basis_gram_error": 6.762368442991828e-13,
+      "flat_evolution_error": 3.985897407890667e-11,
+      "sampled_hermiticity_error": 6.355287432313019e-14
+    },
+    {
+      "box": 170,
+      "cutoff": 5.5,
+      "quadrature": 300,
+      "tol": 2e-09,
+      "kappa": 40,
+      "duration": 1.0,
+      "leakage": [
+        0.00018654177827372875,
+        6.897485445770573e-06
+      ],
+      "two_probe_ritz_range": [
+        6.709408679607084e-06,
+        0.00018685336312210208
+      ],
+      "gram_transport_err": 4.625555494186581e-11,
+      "nfev": 170,
+      "flat_basis_error": 9.992007221626409e-16,
+      "basis_gram_error": 6.762368442991828e-13,
+      "flat_evolution_error": 3.985897407890667e-11,
+      "sampled_hermiticity_error": 6.355287432313019e-14
+    },
+    {
+      "box": 170,
+      "cutoff": 5.5,
+      "quadrature": 300,
+      "tol": 2e-09,
+      "kappa": 40,
+      "duration": 2.0,
+      "leakage": [
+        0.0005342626129723254,
+        2.8388769634274378e-05
+      ],
+      "two_probe_ritz_range": [
+        2.789289825205747e-05,
+        0.0005351783721528024
+      ],
+      "gram_transport_err": 3.79439812903117e-11,
+      "nfev": 194,
+      "flat_basis_error": 9.992007221626409e-16,
+      "basis_gram_error": 6.762368442991828e-13,
+      "flat_evolution_error": 3.985897407890667e-11,
+      "sampled_hermiticity_error": 6.355287432313019e-14
+    },
+    {
+      "box": 170,
+      "cutoff": 5.5,
+      "quadrature": 300,
+      "tol": 2e-09,
+      "kappa": 40,
+      "duration": 4.0,
+      "leakage": [
+        0.0006975827772671921,
+        8.199404577261823e-05
+      ],
+      "two_probe_ritz_range": [
+        8.138637449671246e-05,
+        0.0006986656913805635
+      ],
+      "gram_transport_err": 7.424061365678771e-12,
+      "nfev": 242,
+      "flat_basis_error": 9.992007221626409e-16,
+      "basis_gram_error": 6.762368442991828e-13,
+      "flat_evolution_error": 3.985897407890667e-11,
+      "sampled_hermiticity_error": 6.355287432313019e-14
+    }
+  ]
+}
