@@ -1,0 +1,7 @@
+a^4 16*pi^2 times anomaly response in orthonormal components
+-4*K0**2*c*sigma/3 + 4*K0*S1**2*alpha + 6*S1**4*alpha
+4*K0**2*c*sigma/3 + 4*K0*S1**2*alpha - 8*K0*S2*alpha + 8*K0*S2*c/3 + 2*S1**4*alpha - 8*S1**2*S2*alpha
+-4*K0**2*c*sigma/3 - 4*K0*S2*c/3 + 2*S1**4*alpha - 8*S1**2*S2*alpha
+8*K0*S1**2*alpha - 8*K0*S2*alpha + 8*K0*S2*c/3 + 8*S1**4*alpha - 8*S1**2*S2*alpha
+4*K0**2*c/3 - 8*K0*S2*alpha - 24*S1**2*S2*alpha
+Trace, Ward, constant-Weyl-scale and FLRW controls passed.
