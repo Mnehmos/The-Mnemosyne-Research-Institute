@@ -1,0 +1,2 @@
+# Reproduce CP115
+Use Python 3, NumPy, SciPy. Run bash run.sh, bash refine.sh, bash stress.sh, bash boundary.sh and OPENBLAS_NUM_THREADS=1 python summarize.py. Several high-compactness tests are designed to stop at a guard; capture logs. Dependencies sphere.py, shock.py and evolve.py are inherited from CP114. The first FLRW implementation failed from name shadowing, then a missing observer boost led to a nonconvergent scalar error; rejected copies and traces are retained. The private ZIP includes accepted trajectories and shock profiles. PDF uses Pandoc/XeLaTeX.

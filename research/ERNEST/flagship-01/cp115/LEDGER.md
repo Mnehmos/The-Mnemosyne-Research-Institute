@@ -1,0 +1,5 @@
+- CP115-A exact in the stated models: total mass flux, finite conformal matter force, split-energy source, Jordan and Einstein optical budgets, and no-shell junction consistency.
+- CP115-B numerical controls: corrected exact FLRW observer mapping, split-vs-total energy evolution, grid, step, boundary and matched GR controls.
+- CP115-C numerical: selected outgoing shock consistent with finite entropy and local Rankine/Taub jump; inferred regular scalar matching; tracked light rays crossing the shock still focus on net.
+- CP115-D censored high-compact cases: thermal/primitive/chart guards are method failures or chart limits. No proof of an instability, horizon, singularity or general bounce obstruction.
+- Open: horizon-penetrating continuation, vacuum free surface and physical Einstein–Cartan collapse. Metric R² is a reference.
