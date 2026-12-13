@@ -1,0 +1,9 @@
+{
+ "max_lhs_over_2sqrtIE": 0.2392818793122597,
+ "sharp_constant_claim": "|<Phi+Phi^dag>| <= 2 sqrt(I <H>) (Lemma P4.3, Gram-matrix proof); optimiser attains ratio -> 1",
+ "max_lhs_over_4sqrtIE": 0.11964093965612985,
+ "max_lhs_over_2sqrt2_sqrtIE": 0.16919783947675987,
+ "optimiser_ratio_min": 0.990878371749317,
+ "optimiser_ratio_max": 0.9999934870275269,
+ "n_states": 6000
+}
