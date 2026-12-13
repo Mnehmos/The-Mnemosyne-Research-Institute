@@ -1,0 +1,48 @@
+{
+  "rows": [
+    {
+      "rho": "67 - 72*x",
+      "pressure": "-3*(64*x - 67)",
+      "NEC": "268 - 264*x",
+      "SEC": "670 - 648*x",
+      "constraint_bracket": "-(5*x**8 + 5*x**7 + 5*x**6 + 5*x**5 + 5*x**4 + 5*x**3 + 5*x**2 + 5*x - 67)/x**8",
+      "quotient_poly": "-5*x**8 - 5*x**7 - 5*x**6 - 5*x**5 - 5*x**4 - 5*x**3 - 5*x**2 - 5*x + 67",
+      "static_coeff": "-1"
+    },
+    {
+      "rho": "-4*(12*x - 11)",
+      "pressure": "-4*(32*x - 33)",
+      "NEC": "176 - 176*x",
+      "SEC": "440 - 432*x",
+      "constraint_bracket": "-4*(x**8 + x**7 + x**6 + x**5 + x**4 + x**3 + x**2 + x - 11)/x**8",
+      "quotient_poly": "-4*x**8 - 4*x**7 - 4*x**6 - 4*x**5 - 4*x**4 - 4*x**3 - 4*x**2 - 4*x + 44",
+      "static_coeff": "0"
+    }
+  ],
+  "numerical_weak_band_ratios": [
+    31754.0,
+    20488.0
+  ],
+  "formal": {
+    "1e-06": {
+      "radius": 0.3422314569733595,
+      "curvature_source_ratio": 0.6577635430265915,
+      "ratio_to_asymptotic": 0.9956103266933105
+    },
+    "1e-09": {
+      "radius": 0.15929787556298114,
+      "curvature_source_ratio": 0.840702119437027,
+      "ratio_to_asymptotic": 0.9984188772348024
+    },
+    "1e-12": {
+      "radius": 0.07400740835411647,
+      "curvature_source_ratio": 0.9259925916408626,
+      "ratio_to_asymptotic": 0.9993355314657697
+    },
+    "1e-15": {
+      "radius": 0.03436388136716613,
+      "curvature_source_ratio": 0.9656361185476633,
+      "ratio_to_asymptotic": 0.999704570029566
+    }
+  }
+}
