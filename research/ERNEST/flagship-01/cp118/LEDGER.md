@@ -1,0 +1,4 @@
+- CP118-A exact PG Einstein/Jordan flux and null-slope transformation; local optical trapping not conformally invariant while null paths agree for regular positive A.
+- CP118-B numerical homogeneous coupled FLRW and scalar-off GR controls, split energy, resolution/time/outer changes, thermodynamic admissibility.
+- CP118-C numerical same-slice R² vs GR: first Jordan sphere later for examined trace-switch profiles and earlier for the positive-trace control. The field is initially zero. No optical reversal demonstrated, and not an explanation of all possible EOS.
+- CP118-D numerical late guards, not physical endpoint or global spacetime claims. R² comparator distinct from microscopic Einstein–Cartan.

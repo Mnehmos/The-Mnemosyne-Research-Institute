@@ -1,0 +1,2 @@
+# Reproduce CP118
+Python 3, NumPy, SciPy, Matplotlib and a C compiler. Run bash run.sh, bash refine.sh and bash strong.sh, then python summarize.py and python ref_flrw.py. Run python plot.py to regenerate trapping-clock.png. Compare split and total energy and preserve guard logs, not just accepted runs. The metric library is compiled from metric.c; code dependencies are from CP117. PDF uses Pandoc/XeLaTeX. The private ZIP contains full accepted/rejected time histories, unlike the compact public GitHub summary.
