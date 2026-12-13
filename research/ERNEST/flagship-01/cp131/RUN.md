@@ -1,0 +1,1 @@
+Run python verify.py with NumPy and SymPy. Exact gamma-matrix contractions and a nonzero off-diagonal negative control; seeded finite-dimensional compact-completion and covariance positivity controls. The smooth Hadamard/state reasoning is analytical, not inferred from the finite matrix test.
