@@ -1,0 +1,5 @@
+- CP117-A exact GR: flat PG constraints, conservative Euler sources, signed affine slopes and mass flux. Ingoing branch alone cannot describe arbitrary anti-trapped geometry.
+- CP117-B exact marginal robust LTB profile with no shell crossing before center focusing, one finite-radius first marginal sphere, tracked exact ray.
+- CP117-C numerical: dust trapping time and affine ray crossing replicate exact LTB, independently checked vacuum/FLRW/TOV.
+- CP117-D numerical: matched-initial-mass warm GR pressure profiles trap, finite-pressure late outgoing ray changes sign, controls refine. Long primitive/thermal failures are censored.
+- Not established: global event horizon, physical singularity in the simulated intervals, R² horizon evolution, Einstein–Cartan matter, or gravitational collapse reversal.
