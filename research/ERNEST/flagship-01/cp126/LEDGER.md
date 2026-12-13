@@ -1,0 +1,4 @@
+- C126.1 Exact interior first-contact density-flux equality and necessary stress inequality in spherical Einstein form with W>0; excludes center, boundary, degenerate areal foliation.
+- C126.2 Exact sharp pointwise algebraic dust distances; no claim of achievable Dirac matter.
+- E126.3 Smooth PG control and independent symbolic Einstein tensor; exterior negative density and prescribed, not a physical collapse.
+- Retains CP092 integrated gate; this derives a distinct instantaneous condition at the birth of a positive region.

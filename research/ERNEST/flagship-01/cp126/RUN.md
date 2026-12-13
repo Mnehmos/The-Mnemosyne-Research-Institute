@@ -1,0 +1,1 @@
+Python 3 with SymPy, NumPy and SciPy. Run OPENBLAS_NUM_THREADS=1 python check.py > result.json. Rebuilds metric connection and curvature directly, projects the three radial stress components, and independently optimizes the two pointwise tensor norms. Archive includes the derivation and reference results.

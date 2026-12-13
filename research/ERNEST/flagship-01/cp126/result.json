@@ -1,0 +1,46 @@
+{
+  "PG": [
+    "(2*r*Derivative(v(t, r), r) + v(t, r))*v(t, r)/r**2",
+    "0",
+    "(2*r*(-v(t, r)*Derivative(v(t, r), r) - Derivative(v(t, r), t)) - v(t, r)**2)/r**2"
+  ],
+  "at_touch": [
+    "1",
+    "0",
+    "-1-2*kappa"
+  ],
+  "analytic": {
+    "floor_max_over_q": 0.5,
+    "floor_F_over_q": 0.816496580927726
+  },
+  "samples": [
+    {
+      "kappa": 0.01,
+      "rho": 1,
+      "j": 0,
+      "p": -1.02,
+      "incoming": -0.02
+    },
+    {
+      "kappa": 0.05,
+      "rho": 1,
+      "j": 0,
+      "p": -1.1,
+      "incoming": -0.1
+    },
+    {
+      "kappa": 0.2,
+      "rho": 1,
+      "j": 0,
+      "p": -1.4,
+      "incoming": -0.4
+    },
+    {
+      "kappa": 1.0,
+      "rho": 1,
+      "j": 0,
+      "p": -3.0,
+      "incoming": -2.0
+    }
+  ]
+}
