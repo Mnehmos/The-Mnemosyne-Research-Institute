@@ -1,0 +1,1 @@
+Python 3; SciPy for diagnostic flat quadrature and j1 zeros only. Upper caps use fractions.Fraction.
