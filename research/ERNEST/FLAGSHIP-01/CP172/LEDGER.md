@@ -1,0 +1,5 @@
+- Proven under on-shell cap assumptions: all such intermediate fermions have v < .519, while all third scalars have v > .563. The bound is conservative, not optimal.
+- Proven for fixed smooth compact massive free packet profiles: separated velocity support gives faster-than-power density overlap decay; overlapping supports in three dimensions still make the local amplitude envelope integrable. The reduced density proof allows an entangled partner via the CP167 smooth coefficient.
+- Conditional: a bounded projected two-vertex model has a uniform long-gate norm bound, not a standalone probability or guarantee about the interacting perturbation series.
+- Numerical: exact free dispersion and synthetic normalized caps around nominal centers; not the reconstructed joint production and scattering state. The velocity-matched scalar violates the inherited cap.
+- Open: actual elastic vertex and the complete normalized stress, curved or continuously driven systems, and formation from regular collapse.
