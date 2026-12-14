@@ -1,0 +1,5 @@
+- CP149-A analytical: in the connected static original flat end, positive outward signed radius derivative and positive surface density imply f_i>0 and a finite areal bound. Includes horizon-free and extremal exterior static controls.
+- CP149-B analytical with numerical checks: specified dust shell can turn below r_- without optical reversal there. The outgoing continuation hits the infinite-advanced-time Cauchy boundary of the original chart.
+- CP149-C test-field and null comparison: simple-root pole and gap-dependent logarithmic/reciprocal crossover, not backreacting mass-inflation calculation.
+- Rejected: CP148's original static-end cosmological continuation survives switching off exterior Λ. Not a global no-go for arbitrary spacetime/matter or ordinary Einstein–Cartan formation.
+- Open: flux-conserving charged Vaidya shell with absorption/crossing and diagnosis of formation vs Cauchy extension.
