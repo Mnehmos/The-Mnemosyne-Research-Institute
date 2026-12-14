@@ -1,0 +1,5 @@
+Python 3.12, NumPy and SciPy. For exact host replay:
+  OPENBLAS_NUM_THREADS=2 python verify.py > replay.json
+  cmp result.json replay.json
+  sha256sum -c SHA256SUMS
+Other BLAS libraries may differ in rounding of tiny eigenvalues. The archived outputs are not validated enclosures. Analytic results do not rely on the matrix discretization.
