@@ -16,7 +16,7 @@ Let \(k_1+k_2=p+\bar p\) and \(q_i=p-k_i\), with all external momenta on shell. 
 =-\bar u(\not q_i-m)^2(\not q_i+m)^{-1}v
 =\bar u\left[-\not q_i+3m+4m^2\gamma_5 S_i\gamma_5\right]v .
 \]
-The left and right endpoint reductions use \(\bar u\not p=m\bar u\), \(\gamma^\mu \bar p_\muv=-mv\), and \(\{\gamma^\mu,\gamma_5\}=0\). Summing orderings gives \(\bar u[-\not q_1-\not q_2+6m]v=4m\bar uv\), precisely the phase contact. Thus there is no freedom to choose a separate relative sign. Equivalently,
+The left and right endpoint reductions use \(\bar u\not p=m\bar u\), \(\gamma^\mu \bar p_\mu v=-mv\), and \(\{\gamma^\mu,\gamma_5\}=0\). Summing orderings gives \(\bar u[-\not q_1-\not q_2+6m]v=4m\bar uv\), precisely the phase contact. Thus there is no freedom to choose a separate relative sign. Equivalently,
 \[
 {\cal M}=4m\alpha^2\bar u\left[1+m\left(\frac{\not k_1}{D_1}+\frac{\not k_2}{D_2}\right)\right]v,
 \qquad D_i=q_i^2-m^2 .
