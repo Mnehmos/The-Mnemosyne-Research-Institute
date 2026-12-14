@@ -1,0 +1,7 @@
+# CP167 claim ledger
+
+- Exact flat-space leading production: two finite counterpropagating positive-momentum-weight incoming scalar packets intersect the outgoing pair threshold; matrix amplitude is smooth and linear in the outgoing relative momentum with positive-definite angular coefficient. Single-beam processes below it vanish exactly for the chosen support.
+- Proof for specified outgoing free comparator: fermion population has positive t^-3 leading null stress; vacuum–pair interference begins at t^-4 with nonzero oscillatory coefficient; free scalar tails along a small timelike velocity cone are smaller than every power. At any fixed nonzero pair amplitude the far-late local stress is positive on that cone.
+- Weak-source conditional counterexample to 'never negative': in coherent vacuum-plus-pair comparator, there are negative transient lobes even after adding the free incident scalar tail. A phase-randomized pair preparation removes that term. This is not a real source calculation or a claim on a gravitating solution.
+- Exact (within model) angular calculation with 80/160/240 polar-by-azimuth nodes. No attempt to assign an absolute pair production probability from the unit-peak profile normalization used for the replay. Separate solvable quadratic-dispersion control verifies power counting rather than simulating full space-time.
+- Open: actual scattering state including unobserved scalar channels and interacting stress conservation; finite-time causal complete stress; geometric initial data, other rays and whole-sphere optical response.
