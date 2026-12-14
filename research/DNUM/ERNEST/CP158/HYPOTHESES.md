@@ -1,0 +1,2 @@
+# CP158 initialization
+Competing models: (A) any positive tail maintains the CP157 collar; (B) fixed-lag anti-trapping requires decay slower than twice the limiting surface gravity in adapted gauge; (C) no exponential tail supports it. Falsifier: positive late-lag ingoing derivative for supercritical or critical decay, or failure of subcritical sign and radius formulas under resolution doubling. A finite-lag absence is not global matching. Primary controls: source-free limit, gauge identity, constraints and independent analytic late-time limit.
