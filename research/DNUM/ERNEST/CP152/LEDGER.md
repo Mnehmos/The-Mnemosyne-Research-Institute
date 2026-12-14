@@ -1,0 +1,4 @@
+- CP152-A: exact absorbed-flux and pressure-work system; constraint preservation checked symbolically and thermal energy balance checked independently in quadrature.
+- CP152-B: uniform invariant near-inner-root region and κ_-/2 shell rest-energy rate survive a two-component causal-slope surface EOS with tension, under full absorption.
+- CP152-C: 18 comparative configurations and a tighter alternative constraint integration, including 90% initial vacuum surface energy and k=1 stiff thermal response.
+- Rejected: pressurelessness is necessary for the absorbing-shell power-tail instability. Not rejected: survival under a different radiative boundary law, a different initial region, or non-spherical finite-thickness dynamics.
