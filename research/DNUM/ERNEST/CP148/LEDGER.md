@@ -1,0 +1,5 @@
+- CP148-A analytical: conserved charge per particle realizes the tilt; mass shift correlated with preparation, no charge injection during trajectory.
+- CP148-B analytical: asymptotic threshold 3/32 for release from old equilibrium; 1/8 for destruction of the radial well. Sharp within the near-triple family in the stated asymptotic limit.
+- CP148-C analytical plus high-precision checks: simple material bounce followed by sustained shell growth with later anti-trapping on both sides only after entering existing cosmological branches.
+- Reject interpretation as ordinary stellar formation or resolution of Issue #14: positive exterior and interior Lambda are part of the prescribed solution. Neither smooth matter nor complete global Cauchy development shown.
+- Open: compare global domain and horizon history with a Lambda-free external progenitor or causal interior vacuum formation at nonzero wall thickness.
