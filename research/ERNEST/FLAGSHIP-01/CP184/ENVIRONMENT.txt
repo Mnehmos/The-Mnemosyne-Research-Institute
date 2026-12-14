@@ -1,0 +1,5 @@
+Python 3.12, NumPy/SciPy. Replay:
+  OPENBLAS_NUM_THREADS=2 python verify.py > replay.json
+  cmp result.json replay.json
+  sha256sum -c SHA256SUMS
+The tests check the exact formulae numerically and do not substitute for the trace-integrability proof. Other floating libraries may have last-digit changes.
