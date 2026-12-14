@@ -1,0 +1,4 @@
+- Verified exact timelike reflecting boundary law, correct local pressure transfer and exterior mass-work sign, positive ingoing/outgoing null streams, signed optical gap.
+- Exact scoped distinction for adapted power tails, p>2 weak bounded outward branch and finite trace flux versus p<=2 outward exit from small box. No late claim after exit.
+- Closed rational no-exit certificates for two weak examples and independent ODE formulations over seven cases.
+- Not solved: exterior characteristic propagation, relation of prescribed tail to exterior infinity, two-way null expansion, continuation, realistic pressure/material response or regular stellar formation.
