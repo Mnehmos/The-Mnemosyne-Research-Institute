@@ -1,0 +1,5 @@
+- CP150-A: exact signed absorbing dust/charged Vaidya reduction; test from post-bounce CP149 data. No formation model.
+- CP150-B: invariant near-inner-root region and analytic log rest-energy rate κ_-/2 for persistent integrable power tails under stated bounds. Trapping after a genuine return to inward motion; no exterior advanced mass divergence.
+- CP150-C: numerical equal-dose short pulse vs tail falsification with geometric/constraint formulations. No turn observed for this pulse; not an all-pulse theorem.
+- Exact arithmetic checks concern the forward invariant box signs; convergence and turning times are numerical.
+- Omitted alternatives: partial transmission, reflected flux, smooth layers and nonlinear outgoing radiation. No inference about their outcomes.
