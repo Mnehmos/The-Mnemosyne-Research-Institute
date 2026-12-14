@@ -1,0 +1,38 @@
+{
+  "exact_spin_sum": 1137.0212477972555,
+  "exact_rational": "44730558016/39340125",
+  "exact_min_denominator": "1/2",
+  "max_contact_omission_error": 33.71974566625997,
+  "max_relative_basis_error": 1.2986867237869106e-14,
+  "smallest_random_den": 0.02267657375811638,
+  "pole_cos": 0.7904472462128905,
+  "pole_norm": 4.846966539131114,
+  "pole_factorization_error": 1.9860273225978185e-15,
+  "pole_limits": [
+    {
+      "delta_angle_cos": 0.01,
+      "D": 0.006709240729609212,
+      "residue_relative_error": 0.09192122961601909
+    },
+    {
+      "delta_angle_cos": 0.001,
+      "D": 0.0006709240729609878,
+      "residue_relative_error": 0.008909743483490993
+    },
+    {
+      "delta_angle_cos": 0.0001,
+      "D": 6.709240729585453e-05,
+      "residue_relative_error": 0.0008882971214324892
+    },
+    {
+      "delta_angle_cos": 1e-05,
+      "D": 6.709240729430022e-06,
+      "residue_relative_error": 8.880307679428474e-05
+    },
+    {
+      "delta_angle_cos": 1e-06,
+      "D": 6.709240731872512e-07,
+      "residue_relative_error": 8.880269122601831e-06
+    }
+  ]
+}
