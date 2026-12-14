@@ -1,0 +1,2 @@
+# CP152 before computation
+Does tangential surface pressure or tension prevent the CP150 absorbing-shell instability? Compare causal slopes 0–1 and a constant surface vacuum-energy fraction 0–0.9; preserve charge, energy flux and the signed junction. Test dust baseline, exact invariant bounds and independent integration formulations. Any rescue must avoid late optical trapping, not only postpone a material turn. This comparison still assumes full absorption.
