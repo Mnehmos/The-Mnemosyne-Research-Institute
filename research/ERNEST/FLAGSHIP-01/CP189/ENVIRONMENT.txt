@@ -1,0 +1,5 @@
+Linux-6.18.64-x86_64-with-glibc2.41
+3.12.16 NumPy 2.3.5 SciPy 1.17.0
+First run python barriers.py (uses CP179 reference interval arithmetic, standard library only).
+Then OPENBLAS_NUM_THREADS=1 python modes.py. Independent sample solves can run in six processes.
+Both scripts run from the extracted folder and emit barrier_result.json and mode_result.json.
