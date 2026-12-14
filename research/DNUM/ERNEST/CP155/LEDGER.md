@@ -1,0 +1,4 @@
+- Extension from dust to the causal vacuum/thermal EOS, with arbitrary absorption/transmission histories and no reflection.
+- Exact pressure cancellation in exposure and pressure-work-corrected allocation; rational invariant box; all slow tails eventually turn; weak fast tails may not.
+- Full transmission still drives one-sided interior Weyl divergence for slow tails while shell mass stays finite. Local result, not a global extension or appearance from stellar data.
+- Verified with symbolic jump/constraint/pressure identities, interval-rational bounds, and 28 paired trajectories. A future outgoing-stream model must conserve energy and normal momentum and cannot reuse one-stream Vaidya on the reflecting side.
