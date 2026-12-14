@@ -1,0 +1,5 @@
+- CP147-A, analytical: causal radial EOS derivative and strict near-limit surface DEC are compatible with local spherical stability. Fixed charge and same positive cosmological constant, regular uncharged de Sitter cap and tuned distributional shell. No claim about nonspherical stability.
+- CP147-B, analytical: nonzero motion requires additional exterior mass; proper frequency squared vanishes linearly with areal separation parameter. The outward separatrix mass excess scales cubically, with coefficient 1/48. The positive signed junction branch includes both stationary points for small positive separation.
+- CP147-C, numerical corroboration: 21 near-limit Decimal calculations, not a continuum or matter-formation simulation.
+- Rejected hypothesis: a nonvanishing near-limit outward mass window.
+- Open: matching the finite-boundary renormalized stress and determining whether it destabilizes the well in a controlled regime; formation from regular untrapped stellar data and sustained optical reversal remain unshown.
