@@ -1,0 +1,458 @@
+[
+  {
+    "rate_over_kappa": 0.6,
+    "p": 0,
+    "k": 0,
+    "fraction": 0,
+    "dose": 1e-05,
+    "kappa": 3.750229169560197,
+    "log_mu_end": 40.35184242800943,
+    "log_flux_end": 225.83862717407598,
+    "mass_log_slope": 0.7500458339211177,
+    "flux_log_slope": 3.7502291695783514,
+    "events": [
+      [
+        4.647956655389319
+      ],
+      [
+        4.647956659259382
+      ],
+      [
+        4.647956663129435
+      ]
+    ],
+    "constraint_resid": 5.966628439154492e-11,
+    "log_mu_end_minus_v40": 15.000916678422353,
+    "alternate_events": [
+      [
+        4.647956655454688
+      ],
+      [
+        4.6479566593247466
+      ],
+      [
+        4.6479566631948055
+      ]
+    ]
+  },
+  {
+    "rate_over_kappa": 1,
+    "p": 0,
+    "k": 0,
+    "fraction": 0,
+    "dose": 1e-05,
+    "kappa": 3.750229169560197,
+    "log_mu_end": -1.287385242314169,
+    "log_flux_end": 219.62248992506974,
+    "mass_log_slope": 0.0015444790957658938,
+    "flux_log_slope": 3.747140211403078,
+    "events": [
+      [],
+      [],
+      []
+    ],
+    "constraint_resid": 5.543727033419793e-11,
+    "log_mu_end_minus_v40": 0.030889581915317876,
+    "alternate_events": [
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "rate_over_kappa": 1,
+    "p": 1,
+    "k": 0,
+    "fraction": 0,
+    "dose": 1e-05,
+    "kappa": 3.750229169560197,
+    "log_mu_end": -1.3773416530868976,
+    "log_flux_end": 215.89358293175627,
+    "mass_log_slope": 4.3630198216249025e-05,
+    "flux_log_slope": 3.730276819324253,
+    "events": [
+      [],
+      [],
+      []
+    ],
+    "constraint_resid": 5.6452501812184926e-11,
+    "log_mu_end_minus_v40": 0.0008726039643249806,
+    "alternate_events": [
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "rate_over_kappa": 1,
+    "p": 2,
+    "k": 0,
+    "fraction": 0,
+    "dose": 1e-05,
+    "kappa": 3.750229169560197,
+    "log_mu_end": -1.383833622085884,
+    "log_flux_end": 211.9704916802482,
+    "mass_log_slope": 1.0586755685437765e-06,
+    "flux_log_slope": 3.7104968724960985,
+    "events": [
+      [],
+      [],
+      []
+    ],
+    "constraint_resid": 5.706348321112258e-11,
+    "log_mu_end_minus_v40": 2.117351137087553e-05,
+    "alternate_events": [
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "rate_over_kappa": 1.5,
+    "p": 0,
+    "k": 0,
+    "fraction": 0,
+    "dose": 1e-05,
+    "kappa": 3.750229169560197,
+    "log_mu_end": -1.3849860988875766,
+    "log_flux_end": 107.71632270161348,
+    "mass_log_slope": 0.0,
+    "flux_log_slope": 1.8751145848140354,
+    "events": [
+      [],
+      [],
+      []
+    ],
+    "constraint_resid": 5.733016137017023e-11,
+    "log_mu_end_minus_v40": 0.0,
+    "alternate_events": [
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "rate_over_kappa": 2,
+    "p": -1,
+    "k": 0,
+    "fraction": 0,
+    "dose": 1e-05,
+    "kappa": 3.750229169560197,
+    "log_mu_end": -1.3853572220338284,
+    "log_flux_end": -0.5163968523748395,
+    "mass_log_slope": 0.0,
+    "flux_log_slope": 0.019865089907389687,
+    "events": [
+      [],
+      [],
+      []
+    ],
+    "constraint_resid": 5.7639788910790815e-11,
+    "log_mu_end_minus_v40": 0.0,
+    "alternate_events": [
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "rate_over_kappa": 2,
+    "p": 0,
+    "k": 0,
+    "fraction": 0,
+    "dose": 1e-05,
+    "kappa": 3.750229169560197,
+    "log_mu_end": -1.3854713718965816,
+    "log_flux_end": -4.501879194814535,
+    "mass_log_slope": 0.0,
+    "flux_log_slope": 3.394120540178847e-11,
+    "events": [
+      [],
+      [],
+      []
+    ],
+    "constraint_resid": 5.7854110255750255e-11,
+    "log_mu_end_minus_v40": 0.0,
+    "alternate_events": [
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "rate_over_kappa": 2,
+    "p": 1,
+    "k": 0,
+    "fraction": 0,
+    "dose": 1e-05,
+    "kappa": 3.750229169560197,
+    "log_mu_end": -1.3855535624525535,
+    "log_flux_end": -8.499070300911058,
+    "mass_log_slope": 0.0,
+    "flux_log_slope": -0.01986508983950728,
+    "events": [
+      [],
+      [],
+      []
+    ],
+    "constraint_resid": 5.8061351760523364e-11,
+    "log_mu_end_minus_v40": 0.0,
+    "alternate_events": [
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "rate_over_kappa": 2.5,
+    "p": 0,
+    "k": 0,
+    "fraction": 0,
+    "dose": 1e-05,
+    "kappa": 3.750229169560197,
+    "log_mu_end": -1.385633068218265,
+    "log_flux_end": -116.78527497120717,
+    "mass_log_slope": 0.0,
+    "flux_log_slope": -1.8751145847461572,
+    "events": [
+      [],
+      [],
+      []
+    ],
+    "constraint_resid": 5.827792190341886e-11,
+    "log_mu_end_minus_v40": 0.0,
+    "alternate_events": [
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "rate_over_kappa": 0.6,
+    "p": 0,
+    "k": 1,
+    "fraction": 0.9,
+    "dose": 1e-05,
+    "kappa": 3.750229169560197,
+    "log_mu_end": 40.317176508950226,
+    "log_flux_end": 225.76929533594247,
+    "mass_log_slope": 0.7500458339155524,
+    "flux_log_slope": 3.7502291695672154,
+    "events": [
+      [
+        4.656557933122344
+      ],
+      [
+        4.656557937371729
+      ],
+      [
+        4.656557941621113
+      ]
+    ],
+    "constraint_resid": 7.127070461576679e-11,
+    "log_mu_end_minus_v40": 15.000916678311047,
+    "alternate_events": [
+      [
+        4.656557933238574
+      ],
+      [
+        4.656557937487958
+      ],
+      [
+        4.656557941737341
+      ]
+    ]
+  },
+  {
+    "rate_over_kappa": 1,
+    "p": 0,
+    "k": 1,
+    "fraction": 0.9,
+    "dose": 1e-05,
+    "kappa": 3.750229169560197,
+    "log_mu_end": -1.2591939953208875,
+    "log_flux_end": 219.42744436981778,
+    "mass_log_slope": 0.001356976257029885,
+    "flux_log_slope": 3.7475152170597084,
+    "events": [
+      [],
+      [],
+      []
+    ],
+    "constraint_resid": 7.101882970594886e-11,
+    "log_mu_end_minus_v40": 0.027139525140597698,
+    "alternate_events": [
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "rate_over_kappa": 1,
+    "p": 1,
+    "k": 1,
+    "fraction": 0.9,
+    "dose": 1e-05,
+    "kappa": 3.750229169560197,
+    "log_mu_end": -1.3376410283595659,
+    "log_flux_end": 215.67551887742917,
+    "mass_log_slope": 3.759594605057259e-05,
+    "flux_log_slope": 3.7302888878082157,
+    "events": [
+      [],
+      [],
+      []
+    ],
+    "constraint_resid": 7.0822119002667e-11,
+    "log_mu_end_minus_v40": 0.0007519189210114519,
+    "alternate_events": [
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "rate_over_kappa": 1,
+    "p": 2,
+    "k": 1,
+    "fraction": 0.9,
+    "dose": 1e-05,
+    "kappa": 3.750229169560197,
+    "log_mu_end": -1.3432306907064542,
+    "log_flux_end": 211.75062323856025,
+    "mass_log_slope": 9.107184645529287e-07,
+    "flux_log_slope": 3.7104971683899364,
+    "events": [
+      [],
+      [],
+      []
+    ],
+    "constraint_resid": 7.055731693350609e-11,
+    "log_mu_end_minus_v40": 1.8214369291058574e-05,
+    "alternate_events": [
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "rate_over_kappa": 1.5,
+    "p": 0,
+    "k": 1,
+    "fraction": 0.9,
+    "dose": 1e-05,
+    "kappa": 3.750229169560197,
+    "log_mu_end": -1.3442219187311186,
+    "log_flux_end": 107.49613183710142,
+    "mass_log_slope": 0.0,
+    "flux_log_slope": 1.8751145847936683,
+    "events": [
+      [],
+      [],
+      []
+    ],
+    "constraint_resid": 7.050737077518576e-11,
+    "log_mu_end_minus_v40": 0.0,
+    "alternate_events": [
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "rate_over_kappa": 2,
+    "p": -1,
+    "k": 1,
+    "fraction": 0.9,
+    "dose": 1e-05,
+    "kappa": 3.750229169560197,
+    "log_mu_end": -1.3445409780172815,
+    "log_flux_end": -0.7366916152786871,
+    "mass_log_slope": 0.0,
+    "flux_log_slope": 0.01986508988701985,
+    "events": [
+      [],
+      [],
+      []
+    ],
+    "constraint_resid": 7.009327840368229e-11,
+    "log_mu_end_minus_v40": 0.0,
+    "alternate_events": [
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "rate_over_kappa": 2,
+    "p": 0,
+    "k": 1,
+    "fraction": 0.9,
+    "dose": 1e-05,
+    "kappa": 3.750229169560197,
+    "log_mu_end": -1.3446390805224904,
+    "log_flux_end": -4.722205903262761,
+    "mass_log_slope": 0.0,
+    "flux_log_slope": 1.3571366253017914e-11,
+    "events": [
+      [],
+      [],
+      []
+    ],
+    "constraint_resid": 6.985542005955026e-11,
+    "log_mu_end_minus_v40": 0.0,
+    "alternate_events": [
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "rate_over_kappa": 2,
+    "p": 1,
+    "k": 1,
+    "fraction": 0.9,
+    "dose": 1e-05,
+    "kappa": 3.750229169560197,
+    "log_mu_end": -1.3447097059526052,
+    "log_flux_end": -8.719420006750966,
+    "mass_log_slope": 0.0,
+    "flux_log_slope": -0.019865089859877116,
+    "events": [
+      [],
+      [],
+      []
+    ],
+    "constraint_resid": 6.97739782618001e-11,
+    "log_mu_end_minus_v40": 0.0,
+    "alternate_events": [
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "rate_over_kappa": 2.5,
+    "p": 0,
+    "k": 1,
+    "fraction": 0.9,
+    "dose": 1e-05,
+    "kappa": 3.750229169560197,
+    "log_mu_end": -1.3447780189338672,
+    "log_flux_end": -117.0056469225367,
+    "mass_log_slope": 0.0,
+    "flux_log_slope": -1.8751145847665271,
+    "events": [
+      [],
+      [],
+      []
+    ],
+    "constraint_resid": 6.961705517616323e-11,
+    "log_mu_end_minus_v40": 0.0,
+    "alternate_events": [
+      [],
+      [],
+      []
+    ]
+  }
+]
