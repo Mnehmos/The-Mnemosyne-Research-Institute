@@ -1,0 +1,192 @@
+{
+  "mean_per_beam": 0.2,
+  "x_max": 1.1655611852070444,
+  "sharp_asymptotic_slope": 0.7246113537767086,
+  "phase_comparison": [
+    {
+      "theta": 0.3,
+      "product_coherent": {
+        "P": 0.00344790815143053,
+        "coherence": 0.05861555549549975,
+        "gamma": 0.2000000000000001,
+        "product": 0.04000000000000003,
+        "total_occupation": 0.4000000000000001,
+        "norm": 1.0000000000000002,
+        "energy_residual": 6.418476861114186e-17
+      },
+      "two_mode_squeezed": {
+        "P": 0.022561483817725842,
+        "coherence": 0.13824207695758434,
+        "gamma": 0.48989794855663577,
+        "product": 0.28,
+        "total_occupation": 0.4000000000000001,
+        "norm": 1.0,
+        "energy_residual": 2.0816681711721685e-17
+      },
+      "phase_twirled_P": 0.022561483817725842,
+      "phase_twirled_coherence": 0.0
+    },
+    {
+      "theta": 0.1,
+      "product_coherent": {
+        "P": 0.00039808477262165805,
+        "coherence": 0.019948081733346796,
+        "gamma": 0.2000000000000001,
+        "product": 0.04000000000000003,
+        "total_occupation": 0.4000000000000001,
+        "norm": 1.0000000000000002,
+        "energy_residual": -6.342582709040201e-17
+      },
+      "two_mode_squeezed": {
+        "P": 0.002764230823847292,
+        "coherence": 0.04863779898205158,
+        "gamma": 0.48989794855663577,
+        "product": 0.28,
+        "total_occupation": 0.4000000000000001,
+        "norm": 1.0,
+        "energy_residual": -3.469446951953614e-17
+      },
+      "phase_twirled_P": 0.002764230823847292,
+      "phase_twirled_coherence": 0.0
+    },
+    {
+      "theta": 0.03,
+      "product_coherent": {
+        "P": 3.5984451485137524e-05,
+        "coherence": 0.005998596198965754,
+        "gamma": 0.2000000000000001,
+        "product": 0.04000000000000003,
+        "total_occupation": 0.4000000000000001,
+        "norm": 1.0000000000000002,
+        "energy_residual": -4.30970363562988e-17
+      },
+      "two_mode_squeezed": {
+        "P": 0.00025170699945851034,
+        "coherence": 0.014687336480319195,
+        "gamma": 0.48989794855663577,
+        "product": 0.28,
+        "total_occupation": 0.4000000000000001,
+        "norm": 1.0,
+        "energy_residual": -6.342582709040201e-17
+      },
+      "phase_twirled_P": 0.00025170699945851034,
+      "phase_twirled_coherence": 0.0
+    },
+    {
+      "theta": 0.01,
+      "product_coherent": {
+        "P": 3.999808004781424e-06,
+        "coherence": 0.001999948000818918,
+        "gamma": 0.2000000000000001,
+        "product": 0.04000000000000003,
+        "total_occupation": 0.4000000000000001,
+        "norm": 1.0000000000000002,
+        "energy_residual": -5.395599874009893e-18
+      },
+      "two_mode_squeezed": {
+        "P": 2.799637911630308e-05,
+        "coherence": 0.004898623533514357,
+        "gamma": 0.48989794855663577,
+        "product": 0.28,
+        "total_occupation": 0.4000000000000001,
+        "norm": 1.0,
+        "energy_residual": -1.3627066055427184e-17
+      },
+      "phase_twirled_P": 2.799637911630308e-05,
+      "phase_twirled_coherence": 0.0
+    },
+    {
+      "theta": 0.001,
+      "product_coherent": {
+        "P": 3.999998080000481e-08,
+        "coherence": 0.00019999994800000827,
+        "gamma": 0.2000000000000001,
+        "product": 0.04000000000000003,
+        "total_occupation": 0.4000000000000001,
+        "norm": 1.0000000000000002,
+        "energy_residual": -3.2359305563074443e-19
+      },
+      "two_mode_squeezed": {
+        "P": 2.799996378671164e-07,
+        "coherence": 0.0004898975925645311,
+        "gamma": 0.48989794855663577,
+        "product": 0.28,
+        "total_occupation": 0.4000000000000001,
+        "norm": 1.0,
+        "energy_residual": -5.426410697466268e-18
+      },
+      "phase_twirled_P": 2.799996378671164e-07,
+      "phase_twirled_coherence": 0.0
+    }
+  ],
+  "rare_mix": [
+    {
+      "theta": 0.3,
+      "occupation": 4,
+      "weight": 0.05,
+      "P": 0.04343484288853114,
+      "fraction_of_bound": 0.9990376832616704,
+      "coherence": 0.0
+    },
+    {
+      "theta": 0.1,
+      "occupation": 12,
+      "weight": 0.016666666666666666,
+      "P": 0.014478280962843714,
+      "fraction_of_bound": 0.9990376832616705,
+      "coherence": 0.0
+    },
+    {
+      "theta": 0.03,
+      "occupation": 39,
+      "weight": 0.005128205128205128,
+      "P": 0.004347598272981801,
+      "fraction_of_bound": 0.9999839339902494,
+      "coherence": 0.0
+    },
+    {
+      "theta": 0.01,
+      "occupation": 117,
+      "weight": 0.0017094017094017094,
+      "P": 0.0014491994243272669,
+      "fraction_of_bound": 0.9999839339902493,
+      "coherence": 0.0
+    },
+    {
+      "theta": 0.003,
+      "occupation": 389,
+      "weight": 0.0005141388174807199,
+      "P": 0.0004347660780120457,
+      "fraction_of_bound": 0.9999983111544885,
+      "coherence": 0.0
+    },
+    {
+      "theta": 0.001,
+      "occupation": 1166,
+      "weight": 0.00017152658662092626,
+      "P": 0.00014492224798622738,
+      "fraction_of_bound": 0.9999998428874028,
+      "coherence": 0.0
+    },
+    {
+      "theta": 0.0003,
+      "occupation": 3885,
+      "weight": 5.1480051480051486e-05,
+      "P": 4.347668109379219e-05,
+      "fraction_of_bound": 0.9999999969452514,
+      "coherence": 0.0
+    },
+    {
+      "theta": 0.0001,
+      "occupation": 11656,
+      "weight": 1.7158544955387783e-05,
+      "P": 1.4492227057718365e-05,
+      "fraction_of_bound": 0.9999999987706646,
+      "coherence": 0.0
+    }
+  ],
+  "independent_full_matrix_errors": [
+    2.7755575615628914e-17,
+    1.3877787807814457e-17
+  ]
+}

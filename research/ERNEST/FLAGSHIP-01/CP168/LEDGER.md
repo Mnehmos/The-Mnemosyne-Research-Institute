@@ -1,0 +1,5 @@
+# CP168 claims and limitations
+- On-shell, leading EFT pair channel: for the disjoint counterpropagating CP167 input smooth packets below same-beam threshold, the pump operator is a product of the two annihilation operators, with no creation or mixed operator contributing to the two-scalar tree process. Leading reduced vacuum–pair coherence depends on its one-point function, and population on its squared norm.
+- Exact sharp source coherence-moment bound at fixed mean occupation (two-mode squeezed pump saturates); a phase twirl leaves particle-number statistics and leading or benchmark exact population unchanged but deletes the coherence.
+- Exact resonant finite-mode conservation and positivity; uniform weak pair probability under mean-only budget is linear in the conversion angle in the worst case and sharp asymptotically, while a fixed finite second-moment source has quadratic response.
+- Source null stress already depends on the same anomalous moment; do not use squeezed output as evidence that the conversion itself produces an observed negative complete tensor. No local coupled dynamics or implementation has been claimed.
