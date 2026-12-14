@@ -1,0 +1,3 @@
+- Proved with an executable interval certificate: CP178 TOV metric input brackets at both models and stronger certified ratio caps.
+- Inconclusive control: h slab taken as full hull of prior h and cell density/3 produced a non-converging overestimate; now use the exact min shell weight plus hull.
+- The model is fixed and one-sector; no continuum, antiparticle, vacuum, all-radius or collapse result.
