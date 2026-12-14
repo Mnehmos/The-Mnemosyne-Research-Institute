@@ -1,0 +1,26 @@
+[
+  {
+    "kappa": 0.01,
+    "reference_integral": 7.37623842209149e-05,
+    "scalar_null_origin": 6.121365121041222e-09,
+    "scalar_null_rel_integral_sq": 1.125067016496986
+  },
+  {
+    "kappa": 0.02,
+    "reference_integral": 0.00020862011491495553,
+    "scalar_null_origin": 4.897431278538242e-08,
+    "scalar_null_rel_integral_sq": 1.1252680552459333
+  },
+  {
+    "kappa": 0.06,
+    "reference_integral": 0.00108339058639004,
+    "scalar_null_origin": 1.3232824832742142e-06,
+    "scalar_null_rel_integral_sq": 1.127411468405173
+  },
+  {
+    "kappa": 0.1,
+    "reference_integral": 0.002328383407935592,
+    "scalar_null_origin": 6.1353248372154265e-06,
+    "scalar_null_rel_integral_sq": 1.1316928443907637
+  }
+]
