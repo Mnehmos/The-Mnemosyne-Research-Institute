@@ -1,0 +1,770 @@
+[
+  {
+    "T": 0.0,
+    "tail": "pulse",
+    "eta": 1e-05,
+    "kappa": 3.750229169560197,
+    "turn_v": [],
+    "exterior_trap_v": [],
+    "interior_trap_v": [],
+    "log_mu_end": -1.3373230091050061,
+    "log1p_inner_mass_end": 0.0,
+    "inner_constraint_resid": 1.0870219098127812e-11,
+    "outer_constraint_resid": 2.172268723406312e-11,
+    "proper_time_end": 0.026191702625278986,
+    "log_shell_frame_flux_end": null,
+    "alternate": {
+      "T": 0.0,
+      "tail": "pulse",
+      "eta": 1e-05,
+      "kappa": 3.750229169560197,
+      "turn_v": [],
+      "exterior_trap_v": [],
+      "interior_trap_v": [],
+      "log_mu_end": -1.3373230088397974,
+      "log1p_inner_mass_end": 0.0,
+      "inner_constraint_resid": 1.5972231010565637e-13,
+      "outer_constraint_resid": 3.192696758011482e-13,
+      "proper_time_end": 0.026191702624132614,
+      "log_shell_frame_flux_end": null
+    }
+  },
+  {
+    "T": 0.5,
+    "tail": "pulse",
+    "eta": 1e-05,
+    "kappa": 3.750229169560197,
+    "turn_v": [],
+    "exterior_trap_v": [],
+    "interior_trap_v": [],
+    "log_mu_end": -1.3612095087233627,
+    "log1p_inner_mass_end": 0.004017450297845057,
+    "inner_constraint_resid": 1.0825512659223005e-11,
+    "outer_constraint_resid": 2.161610885946519e-11,
+    "proper_time_end": 0.02618649476212525,
+    "log_shell_frame_flux_end": null,
+    "alternate": {
+      "T": 0.5,
+      "tail": "pulse",
+      "eta": 1e-05,
+      "kappa": 3.750229169560197,
+      "turn_v": [],
+      "exterior_trap_v": [],
+      "interior_trap_v": [],
+      "log_mu_end": -1.3612095087172658,
+      "log1p_inner_mass_end": 0.004017450298859665,
+      "inner_constraint_resid": 1.776112546089572e-12,
+      "outer_constraint_resid": 3.5139271472141814e-12,
+      "proper_time_end": 0.02618649476119057,
+      "log_shell_frame_flux_end": null
+    }
+  },
+  {
+    "T": 0.99,
+    "tail": "pulse",
+    "eta": 1e-05,
+    "kappa": 3.750229169560197,
+    "turn_v": [],
+    "exterior_trap_v": [],
+    "interior_trap_v": [],
+    "log_mu_end": -1.3857801332025161,
+    "log1p_inner_mass_end": 0.007938912463350368,
+    "inner_constraint_resid": 1.0429326551443823e-11,
+    "outer_constraint_resid": 2.080777607507689e-11,
+    "proper_time_end": 0.02618134647171393,
+    "log_shell_frame_flux_end": null,
+    "alternate": {
+      "T": 0.99,
+      "tail": "pulse",
+      "eta": 1e-05,
+      "kappa": 3.750229169560197,
+      "turn_v": [],
+      "exterior_trap_v": [],
+      "interior_trap_v": [],
+      "log_mu_end": -1.3857801332006041,
+      "log1p_inner_mass_end": 0.007938912493807966,
+      "inner_constraint_resid": 1.3519625140195507e-13,
+      "outer_constraint_resid": 2.649313144243183e-13,
+      "proper_time_end": 0.026181346470804074,
+      "log_shell_frame_flux_end": null
+    }
+  },
+  {
+    "T": 1.0,
+    "tail": "pulse",
+    "eta": 1e-05,
+    "kappa": 3.750229169560197,
+    "turn_v": [],
+    "exterior_trap_v": [],
+    "interior_trap_v": [],
+    "log_mu_end": -1.3862943611198233,
+    "log1p_inner_mass_end": 0.008018782030511458,
+    "inner_constraint_resid": 1.0413915397182092e-11,
+    "outer_constraint_resid": 2.077779094611376e-11,
+    "proper_time_end": 0.02618124092937945,
+    "log_shell_frame_flux_end": null,
+    "alternate": {
+      "T": 1.0,
+      "tail": "pulse",
+      "eta": 1e-05,
+      "kappa": 3.750229169560197,
+      "turn_v": [],
+      "exterior_trap_v": [],
+      "interior_trap_v": [],
+      "log_mu_end": -1.3862943611198906,
+      "log1p_inner_mass_end": 0.008018782000298397,
+      "inner_constraint_resid": 2.0197993313902594e-12,
+      "outer_constraint_resid": 3.9549483625952515e-12,
+      "proper_time_end": 0.02618124092847572,
+      "log_shell_frame_flux_end": null
+    }
+  },
+  {
+    "T": 0.0,
+    "tail": "power",
+    "eta": 1e-05,
+    "kappa": 3.750229169560197,
+    "turn_v": [
+      3.2251369170833635
+    ],
+    "exterior_trap_v": [
+      3.225137323619043
+    ],
+    "interior_trap_v": [],
+    "log_mu_end": 79.00800979909098,
+    "log1p_inner_mass_end": 0.0,
+    "inner_constraint_resid": 1.1177895013947214e-11,
+    "outer_constraint_resid": 2.2337450303073353e-11,
+    "proper_time_end": 0.02619057445423866,
+    "log_shell_frame_flux_end": 181.73549199786362,
+    "alternate": {
+      "T": 0.0,
+      "tail": "power",
+      "eta": 1e-05,
+      "kappa": 3.750229169560197,
+      "turn_v": [
+        3.2251369171500484
+      ],
+      "exterior_trap_v": [
+        3.2251373236857273
+      ],
+      "interior_trap_v": [],
+      "log_mu_end": 79.00800979903129,
+      "log1p_inner_mass_end": 0.0,
+      "inner_constraint_resid": 1.252778580037874e-13,
+      "outer_constraint_resid": 2.498955496742575e-13,
+      "proper_time_end": 0.026190574453138223,
+      "log_shell_frame_flux_end": 181.73549199824933
+    }
+  },
+  {
+    "T": 0.5,
+    "tail": "power",
+    "eta": 1e-05,
+    "kappa": 3.750229169560197,
+    "turn_v": [
+      3.2251244440968874
+    ],
+    "exterior_trap_v": [
+      3.2251247269189403
+    ],
+    "interior_trap_v": [
+      3.620578888370836
+    ],
+    "log_mu_end": 78.66143193361941,
+    "log1p_inner_mass_end": 157.54602407789076,
+    "inner_constraint_resid": 1.075329011919205e-11,
+    "outer_constraint_resid": 2.1480638665374863e-11,
+    "proper_time_end": 0.026185872254784165,
+    "log_shell_frame_flux_end": 182.42863062796354,
+    "alternate": {
+      "T": 0.5,
+      "tail": "power",
+      "eta": 1e-05,
+      "kappa": 3.750229169560197,
+      "turn_v": [
+        3.225124444104725
+      ],
+      "exterior_trap_v": [
+        3.2251247269267775
+      ],
+      "interior_trap_v": [
+        3.620578888389205
+      ],
+      "log_mu_end": 78.66143193341716,
+      "log1p_inner_mass_end": 157.54602407748615,
+      "inner_constraint_resid": 1.1864016226120426e-13,
+      "outer_constraint_resid": 2.3773431140350354e-13,
+      "proper_time_end": 0.026185872253928294,
+      "log_shell_frame_flux_end": 182.42863062806094
+    }
+  },
+  {
+    "T": 0.99,
+    "tail": "power",
+    "eta": 1e-05,
+    "kappa": 3.750229169560197,
+    "turn_v": [
+      3.22511221994257
+    ],
+    "exterior_trap_v": [
+      3.225112381511933
+    ],
+    "interior_trap_v": [
+      3.3946998684661844
+    ],
+    "log_mu_end": 76.70541624115681,
+    "log1p_inner_mass_end": 158.22911254310026,
+    "inner_constraint_resid": 1.0656297149770352e-11,
+    "outer_constraint_resid": 2.1278250645836994e-11,
+    "proper_time_end": 0.02618120396182693,
+    "log_shell_frame_flux_end": 186.34064525369104,
+    "alternate": {
+      "T": 0.99,
+      "tail": "power",
+      "eta": 1e-05,
+      "kappa": 3.750229169560197,
+      "turn_v": [
+        3.2251122199458524
+      ],
+      "exterior_trap_v": [
+        3.225112381515215
+      ],
+      "interior_trap_v": [
+        3.3946998684888983
+      ],
+      "log_mu_end": 76.70541624088504,
+      "log1p_inner_mass_end": 158.22911254255644,
+      "inner_constraint_resid": 1.3295853161572296e-13,
+      "outer_constraint_resid": 2.6479373435670667e-13,
+      "proper_time_end": 0.026181203961048647,
+      "log_shell_frame_flux_end": 186.34064525377394
+    }
+  },
+  {
+    "T": 1.0,
+    "tail": "power",
+    "eta": 1e-05,
+    "kappa": 3.750229169560197,
+    "turn_v": [
+      3.225111970465525
+    ],
+    "exterior_trap_v": [
+      3.225112129560206
+    ],
+    "interior_trap_v": [
+      3.3913529140024767
+    ],
+    "log_mu_end": -1.3862943611198801,
+    "log1p_inner_mass_end": 158.23916270822545,
+    "inner_constraint_resid": 1.0655276858156876e-11,
+    "outer_constraint_resid": 2.127529380967219e-11,
+    "proper_time_end": 0.026181106554202773,
+    "log_shell_frame_flux_end": 342.5240661162213,
+    "alternate": {
+      "T": 1.0,
+      "tail": "power",
+      "eta": 1e-05,
+      "kappa": 3.750229169560197,
+      "turn_v": [
+        3.2251119704672773
+      ],
+      "exterior_trap_v": [
+        3.2251121295619583
+      ],
+      "interior_trap_v": [
+        3.3913529140248415
+      ],
+      "log_mu_end": -1.3862943611198906,
+      "log1p_inner_mass_end": 158.2391627074021,
+      "inner_constraint_resid": 1.3313297582133265e-13,
+      "outer_constraint_resid": 2.641704807378534e-13,
+      "proper_time_end": 0.02618110655342558,
+      "log_shell_frame_flux_end": 342.52406611575515
+    }
+  },
+  {
+    "T": 0.0,
+    "tail": "0.6",
+    "eta": 1e-05,
+    "kappa": 3.750229169560197,
+    "turn_v": [
+      4.647956655305334
+    ],
+    "exterior_trap_v": [
+      4.647956659175394
+    ],
+    "interior_trap_v": [],
+    "log_mu_end": 31.351292420257614,
+    "log1p_inner_mass_end": 0.0,
+    "inner_constraint_resid": 1.652495556884959e-11,
+    "outer_constraint_resid": 3.302397183567018e-11,
+    "proper_time_end": 0.0261909950435053,
+    "log_shell_frame_flux_end": 180.8358771377001,
+    "alternate": {
+      "T": 0.0,
+      "tail": "0.6",
+      "eta": 1e-05,
+      "kappa": 3.750229169560197,
+      "turn_v": [
+        4.647956655461386
+      ],
+      "exterior_trap_v": [
+        4.647956659331445
+      ],
+      "interior_trap_v": [],
+      "log_mu_end": 31.35129242036906,
+      "log1p_inner_mass_end": 0.0,
+      "inner_constraint_resid": 5.613337237836953e-13,
+      "outer_constraint_resid": 1.1223569996581954e-12,
+      "proper_time_end": 0.02619099504198419,
+      "log_shell_frame_flux_end": 180.83587713792934
+    }
+  },
+  {
+    "T": 0.5,
+    "tail": "0.6",
+    "eta": 1e-05,
+    "kappa": 3.750229169560197,
+    "turn_v": [
+      4.647930113522937
+    ],
+    "exterior_trap_v": [
+      4.6479301162154405
+    ],
+    "interior_trap_v": [
+      5.440381074122368
+    ],
+    "log_mu_end": 31.00471453162571,
+    "log1p_inner_mass_end": 62.23258928100041,
+    "inner_constraint_resid": 1.2303792413817059e-11,
+    "outer_constraint_resid": 2.4557829511259732e-11,
+    "proper_time_end": 0.02618603828148157,
+    "log_shell_frame_flux_end": 181.52901572156316,
+    "alternate": {
+      "T": 0.5,
+      "tail": "0.6",
+      "eta": 1e-05,
+      "kappa": 3.750229169560197,
+      "turn_v": [
+        4.647930113518416
+      ],
+      "exterior_trap_v": [
+        4.647930116210917
+      ],
+      "interior_trap_v": [
+        5.440381074095367
+      ],
+      "log_mu_end": 31.004714531687505,
+      "log1p_inner_mass_end": 62.23258928112425,
+      "inner_constraint_resid": 4.548530660873307e-13,
+      "outer_constraint_resid": 5.180957825647723e-13,
+      "proper_time_end": 0.026186038280209732,
+      "log_shell_frame_flux_end": 181.52901572169054
+    }
+  },
+  {
+    "T": 0.99,
+    "tail": "0.6",
+    "eta": 1e-05,
+    "kappa": 3.750229169560197,
+    "turn_v": [
+      4.6479041010956355
+    ],
+    "exterior_trap_v": [
+      4.647904102633882
+    ],
+    "interior_trap_v": [
+      4.985222560816148
+    ],
+    "log_mu_end": 29.04869881644619,
+    "log1p_inner_mass_end": 62.91567770077626,
+    "inner_constraint_resid": 1.0772151536124055e-11,
+    "outer_constraint_resid": 2.1505905563323768e-11,
+    "proper_time_end": 0.026181174236294576,
+    "log_shell_frame_flux_end": 185.4410303020636,
+    "alternate": {
+      "T": 0.99,
+      "tail": "0.6",
+      "eta": 1e-05,
+      "kappa": 3.750229169560197,
+      "turn_v": [
+        4.647904101078903
+      ],
+      "exterior_trap_v": [
+        4.647904102617151
+      ],
+      "interior_trap_v": [
+        4.985222560826335
+      ],
+      "log_mu_end": 29.048698816525302,
+      "log1p_inner_mass_end": 62.91567770093461,
+      "inner_constraint_resid": 1.5030646944372524e-13,
+      "outer_constraint_resid": 2.9895853045740217e-13,
+      "proper_time_end": 0.026181174235132033,
+      "log_shell_frame_flux_end": 185.44103030222664
+    }
+  },
+  {
+    "T": 1.0,
+    "tail": "0.6",
+    "eta": 1e-05,
+    "kappa": 3.750229169560197,
+    "turn_v": [
+      4.6479035702225575
+    ],
+    "exterior_trap_v": [
+      4.647903571737246
+    ],
+    "interior_trap_v": [
+      4.978527063000913
+    ],
+    "log_mu_end": -1.386294361119937,
+    "log1p_inner_mass_end": 62.925727864693435,
+    "inner_constraint_resid": 1.0772255893086843e-11,
+    "outer_constraint_resid": 2.150520842132686e-11,
+    "proper_time_end": 0.0261810749008103,
+    "log_shell_frame_flux_end": 246.31101631332353,
+    "alternate": {
+      "T": 1.0,
+      "tail": "0.6",
+      "eta": 1e-05,
+      "kappa": 3.750229169560197,
+      "turn_v": [
+        4.647903570201302
+      ],
+      "exterior_trap_v": [
+        4.647903571715991
+      ],
+      "interior_trap_v": [
+        4.978527062991706
+      ],
+      "log_mu_end": -1.3862943611198906,
+      "log1p_inner_mass_end": 62.92572786475759,
+      "inner_constraint_resid": 2.906771780285547e-13,
+      "outer_constraint_resid": 3.028688411177427e-13,
+      "proper_time_end": 0.02618107489964936,
+      "log_shell_frame_flux_end": 246.31101631345325
+    }
+  },
+  {
+    "T": 0.0,
+    "tail": "1.5",
+    "eta": 1e-05,
+    "kappa": 3.750229169560197,
+    "turn_v": [],
+    "exterior_trap_v": [],
+    "interior_trap_v": [],
+    "log_mu_end": -1.384986098887751,
+    "log1p_inner_mass_end": 0.0,
+    "inner_constraint_resid": 1.6610122281656376e-11,
+    "outer_constraint_resid": 3.3193851482857684e-11,
+    "proper_time_end": 0.026190437182900372,
+    "log_shell_frame_flux_end": 85.21494768111347,
+    "alternate": {
+      "T": 0.0,
+      "tail": "1.5",
+      "eta": 1e-05,
+      "kappa": 3.750229169560197,
+      "turn_v": [],
+      "exterior_trap_v": [],
+      "interior_trap_v": [],
+      "log_mu_end": -1.3849860988878295,
+      "log1p_inner_mass_end": 0.0,
+      "inner_constraint_resid": 1.904501325570821e-12,
+      "outer_constraint_resid": 3.806056667251919e-12,
+      "proper_time_end": 0.026190437181365933,
+      "log_shell_frame_flux_end": 85.21494768015168
+    }
+  },
+  {
+    "T": 0.5,
+    "tail": "1.5",
+    "eta": 1e-05,
+    "kappa": 3.750229169560197,
+    "turn_v": [],
+    "exterior_trap_v": [],
+    "interior_trap_v": [],
+    "log_mu_end": -1.3856398051943302,
+    "log1p_inner_mass_end": 0.00010815223834326944,
+    "inner_constraint_resid": 1.6629010837352778e-11,
+    "outer_constraint_resid": 3.3222156904828826e-11,
+    "proper_time_end": 0.02618569652243202,
+    "log_shell_frame_flux_end": 85.21623757413022,
+    "alternate": {
+      "T": 0.5,
+      "tail": "1.5",
+      "eta": 1e-05,
+      "kappa": 3.750229169560197,
+      "turn_v": [],
+      "exterior_trap_v": [],
+      "interior_trap_v": [],
+      "log_mu_end": -1.3856398051944394,
+      "log1p_inner_mass_end": 0.00010815223833866252,
+      "inner_constraint_resid": 1.9039053953436665e-12,
+      "outer_constraint_resid": 3.804234887835887e-12,
+      "proper_time_end": 0.026185696520897597,
+      "log_shell_frame_flux_end": 85.21623757317246
+    }
+  },
+  {
+    "T": 0.99,
+    "tail": "1.5",
+    "eta": 1e-05,
+    "kappa": 3.750229169560197,
+    "turn_v": [],
+    "exterior_trap_v": [],
+    "interior_trap_v": [],
+    "log_mu_end": -1.3862812616606988,
+    "log1p_inner_mass_end": 0.00021412913158301024,
+    "inner_constraint_resid": 1.665154558433032e-11,
+    "outer_constraint_resid": 3.32591186511552e-11,
+    "proper_time_end": 0.026181049246179307,
+    "log_shell_frame_flux_end": 85.21750331777787,
+    "alternate": {
+      "T": 0.99,
+      "tail": "1.5",
+      "eta": 1e-05,
+      "kappa": 3.750229169560197,
+      "turn_v": [],
+      "exterior_trap_v": [],
+      "interior_trap_v": [],
+      "log_mu_end": -1.386281261660774,
+      "log1p_inner_mass_end": 0.0002141291315738899,
+      "inner_constraint_resid": 1.9039649964942595e-12,
+      "outer_constraint_resid": 3.8028811298896996e-12,
+      "proper_time_end": 0.026181049244644764,
+      "log_shell_frame_flux_end": 85.21750331682063
+    }
+  },
+  {
+    "T": 1.0,
+    "tail": "1.5",
+    "eta": 1e-05,
+    "kappa": 3.750229169560197,
+    "turn_v": [],
+    "exterior_trap_v": [],
+    "interior_trap_v": [],
+    "log_mu_end": -1.3862943611197949,
+    "log1p_inner_mass_end": 0.0002162917985601589,
+    "inner_constraint_resid": 1.6651577934511767e-11,
+    "outer_constraint_resid": 3.3259663672811045e-11,
+    "proper_time_end": 0.026180954389067056,
+    "log_shell_frame_flux_end": 85.21752916630169,
+    "alternate": {
+      "T": 1.0,
+      "tail": "1.5",
+      "eta": 1e-05,
+      "kappa": 3.750229169560197,
+      "turn_v": [],
+      "exterior_trap_v": [],
+      "interior_trap_v": [],
+      "log_mu_end": -1.3862943611198906,
+      "log1p_inner_mass_end": 0.00021629179855094688,
+      "inner_constraint_resid": 1.903975297198551e-12,
+      "outer_constraint_resid": 3.803173039386016e-12,
+      "proper_time_end": 0.02618095438753247,
+      "log_shell_frame_flux_end": 85.21752916534467
+    }
+  },
+  {
+    "T": 0.0,
+    "tail": "2.5",
+    "eta": 1e-05,
+    "kappa": 3.750229169560197,
+    "turn_v": [],
+    "exterior_trap_v": [],
+    "interior_trap_v": [],
+    "log_mu_end": -1.3856330682183255,
+    "log1p_inner_mass_end": 0.0,
+    "inner_constraint_resid": 1.6568788920218097e-11,
+    "outer_constraint_resid": 3.3110419496494656e-11,
+    "proper_time_end": 0.02619014367814326,
+    "log_shell_frame_flux_end": -94.28389995698757,
+    "alternate": {
+      "T": 0.0,
+      "tail": "2.5",
+      "eta": 1e-05,
+      "kappa": 3.750229169560197,
+      "turn_v": [],
+      "exterior_trap_v": [],
+      "interior_trap_v": [],
+      "log_mu_end": -1.385633068218401,
+      "log1p_inner_mass_end": 0.0,
+      "inner_constraint_resid": 1.9046679922550157e-12,
+      "outer_constraint_resid": 3.806298828436667e-12,
+      "proper_time_end": 0.026190143676608785,
+      "log_shell_frame_flux_end": -94.28389995794606
+    }
+  },
+  {
+    "T": 0.5,
+    "tail": "2.5",
+    "eta": 1e-05,
+    "kappa": 3.750229169560197,
+    "turn_v": [],
+    "exterior_trap_v": [],
+    "interior_trap_v": [],
+    "log_mu_end": -1.3859636061483513,
+    "log1p_inner_mass_end": 5.747364560808961e-05,
+    "inner_constraint_resid": 1.656639348154578e-11,
+    "outer_constraint_resid": 3.310201855596115e-11,
+    "proper_time_end": 0.02618551820860848,
+    "log_shell_frame_flux_end": -94.28325657045627,
+    "alternate": {
+      "T": 0.5,
+      "tail": "2.5",
+      "eta": 1e-05,
+      "kappa": 3.750229169560197,
+      "turn_v": [],
+      "exterior_trap_v": [],
+      "interior_trap_v": [],
+      "log_mu_end": -1.3859636061484095,
+      "log1p_inner_mass_end": 5.7473645603823e-05,
+      "inner_constraint_resid": 1.906553277837247e-12,
+      "outer_constraint_resid": 3.8100691146192004e-12,
+      "proper_time_end": 0.02618551820707386,
+      "log_shell_frame_flux_end": -94.28325657141943
+    }
+  },
+  {
+    "T": 0.99,
+    "tail": "2.5",
+    "eta": 1e-05,
+    "kappa": 3.750229169560197,
+    "turn_v": [],
+    "exterior_trap_v": [],
+    "interior_trap_v": [],
+    "log_mu_end": -1.3862877438915717,
+    "log1p_inner_mass_end": 0.00011379435550728339,
+    "inner_constraint_resid": 1.6573507973045796e-11,
+    "outer_constraint_resid": 3.311057266038031e-11,
+    "proper_time_end": 0.02618098414339781,
+    "log_shell_frame_flux_end": -94.28262563061702,
+    "alternate": {
+      "T": 0.99,
+      "tail": "2.5",
+      "eta": 1e-05,
+      "kappa": 3.750229169560197,
+      "turn_v": [],
+      "exterior_trap_v": [],
+      "interior_trap_v": [],
+      "log_mu_end": -1.3862877438916053,
+      "log1p_inner_mass_end": 0.00011379435549883385,
+      "inner_constraint_resid": 1.907099899922444e-12,
+      "outer_constraint_resid": 3.8099170847688826e-12,
+      "proper_time_end": 0.02618098414186311,
+      "log_shell_frame_flux_end": -94.28262563158012
+    }
+  },
+  {
+    "T": 1.0,
+    "tail": "2.5",
+    "eta": 1e-05,
+    "kappa": 3.750229169560197,
+    "turn_v": [],
+    "exterior_trap_v": [],
+    "interior_trap_v": [],
+    "log_mu_end": -1.3862943611198517,
+    "log1p_inner_mass_end": 0.00011494372206138959,
+    "inner_constraint_resid": 1.6572888794827957e-11,
+    "outer_constraint_resid": 3.310999478739864e-11,
+    "proper_time_end": 0.026180891600058775,
+    "log_shell_frame_flux_end": -94.28261274995003,
+    "alternate": {
+      "T": 1.0,
+      "tail": "2.5",
+      "eta": 1e-05,
+      "kappa": 3.750229169560197,
+      "turn_v": [],
+      "exterior_trap_v": [],
+      "interior_trap_v": [],
+      "log_mu_end": -1.3862943611198906,
+      "log1p_inner_mass_end": 0.00011494372205285475,
+      "inner_constraint_resid": 1.9067163854785924e-12,
+      "outer_constraint_resid": 3.8101951394989176e-12,
+      "proper_time_end": 0.02618089159852402,
+      "log_shell_frame_flux_end": -94.28261275091324
+    }
+  },
+  {
+    "T": "opens",
+    "tail": "power",
+    "eta": 1e-05,
+    "kappa": 3.750229169560197,
+    "turn_v": [
+      3.2251168047611514
+    ],
+    "exterior_trap_v": [
+      3.225116963885653
+    ],
+    "interior_trap_v": [
+      3.3913849567429732
+    ],
+    "log_mu_end": -1.386180940517363,
+    "log1p_inner_mass_end": 158.23916600348326,
+    "inner_constraint_resid": 1.0654358495278328e-11,
+    "outer_constraint_resid": 2.1274812423907608e-11,
+    "proper_time_end": 0.02618281760417308,
+    "log_shell_frame_flux_end": 342.52384586553376,
+    "alternate": {
+      "T": "opens",
+      "tail": "power",
+      "eta": 1e-05,
+      "kappa": 3.750229169560197,
+      "turn_v": [
+        3.2251168047628678
+      ],
+      "exterior_trap_v": [
+        3.2251169638873693
+      ],
+      "interior_trap_v": [
+        3.391384956765471
+      ],
+      "log_mu_end": -1.3861809405173744,
+      "log1p_inner_mass_end": 158.2391660026636,
+      "inner_constraint_resid": 1.3334969184703635e-13,
+      "outer_constraint_resid": 2.6437736006489077e-13,
+      "proper_time_end": 0.02618281760339591,
+      "log_shell_frame_flux_end": 342.5238458650732
+    }
+  },
+  {
+    "T": "closes",
+    "tail": "power",
+    "eta": 1e-05,
+    "kappa": 3.750229169560197,
+    "turn_v": [
+      3.2251320831638437
+    ],
+    "exterior_trap_v": [
+      3.2251324896750924
+    ],
+    "interior_trap_v": [],
+    "log_mu_end": 79.00800815146698,
+    "log1p_inner_mass_end": 1.986878563327587e-05,
+    "inner_constraint_resid": 1.1195284873233193e-11,
+    "outer_constraint_resid": 2.2371212304514443e-11,
+    "proper_time_end": 0.026188864224229943,
+    "log_shell_frame_flux_end": 181.7354887026157,
+    "alternate": {
+      "T": "closes",
+      "tail": "power",
+      "eta": 1e-05,
+      "kappa": 3.750229169560197,
+      "turn_v": [
+        3.225132083230537
+      ],
+      "exterior_trap_v": [
+        3.225132489741785
+      ],
+      "interior_trap_v": [],
+      "log_mu_end": 79.00800815140678,
+      "log1p_inner_mass_end": 1.9868785631421728e-05,
+      "inner_constraint_resid": 1.2489517774704964e-13,
+      "outer_constraint_resid": 2.4973153699061473e-13,
+      "proper_time_end": 0.02618886422312959,
+      "log_shell_frame_flux_end": 181.7354887030003
+    }
+  }
+]
