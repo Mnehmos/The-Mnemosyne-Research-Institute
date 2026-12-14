@@ -1,0 +1,50 @@
+{
+  "curvature": [
+    "-e*(2*Derivative(f(t), (t, 2)) + Derivative(u(t), (t, 2))) + e*Derivative(u(t), (t, 2))",
+    "-(e*(b**2*(2*Derivative(f(t), (t, 2)) + Derivative(u(t), (t, 2))) - 2*f(t)) + 1)/b**2 + (e*(b**2*Derivative(f(t), (t, 2)) - 2*f(t)) + 1)/b**2",
+    "-e*(2*Derivative(f(t), (t, 2)) + Derivative(u(t), (t, 2))) + (e*(b**2*(2*Derivative(f(t), (t, 2)) + Derivative(u(t), (t, 2))) - 2*f(t)) + 1)/b**2"
+  ],
+  "determinant": "g*(S*(-d/2 - j + 3)/q + S*(d + 2)/(4*q**2))/(2*pi) + (1 - j)**2",
+  "disk": [
+    {
+      "g": 0.01,
+      "analytic_floor": 0.9926810945629015,
+      "min_sample_abs": 0.9989644159142923,
+      "conjugate_error": 2.3852447794681098e-17,
+      "uniform_change": 0.007142074429433442,
+      "with_numerical_threshold": 0.006138174060193657
+    },
+    {
+      "g": 0.05,
+      "analytic_floor": 0.9634114031039934,
+      "min_sample_abs": 0.9948242689551027,
+      "conjugate_error": 2.522516993069252e-16,
+      "uniform_change": 0.03570459821753243,
+      "with_numerical_threshold": 0.030685907963280575
+    },
+    {
+      "g": 0.1,
+      "analytic_floor": 0.9268376319317019,
+      "min_sample_abs": 0.9896540355785498,
+      "conjugate_error": 3.265153280995946e-16,
+      "uniform_change": 0.07139476161097792,
+      "with_numerical_threshold": 0.0613594100823419
+    },
+    {
+      "g": 0.3,
+      "analytic_floor": 0.7806908044796883,
+      "min_sample_abs": 0.9690253666466576,
+      "conjugate_error": 1.140028804338345e-15,
+      "uniform_change": 0.2140110669438904,
+      "with_numerical_threshold": 0.1839293601163945
+    },
+    {
+      "g": 1.0,
+      "analytic_floor": 0.2710449495857542,
+      "min_sample_abs": 0.8975129841820738,
+      "conjugate_error": 3.7368375749796315e-15,
+      "uniform_change": 0.7113493477741296,
+      "with_numerical_threshold": 0.6113610488639517
+    }
+  ]
+}
