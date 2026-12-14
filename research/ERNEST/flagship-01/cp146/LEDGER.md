@@ -1,0 +1,4 @@
+- Exact linear result in stipulated neutral retarded vacuum: nonzero exactly null Fourier perturbations have zero radius and base curvature invariants.
+- Exact linear polynomial class after imposing the full base trace and angular equations: affine radius only. No claim of global integrability at quantum level.
+- Exact classical advanced EF families: nonzero affine directions integrable with mass scaling; exact fixed mass forces null gradient. Ingoing expansion stays negative. No stellar formation proof.
+- Numerical checks: scaling and nearby root displacement, symbolic ranks/factorization. Unknown: finite boundary matching, other renormalized couplings, nonlinear quantum evolution.

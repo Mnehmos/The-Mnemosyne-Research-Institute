@@ -1,0 +1,132 @@
+{
+  "exact": {
+    "scaled_leading_F": "-2*mu/b",
+    "curvature_increment": "4*U/b**3",
+    "null_gauge_rank": 2,
+    "null_curvature_rank": 1,
+    "normalized_optical_at_exact_null": "-g/(36*pi) + 1",
+    "affine_curvature_coefficient": "2*K*(g/(15*pi) + 2)/(-g/(36*pi) + 1)"
+  },
+  "families": [
+    {
+      "mu": -0.2,
+      "epsilon": 0.05,
+      "gUU": 0.39173392484510416,
+      "classical_scaled_norm": 0.4,
+      "theta_in": -0.09828009828009827,
+      "theta_out": 0.019249824316712738,
+      "root_disp": 0.11765295148664423,
+      "root_leading_ratio": 1.0277932003729988
+    },
+    {
+      "mu": -0.2,
+      "epsilon": 0.02,
+      "gUU": 0.39665473060637774,
+      "classical_scaled_norm": 0.4,
+      "theta_in": -0.0397219463753724,
+      "theta_out": 0.007877948969342161,
+      "root_disp": 0.0630950736078788,
+      "root_leading_ratio": 1.0152937298219635
+    },
+    {
+      "mu": -0.2,
+      "epsilon": 0.005,
+      "gUU": 0.39915874278389835,
+      "classical_scaled_norm": 0.4,
+      "theta_in": -0.009982530571499877,
+      "theta_out": 0.001992307176360861,
+      "root_disp": 0.02481323648415623,
+      "root_leading_ratio": 1.0061274430704648
+    },
+    {
+      "mu": -0.2,
+      "epsilon": 0.001,
+      "gUU": 0.3998314831480647,
+      "classical_scaled_norm": 0.4,
+      "theta_in": -0.0019993002449142797,
+      "theta_out": 0.0003996915910911827,
+      "root_disp": 0.008452073593736786,
+      "root_leading_ratio": 1.0021041324873212
+    },
+    {
+      "mu": 0,
+      "epsilon": 0.05,
+      "gUU": -0.0013864682752889306,
+      "classical_scaled_norm": 0,
+      "theta_in": -0.09828009828009827,
+      "theta_out": -6.813111917881723e-05,
+      "root_disp": 0.0,
+      "root_leading_ratio": null
+    },
+    {
+      "mu": 0,
+      "epsilon": 0.02,
+      "gUU": -0.0005647331473462403,
+      "classical_scaled_norm": 0,
+      "theta_in": -0.0397219463753724,
+      "theta_out": -1.1216149897641318e-05,
+      "root_disp": 0.0,
+      "root_leading_ratio": null
+    },
+    {
+      "mu": 0,
+      "epsilon": 0.005,
+      "gUU": -0.00014248007609674165,
+      "classical_scaled_norm": 0,
+      "theta_in": -0.009982530571499877,
+      "theta_out": -7.111558577326762e-07,
+      "root_disp": 0.0,
+      "root_leading_ratio": null
+    },
+    {
+      "mu": 0,
+      "epsilon": 0.001,
+      "gUU": -2.8565834791349045e-05,
+      "classical_scaled_norm": 0,
+      "theta_in": -0.0019993002449142797,
+      "theta_out": -2.8555840247262496e-08,
+      "root_disp": 0.0,
+      "root_leading_ratio": null
+    },
+    {
+      "mu": 0.2,
+      "epsilon": 0.05,
+      "gUU": -0.3945068613956821,
+      "classical_scaled_norm": -0.4,
+      "theta_in": -0.09828009828009827,
+      "theta_out": -0.019386086555070375,
+      "root_disp": -0.11110290849191073,
+      "root_leading_ratio": 0.9705733043391785
+    },
+    {
+      "mu": 0.2,
+      "epsilon": 0.02,
+      "gUU": -0.3977841969010702,
+      "classical_scaled_norm": -0.4,
+      "theta_in": -0.0397219463753724,
+      "theta_out": -0.007900381269137443,
+      "root_disp": -0.061164250762053896,
+      "root_leading_ratio": 0.9842239138019973
+    },
+    {
+      "mu": 0.2,
+      "epsilon": 0.005,
+      "gUU": -0.39944370293609177,
+      "classical_scaled_norm": -0.4,
+      "theta_in": -0.009982530571499877,
+      "theta_out": -0.0019937294880763255,
+      "root_disp": -0.02450913024003054,
+      "root_leading_ratio": 0.9937965390378808
+    },
+    {
+      "mu": 0.2,
+      "epsilon": 0.001,
+      "gUU": -0.39988861481764737,
+      "classical_scaled_norm": -0.4,
+      "theta_in": -0.0019993002449142797,
+      "theta_out": -0.0003997487027716772,
+      "root_disp": -0.008416504713409823,
+      "root_leading_ratio": 0.997886975411215
+    }
+  ]
+}
