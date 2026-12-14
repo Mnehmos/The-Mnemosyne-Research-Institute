@@ -1,0 +1,2 @@
+# Initialization
+Test whether positive spatial curvature removes CP161's reliance on a negative potential. Require U=0 everywhere, a canonical Einstein scalar with dominant energy condition, positive Jordan kinetic coefficient and conformal factor, C-infinity compact-stress constraints with no initially trapped round sphere, and a pre-caustic ray inside the exact domain of dependence. Rival: any transient in the protected core still ends in a singularity. Keep any ambient causal/exterior claims separate.
