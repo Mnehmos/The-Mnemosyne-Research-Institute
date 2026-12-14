@@ -1,0 +1,4 @@
+- Certified angle and radial sector assumptions unchanged from CP177-179; spectral measure construction adds unbound states.
+- All ordinary modes: Gaussian proper-time mean lower bound in spherical electron sector.
+- Width 1.25 conservative bound does not exclude cancellation in either benchmark.
+- No compact-window, null-trajectory, pair, vacuum, noncentral, or collapse claim.
