@@ -1,0 +1,4 @@
+- New: compact C^(k-1) sampling and H^2 amplitude sufficiency in the ordinary central sector.
+- Exact Bernstein-polynomial upper certificate and derivative moments, no quadrature.
+- Equal-width comparator recalculated by same technique; the former Gaussian estimate is not evidence of compact-superiority.
+- No positive assertion if conservative cap exceeds 100%; no off-center or dynamical theorem.

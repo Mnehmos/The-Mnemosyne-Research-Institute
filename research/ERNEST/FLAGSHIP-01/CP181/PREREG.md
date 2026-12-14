@@ -1,0 +1,1 @@
+Hold the CP179 stellar backgrounds and CP180 ordinary positive-energy continuum fixed. Replace Gaussian proper-time sampler by compact even f². Certify center bounds using exact arithmetic, compare equal RMS width against a Gaussian with the same proof, and preserve inconclusive widths. Outside scope: other sectors, null rays, radial extension and backreaction.
