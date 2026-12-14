@@ -1,0 +1,6 @@
+# CP187 claim and correction ledger
+- ANALYTICAL, flat ordinary-electron sector: each signed Gaussian time-averaged radial null contraction separately is unbounded below at a fixed sphere with unrestricted angular channel, one rotationally invariant electron, any fixed positive width, fixed m≥0. Exhibited deficit grows as ell^(2/3); not a global optimum or statement about a fixed energy.
+- ANALYTICAL: the limiting two-point test passes at sigma/r≥2/3, but the complete kernel admits negative packets at every positive width. Here “pair” means two point-evaluated frequencies, not an electron-positron pair.
+- ANALYTICAL INPUT: conventional uniform Airy zero and derivative estimates; exact compact rescaling near the first zero, complete stress kernel, magnetic mean and time-frequency square identity.
+- NUMERICAL CONTENT: exact spherical Bessel checks up to ell=32768, width examples .3 to 2, independent analytic Gaussian integral and quadrature changes; no numerically certified asymptotic by extrapolation.
+- OPEN: fixed energy budget, sharp scaling, simultaneous two-direction/energy-density and covariance tradeoffs, curved turning estimates, motion of null rays and nonlinear self-gravitating admissibility. Do not cross-apply to collapse or other campaigns as established.
