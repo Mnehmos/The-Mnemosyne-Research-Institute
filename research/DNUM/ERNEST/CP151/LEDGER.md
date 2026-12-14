@@ -1,0 +1,4 @@
+- CP151-A: analytic matched weak-tail limit on the post-bounce absorbing branch; invariant box and damping show logarithmic plus log-log advanced-time delay with a finite translated turn phase.
+- CP151-B: analytic small adjacent time gaps and shrinking proper-time crossover; total proper time tends to vacuum, not an unbounded shell lifetime.
+- CP151-C: two power laws and seven amplitudes, numerical shift/phase convergence and limited resolvable adjacent gaps. Sub-machine resolution values explicitly missing.
+- Do not generalize to arbitrary tail shape, collapse formation, partial transmission or Einstein–Cartan matter, and do not equate divergent shell rest energy with exterior mass growth.
