@@ -1,0 +1,2 @@
+# Initialization
+Test if CP160's reversible sphere genuinely lies in a compact perturbation of asymptotically flat, regular and initially untrapped Einstein–scalar data. Reject if the areal metric or either initial null sign fails, matter is not smooth/compact, the constraints fail, or the past light cone leaves the matched core before reversal. Distinguish an exact domain-of-dependence result from evolving the exterior or computing its event horizon. Rival: a temporary scalar-curvature optical reversal might still occur before a forced later singularity.
