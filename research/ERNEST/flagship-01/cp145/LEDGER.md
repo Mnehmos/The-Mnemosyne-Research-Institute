@@ -1,0 +1,4 @@
+- Exact for the stated model: tuned conserved Maxwell support, neutral-field linear response and non-null coupled determinant.
+- Exact low invariant no-root result for 0 <= G N_f/b^2 <= 1 in the matched quartic and zero-box-R convention, conditional on the static supported solution.
+- Numerical: independent quadrature and representative complex-circle samples. Code also verifies homogeneous curvature symbolically.
+- Not tested: exactly-null/zero invariant, alternate finite curvature matches, charged spinors, global boundaries or nonlinear collapse.
