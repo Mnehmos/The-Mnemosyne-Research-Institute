@@ -1,0 +1,364 @@
+{
+  "wronskian_max_abs_error": 1.7763568394002505e-15,
+  "ode_max_relative_error": 1.4822220520089208e-15,
+  "profiles": {
+    "0.14": {
+      "star": {
+        "compactness": 0.3323816974399451,
+        "rho_s": 0.0001162699856123151,
+        "alpha0": 0.7222027408389655
+      },
+      "r": 4.0,
+      "x": 5.543842607299033,
+      "rows": [
+        {
+          "kappa": -3,
+          "omega": 8,
+          "ratio": [
+            -0.8461943486926292,
+            -0.5328743981846539
+          ],
+          "optical_error": 0.1746708012639138,
+          "areal_wrong_phase_error": 0.5969159148453711
+        },
+        {
+          "kappa": -3,
+          "omega": 32,
+          "ratio": [
+            0.9773383275568986,
+            -0.21168323856244345
+          ],
+          "optical_error": 0.019253621626686448,
+          "areal_wrong_phase_error": 1.531421926115765,
+          "independent_cartesian_error": 7.996048357016714e-08
+        },
+        {
+          "kappa": -3,
+          "omega": 128,
+          "ratio": [
+            -0.7014344873997497,
+            0.7127339334465915
+          ],
+          "optical_error": 0.01721599668232141,
+          "areal_wrong_phase_error": 0.6236088539787291,
+          "independent_cartesian_error": 9.270156739897597e-08
+        },
+        {
+          "kappa": -3,
+          "omega": 512,
+          "ratio": [
+            0.9993744050748344,
+            0.035366629487706636
+          ],
+          "optical_error": 0.001530830908901657,
+          "areal_wrong_phase_error": 1.8880980685253606
+        },
+        {
+          "kappa": -1,
+          "omega": 8,
+          "ratio": [
+            -0.91747554153837,
+            -0.39779219534686033
+          ],
+          "optical_error": 0.3263128550954539,
+          "areal_wrong_phase_error": 0.7409472286139506
+        },
+        {
+          "kappa": -1,
+          "omega": 32,
+          "ratio": [
+            0.9643839725243851,
+            -0.2645062447997892
+          ],
+          "optical_error": 0.07363226355565254,
+          "areal_wrong_phase_error": 1.5658372800155607,
+          "independent_cartesian_error": 5.412389204342818e-08
+        },
+        {
+          "kappa": -1,
+          "omega": 128,
+          "ratio": [
+            -0.6948903556455588,
+            0.7191157025338751
+          ],
+          "optical_error": 0.026356191378687027,
+          "areal_wrong_phase_error": 0.6322873557519119,
+          "independent_cartesian_error": 3.49262897634108e-08
+        },
+        {
+          "kappa": -1,
+          "omega": 512,
+          "ratio": [
+            0.9994915246858266,
+            0.03188560931206523
+          ],
+          "optical_error": 0.005013817441861294,
+          "areal_wrong_phase_error": 1.8892439133201615
+        },
+        {
+          "kappa": 1,
+          "omega": 8,
+          "ratio": [
+            0.9419634601983483,
+            0.33571541467611327
+          ],
+          "optical_error": 0.3919691535510329,
+          "areal_wrong_phase_error": 0.802518391558452
+        },
+        {
+          "kappa": 1,
+          "omega": 32,
+          "ratio": [
+            -0.961062540207946,
+            0.2763309497849456
+          ],
+          "optical_error": 0.08590487550436558,
+          "areal_wrong_phase_error": 1.5734488846361105,
+          "independent_cartesian_error": 5.435152105267239e-08
+        },
+        {
+          "kappa": 1,
+          "omega": 128,
+          "ratio": [
+            0.7007150795793523,
+            -0.713441222000875
+          ],
+          "optical_error": 0.01822482019258404,
+          "areal_wrong_phase_error": 0.6245673421651181,
+          "independent_cartesian_error": 2.9522626126361817e-08
+        },
+        {
+          "kappa": 1,
+          "omega": 512,
+          "ratio": [
+            -0.9994886310878003,
+            -0.031976183734695685
+          ],
+          "optical_error": 0.004923197089470168,
+          "areal_wrong_phase_error": 1.8892141732626753
+        },
+        {
+          "kappa": 3,
+          "omega": 8,
+          "ratio": [
+            0.8906601762399998,
+            0.45466960582397903
+          ],
+          "optical_error": 0.26411246799513605,
+          "areal_wrong_phase_error": 0.6821737226688915
+        },
+        {
+          "kappa": 3,
+          "omega": 32,
+          "ratio": [
+            -0.9752082492786998,
+            0.22128911075507834
+          ],
+          "optical_error": 0.029092140694345896,
+          "areal_wrong_phase_error": 1.5377318231713544,
+          "independent_cartesian_error": 9.252627683256201e-08
+        },
+        {
+          "kappa": 3,
+          "omega": 128,
+          "ratio": [
+            0.7071555961831915,
+            -0.707057962819736
+          ],
+          "optical_error": 0.009157140155640649,
+          "areal_wrong_phase_error": 0.6159465475693118,
+          "independent_cartesian_error": 9.410973787699556e-08
+        },
+        {
+          "kappa": 3,
+          "omega": 512,
+          "ratio": [
+            -0.9993708457284148,
+            -0.035467065117836385
+          ],
+          "optical_error": 0.001430332256085955,
+          "areal_wrong_phase_error": 1.8880649211617484
+        }
+      ]
+    },
+    "0.32": {
+      "star": {
+        "compactness": 0.4948722792370525,
+        "rho_s": 0.00016370411492133853,
+        "alpha0": 0.5549817184218946
+      },
+      "r": 4.0,
+      "x": 7.212332068677497,
+      "rows": [
+        {
+          "kappa": -3,
+          "omega": 8,
+          "ratio": [
+            0.634173483168359,
+            -0.7731907870933998
+          ],
+          "optical_error": 0.042239020183356214,
+          "areal_wrong_phase_error": 1.0364842575808038
+        },
+        {
+          "kappa": -3,
+          "omega": 32,
+          "ratio": [
+            0.9713530469572949,
+            -0.2376410279534646
+          ],
+          "optical_error": 0.015068759473130652,
+          "areal_wrong_phase_error": 1.5484198064250447,
+          "independent_cartesian_error": 8.788360750994672e-08
+        },
+        {
+          "kappa": -3,
+          "omega": 128,
+          "ratio": [
+            -0.6113958533277666,
+            0.7913249083237631
+          ],
+          "optical_error": 0.013502158768682486,
+          "areal_wrong_phase_error": 0.736049834756651,
+          "independent_cartesian_error": 9.102865708665538e-08
+        },
+        {
+          "kappa": -3,
+          "omega": 512,
+          "ratio": [
+            0.897349560438896,
+            -0.44132048035426613
+          ],
+          "optical_error": 0.0007794119274710502,
+          "areal_wrong_phase_error": 1.9919278657715482
+        },
+        {
+          "kappa": -1,
+          "omega": 8,
+          "ratio": [
+            0.5099980258613542,
+            -0.8601755713908188
+          ],
+          "optical_error": 0.19369467222428077,
+          "areal_wrong_phase_error": 0.9038390242053201
+        },
+        {
+          "kappa": -1,
+          "omega": 32,
+          "ratio": [
+            0.9606319502002508,
+            -0.2778241462768539
+          ],
+          "optical_error": 0.0566530802247068,
+          "areal_wrong_phase_error": 1.574407725918639,
+          "independent_cartesian_error": 5.2534595311744726e-08
+        },
+        {
+          "kappa": -1,
+          "omega": 128,
+          "ratio": [
+            -0.6057620997194724,
+            0.7956458248136893
+          ],
+          "optical_error": 0.02060187660960129,
+          "areal_wrong_phase_error": 0.7426468570403016,
+          "independent_cartesian_error": 3.488070370458203e-08
+        },
+        {
+          "kappa": -1,
+          "omega": 512,
+          "ratio": [
+            0.8961994969331646,
+            -0.4436512838894336
+          ],
+          "optical_error": 0.0033785053732082963,
+          "areal_wrong_phase_error": 1.9921594637989968
+        },
+        {
+          "kappa": 1,
+          "omega": 8,
+          "ratio": [
+            -0.398574314348523,
+            0.9171360400407372
+          ],
+          "optical_error": 0.317865779377925,
+          "areal_wrong_phase_error": 0.7904368280068893
+        },
+        {
+          "kappa": 1,
+          "omega": 32,
+          "ratio": [
+            -0.9578266573408849,
+            0.2873466451643154
+          ],
+          "optical_error": 0.06657551587691711,
+          "areal_wrong_phase_error": 1.5805103136923724,
+          "independent_cartesian_error": 5.1578704804390496e-08
+        },
+        {
+          "kappa": 1,
+          "omega": 128,
+          "ratio": [
+            0.6112908790565956,
+            -0.7914060027458818
+          ],
+          "optical_error": 0.013634805265274965,
+          "areal_wrong_phase_error": 0.7361731728014355,
+          "independent_cartesian_error": 2.6695408596845808e-08
+        },
+        {
+          "kappa": 1,
+          "omega": 512,
+          "ratio": [
+            -0.8957665788766798,
+            0.4445247306591267
+          ],
+          "optical_error": 0.004353350903950005,
+          "areal_wrong_phase_error": 1.9922454621212373
+        },
+        {
+          "kappa": 3,
+          "omega": 8,
+          "ratio": [
+            -0.5423169315587034,
+            0.8401739973033875
+          ],
+          "optical_error": 0.15583079718318477,
+          "areal_wrong_phase_error": 0.937580776979401
+        },
+        {
+          "kappa": 3,
+          "omega": 32,
+          "ratio": [
+            -0.9692977874117463,
+            0.2458898113356733
+          ],
+          "optical_error": 0.023569353716846826,
+          "areal_wrong_phase_error": 1.5537863298606869,
+          "independent_cartesian_error": 9.314112281159446e-08
+        },
+        {
+          "kappa": 3,
+          "omega": 128,
+          "ratio": [
+            0.6168641120898287,
+            -0.7870696711318682
+          ],
+          "optical_error": 0.006573390321980129,
+          "areal_wrong_phase_error": 0.729602866885105,
+          "independent_cartesian_error": 9.291399733547952e-08
+        },
+        {
+          "kappa": 3,
+          "omega": 512,
+          "ratio": [
+            -0.8969211697242746,
+            0.4421904740046296
+          ],
+          "optical_error": 0.0017491578919012817,
+          "areal_wrong_phase_error": 1.9920146705577226
+        }
+      ]
+    }
+  }
+}
