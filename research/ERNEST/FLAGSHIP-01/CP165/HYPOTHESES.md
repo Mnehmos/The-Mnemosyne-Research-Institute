@@ -1,0 +1,3 @@
+# CP165 before computation
+H1: in a parity-invariant ground state a spin-zero odd coherent torsion/pair perturbation can produce negative Hilbert null stress at first order, or stable negative stress from populated pairs at second order.
+H2: linear stress selection is exact; at second order populations only focus, but the full chiral mass phase can generate a distinct two-drive-quantum pair coherence. Test whether that coherence changes the post-pulse sign or remains too weak. If negative, measure duration, dephasing, ordinary energy and work. Treat the externally prescribed phase as a preparation comparator, not dynamical torsion or an admissible collapse.
