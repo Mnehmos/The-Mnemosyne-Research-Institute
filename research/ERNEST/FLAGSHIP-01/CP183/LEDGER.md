@@ -1,0 +1,4 @@
+# Claim ledger
+- Proven for one fixed ordinary positive-electron partial wave: individual fixed-radius time-averaged radial null contraction has a lower bound controlled by a logarithm of the total local-energy operator. Any fixed positive total moment therefore gives a finite lower bound. This includes even smooth compact time switching as well as Gaussians.
+- Tested exactly as a Hermitian finite-grid matrix, not certified continuum minima: full flat directional stress retains negative eigenvalues over the tested cutoffs; the relative trend with UV scale depends strongly on time width. The separated positive majorant grows logarithmically by the preceding CP182 proof; carrying that growth over to the actual observable is not justified.
+- No energy-free directional floor, logarithmic optimality, sharper angular sum, literal null-ray integral, interacting matter, vacuum term, metric backreaction, or sustained collapse reversal is shown.
