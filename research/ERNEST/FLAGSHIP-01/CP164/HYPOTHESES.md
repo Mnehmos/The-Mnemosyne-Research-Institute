@@ -1,0 +1,4 @@
+# CP164 test plan, before numerical checks
+H1: a nondegenerate propagating spin-0 odd axial torsion mode can give untuned resonant support for sustained null defocusing from ordinary particle-only matter.
+H2: one healthy pseudoscalar exists in the specified reduction but is unsourced by classical massless matter; at leading weak coupling positive-frequency free massive matter gives only spacelike exchange and no on-shell radiation. Exact matter and stress identities and a source-detuning comparison distinguish these claims.
+Decisive falsifiers: wrong kinetic sign, nonvanishing massless classical divergence after deriving equations, a future-future momentum transfer on the positive-mass pole, or enhanced spacelike longitudinal response relative to the contact. Keep pair coherences, driven preparations, curved environments and nonlinear effects separate.
