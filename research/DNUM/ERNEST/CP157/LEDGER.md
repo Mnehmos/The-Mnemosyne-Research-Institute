@@ -1,0 +1,4 @@
+- Proven for the CP156 weak reflected adapted power-tail branch: two-stream local characteristic completion on fixed emission lag, outgoing positive and ingoing changes sign. Anti-trapped radii outside the shell exist on compact lag subintervals.
+- Proven: collar's areal width shrinks O(g^2), optical product tends to zero, and any regular connected prior segment of the same ingoing rays cannot be ordinarily inward-convergent. No ordinary external delivery of this prescribed tail along those rays.
+- Verified by signed diagonal matching, null constraint propagation, RN control, twelve rescaled characteristic wedges and convergence.
+- Not established: exterior attachment, sustained finite-width expansion, realistic material, causal completeness and formation from stellar data.

@@ -1,0 +1,4 @@
+CP157 initialization for CP156's weak perfect-mirror power tail (p>2 with certified outward worldtube).
+A. The two-stream lapse grows fast enough even at fixed emission-time lag to erase the outgoing-focus effect from the reflected stream.
+B. At fixed lag the lapse tends to one, the incoming expansion changes sign while the outgoing expansion stays positive, and a genuine but shrinking anti-trapped collar forms outside the shell. Falsify with the signed constraints, an actual characteristic wedge, and resolution checks. Distinguish proper causal exterior from a convention for areal radius.
+C. Even if B holds, a stationary finite-width expanding region or ordinary stellar formation does not follow. Test the areal-radius thickness and optical expansion scalings, and do not equate the shell-adapted input with a far-normalized tail.
