@@ -1,0 +1,4 @@
+Replay with OPENBLAS_NUM_THREADS=1 python verify.py
+Linux-6.18.64-x86_64-with-glibc2.41
+3.12.16 NumPy 2.3.5 SciPy 1.17.0
+Positive-control signs are exact analytical statements or converged floating-point diagnostics as marked, not interval quadrature.
