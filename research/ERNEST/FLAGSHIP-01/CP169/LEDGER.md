@@ -1,0 +1,5 @@
+# CP169 status
+- Proven kinematics: equal-mass elastic scattering from all given CP167 caps (same or opposing) cannot populate the central low scalar speed band. Explicit analytic bounds; optimizer values are stress tests only, not sharp certificates.
+- Derived normal s-channel fermion-pair discontinuity for χχ elastic scattering from the two exact CP166 tree amplitudes. Leading coefficient is positive for every beam angle; threshold law beta^3, direct vector spin-sum quadrature confirmed.
+- Conditional free-outgoing local stress bound: for compact profiles with no other singularities and only the normal threshold form specified in the report, elastic scalar population/anomalous corrections are O(t^-4) in the central cone. A kinematic gap alone is not a smoothness proof.
+- Not established: complete elastic amplitude and its global singularity audit, scalar multiparticle channels, full renormalized local interaction stress, collapse or a universal obstruction. Separable comparator checks exponents only.
