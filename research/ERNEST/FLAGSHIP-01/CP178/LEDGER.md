@@ -1,0 +1,4 @@
+- CP178-A: analytic conditional Bessel cap for all ordinary positive gap modes at the regular center including parity companion.
+- CP178-B: numerically tested TOV input floors and direct mode envelopes; not a certified TOV IVP.
+- Control: scalar-component estimate alone fails at strong benchmark.
+- No dynamics, unbound spectrum, vacuum contribution, antiparticles or all-radius result.
