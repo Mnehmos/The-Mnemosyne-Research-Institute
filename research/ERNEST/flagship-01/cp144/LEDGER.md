@@ -1,0 +1,4 @@
+- Exact in linear response: three-subtracted spectral susceptibility, zeta coefficients, support and square-root threshold; two-derivative contact from Weyl anomaly in the stated convention.
+- Exact geometric necessary-channel no-mode result for matched quartic, not a full semiclassical stability result.
+- Numerical: threshold constant and stronger disk threshold; conservative bound analytical.
+- Open: physical supporting matter, additional metric modes, inhomogeneous response, nonlinear evolution.
