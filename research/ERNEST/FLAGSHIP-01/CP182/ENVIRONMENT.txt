@@ -1,0 +1,5 @@
+Python 3.11+ standard library only for the result. Run:
+  python verify.py > replay.json
+  cmp replay.json result.json
+  sha256sum -c SHA256SUMS
+Results are calculated anew; floating controls are checked by tolerances internally. Byte equality was checked on the production host and in a clean extraction. The stellar background is the previously interval-certified CP179, draft PR #200, not a newly solved stellar simulation.
