@@ -1,0 +1,5 @@
+# CP160
+- Proven: along any smooth spherical ingoing ray with negative Einstein-frame expansion, canonical scalar NEC, and bounded positive F, the Jordan radius has a finite gain cap. The pre-caustic ray has finite affine length if it remains inward.
+- Proven: coupling-gradient budget r_Jf/r_Ji ≤ (z_f/z_i)^q and finite-duration bound under continued Jordan expansion. Pointwise coefficient q is sharp for the ray equations with arbitrary optical inputs; no claim for general stellar solutions.
+- Constructed and checked: covariant nonminimal single-scalar action with positive bare kinetic coefficient and a regular homogeneous contracting patch exhibiting transient Jordan anti-trapping. Einstein-area sphere contracts throughout; Jordan turnaround is measured by the declared physical metric, not a coordinate change. No compact-star completion or sustained reversal.
+- Open: bounded-factor stellar gluing; physically sourced creation and global continuation; genuine beyond-NEC matter in Einstein equations. Don't confuse scalar frame transformations with quantum or Einstein–Cartan results.
