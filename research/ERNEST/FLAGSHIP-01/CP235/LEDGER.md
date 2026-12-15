@@ -1,0 +1,5 @@
+# CP235 claim ledger
+- Exact amplitude control: matches ρ and geometry but not radial stress. The continuous low-amplitude branch carries nonnegative initial radial null stress, and its θ-fixed endpoint at full coupling has a cusp when y crosses 1/2.
+- Exact chiral phase compensation: keeps geometry, ρ, p_r, flux, both radial null stresses and initial R_tt. Alters p_perp and the spinor initial data. The massless torsion-free trace prevents full stress matching to this contact witness.
+- Converged numerical result: at δ=.01 the g=0 phase-prepared control reproduces same-ray reversal with simultaneous outward divergence, then reconverges. It occurs without a dynamical torsion interaction but with an expressly prepared NEC-violating initial field. The density-only g=0 control does not reverse during the experiment.
+- Restricted initial data, finite causal annulus, and normal-frame density do not establish physical admissibility, positive-frequency preparation, sustained reversal or a globally regular endpoint. Stiff low-branch pilot runs near λ=1 are not used to make a reliable late-time sign claim.
