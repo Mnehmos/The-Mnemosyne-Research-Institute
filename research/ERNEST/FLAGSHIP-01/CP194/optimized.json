@@ -1,0 +1,362 @@
+{
+  "weak_r4": {
+    "geometry_log_lapse_gradient_upper": "0.012383",
+    "e0_floor": "0.993808",
+    "widths": {
+      "4": {
+        "percent_upper": "1760017.975022",
+        "old_far_t": "1750080.824819",
+        "spin_aware_low_energy": "6043.430399",
+        "spin_aware_high_energy": "3891.564801",
+        "cp193_angular_tail": "2.155004"
+      },
+      "6": {
+        "percent_upper": "1840.443384",
+        "old_far_t": "827.147847",
+        "spin_aware_low_energy": "876.715506",
+        "spin_aware_high_energy": "134.425029",
+        "cp193_angular_tail": "2.155004"
+      },
+      "8": {
+        "percent_upper": "261.995259",
+        "old_far_t": "19.815135",
+        "spin_aware_low_energy": "217.048829",
+        "spin_aware_high_energy": "22.976292",
+        "cp193_angular_tail": "2.155004"
+      },
+      "9": {
+        "percent_upper": "141.360301",
+        "old_far_t": "10.677638",
+        "spin_aware_low_energy": "117.280857",
+        "spin_aware_high_energy": "11.246803",
+        "cp193_angular_tail": "2.155004"
+      },
+      "10": {
+        "percent_upper": "88.899555",
+        "old_far_t": "2.952583",
+        "spin_aware_low_energy": "78.281987",
+        "spin_aware_high_energy": "5.509982",
+        "cp193_angular_tail": "2.155004"
+      },
+      "11": {
+        "percent_upper": "60.529022",
+        "old_far_t": "2.606714",
+        "spin_aware_low_energy": "53.078578",
+        "spin_aware_high_energy": "2.688728",
+        "cp193_angular_tail": "2.155004"
+      },
+      "12": {
+        "percent_upper": "43.631786",
+        "old_far_t": "1.723514",
+        "spin_aware_low_energy": "38.159600",
+        "spin_aware_high_energy": "1.593669",
+        "cp193_angular_tail": "2.155004"
+      },
+      "14": {
+        "percent_upper": "23.448206",
+        "old_far_t": "0.812850",
+        "spin_aware_low_energy": "19.517357",
+        "spin_aware_high_energy": "0.962996",
+        "cp193_angular_tail": "2.155004"
+      },
+      "16": {
+        "percent_upper": "15.460552",
+        "old_far_t": "0.062019",
+        "spin_aware_low_energy": "12.281443",
+        "spin_aware_high_energy": "0.962087",
+        "cp193_angular_tail": "2.155004"
+      },
+      "20": {
+        "percent_upper": "8.423067",
+        "old_far_t": "0.393300",
+        "spin_aware_low_energy": "5.544984",
+        "spin_aware_high_energy": "0.329781",
+        "cp193_angular_tail": "2.155004"
+      },
+      "24": {
+        "percent_upper": "5.360202",
+        "old_far_t": "0.039223",
+        "spin_aware_low_energy": "3.114085",
+        "spin_aware_high_energy": "0.051891",
+        "cp193_angular_tail": "2.155004"
+      },
+      "32": {
+        "percent_upper": "3.615783",
+        "old_far_t": "0.000002",
+        "spin_aware_low_energy": "1.451571",
+        "spin_aware_high_energy": "0.009208",
+        "cp193_angular_tail": "2.155004"
+      }
+    }
+  },
+  "weak_r12": {
+    "geometry_log_lapse_gradient_upper": "0.130314",
+    "e0_floor": "0.934843",
+    "widths": {
+      "4": {
+        "percent_upper": "47836.314200",
+        "old_far_t": "44100.439209",
+        "spin_aware_low_energy": "130.388506",
+        "spin_aware_high_energy": "3605.459882",
+        "cp193_angular_tail": "0.026605"
+      },
+      "6": {
+        "percent_upper": "130.647868",
+        "old_far_t": "66.687964",
+        "spin_aware_low_energy": "30.188799",
+        "spin_aware_high_energy": "33.744502",
+        "cp193_angular_tail": "0.026605"
+      },
+      "8": {
+        "percent_upper": "7.815327",
+        "old_far_t": "0.530559",
+        "spin_aware_low_energy": "6.040864",
+        "spin_aware_high_energy": "1.217301",
+        "cp193_angular_tail": "0.026605"
+      },
+      "9": {
+        "percent_upper": "3.580170",
+        "old_far_t": "0.465386",
+        "spin_aware_low_energy": "2.577155",
+        "spin_aware_high_energy": "0.511024",
+        "cp193_angular_tail": "0.026605"
+      },
+      "10": {
+        "percent_upper": "1.623294",
+        "old_far_t": "0.145943",
+        "spin_aware_low_energy": "1.153936",
+        "spin_aware_high_energy": "0.296811",
+        "cp193_angular_tail": "0.026605"
+      },
+      "11": {
+        "percent_upper": "0.755208",
+        "old_far_t": "0.051258",
+        "spin_aware_low_energy": "0.523968",
+        "spin_aware_high_energy": "0.153378",
+        "cp193_angular_tail": "0.026605"
+      },
+      "12": {
+        "percent_upper": "0.449984",
+        "old_far_t": "0.010636",
+        "spin_aware_low_energy": "0.379078",
+        "spin_aware_high_energy": "0.033666",
+        "cp193_angular_tail": "0.026605"
+      },
+      "14": {
+        "percent_upper": "0.222267",
+        "old_far_t": "0.019372",
+        "spin_aware_low_energy": "0.157338",
+        "spin_aware_high_energy": "0.018953",
+        "cp193_angular_tail": "0.026605"
+      },
+      "16": {
+        "percent_upper": "0.114851",
+        "old_far_t": "0.003898",
+        "spin_aware_low_energy": "0.078761",
+        "spin_aware_high_energy": "0.005588",
+        "cp193_angular_tail": "0.026605"
+      },
+      "20": {
+        "percent_upper": "0.060647",
+        "old_far_t": "0.002031",
+        "spin_aware_low_energy": "0.030150",
+        "spin_aware_high_energy": "0.001862",
+        "cp193_angular_tail": "0.026605"
+      },
+      "24": {
+        "percent_upper": "0.041447",
+        "old_far_t": "0.000496",
+        "spin_aware_low_energy": "0.013562",
+        "spin_aware_high_energy": "0.000785",
+        "cp193_angular_tail": "0.026605"
+      },
+      "32": {
+        "percent_upper": "0.032498",
+        "old_far_t": "0.000375",
+        "spin_aware_low_energy": "0.005334",
+        "spin_aware_high_energy": "0.000185",
+        "cp193_angular_tail": "0.026605"
+      }
+    }
+  },
+  "strong_r4": {
+    "geometry_log_lapse_gradient_upper": "0.025776",
+    "e0_floor": "0.987112",
+    "widths": {
+      "4": {
+        "percent_upper": "1364420.975944",
+        "old_far_t": "1357244.923708",
+        "spin_aware_low_energy": "4390.055094",
+        "spin_aware_high_energy": "2784.466542",
+        "cp193_angular_tail": "1.530601"
+      },
+      "6": {
+        "percent_upper": "1441.743059",
+        "old_far_t": "701.740489",
+        "spin_aware_low_energy": "642.302730",
+        "spin_aware_high_energy": "96.169241",
+        "cp193_angular_tail": "1.530601"
+      },
+      "8": {
+        "percent_upper": "194.302519",
+        "old_far_t": "16.257671",
+        "spin_aware_low_energy": "160.071755",
+        "spin_aware_high_energy": "16.442493",
+        "cp193_angular_tail": "1.530601"
+      },
+      "9": {
+        "percent_upper": "105.206342",
+        "old_far_t": "7.070502",
+        "spin_aware_low_energy": "88.559051",
+        "spin_aware_high_energy": "8.046189",
+        "cp193_angular_tail": "1.530601"
+      },
+      "10": {
+        "percent_upper": "66.020250",
+        "old_far_t": "2.498767",
+        "spin_aware_low_energy": "58.049268",
+        "spin_aware_high_energy": "3.941615",
+        "cp193_angular_tail": "1.530601"
+      },
+      "11": {
+        "percent_upper": "44.928049",
+        "old_far_t": "1.126501",
+        "spin_aware_low_energy": "40.347407",
+        "spin_aware_high_energy": "1.923541",
+        "cp193_angular_tail": "1.530601"
+      },
+      "12": {
+        "percent_upper": "32.354241",
+        "old_far_t": "1.424558",
+        "spin_aware_low_energy": "28.258889",
+        "spin_aware_high_energy": "1.140195",
+        "cp193_angular_tail": "1.530601"
+      },
+      "14": {
+        "percent_upper": "17.406892",
+        "old_far_t": "0.695447",
+        "spin_aware_low_energy": "14.491947",
+        "spin_aware_high_energy": "0.688897",
+        "cp193_angular_tail": "1.530601"
+      },
+      "16": {
+        "percent_upper": "11.400239",
+        "old_far_t": "0.050545",
+        "spin_aware_low_energy": "9.130816",
+        "spin_aware_high_energy": "0.688278",
+        "cp193_angular_tail": "1.530601"
+      },
+      "20": {
+        "percent_upper": "6.247809",
+        "old_far_t": "0.284946",
+        "spin_aware_low_energy": "4.196359",
+        "spin_aware_high_energy": "0.235903",
+        "cp193_angular_tail": "1.530601"
+      },
+      "24": {
+        "percent_upper": "3.916893",
+        "old_far_t": "0.034141",
+        "spin_aware_low_energy": "2.315031",
+        "spin_aware_high_energy": "0.037122",
+        "cp193_angular_tail": "1.530601"
+      },
+      "32": {
+        "percent_upper": "2.617256",
+        "old_far_t": "0.000004",
+        "spin_aware_low_energy": "1.080064",
+        "spin_aware_high_energy": "0.006588",
+        "cp193_angular_tail": "1.530601"
+      }
+    }
+  },
+  "strong_r12": {
+    "geometry_log_lapse_gradient_upper": "0.304746",
+    "e0_floor": "0.847627",
+    "widths": {
+      "4": {
+        "percent_upper": "92604.984444",
+        "old_far_t": "88358.017653",
+        "spin_aware_low_energy": "191.703312",
+        "spin_aware_high_energy": "4055.244584",
+        "cp193_angular_tail": "0.018897"
+      },
+      "6": {
+        "percent_upper": "427.663192",
+        "old_far_t": "303.248049",
+        "spin_aware_low_energy": "60.526013",
+        "spin_aware_high_energy": "63.870235",
+        "cp193_angular_tail": "0.018897"
+      },
+      "8": {
+        "percent_upper": "18.047928",
+        "old_far_t": "1.899037",
+        "spin_aware_low_energy": "13.708025",
+        "spin_aware_high_energy": "2.421970",
+        "cp193_angular_tail": "0.018897"
+      },
+      "9": {
+        "percent_upper": "8.913803",
+        "old_far_t": "0.993823",
+        "spin_aware_low_energy": "6.231865",
+        "spin_aware_high_energy": "1.669219",
+        "cp193_angular_tail": "0.018897"
+      },
+      "10": {
+        "percent_upper": "4.126555",
+        "old_far_t": "0.561821",
+        "spin_aware_low_energy": "3.013393",
+        "spin_aware_high_energy": "0.532446",
+        "cp193_angular_tail": "0.018897"
+      },
+      "11": {
+        "percent_upper": "1.939988",
+        "old_far_t": "0.221267",
+        "spin_aware_low_energy": "1.171781",
+        "spin_aware_high_energy": "0.528045",
+        "cp193_angular_tail": "0.018897"
+      },
+      "12": {
+        "percent_upper": "1.002015",
+        "old_far_t": "0.061576",
+        "spin_aware_low_energy": "0.820943",
+        "spin_aware_high_energy": "0.100601",
+        "cp193_angular_tail": "0.018897"
+      },
+      "14": {
+        "percent_upper": "0.492042",
+        "old_far_t": "0.016318",
+        "spin_aware_low_energy": "0.418290",
+        "spin_aware_high_energy": "0.038538",
+        "cp193_angular_tail": "0.018897"
+      },
+      "16": {
+        "percent_upper": "0.239200",
+        "old_far_t": "0.022719",
+        "spin_aware_low_energy": "0.168441",
+        "spin_aware_high_energy": "0.029145",
+        "cp193_angular_tail": "0.018897"
+      },
+      "20": {
+        "percent_upper": "0.094825",
+        "old_far_t": "0.000345",
+        "spin_aware_low_energy": "0.071334",
+        "spin_aware_high_energy": "0.004251",
+        "cp193_angular_tail": "0.018897"
+      },
+      "24": {
+        "percent_upper": "0.055076",
+        "old_far_t": "0.003838",
+        "spin_aware_low_energy": "0.030284",
+        "spin_aware_high_energy": "0.002058",
+        "cp193_angular_tail": "0.018897"
+      },
+      "32": {
+        "percent_upper": "0.031614",
+        "old_far_t": "0.000015",
+        "spin_aware_low_energy": "0.012558",
+        "spin_aware_high_energy": "0.000146",
+        "cp193_angular_tail": "0.018897"
+      }
+    }
+  }
+}

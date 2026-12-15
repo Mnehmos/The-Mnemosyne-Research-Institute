@@ -1,0 +1,3 @@
+Python 3.12.16
+2.3.5 1.17.0
+Reference commands: OPENBLAS_NUM_THREADS=1 python certify.py; python conservative.py; OPENBLAS_NUM_THREADS=1 python audit.py
