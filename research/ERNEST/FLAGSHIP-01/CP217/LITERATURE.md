@@ -1,0 +1,5 @@
+# Literature, source and novelty checks
+- H. T. Cho, Dirac Quasi-Normal Modes in Schwarzschild Black Hole Spacetimes, [arXiv v1 Eq. (14)](https://arxiv.org/pdf/gr-qc/0303078v1#page=4), Phys. Rev. D 68, 024003. Primary radial system.
+- H. T. Cho and Y.-C. Lin, [WKB Analysis of the Scattering of Massive Dirac Fields in Schwarzschild Black Hole Spacetimes](https://arxiv.org/abs/gr-qc/0411090). Prior treatment of Dirac barrier scattering in multiple regimes; not a calculation of the affine coherent null-stress comparison here.
+- [NIST DLMF §2.8(iii)](https://dlmf.nist.gov/2.8#iii), uniform simple-turning point framework. This proof instead uses two-sided exact flux normalization and weighted scalar barriers; the turning-point mechanism is established, not novel.
+- Internal originating gap obstruction: CP216 §6, PR #237, immutable head fe4b298bbfeb2b36bdc492a518c89a699715358a. Previous ingredients CP210, CP213–216 identified by direct links in report. No originality priority, peer acceptance or independent full proof validation is claimed.
