@@ -1,0 +1,2 @@
+Run sha256sum -c SHA256SUMS; then python verify.py.
+Python 3.11+, NumPy and SciPy. The replay compares all generated numbers with tolerances stated in verify.py and tests the analytical logarithmic slope against the last four cutoffs. The code integrates the explicitly known Born coefficient; the bound on exact higher-order terms is analytic and given in PROOF.md. Zero-drive output is an analytical control, not a simulated time evolution.
