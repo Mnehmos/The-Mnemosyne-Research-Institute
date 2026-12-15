@@ -1,0 +1,1 @@
+Numerical histories are stored gzip-compressed in this directory. To reproduce the checked records, run gzip -dk grid*.json.gz stress.json.gz, then sha256sum -c SHA256SUMS and OPENBLAS_NUM_THREADS=1 python verify.py. The SHA256 manifest refers to the uncompressed histories.
