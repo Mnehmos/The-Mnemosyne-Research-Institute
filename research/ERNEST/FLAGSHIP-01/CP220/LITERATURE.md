@@ -1,0 +1,7 @@
+# Primary sources and originating claim
+- [Cho, arXiv v1 Eq. (14)](https://arxiv.org/pdf/gr-qc/0303078v1#page=4), radial Dirac equation.
+- [Smoller & Xie, Eq. (1.14), §7](https://arxiv.org/pdf/1104.2772#page=4), known exact zero profile in the reduced wave equation and threshold Jost structure. The wave-decay estimate with weighted initial-data norms is not a lower bound on the signed null-stress divided by H.
+- [Unruh](https://doi.org/10.1103/PhysRevD.14.3251), [Cho–Lin](https://arxiv.org/abs/gr-qc/0411090), and [Doran et al.](https://doi.org/10.1103/PhysRevD.71.124020) treat absorption or transmission, not this coherent local stress form.
+- [Ma & Zhang, §3](https://arxiv.org/abs/2008.11429), Schwarzschild massless Dirac energy/decay estimates, distinct energy and trace quantities.
+- [Bachelot, charged spherical collapse](https://link.springer.com/content/pdf/10.1007/PL00001022.pdf), uses a moving star surface and future horizon for fermion scattering; not the static one-channel gate inequality. Shows why excluding a past-horizon channel does not specify the complete collapse problem.
+- CP219 originating exact claim: commit cdd269694a90ab4afe4252abcd57578aec7db6dc, §§2–4 in research/ERNEST/FLAGSHIP-01/CP219/README.md. CP218 hard form and physical fast/slow mixed joins: commit 653835155759abadeb2272eab3978d3f134e6cd1, §§2–4. CP220 extends those internal results with a restricted incoming channel and finite number resource; no priority or peer-acceptance claim.
