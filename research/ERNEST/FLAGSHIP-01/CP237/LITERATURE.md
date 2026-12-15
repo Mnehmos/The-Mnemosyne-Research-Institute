@@ -1,0 +1,3 @@
+Ventrella & Choptuik, Critical phenomena in the Einstein–massless-Dirac system, https://arxiv.org/abs/gr-qc/0304007. Spherical spin-singlet Einstein–Dirac collapse and threshold behavior. This is context for the classical system, not a universal positivity or preparation constraint.
+Finster, Smoller & Yau, Particlelike solutions of the Einstein-Dirac equations, https://doi.org/10.1103/PhysRevD.59.104020. Distinguishes fermion energy and ADM mass in a static massive system. This does not make our massless initial reference frequency a dynamical vacuum definition.
+CP236 https://github.com/Mnehmos/The-Mnemosyne-Research-Institute/pull/257 is the direct technical predecessor for this basis and causal simulator. No published impossibility theorem is challenged.
