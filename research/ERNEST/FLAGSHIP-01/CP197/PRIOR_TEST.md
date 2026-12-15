@@ -1,0 +1,2 @@
+# Before execution
+Follow the flat CP196 high-angular families. Predict both separate inward/outward averages can be negative if the shared weight vanishes at their crossing. Falsify by deriving the opposite-ray pulse cost, including a small restored baseline and the exact parity/time-reversal control. Independently evaluate the opposite contraction at the same events as the desired slow branch; do not confuse off-crossing weighted integrals with local two-way stress or physical trapped-sphere evolution.

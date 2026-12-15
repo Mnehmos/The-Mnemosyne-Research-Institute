@@ -1,0 +1,4 @@
+Python 3, NumPy, SciPy. parent196.py retains the previous normalization and packet utilities.
+    OPENBLAS_NUM_THREADS=1 python verify.py > results.json
+    sha256sum -c SHA256SUMS
+Platform differences can affect final digits.
