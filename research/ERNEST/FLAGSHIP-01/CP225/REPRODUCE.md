@@ -1,0 +1,2 @@
+Unpack and run sha256sum -c SHA256SUMS, then OPENBLAS_NUM_THREADS=1 python verify.py.
+Uses Python 3.11+, NumPy and SciPy. The script recomputes all three matched-resolvent series and Born checkpoints, tests the explicit k=1 diagonal formula and independent zero-frequency integral, and verifies upper/lower channel and plateau controls. It does not perform finite-time Einstein or all-orders Dirac simulation. Analytic statements and physical limitations are in PROOF.md.
