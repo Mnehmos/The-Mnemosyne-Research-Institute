@@ -1,0 +1,4 @@
+1. Exact: under bounded specific charge, regular positive density and initially connected outer untrapping, the mass constraint enforces m>=|Q|, R>|Q|, outside the corresponding outer root, including signed-changing charge.
+2. Exact: on that oriented outer untrapped branch an initially inward shell cannot turn outward before meeting a marginal sphere or a loss of regular fluid evolution. No assertion beyond that branch.
+3. Numerical: initial mass constraint and common-time lapse reconstruction tested on radial profiles under four resolutions. Event order near a horizon and shell crowding may change on coarse grids. Report that, not a singularity from a positive finite guard.
+4. Out-of-hypothesis q=1.22 is a sign/force control: ordinary material rebound in a simulated interval, but not a two-way null expansion. No pressure or torsion result, no crossing continuation and no priority certification.
