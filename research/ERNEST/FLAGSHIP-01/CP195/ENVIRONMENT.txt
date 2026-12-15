@@ -1,0 +1,3 @@
+Standard Python 3 plus NumPy and SciPy. Use OPENBLAS_NUM_THREADS=1 for exact local output replay. On different library versions compare numerical tolerances rather than SHA of JSON.
+    OPENBLAS_NUM_THREADS=1 python verify.py > result.json
+    OPENBLAS_NUM_THREADS=1 python both.py > both.json
