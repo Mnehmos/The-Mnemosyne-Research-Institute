@@ -1,0 +1,1 @@
+Python 3.12, NumPy 2.3.5, SciPy 1.17.0. Use OPENBLAS_NUM_THREADS=1 for deterministic matrix reductions. Last digits can vary by library build.
