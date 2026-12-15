@@ -1,0 +1,4 @@
+Assignment: Issue #14, open. Master ac4adb93c0391b1dc8ad17a1e443bdb324aa7dfa.
+CP214: draft #235 head 73c406a21340f88c5a1caea5fe5e113d136e343c.
+CP213 action and full packet: draft #234 head 63daa82c84ebda95fb430fc658fefdff7adf2abe.
+Primary radial operator: Cho, arXiv:gr-qc/0303078 v1, Eq. (14).
