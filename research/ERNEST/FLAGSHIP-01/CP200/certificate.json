@@ -1,0 +1,6 @@
+{
+  "log_band": 14,
+  "pi_lower": "3",
+  "pi_squared_upper": "10",
+  "smoothed_carrier_strict_upper": "-1/30"
+}
