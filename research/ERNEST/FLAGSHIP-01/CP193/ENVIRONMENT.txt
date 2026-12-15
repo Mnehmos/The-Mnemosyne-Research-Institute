@@ -1,0 +1,3 @@
+Python 3.12.16
+Runtime: Python standard library only.
+Primary source dependencies: CP179, CP182, CP189, CP192.
