@@ -1,0 +1,2 @@
+# CP196 initialization
+Test whether high angular channels add finite or infinite negative contribution to a compact spherical outgoing-null average. Target actual expectation, not just divergent negative-frequency trace. Check fixed k=1, Hankel phase and normalization, then uniform k^2 momentum range using one fixed normalized profile. A signed limiting two-frequency kernel alone is insufficient until packet approximation, derivative convergence, Pauli occupation and multiplicity are shown. Record opposite-ray cost separately; do not treat this as collapse or completeness.
