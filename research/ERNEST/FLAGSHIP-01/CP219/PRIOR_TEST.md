@@ -1,0 +1,4 @@
+# Preregistered falsification
+1. Trace the exact horizon-incident solution to E→0 without assuming that transmission controls the local mode. Rival: normalized mode vanishes, or a nonzero static component survives. Test the complex reflection phase and derivative as well as magnitude with independently moved boundaries.
+2. Try a growing-static local control in the two-channel positive-energy space and evaluate the full symmetric null-stress bilinear, with the sign of the selected components separately checked on both rays. A cancellation would invalidate the proposed witness.
+3. If a nonzero limit and mixed form survive, form the logarithmic coherent energy-space trial. Test whether the soft self-term stays bounded and cross term tends to its predicted coefficient. Retain the distinction between stress per unit energy, absolute stress in a normalized one-particle state and physical backreaction.

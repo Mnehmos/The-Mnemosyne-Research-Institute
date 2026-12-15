@@ -1,0 +1,7 @@
+# CP219 claims
+- Analytical: for fixed k>=2 a horizon-incidence unit-flux mode tends to a nonzero static decaying profile on compact subsets, with O_k(E) convergence in C^1; the other incidence limit is zero. The bounds use the uniform CP218 turning cap and a one-sided integrated growing-component equation, not an assumed absorption power.
+- Analytical: for any fixed nonzero nonnegative compact affine gate the decaying-static/growing-static physical stress bilinear is -i times a strictly positive integral, with the same sign on both radial rays. The growing control is realized exclusively by a fixed positive-energy two-channel packet.
+- Analytical: no floorless lower bound solely proportional to H on this model; both rays can have diverging negative P/H for the same sequence. Fixed sufficiently large k rate at a positive floor eta is Theta_k(sqrt(log(1/eta))). This does not contradict a k-dependent positive-floor bound.
+- Correction/clarification: fixed one-particle normalization and a finite H budget bound stress from below by a combination of H and N. Absolute negative stress in the constructed normalized sequence tends to zero, not minus infinity.
+- Numerical: finite-boundary threshold mode convergence, logarithmic stress cross term and simultaneous finite-floor sign check. Not a convergence proof at eta=0.
+- Open: which initial-data/causal restrictions in a regular collapsing star replace the independent horizon-incidence channel, and whether a finite physically normalized perturbation ever produces a lasting two-way expansion.

@@ -1,0 +1,62 @@
+---
+title: "CP219 | The zero-energy endpoint breaks the energy-only Schwarzschild stress bound"
+author: Levario Ramirez
+---
+
+## Plain-language result
+
+**The positive energy floor cannot simply be removed.** Very soft waves launched from the horizon side approach a small but nonzero static profile in the measurement window. That profile carries no null stress by itself. But it can interfere with a second wave, and the interference can make the negative stress per unit energy arbitrarily large. The same coherent packet can do this on both radial light rays. This is not unlimited negative energy in a normalized state, or a collapse reversal: the construction exploits the ratio of stress to total energy in an ideal fixed Schwarzschild exterior.
+
+## 1. Result and original question
+
+Use the fixed Schwarzschild exterior, \(x=r_*\), \(w=\sqrt{1-2M/r}/r\), \(v=kw\), and a fixed angular index \(k\ge2\) in the angularly reduced free massless positive-frequency Dirac theory. For a finite coherent packet with exact unit incoming flux channels, set \(H=\int_0^\infty E(|\alpha_L|^2+|\alpha_R|^2)dE\) and \(N=\int_0^\infty(|\alpha_L|^2+|\alpha_R|^2)dE\). Let \(P_\nu\) be either spherically averaged stress on a fixed nonzero, nonnegative compact \(C^5\) affine radial gate, \(\nu=\pm1\), exterior to the horizon. This is the same physical form as [CP210, §§1–3](https://github.com/Mnehmos/The-Mnemosyne-Research-Institute/pull/231), not the positive comparator used for its estimate. Either gate alone, and any two such gates jointly (one on each type of ray), admit sequences with \(P_\nu/H\to-\infty\) as the spectral lower floor tends to zero. There also exist sequences with \(P_\nu/H\to+\infty\), by reversing the relative phase.
+
+For each fixed sufficiently large \(k\) in the CP218 hard-band domain, the size of the worst negative ratio grows as \(\Theta_k(\sqrt{\log(1/\eta)})\) as the positive lower floor \(\eta\downarrow0\), with no upper spectral ceiling. The constants are allowed to depend on \(k\) and the gates; this is not a joint \(k,\eta\) asymptotic. It is consistent with [CP218, §§3–5](https://github.com/Mnehmos/The-Mnemosyne-Research-Institute/blob/653835155759abadeb2272eab3978d3f134e6cd1/research/ERNEST/FLAGSHIP-01/CP218/README.md#3-a-different-estimate-below-a-fixed-fraction) at its doubly exponential but positive floor. Neither result concerns a collapsing star, a horizon-crossing stress measurement, geodesic completeness, pairs or interacting matter.
+
+## 2. Incoming modes at the threshold
+
+The radial system is \(\psi'=iE\sigma_3\psi+v\sigma_2\psi\), the rotated version of [Cho, Eq. (14)](https://arxiv.org/pdf/gr-qc/0303078v1#page=4). Orient the horizon end at \(x=-\infty\). At \(E=0\) set
+\[
+ S(x)=\int_{-\infty}^x v(y)\,dy=2k\,\operatorname{artanh}\sqrt{1-2M/r},
+ \qquad d(x)=e^{-S(x)}(1,-i)^T,\qquad g(x)=e^{S(x)}(1,i)^T .
+\]
+These are static local solutions, not normalized zero-energy packets. The outgoing horizon Jost solution \(J_-(E)\) approaches its asymptotic free column \((0,e^{-iEx})^T\); \(J_+(E)\) approaches \((e^{iEx},0)^T\). They are \(C^1\) in \(E\) at zero on any fixed compact \(x\)-interval: remove the free diagonal phase in the exact Volterra equation from \(-\infty\) and differentiate once. Since \(v(x)=O_k(e^{x/(4M)})\) there, the kernel and its first \(E\) derivative have integrable absolute majorants using \((1+|x|)|v(x)|\). Thus \(J_\pm(E,x)=J_\pm(0,x)+O_k(E)\), including the \(x\) derivative on compacts. At \(E=0\), the Jost solutions are \(e^{S\sigma_2}\) acting on their respective initial basis vectors. No derivative of the far-right scattering amplitude is assumed.
+
+Both physical incoming modes are uniformly bounded on the entire forbidden interval for small \(E>0\) at fixed \(k\), by the uncorrected monotone boost, finite turn transfer and scalar maximum-principle cap of CP218 §3. This proof of the bound is not restricted to large \(k\); at fixed \(k\ge2\) the last relative detuning can be any fixed positive fraction, and its transfer costs only a \(k\)-dependent constant. The right turn \(X_E\sim k/E\) diverges. Let \(c_d,c_g\) be the coefficients in the constant eigenbasis \((1,-i),(1,i)\). The growing entry satisfies \(c_g'=v\,c_g+iE\,c_d\). Therefore at fixed \(x\) within the barrier,
+\[
+ c_g(x)=e^{S(x)-S(X_E)}c_g(X_E)-iE\int_x^{X_E} e^{S(x)-S(y)}c_d(y)\,dy.
+\]
+The first term is \(O_k(E^k)\), since \(S(y)=k\log y+O_k(1)\) at large positive \(y\). The second is \(O_k(E)\) for \(k>1\) by the uniform cap and integrability of the weight. This estimate uses behavior at a true turn, not an assumed asymptotic reflection phase.
+
+For unit incursion from the horizon, write the exact mode on finite \(x\) as \(J_++\mathcal R(E)J_-\), with \(|\mathcal R|\le1\). The growing entry of \(J_-(0)\) is nonzero, so \(c_g=O(E)\) forces \(\mathcal R(E)=-i+O_k(E)\). The combination \(J_+(0)-iJ_-(0)\) equals \(d(x)\), with *incoming amplitude one*, not unit Euclidean spinor norm at the horizon. Thus the horizon-incident mode is \(d+O_k(E)\) in \(C^1\) on compact sets. The other incident mode has only \(J_-\) on the horizon side. The same growing-entry estimate forces its transmission coefficient to be \(O_k(E)\), so it is \(O_k(E)\) locally. Only \(O(E)\) is asserted, not a sharp transmission power. For \(k=1\) the elementary integral has a logarithm instead; that case is not needed here. Scattering phases and absorption conventions are distinct; compare [Unruh's absorption calculation](https://doi.org/10.1103/PhysRevD.14.3251).
+
+## 3. A nonzero cross term, with the same sign choice on both rays
+
+Along \(x=x_*+\nu t\), choose the \(\sigma_3=-\nu\) component of the stationary spinor times \(e^{-iEt}\), as fixed in CP210. Let \(W_\nu\) include the prescribed affine gate and the smooth positive radial factor (e.g. \(1/(fr^2)\) in CP210 conventions); numerical Fourier normalization constants are positive and can be absorbed. The Hermitian bilinear is
+\[
+ B_\nu(F,G)=\frac{i}{2}\int W_\nu(\bar F\,\dot G-\overline{\dot F}\,G)\,dt,\qquad
+ P_\nu(F)=B_\nu(F,F).
+\]
+The selected static decaying component \(d_\nu\) has constant phase, so \(P_\nu(d_\nu)=0\) pointwise before the integration. The selected product \(\bar d_\nu g_\nu=-\nu\); the static derivatives are \(-\nu v d_\nu\) and \(+\nu v g_\nu\). Consequently
+\[
+ B_\nu(d_\nu,g_\nu)=-i\int W_\nu v\,dt\ne0
+\]
+for both rays, with the same imaginary sign, irrespective of ray centers and smooth nonnegative gate shapes. No identity of the two gates is assumed.
+
+The static growing solution is not put into a physical state. On a compact interval containing both gates, prescribe its value at a common finite \(x_{\rm ref}\) as the initial datum of the *positive-energy* radial ODE, at each \(E\) in a fixed small positive interval separated from zero. The solutions and their time-restricted components are continuous as this interval approaches zero. At every strictly positive \(E\) the two unit incoming scattering modes span the exact local two-dimensional solution space: the two Jost columns carry opposite current, so their Wronskian cannot vanish for real \(E>0\); an invertible connection matrix conserves finite currents, giving nonzero transmission. Thus one may use their unique coefficients to realize that local datum. The coefficients are continuous and finite on a compact positive energy interval. Smear these local data with a fixed real nonnegative smooth spectral bump to produce one finite-energy, finite-\(N\) hard packet \(G\). The interval can be chosen small enough that the real parts of \(B_\nu(d_\nu,-iG_\nu)\) are strictly negative for **both** gates, by the exact static identity and continuity. What is called “hard” is only relative to the tending-to-zero soft tail. Its norm may be large; it is fixed as the floor varies.
+
+## 4. The sharp logarithm and the physical distinction
+
+Take the left incident amplitude \(1/(E\sqrt L)\) on \([\eta,\epsilon]\), zero in the other channel, with \(L=\log(\epsilon/\eta)\) and \(\epsilon\) fixed below the hard support. Its \(H\) is one in the stated normalization, with \(N=(1/\eta-1/\epsilon)/L\). One can use smooth endpoints with unchanged asymptotics, or first use the finite-band \(L^2\) domain and then approximate it by smooth packets. On both rays the time-dependent soft packet equals \(\sqrt L\,d_\nu+O_k(L^{-1/2})\) in \(C^1\) because the \(O_k(E)\) correction is integrable against \(1/E\). The square of the dominant term contributes exactly zero self-stress, leaving \(P_\nu(\mathrm{soft})=O_k(1)\). Adding the fixed hard packet with the phase \(-i\) keeps \(H\) constant because supports are disjoint and gives a cross term \(-c_\nu\sqrt L+O_k(L^{-1/2})\) with \(c_\nu>0\). This proves joint divergence of the negative **ratio**, and flipping the hard sign proves joint positive divergence as well.
+
+For the matching upper bound on the negative magnitude, split at a fixed small \(\epsilon>0\). In the two-channel soft block the constant threshold part of the physical stress kernel is exactly zero, and the rest is \(O_k(E+E')\) before dividing by \(\sqrt{EE'}\). Its weighted Hilbert-Schmidt norm is \(O_k(\sqrt L)\): for the \(E\) term square and integrate \(E/E'\) over the soft square, and interchange variables for the other term. The soft-hard join is \(O_k(\sqrt L)\) from CP218 §4, including the integrable high slow branch and the integrated-by-parts high fast branch. Use the fixed positive hard-band lower bound of CP218 for sufficiently large fixed \(k\), with no arbitrary upper energy cutoff. These estimates, the witness above, and the finite-band domain argument establish the fixed-\(k\) threshold rate.
+
+One-particle normalization divides \(P_\nu\) and \(H\) by the same \(N\), leaving the ratio unchanged; on the exhibited sequence the absolute negative stress then tends to zero, of order \(\eta L^{3/2}\). At fixed \(k\) the zero-floor lower bound **with both resources** is still finite: the soft block is bounded by \(C_k N\) in the unweighted particle-number norm and the mixed term by \(C_k\sqrt{NH}\) using the same hard/soft ultraviolet join without the soft \(E^{-1/2}\) weight. The hard block contributes at worst \(-C_k H\). Consequently no operationally unlimited negative-energy source follows. A physically regular collapse model might also exclude freely specified horizon-side incoming data or alter the infrared spectral measure; neither is tested here.
+
+## 5. Computational checks and limits
+
+The code propagates the exact finite-boundary 1st-order radial system with logarithmic normalization, varies both boundaries and solver tolerances, and computes the full symmetrized affine-gate stress cross term independently from the proof. The compact growing control is integrated as a local positive-energy solution and tested against finite-frequency scattering modes; its finite hard quadrature is not a simulation of an astrophysical preparation. The controls test the threshold limit and interference coefficient, not the exact \(\eta=0\) continuum operator or a self-gravitating source.
+
+For \(k=2,4\), five positive energies from \(0.012\) down to \(1.2\times10^{-6}\) were propagated with independent outer radii, horizon-side boundaries and integration tolerances. At the smallest probe, the largest \(|\mathcal R+i|\) was \(2.74\times10^{-5}\), and the relative local mode-to-static difference was at most \(1.45\times10^{-5}\). Changing the boundaries/tolerance changed the reported relative local error by at most \(2.37\times10^{-12}\); the largest tested physical flux mismatch was below \(10^{-14}\). The observed local errors were roughly linear in \(E\).
+
+Logarithmic soft quadratures \(L=2,6,12,21\) overlapped a fixed positive-energy local hard spectrum. At \(L=21\) the real part of the mixed coefficient divided by its static-limit prediction differs from one by at most \(5.41\times10^{-5}\) over the four ray and angular-index cases; the maximum soft self-stress in those cases is \(3.33\times10^{-6}\) in the code's fixed units. For a separate finite-floor sign control, one common \(-i\) phase and one common attenuated amplitude for the hard packet gives negative stress on both gates for all eight \(k,L\) cases. For instance, at \(k=2,L=21\) the two unnormalized values are -0.024769 and -0.024793. This amplitude rescaling is a numerical sign demonstration, not the fixed-hard-branch continuum asymptote. The independent analytic proof above is what establishes that limit.
