@@ -1,0 +1,4 @@
+- CP214.1, analytical proof draft: coherent residual with both entries confined to the forbidden interval and its shrinking turning halos satisfies the Schur bound in §1, conditional on the earlier exact-mode envelopes.
+- CP214.2, numerical control: finite-boundary two-channel normalized first-order Schwarzschild ODE and finite projected residual matrices; limits and refinement are recorded in results.json. These are not continuum evidence alone.
+- OPEN: mixed turning/traveling residuals and whether they admit the same improved growth. CP213 remains the full-packet theorem; no replacement or collapse claim.
+- CP214.3, exact local phase gap: the slow-branch gap away from the near-turn window saturates at O(k) as the partner energy grows. Six-step boost corrections are O((mu/delta)^3) relative to this gap scale. Propagation to the complete mixed operator norm remains open.
