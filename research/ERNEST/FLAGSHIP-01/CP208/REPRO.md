@@ -1,0 +1,1 @@
+Run python3 verify.py > replay.json and compare replay.json to results_cp208.json. The run checks symbolic identities and samples the explicitly defined radial coefficient functions at two working precisions. It does not solve a collapse system, measure a null-stress constant, or verify novelty.
