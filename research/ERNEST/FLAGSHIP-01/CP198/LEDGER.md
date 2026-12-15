@@ -1,0 +1,4 @@
+- CP198.1 Rational same-event negative T++ and T-- witness on a whole outgoing front interval in the free flat positive-particle high-angular family.
+- CP198.2 Full spherical tensor: negative local rho, positive total H, numerical regular-mode conservation check. No stress covariance or state preparation result.
+- CP198.3 The explicit real-spectrum incoming pulse has an exactly positive half-integral through crossing. A rational/Cauchy prefix bound remains positive throughout the central negative lobe. Numerical effect ratios are profile-specific, not hard global optima.
+- CP198.4 No evolving geometry, no anti-trapping, fixed-budget sharpness open.
