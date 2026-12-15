@@ -1,0 +1,6 @@
+# CP212 evidence ledger
+- Analytical invariant: exact weighted-coordinate convexity of each component's intensity on a connected forbidden interval. Requires E>0 and v>E with real massless Schwarzschild Dirac coefficients. Holds for complex amplitudes; no bound at a single different coordinate inferred.
+- Analytic: uniform simple-turn endpoint bounds from opposite asymptotic unit-flux sides, and coherent P/H≥−C D^(7/4)/sqrt(k) for 1≤D≤sqrt(k) at sufficiently large k, fixed exterior C^5 affine gates. Decays if D=o(k^(2/7)); no claim sharp or uniform for larger relative depths. Uses CP207 near-coalescence, CP209 exact boosts and oscillatory residual, CP210/211 compatible ultraviolet and cross comparator framework.
+- Numerical checked both unit-flux channels and turning endpoint/chord inequalities in the exact first-order ODE with finite-adiabatic boundary seeds. Conditioning, convergence, and scope detailed in the report. No continuum sign or proof inferred from the sampled data.
+- Primary model: Cho arXiv:gr-qc/0303078v1 Eq14. DLMF §2.8(iii) turning scale context only. No priority claim.
+- Not addressed: particle-antiparticle terms, interacting matter, other backgrounds, dynamical or backreacting collapse.

@@ -1,0 +1,818 @@
+[
+  {
+    "coarse": {
+      "k": 20,
+      "rho": 0.65,
+      "E": 3.1990017945975056,
+      "ell": 0.24025150085528285,
+      "turns": [
+        -1.3516903998980465,
+        5.405934274313662
+      ],
+      "T2": 3.4644813362218784e-10,
+      "A": {
+        "amp_scaled": 0.9530826163216172,
+        "relative_chord_overshoot": 1.0419409090872819e-17,
+        "endpoint_envelope": 0.9530826163216172
+      },
+      "B": {
+        "amp_scaled": 0.6334264173218537,
+        "relative_chord_overshoot": 7.26225536366992e-17,
+        "endpoint_envelope": 0.6334264173218537
+      },
+      "flux": 1.70652027819014e-15,
+      "relative_wronskian": 1.458589915582665e-10,
+      "raw_unscaled_flux_residual": 4.76837158203125e-06
+    },
+    "fine": {
+      "k": 20,
+      "rho": 0.65,
+      "E": 3.1990017945975056,
+      "ell": 0.24025150085528285,
+      "turns": [
+        -1.3516903998980458,
+        5.405934274313663
+      ],
+      "T2": 3.4644854289134535e-10,
+      "A": {
+        "amp_scaled": 0.9530847672106088,
+        "relative_chord_overshoot": 5.209299823986524e-18,
+        "endpoint_envelope": 0.9530847672106088
+      },
+      "B": {
+        "amp_scaled": 0.6334253619376915,
+        "relative_chord_overshoot": 5.645259110162745e-17,
+        "endpoint_envelope": 0.6334253619376915
+      },
+      "flux": 2.5598786455516374e-15,
+      "relative_wronskian": 1.0941470062272882e-11,
+      "raw_unscaled_flux_residual": 6.67572021484375e-06
+    },
+    "refine_scaled_envelope": 2.1508889915811125e-06
+  },
+  {
+    "coarse": {
+      "k": 20,
+      "rho": 1.25,
+      "E": 2.5990017945975055,
+      "ell": 0.21544346900318836,
+      "turns": [
+        -2.7177089520145272,
+        7.940301335579687
+      ],
+      "T2": 1.6996337354456362e-19,
+      "A": {
+        "amp_scaled": 0.9599876565494802,
+        "relative_chord_overshoot": 1.6940047690544164e-19,
+        "endpoint_envelope": 0.9599876565494802
+      },
+      "B": {
+        "amp_scaled": 0.6636577353452867,
+        "relative_chord_overshoot": 1.404343330958115e-19,
+        "endpoint_envelope": 0.6636577353452867
+      },
+      "flux": 3.996632925277019e-15,
+      "relative_wronskian": 5.702665006881806e-10,
+      "raw_unscaled_flux_residual": 22527.0
+    },
+    "fine": {
+      "k": 20,
+      "rho": 1.25,
+      "E": 2.5990017945975055,
+      "ell": 0.21544346900318836,
+      "turns": [
+        -2.7177089520145272,
+        7.940301335579679
+      ],
+      "T2": 1.6996284390479695e-19,
+      "A": {
+        "amp_scaled": 0.959987511667842,
+        "relative_chord_overshoot": 1.693974453815955e-19,
+        "endpoint_envelope": 0.959987511667842
+      },
+      "B": {
+        "amp_scaled": 0.6636568014904621,
+        "relative_chord_overshoot": 1.4043644043003523e-19,
+        "endpoint_envelope": 0.6636568014904621
+      },
+      "flux": 2.6647052219442806e-15,
+      "relative_wronskian": 7.110201357315723e-12,
+      "raw_unscaled_flux_residual": 16385.0
+    },
+    "refine_scaled_envelope": 9.338548245807488e-07
+  },
+  {
+    "coarse": {
+      "k": 20,
+      "rho": 1.2944507915076389,
+      "E": 2.5545510030898666,
+      "ell": 0.21419241028500854,
+      "turns": [
+        -2.8154781656731496,
+        8.14831709836313
+      ],
+      "T2": 3.2454655890583744e-20,
+      "A": {
+        "amp_scaled": 0.9604431120539982,
+        "relative_chord_overshoot": 3.234976490051988e-20,
+        "endpoint_envelope": 0.9604431120539982
+      },
+      "B": {
+        "amp_scaled": 0.6657541702523763,
+        "relative_chord_overshoot": 2.6608515782972445e-20,
+        "endpoint_envelope": 0.6657541702523763
+      },
+      "flux": 1.7763243847443598e-15,
+      "relative_wronskian": 9.585732207995154e-10,
+      "raw_unscaled_flux_residual": 49151.0
+    },
+    "fine": {
+      "k": 20,
+      "rho": 1.2944507915076389,
+      "E": 2.5545510030898666,
+      "ell": 0.21419241028500854,
+      "turns": [
+        -2.8154781656731434,
+        8.148317098363119
+      ],
+      "T2": 3.245492121182132e-20,
+      "A": {
+        "amp_scaled": 0.9604431187409517,
+        "relative_chord_overshoot": 3.2350801191310466e-20,
+        "endpoint_envelope": 0.9604431187409517
+      },
+      "B": {
+        "amp_scaled": 0.6657568872628629,
+        "relative_chord_overshoot": 2.660788345314257e-20,
+        "endpoint_envelope": 0.6657568872628629
+      },
+      "flux": 2.442523109096556e-15,
+      "relative_wronskian": 8.315903668912926e-12,
+      "raw_unscaled_flux_residual": 65537.0
+    },
+    "refine_scaled_envelope": 2.7170104865970046e-06
+  },
+  {
+    "coarse": {
+      "k": 20,
+      "rho": 2.5889015830152777,
+      "E": 1.2601002115822277,
+      "ell": 0.19082374375830374,
+      "turns": [
+        -6.1529075654198815,
+        18.462954333758297
+      ],
+      "T2": 1.7791627031438378e-44,
+      "A": {
+        "amp_scaled": 0.9708316891605886,
+        "relative_chord_overshoot": 1.776664473970311e-44,
+        "endpoint_envelope": 0.9708316891605886
+      },
+      "B": {
+        "amp_scaled": 0.7425416114744289,
+        "relative_chord_overshoot": 1.1373299146204174e-44,
+        "endpoint_envelope": 0.7425416114744289
+      },
+      "flux": 1.1102230246251565e-15,
+      "relative_wronskian": 1.1073664207827964e-09,
+      "raw_unscaled_flux_residual": 5.942112188569825e+28
+    },
+    "fine": {
+      "k": 20,
+      "rho": 2.5889015830152777,
+      "E": 1.2601002115822277,
+      "ell": 0.19082374375830374,
+      "turns": [
+        -6.152907565419882,
+        18.462954333758297
+      ],
+      "T2": 1.7786676522762813e-44,
+      "A": {
+        "amp_scaled": 0.970713455723083,
+        "relative_chord_overshoot": 1.234882721588423e-16,
+        "endpoint_envelope": 0.970713455723083
+      },
+      "B": {
+        "amp_scaled": 0.7425287278470128,
+        "relative_chord_overshoot": 1.1374780733308624e-44,
+        "endpoint_envelope": 0.7425287278470128
+      },
+      "flux": 1.7763568394002505e-15,
+      "relative_wronskian": 1.7033041767717047e-11,
+      "raw_unscaled_flux_residual": 7.922816251426434e+28
+    },
+    "refine_scaled_envelope": 0.00011823343750561044
+  },
+  {
+    "coarse": {
+      "k": 40,
+      "rho": 0.65,
+      "E": 7.048003589195011,
+      "ell": 0.16988346544501615,
+      "turns": [
+        -0.4525984515009063,
+        4.05193937455367
+      ],
+      "T2": 4.673897783573391e-10,
+      "A": {
+        "amp_scaled": 0.9458794949031797,
+        "relative_chord_overshoot": 5.516889556755733e-18,
+        "endpoint_envelope": 0.9458794949031797
+      },
+      "B": {
+        "amp_scaled": 0.6226926612183695,
+        "relative_chord_overshoot": 5.330027147072972e-17,
+        "endpoint_envelope": 0.6226926612183695
+      },
+      "flux": 3.64855854216601e-15,
+      "relative_wronskian": 1.1726619726510546e-11,
+      "raw_unscaled_flux_residual": 7.62939453125e-06
+    },
+    "fine": {
+      "k": 40,
+      "rho": 0.65,
+      "E": 7.048003589195011,
+      "ell": 0.16988346544501615,
+      "turns": [
+        -0.45259845150089506,
+        4.0519393745536645
+      ],
+      "T2": 4.67391085590557e-10,
+      "A": {
+        "amp_scaled": 0.945880688431154,
+        "relative_chord_overshoot": 4.985158466178506e-17,
+        "endpoint_envelope": 0.945880688431154
+      },
+      "B": {
+        "amp_scaled": 0.6226927462891758,
+        "relative_chord_overshoot": 4.128554125609832e-17,
+        "endpoint_envelope": 0.6226927462891758
+      },
+      "flux": 1.8471672911137297e-15,
+      "relative_wronskian": 3.8191672050925715e-12,
+      "raw_unscaled_flux_residual": 4.76837158203125e-06
+    },
+    "refine_scaled_envelope": 1.1935279743413574e-06
+  },
+  {
+    "coarse": {
+      "k": 40,
+      "rho": 1.25,
+      "E": 6.448003589195011,
+      "ell": 0.15234153789450827,
+      "turns": [
+        -1.289581774130145,
+        5.305288884532624
+      ],
+      "T2": 6.677428325007794e-19,
+      "A": {
+        "amp_scaled": 0.9511060560037989,
+        "relative_chord_overshoot": 6.656322986265261e-19,
+        "endpoint_envelope": 0.9511060560037989
+      },
+      "B": {
+        "amp_scaled": 0.6416698961172282,
+        "relative_chord_overshoot": 6.047304812515085e-19,
+        "endpoint_envelope": 0.6416698961172282
+      },
+      "flux": 1.777024582232751e-15,
+      "relative_wronskian": 2.9077318331105993e-10,
+      "raw_unscaled_flux_residual": 3585.0
+    },
+    "fine": {
+      "k": 40,
+      "rho": 1.25,
+      "E": 6.448003589195011,
+      "ell": 0.15234153789450827,
+      "turns": [
+        -1.2895817741301447,
+        5.305288884532621
+      ],
+      "T2": 6.677405037700824e-19,
+      "A": {
+        "amp_scaled": 0.9511049169007774,
+        "relative_chord_overshoot": 6.656330492270738e-19,
+        "endpoint_envelope": 0.9511049169007774
+      },
+      "B": {
+        "amp_scaled": 0.6416695456141674,
+        "relative_chord_overshoot": 6.04729164434395e-19,
+        "endpoint_envelope": 0.6416695456141674
+      },
+      "flux": 3.553381419304271e-15,
+      "relative_wronskian": 5.1981753025489325e-12,
+      "raw_unscaled_flux_residual": 5121.0
+    },
+    "refine_scaled_envelope": 1.1391030215746056e-06
+  },
+  {
+    "coarse": {
+      "k": 40,
+      "rho": 1.5779531895436025,
+      "E": 6.120050399651408,
+      "ell": 0.14653936942990534,
+      "turns": [
+        -1.6850220863556915,
+        5.96597133761378
+      ],
+      "T2": 7.576124850221496e-24,
+      "A": {
+        "amp_scaled": 0.9535875537476205,
+        "relative_chord_overshoot": 7.558281633084634e-24,
+        "endpoint_envelope": 0.9535875537476205
+      },
+      "B": {
+        "amp_scaled": 0.6496837228899075,
+        "relative_chord_overshoot": 0.0,
+        "endpoint_envelope": 0.6496837228899075
+      },
+      "flux": 2.2204460416741884e-15,
+      "relative_wronskian": 1.4482792743193612e-10,
+      "raw_unscaled_flux_residual": 234881023.0
+    },
+    "fine": {
+      "k": 40,
+      "rho": 1.5779531895436025,
+      "E": 6.120050399651408,
+      "ell": 0.14653936942990534,
+      "turns": [
+        -1.6850220863556904,
+        5.96597133761377
+      ],
+      "T2": 7.576111158085627e-24,
+      "A": {
+        "amp_scaled": 0.9535873189229321,
+        "relative_chord_overshoot": 7.558286351855661e-24,
+        "endpoint_envelope": 0.9535873189229321
+      },
+      "B": {
+        "amp_scaled": 0.6496832958977256,
+        "relative_chord_overshoot": 6.635891507905659e-24,
+        "endpoint_envelope": 0.6496832958977256
+      },
+      "flux": 3.552713686376612e-15,
+      "relative_wronskian": 6.2589933332022285e-12,
+      "raw_unscaled_flux_residual": 402653185.0
+    },
+    "refine_scaled_envelope": 4.269921819455291e-07
+  },
+  {
+    "coarse": {
+      "k": 40,
+      "rho": 3.155906379087205,
+      "E": 4.542097210107806,
+      "ell": 0.13055173638219628,
+      "turns": [
+        -3.4465173089610075,
+        9.592156257846097
+      ],
+      "T2": 4.01771112766257e-49,
+      "A": {
+        "amp_scaled": 0.9625998349658342,
+        "relative_chord_overshoot": 4.0137325500665105e-49,
+        "endpoint_envelope": 0.9625998349658342
+      },
+      "B": {
+        "amp_scaled": 0.685525013785513,
+        "relative_chord_overshoot": 1.542113269796707e-16,
+        "endpoint_envelope": 0.685525013785513
+      },
+      "flux": 2.6645352591003757e-15,
+      "relative_wronskian": 5.994429397309298e-10,
+      "raw_unscaled_flux_residual": 5.192296858534828e+33
+    },
+    "fine": {
+      "k": 40,
+      "rho": 3.155906379087205,
+      "E": 4.542097210107806,
+      "ell": 0.13055173638219628,
+      "turns": [
+        -3.4465173089610093,
+        9.592156257846096
+      ],
+      "T2": 4.0177510368252814e-49,
+      "A": {
+        "amp_scaled": 0.9626037387976306,
+        "relative_chord_overshoot": 4.013753714333623e-49,
+        "endpoint_envelope": 0.9626037387976306
+      },
+      "B": {
+        "amp_scaled": 0.6855256388228664,
+        "relative_chord_overshoot": 0.0,
+        "endpoint_envelope": 0.6855256388228664
+      },
+      "flux": 1.9984014443252818e-15,
+      "relative_wronskian": 6.370237672274378e-12,
+      "raw_unscaled_flux_residual": 3.894222643901121e+33
+    },
+    "refine_scaled_envelope": 3.9038317963813185e-06
+  },
+  {
+    "coarse": {
+      "k": 80,
+      "rho": 0.65,
+      "E": 14.746007178390022,
+      "ell": 0.12012575042764143,
+      "turns": [
+        0.1525184850766646,
+        3.2519180140238104
+      ],
+      "T2": 5.351364489063882e-10,
+      "A": {
+        "amp_scaled": 0.940313178324697,
+        "relative_chord_overshoot": 0.0,
+        "endpoint_envelope": 0.940313178324697
+      },
+      "B": {
+        "amp_scaled": 0.6167567200499487,
+        "relative_chord_overshoot": 0.0,
+        "endpoint_envelope": 0.6167567200499487
+      },
+      "flux": 5.398323383961107e-15,
+      "relative_wronskian": 1.126987394829025e-12,
+      "raw_unscaled_flux_residual": 1.049041748046875e-05
+    },
+    "fine": {
+      "k": 80,
+      "rho": 0.65,
+      "E": 14.746007178390022,
+      "ell": 0.12012575042764143,
+      "turns": [
+        0.15251848507666702,
+        3.251918014023822
+      ],
+      "T2": 5.351365031047266e-10,
+      "A": {
+        "amp_scaled": 0.9403132486920096,
+        "relative_chord_overshoot": 7.380300287720231e-18,
+        "endpoint_envelope": 0.9403132486920096
+      },
+      "B": {
+        "amp_scaled": 0.6167567051285756,
+        "relative_chord_overshoot": 2.5415867875959678e-17,
+        "endpoint_envelope": 0.6167567051285756
+      },
+      "flux": 7.870154573179625e-15,
+      "relative_wronskian": 9.830414894661034e-13,
+      "raw_unscaled_flux_residual": 1.430511474609375e-05
+    },
+    "refine_scaled_envelope": 7.036731264342677e-08
+  },
+  {
+    "coarse": {
+      "k": 80,
+      "rho": 1.25,
+      "E": 14.146007178390022,
+      "ell": 0.10772173450159418,
+      "turns": [
+        -0.41196331556886295,
+        3.995618033405635
+      ],
+      "T2": 1.1602965754495325e-18,
+      "A": {
+        "amp_scaled": 0.9440587347398797,
+        "relative_chord_overshoot": 1.1567648503178171e-18,
+        "endpoint_envelope": 0.9440587347398797
+      },
+      "B": {
+        "amp_scaled": 0.6307622917407135,
+        "relative_chord_overshoot": 1.1075923849402004e-18,
+        "endpoint_envelope": 0.6307622917407135
+      },
+      "flux": 2.4413303575998947e-15,
+      "relative_wronskian": 5.879522389990803e-12,
+      "raw_unscaled_flux_residual": 2047.0
+    },
+    "fine": {
+      "k": 80,
+      "rho": 1.25,
+      "E": 14.146007178390022,
+      "ell": 0.10772173450159418,
+      "turns": [
+        -0.4119633155688743,
+        3.9956180334056333
+      ],
+      "T2": 1.1602959621942195e-18,
+      "A": {
+        "amp_scaled": 0.9440585524260243,
+        "relative_chord_overshoot": 1.1567648246466526e-18,
+        "endpoint_envelope": 0.9440585524260243
+      },
+      "B": {
+        "amp_scaled": 0.6307622468647849,
+        "relative_chord_overshoot": 1.1075922596333638e-18,
+        "endpoint_envelope": 0.6307622468647849
+      },
+      "flux": 5.77199943208862e-15,
+      "relative_wronskian": 3.893330376606367e-12,
+      "raw_unscaled_flux_residual": 5119.0
+    },
+    "refine_scaled_envelope": 1.8231385534583922e-07
+  },
+  {
+    "coarse": {
+      "k": 80,
+      "rho": 1.9235464837491538,
+      "E": 13.472460694640867,
+      "ell": 0.10025465778334924,
+      "turns": [
+        -0.9133161686275949,
+        4.718949968466327
+      ],
+      "T2": 1.609091990127364e-28,
+      "A": {
+        "amp_scaled": 0.9477801939250884,
+        "relative_chord_overshoot": 1.6062803850695512e-28,
+        "endpoint_envelope": 0.9477801939250884
+      },
+      "B": {
+        "amp_scaled": 0.6407252696360706,
+        "relative_chord_overshoot": 0.0,
+        "endpoint_envelope": 0.6407252696360706
+      },
+      "flux": 1.9984014443254427e-15,
+      "relative_wronskian": 7.063749586113874e-11,
+      "raw_unscaled_flux_residual": 10995116277761.0
+    },
+    "fine": {
+      "k": 80,
+      "rho": 1.9235464837491538,
+      "E": 13.472460694640867,
+      "ell": 0.10025465778334924,
+      "turns": [
+        -0.9133161686275973,
+        4.718949968466314
+      ],
+      "T2": 1.6090936861202618e-28,
+      "A": {
+        "amp_scaled": 0.9477805814813516,
+        "relative_chord_overshoot": 1.60628001753095e-28,
+        "endpoint_envelope": 0.9477805814813516
+      },
+      "B": {
+        "amp_scaled": 0.6407253453383874,
+        "relative_chord_overshoot": 1.4685446683885084e-28,
+        "endpoint_envelope": 0.6407253453383874
+      },
+      "flux": 3.9968028886507245e-15,
+      "relative_wronskian": 5.445644043563965e-12,
+      "raw_unscaled_flux_residual": 21990232555521.0
+    },
+    "refine_scaled_envelope": 3.875562631927565e-07
+  },
+  {
+    "coarse": {
+      "k": 80,
+      "rho": 3.8470929674983076,
+      "E": 11.548914210891715,
+      "ell": 0.08931674610678424,
+      "turns": [
+        -2.0800856219138497,
+        6.675999503084216
+      ],
+      "T2": 1.3812261467098477e-57,
+      "A": {
+        "amp_scaled": 0.9555546602245194,
+        "relative_chord_overshoot": 0.0,
+        "endpoint_envelope": 0.9555546602245194
+      },
+      "B": {
+        "amp_scaled": 0.6623497096689471,
+        "relative_chord_overshoot": 1.1534447019829935e-57,
+        "endpoint_envelope": 0.6623497096689471
+      },
+      "flux": 2.220446049250313e-15,
+      "relative_wronskian": 5.213113274467057e-10,
+      "raw_unscaled_flux_residual": 1.393796574908164e+42
+    },
+    "fine": {
+      "k": 80,
+      "rho": 3.8470929674983076,
+      "E": 11.548914210891715,
+      "ell": 0.08931674610678424,
+      "turns": [
+        -2.08008562191385,
+        6.675999503084216
+      ],
+      "T2": 1.3812261733643448e-57,
+      "A": {
+        "amp_scaled": 0.9555548497501163,
+        "relative_chord_overshoot": 1.380219445103921e-57,
+        "endpoint_envelope": 0.9555548497501163
+      },
+      "B": {
+        "amp_scaled": 0.6623495851398458,
+        "relative_chord_overshoot": 1.1534461508673863e-57,
+        "endpoint_envelope": 0.6623495851398458
+      },
+      "flux": 3.9968028886505635e-15,
+      "relative_wronskian": 5.811463693555492e-12,
+      "raw_unscaled_flux_residual": 2.787593149816328e+42
+    },
+    "refine_scaled_envelope": 1.895255968831222e-07
+  },
+  {
+    "coarse": {
+      "k": 160,
+      "rho": 0.65,
+      "E": 30.142014356780045,
+      "ell": 0.08494173272250807,
+      "turns": [
+        0.5754443164207844,
+        2.7383959525308668
+      ],
+      "T2": 5.707960663999577e-10,
+      "A": {
+        "amp_scaled": 0.9361027591861515,
+        "relative_chord_overshoot": 0.0,
+        "endpoint_envelope": 0.9361027591861515
+      },
+      "B": {
+        "amp_scaled": 0.6132256157933502,
+        "relative_chord_overshoot": 0.0,
+        "endpoint_envelope": 0.6132256157933502
+      },
+      "flux": 8.204979672191103e-15,
+      "relative_wronskian": 1.0202128732941211e-13,
+      "raw_unscaled_flux_residual": 9.5367431640625e-06
+    },
+    "fine": {
+      "k": 160,
+      "rho": 0.65,
+      "E": 30.142014356780045,
+      "ell": 0.08494173272250807,
+      "turns": [
+        0.575444316420755,
+        2.7383959525308517
+      ],
+      "T2": 5.707960735145669e-10,
+      "A": {
+        "amp_scaled": 0.9361027561313383,
+        "relative_chord_overshoot": 3.113659904376799e-18,
+        "endpoint_envelope": 0.9361027561313383
+      },
+      "B": {
+        "amp_scaled": 0.6132256216163029,
+        "relative_chord_overshoot": 0.0,
+        "endpoint_envelope": 0.6132256216163029
+      },
+      "flux": 8.212094281384197e-15,
+      "relative_wronskian": 7.294168181570986e-14,
+      "raw_unscaled_flux_residual": 1.33514404296875e-05
+    },
+    "refine_scaled_envelope": 5.82295267559374e-09
+  },
+  {
+    "coarse": {
+      "k": 160,
+      "rho": 1.25,
+      "E": 29.542014356780044,
+      "ell": 0.07617076894725414,
+      "turns": [
+        0.1806055859327495,
+        3.216707460795272
+      ],
+      "T2": 1.4913837852183687e-18,
+      "A": {
+        "amp_scaled": 0.9386120023797313,
+        "relative_chord_overshoot": 1.4869418350544204e-18,
+        "endpoint_envelope": 0.9386120023797313
+      },
+      "B": {
+        "amp_scaled": 0.6245927561157285,
+        "relative_chord_overshoot": 1.4719937290743986e-18,
+        "endpoint_envelope": 0.6245927561157285
+      },
+      "flux": 5.33056190198597e-15,
+      "relative_wronskian": 1.6685553642622346e-12,
+      "raw_unscaled_flux_residual": 3585.0
+    },
+    "fine": {
+      "k": 160,
+      "rho": 1.25,
+      "E": 29.542014356780044,
+      "ell": 0.07617076894725414,
+      "turns": [
+        0.18060558593274875,
+        3.2167074607952775
+      ],
+      "T2": 1.4913836516846452e-18,
+      "A": {
+        "amp_scaled": 0.9386119721394044,
+        "relative_chord_overshoot": 1.4869419386735972e-18,
+        "endpoint_envelope": 0.9386119721394044
+      },
+      "B": {
+        "amp_scaled": 0.6245927482771023,
+        "relative_chord_overshoot": 1.47199359658485e-18,
+        "endpoint_envelope": 0.6245927482771023
+      },
+      "flux": 9.768471233049693e-15,
+      "relative_wronskian": 1.0766942952159648e-12,
+      "raw_unscaled_flux_residual": 5631.0
+    },
+    "refine_scaled_envelope": 3.0240326909236614e-08
+  },
+  {
+    "coarse": {
+      "k": 160,
+      "rho": 2.3448294281872255,
+      "E": 28.44718492859282,
+      "ell": 0.0685890518456489,
+      "turns": [
+        -0.3474567443586364,
+        3.9070087272512386
+      ],
+      "T2": 2.4042033031450564e-34,
+      "A": {
+        "amp_scaled": 0.942917719712181,
+        "relative_chord_overshoot": 2.4010488533218213e-34,
+        "endpoint_envelope": 0.942917719712181
+      },
+      "B": {
+        "amp_scaled": 0.6352810733614325,
+        "relative_chord_overshoot": 2.255352222401632e-34,
+        "endpoint_envelope": 0.6352810733614325
+      },
+      "flux": 6.217248937900877e-15,
+      "relative_wronskian": 1.9790724675071366e-11,
+      "raw_unscaled_flux_residual": 2.0752587082923246e+19
+    },
+    "fine": {
+      "k": 160,
+      "rho": 2.3448294281872255,
+      "E": 28.44718492859282,
+      "ell": 0.0685890518456489,
+      "turns": [
+        -0.34745674435861745,
+        3.90700872725124
+      ],
+      "T2": 2.4042028247967473e-34,
+      "A": {
+        "amp_scaled": 0.9429176534033729,
+        "relative_chord_overshoot": 2.401048822272942e-34,
+        "endpoint_envelope": 0.9429176534033729
+      },
+      "B": {
+        "amp_scaled": 0.6352810548417219,
+        "relative_chord_overshoot": 2.255352128533072e-34,
+        "endpoint_envelope": 0.6352810548417219
+      },
+      "flux": 5.329070518200751e-15,
+      "relative_wronskian": 6.311618054779027e-12,
+      "raw_unscaled_flux_residual": 1.8446744073709552e+19
+    },
+    "refine_scaled_envelope": 6.630880811098194e-08
+  },
+  {
+    "coarse": {
+      "k": 160,
+      "rho": 4.689658856374451,
+      "E": 26.102355500405594,
+      "ell": 0.061105898367749864,
+      "turns": [
+        -1.1915842480856311,
+        5.148760843830385
+      ],
+      "T2": 8.427467561532435e-69,
+      "A": {
+        "amp_scaled": 0.9495136026952957,
+        "relative_chord_overshoot": 8.422921164078707e-69,
+        "endpoint_envelope": 0.9495136026952957
+      },
+      "B": {
+        "amp_scaled": 0.6498652687848868,
+        "relative_chord_overshoot": 7.411515784531893e-69,
+        "endpoint_envelope": 0.6498652687848868
+      },
+      "flux": 2.6645352591003757e-15,
+      "relative_wronskian": 2.6822122301190646e-10,
+      "raw_unscaled_flux_residual": 2.8734291391235416e+53
+    },
+    "fine": {
+      "k": 160,
+      "rho": 4.689658856374451,
+      "E": 26.102355500405594,
+      "ell": 0.061105898367749864,
+      "turns": [
+        -1.191584248085635,
+        5.148760843830386
+      ],
+      "T2": 8.427467277353876e-69,
+      "A": {
+        "amp_scaled": 0.9495135579185136,
+        "relative_chord_overshoot": 8.422922399804898e-69,
+        "endpoint_envelope": 0.9495135579185136
+      },
+      "B": {
+        "amp_scaled": 0.6498652884747089,
+        "relative_chord_overshoot": 7.411515163159778e-69,
+        "endpoint_envelope": 0.6498652884747089
+      },
+      "flux": 5.329070518200751e-15,
+      "relative_wronskian": 4.0534245912709295e-12,
+      "raw_unscaled_flux_residual": 6.704667991288264e+53
+    },
+    "refine_scaled_envelope": 4.477678217096326e-08
+  }
+]
