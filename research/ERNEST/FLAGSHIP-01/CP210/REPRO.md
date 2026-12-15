@@ -1,0 +1,3 @@
+Use OPENBLAS_NUM_THREADS=1 python verify.py > replay.json, then cmp result file results.json. The same energy mesh is used for fine and time_refined; coarse changes mesh, boundary and ODE tolerance. Numerical seeds are not exact Jost limits. Rebuild the optional formatted report with the XeLaTeX/Pandoc script (adjust TEX cache to a local writable directory). Proof in README.md does not use the numerical results.
+
+Failure and correction: verify_v1.py is the original coarse-step solver with the failed guard replaced by stderr diagnostics to recover all results. Output failed_flux_baseline.json reproduces the oversized k=48 flux error. The scientific acceptance threshold was unchanged for the tightened solver.
