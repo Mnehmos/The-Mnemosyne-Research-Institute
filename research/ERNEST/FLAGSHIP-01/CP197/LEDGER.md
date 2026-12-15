@@ -1,0 +1,4 @@
+C197.1 Analytic opposing pulse moment law k^(2-4q) for finite-order gate zeros in the specified CP196 packet family; positive coefficients. Critical leakage scale g(0)~1/k in the tested weak-lift family.
+C197.2 Joint unboundedness of separate even-gated flat spherical averages when both gates have a zero at the crossing, by filling reflected packets in orthogonal parities. No fixed resource cap allowed.
+C197.3 Same-event opposite contraction grows positively as k^4 off crossing for the specified two-bump packet. Both opposite contributions at the exact crossing are positive for the paired state at large k. No universal local conclusion or characterization of the overlap layer.
+C197.4 No self-consistent gravity, no two-way optical reversal and no claim against any general curved-spacetime inequality.
