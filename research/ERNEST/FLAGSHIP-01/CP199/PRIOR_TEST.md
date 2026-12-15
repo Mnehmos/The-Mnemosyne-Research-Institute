@@ -1,0 +1,2 @@
+# CP199 initialization
+Test whether a sufficiently broad complex spectral phase can reverse the *cumulative* fast incoming pulse in CP198, with its full original positive integral as normalization. Verify the half-line sign independently in time domain, avoid diagonal principal-value mistakes, and distinguish a fixed logarithmic band estimate from unbounded, state-independent or fixed stellar mass claims. A negative prefix on one ray does not prove a two-way or sustained reversal.

@@ -1,0 +1,3 @@
+- CP199.1 The incoming fast-pulse prefix normalized to full impulse is the finite-log-band coth operator. Fourier and independent time-domain signs agree.
+- CP199.2 The sharp leading infimum including the constant offset is 1/2-D/(2*pi^2)+O(1/D). At fixed band the normalized deficit is finite; exact negative witness at D=9. Narrow-band numerical signs are not a sharp onset theorem.
+- CP199.3 Recovery of the positive total remains exact by Plancherel. Rank/phase tuning does not establish simultaneous sustained negative focusing or physical formation.
