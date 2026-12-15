@@ -1,0 +1,5 @@
+# CP211 evidence ledger
+- Analytic, dependent on CP207 exact flux-normalized near-barrier mode control, CP209 oscillatory residual and CP210 unbounded-energy comparison. Scope: fixed Schwarzschild, one angular index, massless positive-frequency sector, both exact incoming channels, fixed smooth compact exterior ray gate; E>=kΩ-D for any D fixed. No matched lower witness.
+- Novel work here: explicit core mixed estimates, no gap assumption for adjacent energy blocks, real phase basis extended through e=0 only outside the core, and compatible high-energy comparison in one full coherent form. Core e<0 does not use real eikonal. A partition of the gate, not incoherent energy subtraction.
+- Computational: exact rational sufficient condition for the uncorrected p-band separation; finite ODE mixed-spectrum null kernels as a unit-flux and convergence check. Cannot independently certify continuum sign.
+- No claim concerning D that grows with k, massive fermions, vacuum/pair stress, interacting physics, causal stellar formation, backreaction, geodesic completeness or reversal.
