@@ -1,0 +1,6 @@
+# CP213 evidence ledger
+- Exact: same relative first-derivative ratio E|v'|/κ³ for the two weighted radial equations. Maximum-principle envelope with any fixed subunit action exponent after trimming a fixed number of simple-turning widths; handles both incidence channels and arbitrary complex phase.
+- Analytic: forbidden contribution to the low-mode spatial amplitude integral scales like ℓ^(3/2) after energy normalization. With allowed-side integral and derivatives, coherent residual loss improves from D^(7/4) to D^(3/2) at fixed exterior smooth gates. Requires CP207, CP209–212 and their stated unit-flux and geometry hypotheses. Not claimed sharp.
+- Numerical: finite boundary exact first-order benchmark, both physical incidence modes, two-component action comparison on the predeclared central interval when derivative criterion is met. Values outside that criterion are diagnostics only. No uniform continuum lower bound inferred from numerical results.
+- Prior literature: Cho v1 Eq14, DLMF 2.8(iii) and Agmon 1982 action context. No originality claim beyond the specific derived comparison and stress estimates.
+- Not addressed: interacting/quantized stress, fluctuations, backreaction, self-consistent causal collapse, sustained expansion or formation from ordinary data.
