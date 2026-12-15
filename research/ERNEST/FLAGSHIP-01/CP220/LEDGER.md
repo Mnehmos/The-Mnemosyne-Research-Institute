@@ -1,0 +1,7 @@
+# CP220 claim ledger
+- Analytical: uniform horizon Jost growing-projection lower bound at unit action S=1 for sufficiently small E, and a uniform bound on the action-weighted tail integral. Uses exact geometry and phase anchoring, not a new zero mode or sharp scattering coefficient.
+- Analytical: in fixed Schwarzschild, no independent past-horizon incoming mode implies P_nu >= -C H k^(-1/3) with no UV or IR spectral floor, for large k and fixed compact nonnegative exterior affine gates. Does not require a bound on particle number in that one channel.
+- Analytical: with both channels, adding particle-number N limits the stress through log_+(a k N/H); for fixed sufficiently large k the negative extremum per energy is of order sqrt(log R) when N/H<=R and R grows. Coupled collapse, interactions, and complete-ray positivity are not at issue.
+- Numerical: first moment, growing-entry stability, independently refined finite-boundary exact scattering, and logarithmic-energy quadrature. Neither finite quadrature nor small transmission is the proof of the gate bound.
+- Known precursor: Smoller–Xie Eq. (1.14) gives the decaying static mode. CP219 counterexample and this conditional recovery concern different coherent null-stress forms, not new asymptotic static profiles.
+- Prohibition on interpretation: no “no collapse” theorem; replacing an eternal two-end scattering geometry by a regular-center evolution is a separate problem.

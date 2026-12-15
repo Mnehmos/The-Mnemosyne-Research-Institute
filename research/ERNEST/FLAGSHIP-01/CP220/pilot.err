@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp220/run220.py", line 51, in <module>
+    print(json.dumps(dict(anchors=[anchor(k)for k in (2,4,16,64,256,1024,4096,16384)],sectors=[sector(k)for k in (2,4,8,16)]),indent=2))
+                                                                                               ^^^^^^^^^
+  File "/workspace/scratch/c1fee1edc2fd/tmp/flagship/cp220/run220.py", line 47, in sector
+    assert d<1e-5 and irr<1e-5 and max(q['physical_flux']for q in R)<1e-8,(k,d,irr,max(q["physical_flux"] for q in R))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (2, 7.191225006053514e-05, np.float64(8.279204578798272e-05), 4.442628780581628e-16)
