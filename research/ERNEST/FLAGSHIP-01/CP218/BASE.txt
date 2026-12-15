@@ -1,0 +1,4 @@
+master ac4adb93c0391b1dc8ad17a1e443bdb324aa7dfa
+base tree 3b813d5aa2c53c60f9fd6ddba7ef2637cf8482fa
+CP217 7a313d610625057f89d6a781b430f9a74e988d13
+Assignment https://github.com/Mnehmos/The-Mnemosyne-Research-Institute/issues/14
