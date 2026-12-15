@@ -1,0 +1,457 @@
+{
+  "rows": [
+    {
+      "k": 96,
+      "r0": "2.6",
+      "rho": 0.7379361925814497,
+      "detuning_over_mu": 8.0,
+      "max_boost_ratio": 0.001589288310454465,
+      "correction_over_gap": 2.480226637518512e-06,
+      "correction_scaled": 0.0012698760384094781,
+      "corrected_gap_over_leading": 0.9999975197733625
+    },
+    {
+      "k": 96,
+      "r0": "2.6",
+      "rho": 0.7379361925814497,
+      "detuning_over_mu": 32.0,
+      "max_boost_ratio": 0.00019438278787022888,
+      "correction_over_gap": 7.064760279010971e-08,
+      "correction_scaled": 0.002314980648226315,
+      "corrected_gap_over_leading": 0.9999999293523972
+    },
+    {
+      "k": 96,
+      "r0": "2.6",
+      "rho": 0.7379361925814497,
+      "detuning_over_mu": 79.84724887900211,
+      "max_boost_ratio": 4.2092389601050494e-05,
+      "correction_over_gap": 6.321314755474228e-09,
+      "correction_scaled": 0.003218009243016061,
+      "corrected_gap_over_leading": 0.9999999936786852
+    },
+    {
+      "k": 96,
+      "r0": "2.6",
+      "rho": 0.7379361925814497,
+      "detuning_over_mu": 7984.724887900211,
+      "max_boost_ratio": 5.673179606970677e-09,
+      "correction_over_gap": 9.04060190714703e-15,
+      "correction_scaled": 0.004602324298823057,
+      "corrected_gap_over_leading": 0.999999999999991
+    },
+    {
+      "k": 96,
+      "r0": "2.6",
+      "rho": 0.7379361925814497,
+      "detuning_over_mu": 7984724887.900211,
+      "max_boost_ratio": 5.6941338050954125e-21,
+      "correction_over_gap": 9.08205157788914e-33,
+      "correction_scaled": 0.0046234251977227,
+      "corrected_gap_over_leading": 1.0
+    },
+    {
+      "k": 96,
+      "r0": "3.05",
+      "rho": 0.007367752529352869,
+      "detuning_over_mu": 8.0,
+      "max_boost_ratio": 0.00019204206365456758,
+      "correction_over_gap": 3.4474502977383016e-08,
+      "correction_scaled": 1.7650945524420104e-05,
+      "corrected_gap_over_leading": 0.999999965525497
+    },
+    {
+      "k": 96,
+      "r0": "3.05",
+      "rho": 0.007367752529352869,
+      "detuning_over_mu": 32.0,
+      "max_boost_ratio": 2.4083508649801152e-05,
+      "correction_over_gap": 9.47586229335413e-10,
+      "correction_scaled": 3.1050505562862816e-05,
+      "corrected_gap_over_leading": 0.9999999990524138
+    },
+    {
+      "k": 96,
+      "r0": "3.05",
+      "rho": 0.007367752529352869,
+      "detuning_over_mu": 95.7653833772655,
+      "max_boost_ratio": 3.940676140942705e-06,
+      "correction_over_gap": 5.331252364751368e-11,
+      "correction_scaled": 4.6822532092551064e-05,
+      "corrected_gap_over_leading": 0.9999999999466874
+    },
+    {
+      "k": 96,
+      "r0": "3.05",
+      "rho": 0.007367752529352869,
+      "detuning_over_mu": 9576.53833772655,
+      "max_boost_ratio": 5.364720009142321e-10,
+      "correction_over_gap": 7.711373974851569e-17,
+      "correction_scaled": 6.77263109513274e-05,
+      "corrected_gap_over_leading": 0.9999999999999999
+    },
+    {
+      "k": 96,
+      "r0": "3.05",
+      "rho": 0.007367752529352869,
+      "detuning_over_mu": 9576538337.72655,
+      "max_boost_ratio": 5.385350644079337e-22,
+      "correction_over_gap": 7.748237543353095e-35,
+      "correction_scaled": 6.805007083007949e-05,
+      "corrected_gap_over_leading": 1.0
+    },
+    {
+      "k": 96,
+      "r0": "3.6",
+      "rho": 0.6974308362902467,
+      "detuning_over_mu": 8.0,
+      "max_boost_ratio": 0.0012592497983454805,
+      "correction_over_gap": 1.5509395109573048e-06,
+      "correction_scaled": 0.00079408102961014,
+      "corrected_gap_over_leading": 0.9999984490604891
+    },
+    {
+      "k": 96,
+      "r0": "3.6",
+      "rho": 0.6974308362902467,
+      "detuning_over_mu": 32.0,
+      "max_boost_ratio": 0.00015421481585192197,
+      "correction_over_gap": 4.41707996396393e-08,
+      "correction_scaled": 0.0014473887625917005,
+      "corrected_gap_over_leading": 0.9999999558292003
+    },
+    {
+      "k": 96,
+      "r0": "3.6",
+      "rho": 0.6974308362902467,
+      "detuning_over_mu": 80.47738766648206,
+      "max_boost_ratio": 3.298986471723456e-05,
+      "correction_over_gap": 3.874445893300183e-09,
+      "correction_scaled": 0.002019441198173623,
+      "corrected_gap_over_leading": 0.9999999961255541
+    },
+    {
+      "k": 96,
+      "r0": "3.6",
+      "rho": 0.6974308362902467,
+      "detuning_over_mu": 8047.738766648206,
+      "max_boost_ratio": 4.448836810667072e-09,
+      "correction_over_gap": 5.5449228907176146e-15,
+      "correction_scaled": 0.0028901283008170176,
+      "corrected_gap_over_leading": 0.9999999999999944
+    },
+    {
+      "k": 96,
+      "r0": "3.6",
+      "rho": 0.6974308362902467,
+      "detuning_over_mu": 8047738766.648207,
+      "max_boost_ratio": 4.465306339200283e-21,
+      "correction_over_gap": 5.5704053730484064e-33,
+      "correction_scaled": 0.0029034102967637203,
+      "corrected_gap_over_leading": 1.0
+    },
+    {
+      "k": 384,
+      "r0": "2.6",
+      "rho": 2.951744770325799,
+      "detuning_over_mu": 8.0,
+      "max_boost_ratio": 0.0020305065183863864,
+      "correction_over_gap": 2.961728484876568e-06,
+      "correction_scaled": 0.0015164049842568029,
+      "corrected_gap_over_leading": 0.9999970382715151
+    },
+    {
+      "k": 384,
+      "r0": "2.6",
+      "rho": 2.951744770325799,
+      "detuning_over_mu": 32.0,
+      "max_boost_ratio": 0.00026547334793856317,
+      "correction_over_gap": 7.351712666271182e-08,
+      "correction_scaled": 0.002409009206483741,
+      "corrected_gap_over_leading": 0.9999999264828734
+    },
+    {
+      "k": 384,
+      "r0": "2.6",
+      "rho": 2.951744770325799,
+      "detuning_over_mu": 242.88550370281422,
+      "max_boost_ratio": 1.0523097400262623e-05,
+      "correction_over_gap": 3.852060602107813e-10,
+      "correction_scaled": 0.00551947660500025,
+      "corrected_gap_over_leading": 0.9999999996147939
+    },
+    {
+      "k": 384,
+      "r0": "2.6",
+      "rho": 2.951744770325799,
+      "detuning_over_mu": 24288.550370281424,
+      "max_boost_ratio": 1.4182949017426694e-09,
+      "correction_over_gap": 5.520260140879159e-16,
+      "correction_scaled": 0.007909778647933411,
+      "corrected_gap_over_leading": 0.9999999999999994
+    },
+    {
+      "k": 384,
+      "r0": "2.6",
+      "rho": 2.951744770325799,
+      "detuning_over_mu": 24288550370.28142,
+      "max_boost_ratio": 1.4235334512738531e-21,
+      "correction_over_gap": 5.545691520999791e-34,
+      "correction_scaled": 0.007946218341413801,
+      "corrected_gap_over_leading": 1.0
+    },
+    {
+      "k": 384,
+      "r0": "3.05",
+      "rho": 0.029471010117411475,
+      "detuning_over_mu": 8.0,
+      "max_boost_ratio": 0.00036431911532475045,
+      "correction_over_gap": 8.829580247190463e-08,
+      "correction_scaled": 4.520745086561517e-05,
+      "corrected_gap_over_leading": 0.9999999117041976
+    },
+    {
+      "k": 384,
+      "r0": "3.05",
+      "rho": 0.029471010117411475,
+      "detuning_over_mu": 32.0,
+      "max_boost_ratio": 4.7504393996105995e-05,
+      "correction_over_gap": 1.9841124069716246e-09,
+      "correction_scaled": 6.50153953516462e-05,
+      "corrected_gap_over_leading": 0.9999999980158876
+    },
+    {
+      "k": 384,
+      "r0": "3.05",
+      "rho": 0.029471010117411475,
+      "detuning_over_mu": 380.30016797320934,
+      "max_boost_ratio": 9.851690352356762e-07,
+      "correction_over_gap": 3.255194329064441e-12,
+      "correction_scaled": 0.00017904263959196327,
+      "corrected_gap_over_leading": 0.9999999999967448
+    },
+    {
+      "k": 384,
+      "r0": "3.05",
+      "rho": 0.029471010117411475,
+      "detuning_over_mu": 38030.01679732094,
+      "max_boost_ratio": 1.3411800022855802e-10,
+      "correction_over_gap": 4.7209721898570834e-18,
+      "correction_scaled": 0.000259663552115856,
+      "corrected_gap_over_leading": 1.0
+    },
+    {
+      "k": 384,
+      "r0": "3.05",
+      "rho": 0.029471010117411475,
+      "detuning_over_mu": 38030016797.32094,
+      "max_boost_ratio": 1.3463376610198342e-22,
+      "correction_over_gap": 4.7436367285664276e-36,
+      "correction_scaled": 0.00026091015014517287,
+      "corrected_gap_over_leading": 1.0
+    },
+    {
+      "k": 384,
+      "r0": "3.6",
+      "rho": 2.789723345160987,
+      "detuning_over_mu": 8.0,
+      "max_boost_ratio": 0.001623390604650244,
+      "correction_over_gap": 1.8870032091236077e-06,
+      "correction_scaled": 0.0009661456430712872,
+      "corrected_gap_over_leading": 0.9999981129967909
+    },
+    {
+      "k": 384,
+      "r0": "3.6",
+      "rho": 2.789723345160987,
+      "detuning_over_mu": 32.0,
+      "max_boost_ratio": 0.00021226675955973292,
+      "correction_over_gap": 4.669781728717605e-08,
+      "correction_scaled": 0.0015301940768661848,
+      "corrected_gap_over_leading": 0.9999999533021827
+    },
+    {
+      "k": 384,
+      "r0": "3.6",
+      "rho": 2.789723345160987,
+      "detuning_over_mu": 246.29866357600366,
+      "max_boost_ratio": 8.24746617930864e-06,
+      "correction_over_gap": 2.3614426353853274e-10,
+      "correction_scaled": 0.0035282842507274735,
+      "corrected_gap_over_leading": 0.9999999997638558
+    },
+    {
+      "k": 384,
+      "r0": "3.6",
+      "rho": 2.789723345160987,
+      "detuning_over_mu": 24629.866357600367,
+      "max_boost_ratio": 1.112209202666768e-09,
+      "correction_over_gap": 3.3863564483161085e-16,
+      "correction_scaled": 0.005059630898886322,
+      "corrected_gap_over_leading": 0.9999999999999997
+    },
+    {
+      "k": 384,
+      "r0": "3.6",
+      "rho": 2.789723345160987,
+      "detuning_over_mu": 24629866357.600365,
+      "max_boost_ratio": 1.1163265848000708e-21,
+      "correction_over_gap": 3.401993301377232e-34,
+      "correction_scaled": 0.005082994270733591,
+      "corrected_gap_over_leading": 1.0
+    },
+    {
+      "k": 6144,
+      "r0": "2.6",
+      "rho": 47.22791632521278,
+      "detuning_over_mu": 8.0,
+      "max_boost_ratio": 0.0022567593953645277,
+      "correction_over_gap": 2.8923863042768073e-06,
+      "correction_scaled": 0.0014809017877897253,
+      "corrected_gap_over_leading": 0.9999971076136958
+    },
+    {
+      "k": 6144,
+      "r0": "2.6",
+      "rho": 47.22791632521278,
+      "detuning_over_mu": 32.0,
+      "max_boost_ratio": 0.00028676502844168447,
+      "correction_over_gap": 5.3010539399292317e-08,
+      "correction_scaled": 0.0017370493550360106,
+      "corrected_gap_over_leading": 0.9999999469894606
+    },
+    {
+      "k": 6144,
+      "r0": "2.6",
+      "rho": 47.22791632521278,
+      "detuning_over_mu": 1687.9194104709236,
+      "max_boost_ratio": 6.57693587516414e-07,
+      "correction_over_gap": 1.489108600154863e-12,
+      "correction_scaled": 0.007161128951029381,
+      "corrected_gap_over_leading": 0.9999999999985109
+    },
+    {
+      "k": 6144,
+      "r0": "2.6",
+      "rho": 47.22791632521278,
+      "detuning_over_mu": 168791.94104709238,
+      "max_boost_ratio": 8.864343135891683e-11,
+      "correction_over_gap": 2.1357312282677887e-18,
+      "correction_scaled": 0.010270739641672504,
+      "corrected_gap_over_leading": 1.0
+    },
+    {
+      "k": 6144,
+      "r0": "2.6",
+      "rho": 47.22791632521278,
+      "detuning_over_mu": 168791941047.09238,
+      "max_boost_ratio": 8.897084070461582e-23,
+      "correction_over_gap": 2.1455894974691386e-36,
+      "correction_scaled": 0.010318148095950106,
+      "corrected_gap_over_leading": 1.0
+    },
+    {
+      "k": 6144,
+      "r0": "3.05",
+      "rho": 0.4715361618785836,
+      "detuning_over_mu": 8.0,
+      "max_boost_ratio": 0.0011923419408957363,
+      "correction_over_gap": 7.611804069919847e-07,
+      "correction_scaled": 0.0003897243683798962,
+      "corrected_gap_over_leading": 0.999999238819593
+    },
+    {
+      "k": 6144,
+      "r0": "3.05",
+      "rho": 0.4715361618785836,
+      "detuning_over_mu": 32.0,
+      "max_boost_ratio": 0.00014986530356659442,
+      "correction_over_gap": 1.2836532685001364e-08,
+      "correction_scaled": 0.0004206275030221247,
+      "corrected_gap_over_leading": 0.9999999871634673
+    },
+    {
+      "k": 6144,
+      "r0": "3.05",
+      "rho": 0.4715361618785836,
+      "detuning_over_mu": 5401.6639307762025,
+      "max_boost_ratio": 6.157306470222977e-08,
+      "correction_over_gap": 1.2626950752414049e-14,
+      "correction_scaled": 0.0019901287270247623,
+      "corrected_gap_over_leading": 0.9999999999999873
+    },
+    {
+      "k": 6144,
+      "r0": "3.05",
+      "rho": 0.4715361618785836,
+      "detuning_over_mu": 540166.3930776203,
+      "max_boost_ratio": 8.382375014284876e-12,
+      "correction_over_gap": 1.8323967080744982e-20,
+      "correction_scaled": 0.0028880332231813618,
+      "corrected_gap_over_leading": 1.0
+    },
+    {
+      "k": 6144,
+      "r0": "3.05",
+      "rho": 0.4715361618785836,
+      "detuning_over_mu": 540166393077.62024,
+      "max_boost_ratio": 8.414610381373964e-24,
+      "correction_over_gap": 1.8412050524173985e-38,
+      "correction_scaled": 0.0029019160199531637,
+      "corrected_gap_over_leading": 1.0
+    },
+    {
+      "k": 6144,
+      "r0": "3.6",
+      "rho": 44.63557352257579,
+      "detuning_over_mu": 8.0,
+      "max_boost_ratio": 0.0018170106602719957,
+      "correction_over_gap": 1.8723967512138335e-06,
+      "correction_scaled": 0.0009586671366214828,
+      "corrected_gap_over_leading": 0.9999981276032488
+    },
+    {
+      "k": 6144,
+      "r0": "3.6",
+      "rho": 44.63557352257579,
+      "detuning_over_mu": 32.0,
+      "max_boost_ratio": 0.00023082073064898046,
+      "correction_over_gap": 3.424759291798173e-08,
+      "correction_scaled": 0.0011222251247364253,
+      "corrected_gap_over_leading": 0.9999999657524071
+    },
+    {
+      "k": 6144,
+      "r0": "3.6",
+      "rho": 44.63557352257579,
+      "detuning_over_mu": 1719.2935585468558,
+      "max_boost_ratio": 5.1546663620679e-07,
+      "correction_over_gap": 9.130197015082606e-13,
+      "correction_scaled": 0.004640131165627952,
+      "corrected_gap_over_leading": 0.999999999999087
+    },
+    {
+      "k": 6144,
+      "r0": "3.6",
+      "rho": 44.63557352257579,
+      "detuning_over_mu": 171929.3558546856,
+      "max_boost_ratio": 6.9513075166673e-11,
+      "correction_over_gap": 1.3103408706078636e-18,
+      "correction_scaled": 0.0066593891689954955,
+      "corrected_gap_over_leading": 1.0
+    },
+    {
+      "k": 6144,
+      "r0": "3.6",
+      "rho": 44.63557352257579,
+      "detuning_over_mu": 171929355854.68558,
+      "max_boost_ratio": 6.977041155000442e-23,
+      "correction_over_gap": 1.316403087965484e-36,
+      "correction_scaled": 0.00669019845344734,
+      "corrected_gap_over_leading": 1.0
+    }
+  ],
+  "max_boost_ratio": 0.0022567593953645277,
+  "max_correction_over_gap": 2.961728484876568e-06,
+  "max_correction_scaled": 0.010318148095950106
+}

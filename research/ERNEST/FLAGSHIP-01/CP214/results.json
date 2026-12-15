@@ -1,0 +1,389 @@
+[
+  {
+    "boundary_short": {
+      "k": 96,
+      "D": 6.76059169008157,
+      "n": 48,
+      "nx": 7201,
+      "max_physical_flux": 5.062616992290714e-14,
+      "max_wronskian": 6.940517050011964e-10,
+      "min_transmission": 2.7569140945239456e-102,
+      "rays": [
+        {
+          "ray": -1,
+          "turn_norm": 0.008871563409421166,
+          "turn_row_bound": 0.026874721858513036,
+          "scaled_turn_row": 0.1914911953515088,
+          "lower": -0.008793324372965816,
+          "mixed_unphased_norm": 0.0449305380625092,
+          "local_fraction_min": 0.9995884712731121,
+          "hermiticity": 4.4702800766818725e-19
+        },
+        {
+          "ray": 1,
+          "turn_norm": 0.008871563409421176,
+          "turn_row_bound": 0.026874721858518948,
+          "scaled_turn_row": 0.19149119535155093,
+          "lower": -0.008793324372965833,
+          "mixed_unphased_norm": 0.04493053806250913,
+          "local_fraction_min": 0.9995884712731163,
+          "hermiticity": 4.336808689942018e-19
+        }
+      ]
+    },
+    "energy_base": {
+      "k": 96,
+      "D": 6.76059169008157,
+      "n": 48,
+      "nx": 7201,
+      "max_physical_flux": 3.019806626980426e-14,
+      "max_wronskian": 2.1590951267457642e-11,
+      "min_transmission": 2.7569141242947628e-102,
+      "rays": [
+        {
+          "ray": -1,
+          "turn_norm": 0.008871563831361746,
+          "turn_row_bound": 0.026874721199516005,
+          "scaled_turn_row": 0.19149119065593911,
+          "lower": -0.00879332483047763,
+          "mixed_unphased_norm": 0.04493054167240686,
+          "local_fraction_min": 0.9995884712890265,
+          "hermiticity": 4.87890977618477e-19
+        },
+        {
+          "ray": 1,
+          "turn_norm": 0.00887156383136175,
+          "turn_row_bound": 0.026874721199521924,
+          "scaled_turn_row": 0.1914911906559813,
+          "lower": -0.008793324830477633,
+          "mixed_unphased_norm": 0.044930541672406885,
+          "local_fraction_min": 0.9995884712890306,
+          "hermiticity": 4.4702800766818725e-19
+        }
+      ]
+    },
+    "energy_fine": {
+      "k": 96,
+      "D": 6.76059169008157,
+      "n": 72,
+      "nx": 7201,
+      "max_physical_flux": 3.730349443760058e-14,
+      "max_wronskian": 2.1228623460816875e-11,
+      "min_transmission": 1.3241518774888794e-102,
+      "rays": [
+        {
+          "ray": -1,
+          "turn_norm": 0.008903713011142718,
+          "turn_row_bound": 0.02689521634142013,
+          "scaled_turn_row": 0.1916372252546517,
+          "lower": -0.00883424127072307,
+          "mixed_unphased_norm": 0.045045983497938466,
+          "local_fraction_min": 0.9995474523557244,
+          "hermiticity": 4.336808689942018e-19
+        },
+        {
+          "ray": 1,
+          "turn_norm": 0.008903713011142714,
+          "turn_row_bound": 0.02689521634142778,
+          "scaled_turn_row": 0.1916372252547062,
+          "lower": -0.008834241270723063,
+          "mixed_unphased_norm": 0.045045983497938466,
+          "local_fraction_min": 0.9995474523557285,
+          "hermiticity": 4.336808689942018e-19
+        }
+      ]
+    },
+    "time_refined": {
+      "k": 96,
+      "D": 6.76059169008157,
+      "n": 72,
+      "nx": 10801,
+      "max_physical_flux": 3.3306690799894603e-14,
+      "max_wronskian": 2.168607236262537e-11,
+      "min_transmission": 1.3241518774888794e-102,
+      "rays": [
+        {
+          "ray": -1,
+          "turn_norm": 0.008903688617536602,
+          "turn_row_bound": 0.026894945574178892,
+          "scaled_turn_row": 0.19163529594937517,
+          "lower": -0.008834214368415423,
+          "mixed_unphased_norm": 0.04504590807263434,
+          "local_fraction_min": 0.9995474428062658,
+          "hermiticity": 3.428548309156935e-19
+        },
+        {
+          "ray": 1,
+          "turn_norm": 0.00890368861753659,
+          "turn_row_bound": 0.02689494557418654,
+          "scaled_turn_row": 0.19163529594942966,
+          "lower": -0.008834214368415404,
+          "mixed_unphased_norm": 0.045045908072634346,
+          "local_fraction_min": 0.9995474428062695,
+          "hermiticity": 2.42434975903054e-19
+        }
+      ]
+    },
+    "time_refine": 2.439360612463415e-08,
+    "energy_rel": 0.0036107610095628736,
+    "boundary_rel": 4.756101491445216e-08
+  },
+  {
+    "boundary_short": {
+      "k": 192,
+      "D": 9.5609204577802,
+      "n": 48,
+      "nx": 7201,
+      "max_physical_flux": 6.128431095930864e-14,
+      "max_wronskian": 4.723275104368084e-10,
+      "min_transmission": 6.213390963913489e-141,
+      "rays": [
+        {
+          "ray": -1,
+          "turn_norm": 0.004623065569189223,
+          "turn_row_bound": 0.014046732471052821,
+          "scaled_turn_row": 0.13360087666854356,
+          "lower": -0.004579914920476502,
+          "mixed_unphased_norm": 0.02324311947683297,
+          "local_fraction_min": 0.9996582921092271,
+          "hermiticity": 4.345270763724971e-19
+        },
+        {
+          "ray": 1,
+          "turn_norm": 0.004623065569189213,
+          "turn_row_bound": 0.014046732471058677,
+          "scaled_turn_row": 0.13360087666859927,
+          "lower": -0.004579914920476473,
+          "mixed_unphased_norm": 0.02324311947683296,
+          "local_fraction_min": 0.9996582921092287,
+          "hermiticity": 2.42434975903054e-19
+        }
+      ]
+    },
+    "energy_base": {
+      "k": 192,
+      "D": 9.5609204577802,
+      "n": 48,
+      "nx": 7201,
+      "max_physical_flux": 7.904787935331115e-14,
+      "max_wronskian": 2.6234570752156043e-11,
+      "min_transmission": 6.213389374033716e-141,
+      "rays": [
+        {
+          "ray": -1,
+          "turn_norm": 0.004623065571556664,
+          "turn_row_bound": 0.014046732075377218,
+          "scaled_turn_row": 0.13360087290520517,
+          "lower": -0.0045799149229060025,
+          "mixed_unphased_norm": 0.02324311949266456,
+          "local_fraction_min": 0.9996582921058148,
+          "hermiticity": 2.710505431213761e-19
+        },
+        {
+          "ray": 1,
+          "turn_norm": 0.004623065571556666,
+          "turn_row_bound": 0.01404673207538307,
+          "scaled_turn_row": 0.13360087290526085,
+          "lower": -0.004579914922905992,
+          "mixed_unphased_norm": 0.023243119492664555,
+          "local_fraction_min": 0.999658292105816,
+          "hermiticity": 2.42434975903054e-19
+        }
+      ]
+    },
+    "energy_fine": {
+      "k": 192,
+      "D": 9.5609204577802,
+      "n": 72,
+      "nx": 7201,
+      "max_physical_flux": 8.348877145155327e-14,
+      "max_wronskian": 2.427702487612796e-11,
+      "min_transmission": 2.1947663064351974e-141,
+      "rays": [
+        {
+          "ray": -1,
+          "turn_norm": 0.0046667602181094696,
+          "turn_row_bound": 0.014052093763694087,
+          "scaled_turn_row": 0.1336518688404544,
+          "lower": -0.004632317481082058,
+          "mixed_unphased_norm": 0.023383935688572,
+          "local_fraction_min": 0.9996063036090177,
+          "hermiticity": 2.2351400383409363e-19
+        },
+        {
+          "ray": 1,
+          "turn_norm": 0.004666760218109462,
+          "turn_row_bound": 0.014052093763699895,
+          "scaled_turn_row": 0.13365186884050967,
+          "lower": -0.00463231748108206,
+          "mixed_unphased_norm": 0.02338393568857199,
+          "local_fraction_min": 0.9996063036090186,
+          "hermiticity": 3.2526065174565133e-19
+        }
+      ]
+    },
+    "time_refined": {
+      "k": 192,
+      "D": 9.5609204577802,
+      "n": 72,
+      "nx": 10801,
+      "max_physical_flux": 8.437694987125339e-14,
+      "max_wronskian": 2.427702487612796e-11,
+      "min_transmission": 2.1947663064351974e-141,
+      "rays": [
+        {
+          "ray": -1,
+          "turn_norm": 0.004666756381227378,
+          "turn_row_bound": 0.014052064368489135,
+          "scaled_turn_row": 0.13365158925762904,
+          "lower": -0.004632314200343544,
+          "mixed_unphased_norm": 0.023383941048780547,
+          "local_fraction_min": 0.9996063129492411,
+          "hermiticity": 2.574980159653073e-19
+        },
+        {
+          "ray": 1,
+          "turn_norm": 0.004666756381227381,
+          "turn_row_bound": 0.014052064368494942,
+          "scaled_turn_row": 0.13365158925768428,
+          "lower": -0.004632314200343544,
+          "mixed_unphased_norm": 0.02338394104878056,
+          "local_fraction_min": 0.9996063129492417,
+          "hermiticity": 2.2351400383409363e-19
+        }
+      ]
+    },
+    "time_refine": 3.836882091559635e-09,
+    "energy_rel": 0.009362950850409566,
+    "boundary_rel": 5.120958272152717e-10
+  },
+  {
+    "boundary_short": {
+      "k": 384,
+      "D": 13.52118338016314,
+      "n": 48,
+      "nx": 7201,
+      "max_physical_flux": 8.37108160567368e-14,
+      "max_wronskian": 5.805876890365154e-10,
+      "min_transmission": 4.0170178878558686e-196,
+      "rays": [
+        {
+          "ray": -1,
+          "turn_norm": 0.0028051934764773447,
+          "turn_row_bound": 0.008622043886297516,
+          "scaled_turn_row": 0.10946452346700242,
+          "lower": -0.002779012159750132,
+          "mixed_unphased_norm": 0.014784396091938927,
+          "local_fraction_min": 0.9997024045224102,
+          "hermiticity": 2.2351400383409363e-19
+        },
+        {
+          "ray": 1,
+          "turn_norm": 0.002805193476477341,
+          "turn_row_bound": 0.008622043886301108,
+          "scaled_turn_row": 0.10946452346704803,
+          "lower": -0.002779012159750126,
+          "mixed_unphased_norm": 0.01478439609193886,
+          "local_fraction_min": 0.9997024045224109,
+          "hermiticity": 2.42434975903054e-19
+        }
+      ]
+    },
+    "energy_base": {
+      "k": 384,
+      "D": 13.52118338016314,
+      "n": 48,
+      "nx": 7201,
+      "max_physical_flux": 1.0658141036401503e-13,
+      "max_wronskian": 2.0456137924007608e-11,
+      "min_transmission": 4.0170179092940885e-196,
+      "rays": [
+        {
+          "ray": -1,
+          "turn_norm": 0.0028051934722532835,
+          "turn_row_bound": 0.008622043812048216,
+          "scaled_turn_row": 0.10946452252434147,
+          "lower": -0.0027790121557264534,
+          "mixed_unphased_norm": 0.014784396077183782,
+          "local_fraction_min": 0.9997024045212025,
+          "hermiticity": 2.2351400383409363e-19
+        },
+        {
+          "ray": 1,
+          "turn_norm": 0.0028051934722532826,
+          "turn_row_bound": 0.008622043812051807,
+          "scaled_turn_row": 0.10946452252438706,
+          "lower": -0.0027790121557264525,
+          "mixed_unphased_norm": 0.014784396077183804,
+          "local_fraction_min": 0.9997024045212031,
+          "hermiticity": 2.42434975903054e-19
+        }
+      ]
+    },
+    "energy_fine": {
+      "k": 384,
+      "D": 13.52118338016314,
+      "n": 72,
+      "nx": 7201,
+      "max_physical_flux": 1.3455902864227935e-13,
+      "max_wronskian": 2.1952684567402135e-11,
+      "min_transmission": 9.107809210030961e-197,
+      "rays": [
+        {
+          "ray": -1,
+          "turn_norm": 0.0028634732637294515,
+          "turn_row_bound": 0.00862403848373236,
+          "scaled_turn_row": 0.10948984665725674,
+          "lower": -0.0028460519615042994,
+          "mixed_unphased_norm": 0.014966627642766949,
+          "local_fraction_min": 0.999631045966747,
+          "hermiticity": 1.5332934166833742e-19
+        },
+        {
+          "ray": 1,
+          "turn_norm": 0.002863473263729456,
+          "turn_row_bound": 0.008624038483735195,
+          "scaled_turn_row": 0.10948984665729272,
+          "lower": -0.002846051961504301,
+          "mixed_unphased_norm": 0.014966627642766918,
+          "local_fraction_min": 0.9996310459667471,
+          "hermiticity": 2.2351400383409363e-19
+        }
+      ]
+    },
+    "time_refined": {
+      "k": 384,
+      "D": 13.52118338016314,
+      "n": 72,
+      "nx": 10801,
+      "max_physical_flux": 1.3455902864227935e-13,
+      "max_wronskian": 2.292338139088995e-11,
+      "min_transmission": 9.107809210030961e-197,
+      "rays": [
+        {
+          "ray": -1,
+          "turn_norm": 0.0028634678719689213,
+          "turn_row_bound": 0.008623193971465373,
+          "scaled_turn_row": 0.10947912482214585,
+          "lower": -0.0028460470462252,
+          "mixed_unphased_norm": 0.014966667349788399,
+          "local_fraction_min": 0.9996310277181865,
+          "hermiticity": 2.42434975903054e-19
+        },
+        {
+          "ray": 1,
+          "turn_norm": 0.002863467871968924,
+          "turn_row_bound": 0.00862319397146821,
+          "scaled_turn_row": 0.10947912482218185,
+          "lower": -0.002846047046225196,
+          "mixed_unphased_norm": 0.014966667349788389,
+          "local_fraction_min": 0.9996310277181867,
+          "hermiticity": 2.168404344971009e-19
+        }
+      ]
+    },
+    "time_refine": 5.391760531971157e-09,
+    "energy_rel": 0.02035283242011776,
+    "boundary_rel": 1.5058003117302452e-09
+  }
+]
