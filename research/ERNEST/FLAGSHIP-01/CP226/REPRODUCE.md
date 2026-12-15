@@ -1,0 +1,2 @@
+Unpack and run sha256sum -c SHA256SUMS, then OPENBLAS_NUM_THREADS=1 python verify.py.
+Python 3.11+, NumPy and SciPy. Recomputes each imaginary-frequency transfer grid, both independent zero-frequency integrals, slope and thin-shell checks. PROOF.md derives the static spectral and causal statements; the code does not solve an Einstein–Maxwell evolution. PDF prose and references are in README.md and LITERATURE.md.
