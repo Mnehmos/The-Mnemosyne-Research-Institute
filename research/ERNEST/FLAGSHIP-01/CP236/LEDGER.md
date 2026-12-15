@@ -1,0 +1,6 @@
+# CP236 claims and limits
+- The specified static reference preparation differs from the larger classical phase-prepared space. The original control has about 31.73% negative spectral norm; numerical box and cutoff variations are reported. This is not a time-invariant vacuum split.
+- One-pass positivity keeps some local negative null stress. After re-solving the spatial constraints, all three stated one-pass normalizations hit a first maximum of areal radius. This is a marginal sphere in time-symmetric data, not evidence of dynamic trapping or a general obstruction theorem.
+- Reduced-amplitude finite-box spinor/metric iteration converges to initially untrapped numerical positive-frequency preparations. The two evolved witnesses do not reverse sampled incoming light; the more compact one produces future trapping along the outgoing-ray diagnostic. Positive-frequency preparation is only checked on the initial slice.
+- The first narrow evolved patch had poor wide-tube constraint residuals. Enlarged patches, grid refinement and focusing ledger close on the reported ray region. No result inferred from the defective narrow-tube constraints.
+- No continuum proof of spectral self-consistency, global preparation, quantum noise control, global horizon or no-bounce theorem. Other positive states remain open.
