@@ -1,0 +1,25 @@
+import json
+import numpy as np
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as p
+r=json.load(open('result.json'))
+d=next(z for z in r['evolutions'] if z['eps']==.01 and z['dx']==.0025)
+j=next(z for z in r['evolutions'] if z['eps']==1e-4 and z['dx']==.005)
+x=np.array(d['incoming_curve']); y=np.array(j['curve'])
+fig,ax=p.subplots(1,2,figsize=(8,2.35),layout='constrained')
+ax[0].plot(x[:,0],x[:,1],label='Outgoing expansion sign',color='#087276',lw=1.6)
+ax[0].plot(x[:,0],x[:,2],label='Incoming expansion sign',color='#af562a',lw=1.6)
+ax[0].axvspan(d['incoming_cross'],d['incoming_reconvergence'],color='#43a69f',alpha=.16)
+ax[0].axvline(d['earliest_belt_signal_t'],color='#777777',ls=':',lw=.75)
+ax[0].set_title('1% below marginal: transient two-way expansion',fontsize=9)
+ax[0].set_xlabel('Coordinate time along initial inward ray')
+ax[0].legend(loc='lower right',frameon=False,fontsize=6.7)
+ax[1].plot(y[:,0]/np.sqrt(j['eps']),y[:,1]/np.sqrt(j['eps']),color='#087276',lw=1.6)
+ax[1].plot(y[:,0]/np.sqrt(j['eps']),y[:,2]/np.sqrt(j['eps']),color='#af562a',lw=1.6)
+ax[1].set_title('0.01% below marginal: early trapping',fontsize=9)
+ax[1].set_xlabel('Scaled time along initial outward ray')
+for a in ax:a.axhline(0,color='#777777',ls='--',lw=.65);a.grid(alpha=.13)
+ax[0].set_ylabel('Affine radius slope')
+ax[1].set_ylabel('Scaled affine radius slope')
+fig.savefig('cp234_signs.png',dpi=190)
