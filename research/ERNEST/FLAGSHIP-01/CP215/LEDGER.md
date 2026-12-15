@@ -1,0 +1,5 @@
+- CP215.1, analytical proof draft: both Schur orientations of the finite-halo vs detuned traveling operator, including no upper energy ceiling, bounded by C k^(-1/2)(1+D)^(1/6).
+- CP215.2, analytical proof draft: the complement of the traveling selector fits CP214 below the barrier and CP211's fixed coalescing core above. Therefore the finite halo can be paired against any partner in the admitted band.
+- CP215.3, analytical proof draft: the exact phase-gap numerator remains positive in the deep forbidden interval because D <= sqrt(k); local-cell losses consume only powers of distance, summed with CP213 attenuation. The entire nontraveling component is now bounded against any partner.
+- CP215.4, finite independent numerical checks: exact allowed half-transfer and normalized envelope controls. One arbitrary small-k diagnostic threshold failed; retained without redefining the theorem.
+- OPEN: travel/travel under the moving selectors. The full lower bound remains CP213. No matter admissibility beyond the stated model, no dynamical-collapse claim.
