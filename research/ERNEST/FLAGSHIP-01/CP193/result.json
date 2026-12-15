@@ -1,0 +1,286 @@
+{
+  "step": "1/20",
+  "cutoff": 128,
+  "bounds": {
+    "weak_r4": {
+      "e0_floor_enclosure": [
+        "0.993808",
+        "0.993809"
+      ],
+      "widths": {
+        "2": {
+          "percent_upper": "15175.487143",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "2.155004",
+          "max_channel_percent": "1256.700064"
+        },
+        "3": {
+          "percent_upper": "6089.140896",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "2.155004",
+          "max_channel_percent": "528.601530"
+        },
+        "4": {
+          "percent_upper": "3871.287916",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "2.155004",
+          "max_channel_percent": "346.992083"
+        },
+        "6": {
+          "percent_upper": "2611.195428",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "2.155004",
+          "max_channel_percent": "238.434647"
+        },
+        "10": {
+          "percent_upper": "2012.965065",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "2.155004",
+          "max_channel_percent": "190.224016"
+        },
+        "20": {
+          "percent_upper": "1712.849034",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "2.155004",
+          "max_channel_percent": "165.128118"
+        }
+      },
+      "sigma3_first_channels_pct": {
+        "1": "2.553873",
+        "2": "12.557091",
+        "3": "44.009811",
+        "4": "102.559371",
+        "5": "188.762572",
+        "6": "285.319662",
+        "7": "378.473331",
+        "8": "451.612801",
+        "9": "493.614593",
+        "10": "528.601530",
+        "11": "506.982159",
+        "12": "466.058566",
+        "13": "440.668678",
+        "14": "379.887590",
+        "15": "321.765168",
+        "16": "283.165885",
+        "17": "231.406240",
+        "18": "198.049725",
+        "19": "157.661780",
+        "20": "132.308656",
+        "21": "103.155332",
+        "22": "85.366728",
+        "23": "65.475919",
+        "24": "50.340251"
+      }
+    },
+    "weak_r12": {
+      "e0_floor_enclosure": [
+        "0.934843",
+        "0.934844"
+      ],
+      "widths": {
+        "2": {
+          "percent_upper": "1808.810461",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "59.439094",
+          "max_channel_percent": "107.672508"
+        },
+        "3": {
+          "percent_upper": "193.249273",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "0.027357",
+          "max_channel_percent": "12.882364"
+        },
+        "4": {
+          "percent_upper": "34.822709",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "0.026605",
+          "max_channel_percent": "2.063342"
+        },
+        "6": {
+          "percent_upper": "8.617592",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "0.026605",
+          "max_channel_percent": "0.725596"
+        },
+        "10": {
+          "percent_upper": "4.772852",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "0.026605",
+          "max_channel_percent": "0.454695"
+        },
+        "20": {
+          "percent_upper": "3.537919",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "0.026605",
+          "max_channel_percent": "0.364104"
+        }
+      },
+      "sigma3_first_channels_pct": {
+        "1": "0.552838",
+        "2": "1.264770",
+        "3": "2.277208",
+        "4": "3.819558",
+        "5": "6.254593",
+        "6": "7.956231",
+        "7": "9.762021",
+        "8": "11.192356",
+        "9": "12.086240",
+        "10": "12.689236",
+        "11": "12.882364",
+        "12": "12.699055",
+        "13": "12.261129",
+        "14": "11.531942",
+        "15": "10.632122",
+        "16": "9.596052",
+        "17": "8.556743",
+        "18": "7.516798",
+        "19": "6.637607",
+        "20": "5.666958",
+        "21": "4.868388",
+        "22": "4.143624",
+        "23": "3.420968",
+        "24": "2.845822"
+      }
+    },
+    "strong_r4": {
+      "e0_floor_enclosure": [
+        "0.987112",
+        "0.987113"
+      ],
+      "widths": {
+        "2": {
+          "percent_upper": "11130.173929",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "1.530601",
+          "max_channel_percent": "925.580526"
+        },
+        "3": {
+          "percent_upper": "4506.661756",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "1.530601",
+          "max_channel_percent": "390.121587"
+        },
+        "4": {
+          "percent_upper": "2867.910331",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "1.530601",
+          "max_channel_percent": "256.785656"
+        },
+        "6": {
+          "percent_upper": "1934.622693",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "1.530601",
+          "max_channel_percent": "175.326962"
+        },
+        "10": {
+          "percent_upper": "1490.209280",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "1.530601",
+          "max_channel_percent": "137.938956"
+        },
+        "20": {
+          "percent_upper": "1266.998748",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "1.530601",
+          "max_channel_percent": "119.378193"
+        }
+      },
+      "sigma3_first_channels_pct": {
+        "1": "2.045076",
+        "2": "9.941908",
+        "3": "34.978792",
+        "4": "81.120123",
+        "5": "147.402137",
+        "6": "219.858488",
+        "7": "287.799239",
+        "8": "339.816333",
+        "9": "367.182411",
+        "10": "390.121587",
+        "11": "371.589441",
+        "12": "340.652875",
+        "13": "320.061461",
+        "14": "275.502232",
+        "15": "247.059232",
+        "16": "204.371369",
+        "17": "167.145184",
+        "18": "142.270218",
+        "19": "113.457522",
+        "20": "94.833163",
+        "21": "74.103814",
+        "22": "61.101053",
+        "23": "47.009782",
+        "24": "38.213792"
+      }
+    },
+    "strong_r12": {
+      "e0_floor_enclosure": [
+        "0.847627",
+        "0.847628"
+      ],
+      "widths": {
+        "2": {
+          "percent_upper": "2149.873463",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "42.216871",
+          "max_channel_percent": "131.699433"
+        },
+        "3": {
+          "percent_upper": "369.858419",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "0.019431",
+          "max_channel_percent": "27.001552"
+        },
+        "4": {
+          "percent_upper": "91.240804",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "0.018897",
+          "max_channel_percent": "6.031901"
+        },
+        "6": {
+          "percent_upper": "19.125565",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "0.018897",
+          "max_channel_percent": "1.516375"
+        },
+        "10": {
+          "percent_upper": "9.375732",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "0.018897",
+          "max_channel_percent": "0.948591"
+        },
+        "20": {
+          "percent_upper": "6.753882",
+          "integral_tail_percent": "0.000001",
+          "angular_tail_percent": "0.018897",
+          "max_channel_percent": "0.716399"
+        }
+      },
+      "sigma3_first_channels_pct": {
+        "1": "1.448620",
+        "2": "3.268394",
+        "3": "5.756208",
+        "4": "9.375943",
+        "5": "14.774460",
+        "6": "18.664483",
+        "7": "22.298087",
+        "8": "25.110821",
+        "9": "26.696680",
+        "10": "27.001552",
+        "11": "26.552913",
+        "12": "25.175178",
+        "13": "23.318415",
+        "14": "21.268970",
+        "15": "18.933403",
+        "16": "16.624335",
+        "17": "14.465901",
+        "18": "12.439856",
+        "19": "10.399025",
+        "20": "8.734219",
+        "21": "7.294392",
+        "22": "5.930767",
+        "23": "4.881947",
+        "24": "3.996800"
+      }
+    }
+  }
+}
