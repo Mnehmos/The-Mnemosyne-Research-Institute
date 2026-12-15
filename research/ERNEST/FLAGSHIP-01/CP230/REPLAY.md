@@ -1,0 +1,3 @@
+# Reproducibility
+
+Use Python 3 with SymPy, NumPy and SciPy. Run OPENBLAS_NUM_THREADS=1 python verify.py. It verifies the signed field-equation reductions and exact affine integral, tests rational and floating-point energy-frame stress examples, and reruns the homogeneous scalar and null generator integrations. They are not stellar simulations. In the private ZIP the retained results.json includes all raw homogeneous and ray trajectories. The repository summary.json excludes trajectories but the same script regenerates them deterministically. For a bit-for-bit check on comparable dependency versions, the private ZIP SHA256SUMS records the retained results.
