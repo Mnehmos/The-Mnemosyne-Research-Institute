@@ -1,0 +1,5 @@
+Python 3 with NumPy and SciPy. Replay:
+    python certificate.py > certificate.json
+    OPENBLAS_NUM_THREADS=1 python verify.py > results.json
+    sha256sum -c SHA256SUMS
+Last digits may differ with scientific libraries.

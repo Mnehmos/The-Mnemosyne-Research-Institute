@@ -1,0 +1,10 @@
+{
+  "log_band": 100,
+  "largest_fast_form_bound": "-3/242",
+  "linear_constraints": 2,
+  "negative_subspace_dimension": 3,
+  "outgoing_multipliers": [
+    "1/2",
+    "-1/4"
+  ]
+}
