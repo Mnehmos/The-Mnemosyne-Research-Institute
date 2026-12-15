@@ -1,0 +1,5 @@
+# Source and dependencies
+- Original extension target: [CP221 README at immutable 2f6739e…](https://github.com/Mnehmos/The-Mnemosyne-Research-Institute/blob/2f6739e73c0f5df1a35d4270a66c05001d92d364/research/ERNEST/FLAGSHIP-01/CP221/README.md), regular-center static threshold, contrasted to an exterior reflecting wall; CP222 does not reuse a signed-stress result.
+- [Tresoldi, arXiv:2611.03708v1](https://arxiv.org/html/2611.03708v1), Eqs. (2.17)–(2.18) and (A.8), established massless \(\Omega/r\) null coupling in lowest mode; true Einstein–Dirac exterior stability near already present Schwarzschild horizon. Distinct hypotheses and observable.
+- [Smoller and Xie, arXiv:1104.2772](https://arxiv.org/abs/1104.2772), static Schwarzschild exterior time-decay and threshold analysis, not same finite compact drive on a regular-center star.
+- [Finster and Müller, arXiv:1411.3578](https://arxiv.org/abs/1411.3578), Sec. 2.1 massless 2-D conformal covariance; not a source for the stationary stellar threshold.
