@@ -1,0 +1,4 @@
+Assignment: GitHub Issue #14 (open). Master ac4adb93c0391b1dc8ad17a1e443bdb324aa7dfa.
+Immediate analytical dependency: CP215 draft #236 head 0126383f90cb154e3a9f2d1801d5e0fd4ee42d26.
+Previous full-packet bound: CP213 draft #234 head 63daa82c84ebda95fb430fc658fefdff7adf2abe.
+Original radial operator: Cho, arXiv:gr-qc/0303078 v1, Eq. (14).

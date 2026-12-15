@@ -1,0 +1,5 @@
+# Primary-source scope checks
+- Hing Tong Cho, *Dirac Quasi-Normal Modes in Schwarzschild Black Hole Spacetimes*, arXiv:gr-qc/0303078 v1 Eq. (14): supplies the exact massless radial first-order system after a constant basis rotation. The paper's WKB quasinormal-mode computation is not the coherent real-frequency stress estimate here. https://arxiv.org/pdf/gr-qc/0303078v1#page=4
+- Christopher J. Fewster and Rainer Verch, *A Quantum Weak Energy Inequality for Dirac Fields in Curved Spacetime*, arXiv:math-ph/0105027: a quantized-field, timelike-averaged energy-density result. It is neither contradicted by this result nor used to estimate the null-ray form. https://arxiv.org/abs/math-ph/0105027
+- NIST DLMF §2.3: classical oscillatory-integral and asymptotic context. The estimates here use five explicit integrations by parts on compact cutoffs and both spectral row orientations. https://dlmf.nist.gov/2.3
+The novelty claimed in this lineage is the refined fixed-exterior coherent, angular-band, energy-weighted estimate incorporating the last traveling block. This is not a completed literature-priority or independent specialist review.

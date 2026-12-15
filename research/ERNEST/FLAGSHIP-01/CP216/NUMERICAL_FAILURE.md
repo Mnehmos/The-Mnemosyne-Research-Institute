@@ -1,0 +1,1 @@
+The first full coherent matrix script used the name D for both its scalar band and the radial-derivative array; applying a scalar energy mask to the array failed. Preserved as rejected_name_collision.py. Renamed the scalar to Dspan before collecting any results. This is an implementation correction, not a physical effect.
