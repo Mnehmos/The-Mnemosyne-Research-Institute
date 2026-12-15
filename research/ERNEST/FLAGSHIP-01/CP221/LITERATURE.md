@@ -1,0 +1,6 @@
+# Primary or original dependencies
+- [Finster, Smoller and Yau, spherical Einstein–Dirac conventions](https://arxiv.org/abs/gr-qc/9801079) for radial optical normalization; CP178/179 internal causal TOV benchmarks used the same lapse/radial parametrization.
+- [Cho, Eq. (14)](https://arxiv.org/pdf/gr-qc/0303078v1#page=4), reduced radial Schwarzschild Dirac equation.
+- [Smoller and Xie, Eq. (1.14)](https://arxiv.org/pdf/1104.2772#page=4), known exterior static zero profile. They treat a horizon, not the regular inner endpoint here.
+- [Cotăescu and Sporea, Scattering of Dirac fermions by spherical massive bodies](https://doi.org/10.1140/epjc/s10052-018-6525-2), primary reflecting-exterior phase-shift construction. No priority claim is made for reflecting surfaces or centrifugal powers.
+- Internal originating result: CP220 §5, commit cf1bb351be3f85db596dd9e231e659e2d665245e: regular collapse data cannot be identified with infinity-only scattering on an eternal exterior. CP221 restricts to a static matched regular center, not actual collapse. CP219 cdd269694a90ab4afe4252abcd57578aec7db6dc treated nonnormalizable horizon thresholds; the wall threshold here is an L² eigenfunction, unlike that profile.

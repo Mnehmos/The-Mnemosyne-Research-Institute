@@ -1,0 +1,6 @@
+# CP221 claim ledger
+- Analytical: the local normalized scattering mode of a regular static star is Theta_k(E^k) on fixed exterior gates; a k-uniform upper majorant C(1+k)(C_1 E/k)^k follows from the exact invariant cone and inverse turn transfer.
+- Analytical: no arbitrary boundary phase represents the regular origin. A reflecting wall chosen to carry the exact decaying zero eigenstate loses one power in its *continuum* threshold, Theta_k(E^(k-1)); the zero eigenstate itself is not a positive-energy wave packet.
+- Analytical: the regular-center soft contribution remains energy-weighted integrable at zero with exponential angular suppression, but hard/intermediate frequencies were not covered for all stellar interiors.
+- Numerical: exact reduced first-order controls on two TOV backgrounds and their tuned walls; the comparison is not a fit assumed in the proof or a dynamical star simulation. Flat-space Bessel controls produce the same centrifugal power pattern, so the powers should not be characterized as uniquely gravitational.
+- Open: finite-time frequency mixing from genuinely evolving stellar data, physical outgoing radiation in collapse, full coherent hard/soft joins, and absolute stress needed for reversal.
