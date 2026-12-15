@@ -1,0 +1,51 @@
+---
+title: "CP209 | A coherent above-barrier null-stress bound"
+author: "Levario Ramirez"
+---
+
+## Plain-language result
+
+The earlier result controlled one energy band at a time. An arbitrary wave packet can also combine widely separated bands and make them interfere. This checkpoint bounds that interference throughout a broad range of energies above the Schwarzschild photon-orbit barrier. Rapidly varying relative phases make the cross-band terms small under a smooth measurement along either radial light ray. The calculation is for a static geometry and test matter. It does not show that a star bounces, and it leaves energies below and very far above the barrier open.
+
+## 1. Statement and normalization
+
+Fix \(M>0\), \(f=1-2M/r\), tortoise \(x\), \(w=\sqrt f/r\), \(x_0=x(3M)\), and \(\Omega=1/(\sqrt{27}M)\). For one large angular index \(k\) the massless Dirac radial Hamiltonian is \(H_k=-i\sigma_3\partial_x+kw\sigma_1\), by a constant rotation of [Cho v1, Eq. (14)](https://arxiv.org/pdf/gr-qc/0303078v1#page=4). Let \(C_0>\Omega\) be fixed, and \(A_0\le A\le (C_0-\Omega)k\). For two arbitrary smooth positive-energy incoming amplitudes, supported in the **whole** interval \(I=[k\Omega+A,C_0k]\), take the channel basis of exact unit incoming radial flux. The Killing energy is \(H=\int_I E(|\alpha_L|^2+|\alpha_R|^2)dE\). For any fixed nonnegative compact \(C^5\) gate on either radial null ray, contained in a fixed compact \(r>2M\), the spherical-mean affine null form satisfies
+\[
+ P_\pm\ \ge\ -\frac{C}{\sqrt{kA}}\,H .
+\]
+\(C\) is uniform in \(k,A\), with fixed \(M,C_0\), gates and sufficiently large fixed \(A_0\). Constants absorb length units. Both forms are controlled on the same coherent input. In particular the rate is \(k^{-1/2}\) at fixed detuning floor and \(k^{-1}\) at a fixed positive fractional separation from the barrier. No incoherent decomposition is used. This is a lower bound, not a sign theorem; the form closure here is the continuous extension on the indicated finite-band energy space.
+
+## 2. Exact modes and derivative control
+
+Set \(s_E=(E-k\Omega)/k+(x-x_0)^2,\ p_E=(E^2-k^2w^2)^{1/2}\), where \(p_E\) labels the momentum, not an energy derivative. On the compact gate \(p_E\asymp k\sqrt{s_E}\), from the nondegenerate peak of \(w^2\), with constants that cover the whole gate. The CP208 unit-flux argument works at each \(E\): the first boost \(B=\exp[\tfrac12\operatorname{artanh}(kw/E)\sigma_1]\) yields an oscillatory residual \(-\theta'\exp(\mp2i\int p_E dx)\). Its primitive divided by \(\mp2ip_E\) has sup norm \(O(1/(E-k\Omega))\) and its remainder plus quadratic term is bounded in \(L^1\) by the same order. This follows near the peak from \(k^{-1}\int (e/k+y^2)^{-3/2}dy\asymp 1/e\), \(e=E-k\Omega,\ y=x-x_0\); the asymptotic tails give \(O(k^{-1})\). Gronwall bounds the dephased coefficients uniformly from the Jost boundaries; transmission modulus \(\le1\) follows from \(\psi^\dagger\sigma_3\psi\) conservation. Wave packets normalized in unit incoming flux have the stated energy via asymptotic Plancherel.
+
+Use the CP208 exact flux-preserving recurrence. For generator \(iP_j\sigma_3+b_j\sigma_\ell\), boost along the other Pauli axis with \(2\eta=\operatorname{artanh}(-\epsilon b_j/P_j)\), alternating sign \(\epsilon=+1,-1\); the resulting \(P_{j+1}=\sqrt{P_j^2-b_j^2}\), \(b_{j+1}=-\eta'\). Take six steps on the compact interval (no new asymptotic approximation). For \(s=s_E\), \(\delta=(ks)^{-1}\), derivatives of fixed orders \(n,m\) in \(x,E\) cost \(s^{-n/2}(ks)^{-m}\); this follows initially by differentiating \(s\), \(p_E^2\), and \(\theta'=Ek w'/(2p_E^2)\), then by product/chain rules in the recurrence. In this symbol sense \(b_j=O(s^{-1/2}\delta^j)\) and \(P_6-p_E=O(k\sqrt s\,\delta^2)\). In particular \(\partial_E(P_6-p_E)=O(s^{-1/2}\delta^2)\). This mixed derivative is needed: \(w\) has a strictly positive compact minimum and \(E-p_E=k^2w^2/(E+p_E)\asymp k\), so \(\partial_E p_E-1\asymp 1/\sqrt{s}\), and the same bound holds for \(\partial_E P_6-1\) after increasing \(A_0\). All positive frequencies \(E\pm P_6\asymp k\).
+
+Factor the last phase \(e^{i\sigma_3\int P_6 dx}\) out of the exact spinor. Its remaining coefficients are uniformly bounded because the earlier boosts are uniformly close to identity after \(B\). The remaining coefficient equation has residual \(O(s^{-1/2}\delta^6)\) with oscillations of rate \(O(k\sqrt{s})\). Differentiating \(r\) times costs at most \(s^{-r/2}\delta^{7-r}\) for derivative order \(1\le r\le6\), by Leibniz, including differentiation of the rapid exponential. Thus the selected scalar component, after energy weight \(1/\sqrt E\), has branch amplitudes \(a_\pm\) with \(|\partial_x^r a_\pm|\lesssim k^{-1/2}s^{-1/4-r/2}\) for \(0\le r\le6\). The factor \(s^{-1/4}\) is the size of \(B\). A formal differentiation of a single-step instantaneous basis would not supply these derivatives.
+
+\newpage
+
+## 3. Coherent comparison and cross-energy estimate
+
+On \(x=x_*+\nu t,\ \nu=\pm1\), use \(K=f^{-1}(\partial_t+\nu\partial_x)\); with \(d\lambda=fdt\), the spinor stress is the selected component’s \(\Re(\bar F i\dot F)\) with nonnegative weight \(g/(fr^2)\). The radial boost spin connection cancels in the anticommutator and real prefactor derivatives cancel in the symmetrized form. After decomposing the exact field into its two local phases, the frequencies are \(\lambda_i=E_i\mp\nu P_6(E_i)\). Replace each integrand branch by \(\sqrt{\lambda_i}\) times that branch and square the full coherent sum, before integration. This is nonnegative. The residual kernel has two terms: the arithmetic-minus-geometric defect \(D_{ij}=(\sqrt{\lambda_i}-\sqrt{\lambda_j})^2/2\) times \(a_i\bar a_j\), and the symmetrized amplitude derivative. Both carry the relative phase.
+
+Take a nonnegative smooth time partition supported on a core \(|x-x_0|\lesssim\sqrt{A/k}\) and dyadic shells \(|x-x_0|\asymp\sqrt d\), \(d=2^j A/k\), on each side. Cell duration is \(O(h)\), \(h=\sqrt d\); weight derivatives of order \(m\le5\) cost \(h^{-m}\), including the original smooth gate and bounded radial factors. Within one cell, define \(u=\min(e_i/k+d,e_j/k+d)\), \(v=\max(e_i/k+d,e_j/k+d)\), so \(v\ge u\ge d\). All amplitude derivatives in this cell cost at most \(h^{-1}\) each. The following integrations by parts use only \((i\Phi')^{-1}\partial_t\) and its adjoint: if \(|\Phi'|\gtrsim G\) and its derivatives obey \(|\partial_t^m\Phi'|\lesssim Gh^{-m}\), an integrand of size \(B\) with the same derivative costs has integral \(\lesssim h B(1+hG)^{-5}\). Boundary terms vanish by the smooth compact cells.
+
+**Comparable \(u,v\), same branch.** If \(v\le4u\), set \(\Delta=|E_i-E_j|\). The mixed derivatives from Section 2 give \(|\lambda_i-\lambda_j|\asymp\Delta/\sqrt u\), with up to five derivatives controlled at scale \(h\); the case \(\Delta=0\) simply uses the nonoscillatory bound. The amplitude-derivative and \(D_{ij}\) densities have bounds \(1/(ku)\) and \(\Delta^2/(k^2u^{3/2})\). For a fixed row \(i\), all comparable \(u\) are comparable to its fixed local scale, so the absolute row integral is bounded by
+\[
+ \int_{\mathbb R} h\left(\frac{1}{ku}+\frac{\Delta^2}{k^2u^{3/2}}\right)
+        (1+h\Delta/\sqrt u)^{-5}d\Delta
+ \ \lesssim\ \frac{1}{k\sqrt u}+\frac{1}{k^2d}.
+\]
+This is at most \(C/(k\sqrt d)\).
+
+**Opposite branch or separated scales.** For opposite branches, \(\partial_E P_6\ge 1+c\) on the fixed gate. Hence \(P_6(E_i)+P_6(E_j)-\Delta\gtrsim k\sqrt v\) even at different energies. For same branch with \(v>4u\), integrate the monotone frequency slope over \(\Delta=k(v-u)\) to reach the same lower gap \(G\gtrsim k\sqrt v\). Differentiated gaps cost \(h^{-1}\) per derivative. Here \(|D_{ij}|\lesssim kv\); the densities are bounded by \(v^{3/4}u^{-1/4}\) and \(1/(ku^{3/4}v^{1/4})\), with controlled derivatives. In each dyadic \(v\) range a row’s partner volume is at most \(Ckv\) whether the row is the smaller or larger energy. Use \(u\ge d\), \(R=v/d\ge1\), to bound the contribution of that range by
+\[
+ C\left(kd^2 R^{7/4}+\sqrt d\,R^{3/4}\right)
+                (1+kd\sqrt R)^{-5}.
+\]
+With \(kd\ge A_0\), its ratio to \(1/(k\sqrt d)\) is at most a constant times \(\sqrt d(kd)^{-3}R^{-3/4}+(kd)^{-4}R^{-7/4}\). Both are dyadically summable, uniformly in either row orientation. Schur's estimate, with the Hermitian kernel giving the same column bound, applies on the **full** energy interval in each cell. Summing \(C/(k\sqrt d)\) across the core and shells gives \(C/\sqrt{kA}\). It is the time weight that is partitioned; the square and the residual always act on the whole coherent packet. The repeated nonstationary phase is elementary; [Hörmander’s original oscillatory-integral framework](https://doi.org/10.1007/BF02392052) is context, not a black-box premise.
+
+## 4. Verification and boundary of the result
+
+The attached independent first-order radial integrations construct both incoming channels and sample the full coherent stress matrices using flux-normalized finite-boundary seeds. The archived matrix data summarize Hermiticity, flux conservation, extreme eigenvalues and the nonzero block coupling detunings differing by more than a factor four. For k=20, 40, 80 the finest flux defects are at most 1.50e-8 and the full stress far-block norms are approximately 0.00157, 0.00345, 0.000649. They are not the comparison residual norms and are not monotone at these finite meshes. Refining fixed-mesh time quadrature changes these norms by less than 1.7e-17. The smallest sampled eigenvalues are −2.61e-6, −4.68e-8, and −8.21e-12; the last two are particularly sensitive as continuum sign diagnostics. Coarse and fine runs also change the spectral mesh, ODE tolerance, and finite boundaries. Numerical finite-boundary and spectral-cutoff values are diagnostics, not part of the proof or a positivity certificate. The estimate has not joined the CP207 near-top band to this one; the near-barrier crossing, non-comparable \(E/k\to\infty\), below-barrier and horizonless modes, interacting stresses, and metric backreaction are separate. At much larger \(E/k\), the slope of \(E-P_6\) tends to zero and the proof cannot just reuse its compact-ratio constant.
