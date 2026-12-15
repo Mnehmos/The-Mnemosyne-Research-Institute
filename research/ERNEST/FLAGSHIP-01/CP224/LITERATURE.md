@@ -1,0 +1,7 @@
+# Literature and scope
+
+- E. Heinz, *Beiträge zur Störungstheorie der Spektralzerlegung*, Math. Ann. 123 (1951), 415–438, https://doi.org/10.1007/BF02054965 . Operator monotonicity/interpolation is standard machinery. Its use here is a conditional application of low-energy local regularity, not an operator-monotonicity discovery.
+- R. Killip, C. Miao, M. Visan, J. Zhang and J. Zheng, *Sobolev spaces adapted to the Schrödinger operator with inverse-square potential*, https://arxiv.org/abs/1503.02716 . Related homogeneous Sobolev equivalence and critical behavior; different comparison (static Schrödinger powers rather than a compact nonautonomous Dirac evolution with a threshold-energy resource).
+- L. Tresoldi, *Nonlinear stability of Schwarzschild black holes for the Einstein-massless Dirac system in spherical symmetry*, https://arxiv.org/html/2611.03708v1#S2.E17 , eqs. (2.17)–(2.18), related radial first-order coupling. Their nonlinear black-hole exterior regime is not the fixed regular-center, prescribed-metric theorem here.
+- F. Gesztesy and R. Nichols, *On Absence of Threshold Resonances for Schrödinger and Dirac Operators*, https://arxiv.org/abs/2106.07143 . Related discussion of spectral threshold obstructions, not this soft-to-hard comparison.
+- CP218/219 positive-floor literature audit remains separate: no invention of the known Schwarzschild zero-frequency profile. CP224 extends a CP223 regular-center resource estimate, not a refutation of any cited result. No novelty priority established.
