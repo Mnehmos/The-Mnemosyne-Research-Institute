@@ -1,0 +1,569 @@
+{
+  "max_cartesian_proj_stress_split_errors": [
+    1.638634606419343e-14,
+    3.211320098728265e-14,
+    5.879893778014631e-16
+  ],
+  "cases": [
+    {
+      "T": 0.15,
+      "k": -1,
+      "optimized_on_moving": false,
+      "grid_min": -0.025234219544750573,
+      "packet_parameters": [
+        0.5,
+        12.0,
+        0,
+        0.35,
+        0.2923093630628376,
+        -0.4134893743749849
+      ],
+      "clean_coarse": {
+        "mean": -0.002995794157087924,
+        "mean_energy": 3.3497130718906143
+      },
+      "clean_fine": {
+        "mean": -0.00299579415708792,
+        "mean_energy": 3.349713071890612
+      },
+      "same_packet_other_probe": {
+        "mean": -0.0012561695822447035,
+        "mean_energy": 3.349713071890612
+      },
+      "minimum_grid_mode_diagonal": 3.1395451651156405e-08
+    },
+    {
+      "T": 0.15,
+      "k": -1,
+      "optimized_on_moving": true,
+      "grid_min": -0.007914541443186273,
+      "packet_parameters": [
+        0.5,
+        9.0,
+        0,
+        0.35,
+        0.4351079208248099,
+        -0.1705375577536465
+      ],
+      "clean_coarse": {
+        "mean": -0.0014714159756892746,
+        "mean_energy": 2.5432253117408856
+      },
+      "clean_fine": {
+        "mean": -0.0014714159756892735,
+        "mean_energy": 2.5432253117408843
+      },
+      "same_packet_other_probe": {
+        "mean": -0.0022136419134774652,
+        "mean_energy": 2.5432253117408843
+      },
+      "minimum_grid_mode_diagonal": 3.13954494860887e-08
+    },
+    {
+      "T": 0.15,
+      "k": 1,
+      "optimized_on_moving": false,
+      "grid_min": -0.024783252617939774,
+      "packet_parameters": [
+        0.5,
+        12.0,
+        0,
+        0.35,
+        -0.23672215451939793,
+        -0.4545787011978981
+      ],
+      "clean_coarse": {
+        "mean": -0.0030335698658491886,
+        "mean_energy": 3.3928114536050957
+      },
+      "clean_fine": {
+        "mean": -0.003033569865849183,
+        "mean_energy": 3.392811453605092
+      },
+      "same_packet_other_probe": {
+        "mean": -0.0012562793622041138,
+        "mean_energy": 3.392811453605092
+      },
+      "minimum_grid_mode_diagonal": 9.514512896749547e-12
+    },
+    {
+      "T": 0.15,
+      "k": 1,
+      "optimized_on_moving": true,
+      "grid_min": -0.007681807194040454,
+      "packet_parameters": [
+        0.5,
+        9.0,
+        0,
+        0.35,
+        0.06036911377874201,
+        -0.49239762765655104
+      ],
+      "clean_coarse": {
+        "mean": -0.0015798530648416821,
+        "mean_energy": 2.6879755522803936
+      },
+      "clean_fine": {
+        "mean": -0.0015798530648416793,
+        "mean_energy": 2.687975552280392
+      },
+      "same_packet_other_probe": {
+        "mean": -0.0024000731439310103,
+        "mean_energy": 2.687975552280392
+      },
+      "minimum_grid_mode_diagonal": 9.515233854505994e-12
+    },
+    {
+      "T": 0.4,
+      "k": -1,
+      "optimized_on_moving": false,
+      "grid_min": -0.0053017187891572105,
+      "packet_parameters": [
+        0.5,
+        6.0,
+        0,
+        0.35,
+        0.502033972315426,
+        0.08733492921580545
+      ],
+      "clean_coarse": {
+        "mean": -0.0010020877322928694,
+        "mean_energy": 2.1437785794083113
+      },
+      "clean_fine": {
+        "mean": -0.0010020877322928679,
+        "mean_energy": 2.1437785794083113
+      },
+      "same_packet_other_probe": {
+        "mean": 0.00028685304630164633,
+        "mean_energy": 2.1437785794083113
+      },
+      "minimum_grid_mode_diagonal": 3.1395451651156425e-08
+    },
+    {
+      "T": 0.4,
+      "k": -1,
+      "optimized_on_moving": true,
+      "grid_min": -0.001317201226657204,
+      "packet_parameters": [
+        0.5,
+        2.5,
+        0,
+        0.35,
+        0.2545145229965164,
+        -0.6722948862416102
+      ],
+      "clean_coarse": {
+        "mean": -0.0003272447983361003,
+        "mean_energy": 1.6564788501055328
+      },
+      "clean_fine": {
+        "mean": -0.00032724479833610016,
+        "mean_energy": 1.6564788501055334
+      },
+      "same_packet_other_probe": {
+        "mean": -0.0004761176543850453,
+        "mean_energy": 1.6564788501055334
+      },
+      "minimum_grid_mode_diagonal": 3.1395436255126116e-08
+    },
+    {
+      "T": 0.4,
+      "k": 1,
+      "optimized_on_moving": false,
+      "grid_min": -0.005116007731525847,
+      "packet_parameters": [
+        0.5,
+        6.0,
+        0,
+        0.35,
+        0.3461143093689443,
+        -0.424411355119836
+      ],
+      "clean_coarse": {
+        "mean": -0.0011078136658457258,
+        "mean_energy": 2.265757621602258
+      },
+      "clean_fine": {
+        "mean": -0.0011078136658457243,
+        "mean_energy": 2.2657576216022575
+      },
+      "same_packet_other_probe": {
+        "mean": 0.00031799846767501634,
+        "mean_energy": 2.2657576216022575
+      },
+      "minimum_grid_mode_diagonal": 9.51451289674955e-12
+    },
+    {
+      "T": 0.4,
+      "k": 1,
+      "optimized_on_moving": true,
+      "grid_min": -0.0012228574778732869,
+      "packet_parameters": [
+        0.5,
+        2.5,
+        0,
+        0.35,
+        -0.4543106320102795,
+        -0.5061100144370851
+      ],
+      "clean_coarse": {
+        "mean": -0.0002721000527480828,
+        "mean_energy": 1.6180655539102076
+      },
+      "clean_fine": {
+        "mean": -0.00027210005274808254,
+        "mean_energy": 1.618065553910208
+      },
+      "same_packet_other_probe": {
+        "mean": -0.0004104165936925032,
+        "mean_energy": 1.618065553910208
+      },
+      "minimum_grid_mode_diagonal": 9.51963970402737e-12
+    },
+    {
+      "T": 0.8,
+      "k": -1,
+      "optimized_on_moving": false,
+      "grid_min": -0.0016927915924969637,
+      "packet_parameters": [
+        0.5,
+        4.0,
+        0,
+        0.35,
+        0.04326085480585096,
+        -0.6070496276883492
+      ],
+      "clean_coarse": {
+        "mean": -0.0004954542166483301,
+        "mean_energy": 1.9323798822922191
+      },
+      "clean_fine": {
+        "mean": -0.0004954542166483296,
+        "mean_energy": 1.9323798822922194
+      },
+      "same_packet_other_probe": {
+        "mean": 0.0010516896397107993,
+        "mean_energy": 1.9323798822922194
+      },
+      "minimum_grid_mode_diagonal": 3.1395451651156425e-08
+    },
+    {
+      "T": 0.8,
+      "k": -1,
+      "optimized_on_moving": true,
+      "grid_min": -0.0003441739000577934,
+      "packet_parameters": [
+        0.5,
+        1.5,
+        0,
+        0.35,
+        0.5564669239837333,
+        0.7253216319249556
+      ],
+      "clean_coarse": {
+        "mean": -6.528425529891545e-05,
+        "mean_energy": 1.4316813682410965
+      },
+      "clean_fine": {
+        "mean": -6.528425529891541e-05,
+        "mean_energy": 1.431681368241097
+      },
+      "same_packet_other_probe": {
+        "mean": -0.00020165428958202639,
+        "mean_energy": 1.431681368241097
+      },
+      "minimum_grid_mode_diagonal": 3.139539006713119e-08
+    },
+    {
+      "T": 0.8,
+      "k": 1,
+      "optimized_on_moving": false,
+      "grid_min": -0.0016008112031463575,
+      "packet_parameters": [
+        0.5,
+        4.0,
+        0,
+        0.35,
+        -0.4587951473599553,
+        -0.2910751589324682
+      ],
+      "clean_coarse": {
+        "mean": -0.00034355014956846284,
+        "mean_energy": 1.8052460924388205
+      },
+      "clean_fine": {
+        "mean": -0.0003435501495684624,
+        "mean_energy": 1.8052460924388205
+      },
+      "same_packet_other_probe": {
+        "mean": 0.0009249919409391678,
+        "mean_energy": 1.8052460924388205
+      },
+      "minimum_grid_mode_diagonal": 9.514512896749544e-12
+    },
+    {
+      "T": 0.8,
+      "k": 1,
+      "optimized_on_moving": true,
+      "grid_min": -0.0002964871707473629,
+      "packet_parameters": [
+        0.5,
+        1.0,
+        0,
+        0.35,
+        -0.5011376810862695,
+        -1.0207987817402766
+      ],
+      "clean_coarse": {
+        "mean": -6.949560831465387e-05,
+        "mean_energy": 1.2872323418363298
+      },
+      "clean_fine": {
+        "mean": -6.949560831465381e-05,
+        "mean_energy": 1.2872323418363303
+      },
+      "same_packet_other_probe": {
+        "mean": -0.00011870102432605609,
+        "mean_energy": 1.2872323418363303
+      },
+      "minimum_grid_mode_diagonal": 9.535020077900298e-12
+    },
+    {
+      "T": 1.25,
+      "k": -1,
+      "optimized_on_moving": false,
+      "grid_min": -0.0008424039693892016,
+      "packet_parameters": [
+        0.5,
+        2.5,
+        0,
+        0.35,
+        0.2680575301133388,
+        -0.660118588443118
+      ],
+      "clean_coarse": {
+        "mean": -0.0002485376272952343,
+        "mean_energy": 1.6501915459505068
+      },
+      "clean_fine": {
+        "mean": -0.00024853762729523405,
+        "mean_energy": 1.6501915459505079
+      },
+      "same_packet_other_probe": {
+        "mean": 0.0008361703903470404,
+        "mean_energy": 1.6501915459505079
+      },
+      "minimum_grid_mode_diagonal": 3.1395451651156425e-08
+    },
+    {
+      "T": 1.25,
+      "k": -1,
+      "optimized_on_moving": true,
+      "grid_min": -0.0001461653701578506,
+      "packet_parameters": [
+        0.5,
+        1.0,
+        0,
+        0.35,
+        0.6723732981351903,
+        -0.7396043545452218
+      ],
+      "clean_coarse": {
+        "mean": -5.693428085449015e-06,
+        "mean_energy": 1.2681799532112825
+      },
+      "clean_fine": {
+        "mean": -5.693428085449079e-06,
+        "mean_energy": 1.2681799532112823
+      },
+      "same_packet_other_probe": {
+        "mean": -7.242402863596426e-05,
+        "mean_energy": 1.2681799532112823
+      },
+      "minimum_grid_mode_diagonal": 3.139530129998264e-08
+    },
+    {
+      "T": 1.25,
+      "k": 1,
+      "optimized_on_moving": false,
+      "grid_min": -0.0007858052903363113,
+      "packet_parameters": [
+        0.5,
+        2.5,
+        0,
+        0.35,
+        -0.44270110898623966,
+        -0.5050803200444808
+      ],
+      "clean_coarse": {
+        "mean": -0.00018640355705217609,
+        "mean_energy": 1.6095815234660589
+      },
+      "clean_fine": {
+        "mean": -0.00018640355705217598,
+        "mean_energy": 1.6095815234660595
+      },
+      "same_packet_other_probe": {
+        "mean": 0.0007477250806002629,
+        "mean_energy": 1.6095815234660595
+      },
+      "minimum_grid_mode_diagonal": 9.51451289674955e-12
+    },
+    {
+      "T": 1.25,
+      "k": 1,
+      "optimized_on_moving": true,
+      "grid_min": -0.0001147847550478406,
+      "packet_parameters": [
+        1.0,
+        1.5,
+        0,
+        0.35,
+        0.3340372928465795,
+        -0.5855460796566283
+      ],
+      "clean_coarse": {
+        "mean": -3.929405744781865e-06,
+        "mean_energy": 1.536989895048474
+      },
+      "clean_fine": {
+        "mean": -3.9294057447819305e-06,
+        "mean_energy": 1.5369898950484742
+      },
+      "same_packet_other_probe": {
+        "mean": 1.066249600318572e-07,
+        "mean_energy": 1.5369898950484742
+      },
+      "minimum_grid_mode_diagonal": 9.564579031947304e-12
+    }
+  ],
+  "high_frequency": [
+    {
+      "m": 0.0,
+      "k": -1,
+      "p": 100.0,
+      "p_times_copropagating": 0.004973591971621729,
+      "counterpropagating": 0.03978876685791151
+    },
+    {
+      "m": 0.0,
+      "k": -1,
+      "p": 1000.0,
+      "p_times_copropagating": 0.004973591971621729,
+      "counterpropagating": 0.03978873608382333
+    },
+    {
+      "m": 0.0,
+      "k": -1,
+      "p": 10000.0,
+      "p_times_copropagating": 0.0049735919716217296,
+      "counterpropagating": 0.03978873577608233
+    },
+    {
+      "m": 0.0,
+      "k": 1,
+      "p": 100.0,
+      "p_times_copropagating": 0.004973591971621729,
+      "counterpropagating": 0.03978876685791151
+    },
+    {
+      "m": 0.0,
+      "k": 1,
+      "p": 1000.0,
+      "p_times_copropagating": 0.0049735919716217296,
+      "counterpropagating": 0.03978873608382333
+    },
+    {
+      "m": 0.0,
+      "k": 1,
+      "p": 10000.0,
+      "p_times_copropagating": 0.0049735919716217296,
+      "counterpropagating": 0.03978873577608233
+    },
+    {
+      "m": 1.0,
+      "k": -1,
+      "p": 100.0,
+      "p_times_copropagating": 0.02049988915658721,
+      "counterpropagating": 0.039788269222456055
+    },
+    {
+      "m": 1.0,
+      "k": -1,
+      "p": 1000.0,
+      "p_times_copropagating": 0.020506034654685923,
+      "counterpropagating": 0.03978873110992396
+    },
+    {
+      "m": 1.0,
+      "k": -1,
+      "p": 10000.0,
+      "p_times_copropagating": 0.020506584651587965,
+      "counterpropagating": 0.0397887357263461
+    },
+    {
+      "m": 1.0,
+      "k": 1,
+      "p": 100.0,
+      "p_times_copropagating": 0.02051195171210198,
+      "counterpropagating": 0.039788269844131245
+    },
+    {
+      "m": 1.0,
+      "k": 1,
+      "p": 1000.0,
+      "p_times_copropagating": 0.020507240927746563,
+      "counterpropagating": 0.03978873111054566
+    },
+    {
+      "m": 1.0,
+      "k": 1,
+      "p": 10000.0,
+      "p_times_copropagating": 0.020506705278911536,
+      "counterpropagating": 0.03978873572634672
+    },
+    {
+      "m": 4.0,
+      "k": -1,
+      "p": 100.0,
+      "p_times_copropagating": 0.07967893667630128,
+      "counterpropagating": 0.03978081661687137
+    },
+    {
+      "m": 4.0,
+      "k": -1,
+      "p": 1000.0,
+      "p_times_copropagating": 0.07973164778928873,
+      "counterpropagating": 0.03978865650598435
+    },
+    {
+      "m": 4.0,
+      "k": -1,
+      "p": 10000.0,
+      "p_times_copropagating": 0.07973267799463415,
+      "counterpropagating": 0.03978873498030645
+    },
+    {
+      "m": 4.0,
+      "k": 1,
+      "p": 100.0,
+      "p_times_copropagating": 0.07969134393387899,
+      "counterpropagating": 0.039780819102174875
+    },
+    {
+      "m": 4.0,
+      "k": 1,
+      "p": 1000.0,
+      "p_times_copropagating": 0.07973288876335077,
+      "counterpropagating": 0.03978865650847113
+    },
+    {
+      "m": 4.0,
+      "k": 1,
+      "p": 10000.0,
+      "p_times_copropagating": 0.07973280209228892,
+      "counterpropagating": 0.039788734980308944
+    }
+  ]
+}
