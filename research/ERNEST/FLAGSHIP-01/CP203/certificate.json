@@ -1,0 +1,9 @@
+{
+  "checked_orders": [
+    0,
+    100
+  ],
+  "coefficient_identity": true,
+  "positive_polynomial": true,
+  "largest_convolution_terms": 10201
+}
