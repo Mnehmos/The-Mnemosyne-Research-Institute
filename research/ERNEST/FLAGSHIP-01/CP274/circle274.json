@@ -1,0 +1,925 @@
+{
+  "model": "gamma=1+lambda*cos(3*x)",
+  "runs": [
+    {
+      "alpha": 0.48906752018639665,
+      "contrast": 0.0,
+      "cutoff": 12,
+      "energy": 1.4142135623730951,
+      "eps": 0.05,
+      "first_pressure_harmonic": [
+        -0.012475940070615012,
+        8.673617379884035e-19
+      ],
+      "fit_residual": 2.5164961053917487e-16,
+      "held_density_max": 3.8768988019910466e-13,
+      "held_number_mean_mismatch": 4.5536491244391186e-17,
+      "held_pointwise_number_mismatch": 0.020820626388763808,
+      "local_pressure_delta": -0.044366911016966215,
+      "negative_Galerkin_amplitude": 2.2379666425759355e-16,
+      "outside_fit_fourier_max": 1.832434309987252e-13,
+      "parent_profile_range": [
+        1.4142135623730947,
+        1.4142135623730954
+      ],
+      "real_operator_boundary_norm": 1.222585060369598e-15
+    },
+    {
+      "alpha": 0.4890675201863971,
+      "contrast": 0.0,
+      "cutoff": 24,
+      "energy": 1.4142135623730951,
+      "eps": 0.05,
+      "first_pressure_harmonic": [
+        -0.012475940070615013,
+        4.336808689942018e-19
+      ],
+      "fit_residual": 5.906549224320658e-16,
+      "held_density_max": 1.5543122344752192e-15,
+      "held_number_mean_mismatch": 4.9439619065339e-17,
+      "held_pointwise_number_mismatch": 0.02082062638871074,
+      "local_pressure_delta": -0.0443669110169439,
+      "negative_Galerkin_amplitude": 2.2380800941854783e-16,
+      "outside_fit_fourier_max": 2.6205859881471345e-17,
+      "parent_profile_range": [
+        1.4142135623730947,
+        1.4142135623730954
+      ],
+      "real_operator_boundary_norm": 1.4434400445071217e-15
+    },
+    {
+      "alpha": 0.4890675201863966,
+      "contrast": 0.0,
+      "cutoff": 42,
+      "energy": 1.4142135623730951,
+      "eps": 0.05,
+      "first_pressure_harmonic": [
+        -0.012475940070615008,
+        2.6020852139652106e-18
+      ],
+      "fit_residual": 8.796301412336959e-16,
+      "held_density_max": 1.7763568394002505e-15,
+      "held_number_mean_mismatch": 4.90059381963448e-17,
+      "held_pointwise_number_mismatch": 0.02082062638871074,
+      "local_pressure_delta": -0.0443669110169439,
+      "negative_Galerkin_amplitude": 2.238034674201333e-16,
+      "outside_fit_fourier_max": 3.8340763065716187e-17,
+      "parent_profile_range": [
+        1.4142135623730947,
+        1.4142135623730954
+      ],
+      "real_operator_boundary_norm": 1.7462902138547595e-15
+    },
+    {
+      "alpha": 0.48906752018639604,
+      "contrast": 0.0,
+      "cutoff": 60,
+      "energy": 1.4142135623730951,
+      "eps": 0.05,
+      "first_pressure_harmonic": [
+        -0.012475940070615008,
+        3.469446951953614e-18
+      ],
+      "fit_residual": 9.58375119174089e-16,
+      "held_density_max": 1.5543122344752192e-15,
+      "held_number_mean_mismatch": 4.640385298237959e-17,
+      "held_pointwise_number_mismatch": 0.02082062638871074,
+      "local_pressure_delta": -0.0443669110169439,
+      "negative_Galerkin_amplitude": 2.238108189413371e-16,
+      "outside_fit_fourier_max": 4.2814523586093666e-17,
+      "parent_profile_range": [
+        1.4142135623730947,
+        1.4142135623730954
+      ],
+      "real_operator_boundary_norm": 1.6876211665417819e-15
+    },
+    {
+      "alpha": 0.5316877422950496,
+      "contrast": 0.0,
+      "cutoff": 12,
+      "energy": 1.4142135623730951,
+      "eps": 0.2,
+      "first_pressure_harmonic": [
+        -0.04806930228213663,
+        -1.3877787807814457e-17
+      ],
+      "fit_residual": 1.5612511283791264e-16,
+      "held_density_max": 8.75702244051979e-09,
+      "held_number_mean_mismatch": 3.642919299551295e-17,
+      "held_pointwise_number_mismatch": 0.08766996439677321,
+      "local_pressure_delta": -0.189688471164282,
+      "negative_Galerkin_amplitude": 1.6962646027337637e-16,
+      "outside_fit_fourier_max": 3.900000351440086e-09,
+      "parent_profile_range": [
+        1.4142135623730947,
+        1.4142135623730954
+      ],
+      "real_operator_boundary_norm": 1.3552709647749806e-15
+    },
+    {
+      "alpha": 0.5316877422950513,
+      "contrast": 0.0,
+      "cutoff": 24,
+      "energy": 1.4142135623730951,
+      "eps": 0.2,
+      "first_pressure_harmonic": [
+        -0.04806930228213662,
+        -1.3877787807814457e-17
+      ],
+      "fit_residual": 2.006521234337932e-16,
+      "held_density_max": 1.9984014443252818e-15,
+      "held_number_mean_mismatch": 6.245004513516506e-17,
+      "held_pointwise_number_mismatch": 0.08766996322465359,
+      "local_pressure_delta": -0.1896884707606683,
+      "negative_Galerkin_amplitude": 1.6937030682368016e-16,
+      "outside_fit_fourier_max": 4.2468423872439727e-17,
+      "parent_profile_range": [
+        1.4142135623730947,
+        1.4142135623730954
+      ],
+      "real_operator_boundary_norm": 1.807312143953211e-15
+    },
+    {
+      "alpha": 0.5316877422950512,
+      "contrast": 0.0,
+      "cutoff": 42,
+      "energy": 1.4142135623730951,
+      "eps": 0.2,
+      "first_pressure_harmonic": [
+        -0.04806930228213663,
+        -1.734723475976807e-17
+      ],
+      "fit_residual": 2.1995420907758089e-16,
+      "held_density_max": 1.9984014443252818e-15,
+      "held_number_mean_mismatch": 5.551115123125783e-17,
+      "held_pointwise_number_mismatch": 0.0876699632246537,
+      "local_pressure_delta": -0.1896884707606682,
+      "negative_Galerkin_amplitude": 1.6940579508487926e-16,
+      "outside_fit_fourier_max": 3.958927959736375e-17,
+      "parent_profile_range": [
+        1.4142135623730947,
+        1.4142135623730954
+      ],
+      "real_operator_boundary_norm": 1.8116361540215505e-15
+    },
+    {
+      "alpha": 0.5316877422950512,
+      "contrast": 0.0,
+      "cutoff": 60,
+      "energy": 1.4142135623730951,
+      "eps": 0.2,
+      "first_pressure_harmonic": [
+        -0.04806930228213663,
+        -1.214306433183765e-17
+      ],
+      "fit_residual": 2.466613097531656e-16,
+      "held_density_max": 1.9984014443252818e-15,
+      "held_number_mean_mismatch": 6.071532165918825e-17,
+      "held_pointwise_number_mismatch": 0.08766996322465359,
+      "local_pressure_delta": -0.1896884707606682,
+      "negative_Galerkin_amplitude": 1.693525320689077e-16,
+      "outside_fit_fourier_max": 3.424501044787404e-17,
+      "parent_profile_range": [
+        1.4142135623730947,
+        1.4142135623730954
+      ],
+      "real_operator_boundary_norm": 1.9108087360150607e-15
+    },
+    {
+      "alpha": 0.3929071762649541,
+      "contrast": -0.05,
+      "cutoff": 12,
+      "energy": 1.413507185667358,
+      "eps": 0.05,
+      "first_pressure_harmonic": [
+        -0.012580375670430632,
+        -3.2959746043559335e-17
+      ],
+      "fit_residual": 2.650377006951878e-16,
+      "held_density_max": 1.2044253816512196e-08,
+      "held_number_mean_mismatch": 3.469446951953614e-17,
+      "held_pointwise_number_mismatch": 0.020086552259614976,
+      "local_pressure_delta": -0.040876548697717285,
+      "negative_Galerkin_amplitude": 2.8231764357250643e-15,
+      "outside_fit_fourier_max": 5.647868963495038e-09,
+      "parent_profile_range": [
+        1.3566321868431404,
+        1.4694999080076956
+      ],
+      "real_operator_boundary_norm": 8.225572756194175e-10
+    },
+    {
+      "alpha": 0.3929071762648856,
+      "contrast": -0.05,
+      "cutoff": 24,
+      "energy": 1.4135071856673278,
+      "eps": 0.05,
+      "first_pressure_harmonic": [
+        -0.012580375670430672,
+        9.562663161322149e-17
+      ],
+      "fit_residual": 5.182520329702365e-16,
+      "held_density_max": 2.4424906541753444e-15,
+      "held_number_mean_mismatch": 1.457167719820518e-16,
+      "held_pointwise_number_mismatch": 0.020086553485038516,
+      "local_pressure_delta": -0.040876549308767274,
+      "negative_Galerkin_amplitude": 6.431214833107586e-15,
+      "outside_fit_fourier_max": 3.630822571429284e-16,
+      "parent_profile_range": [
+        1.3566321870306486,
+        1.469499908221417
+      ],
+      "real_operator_boundary_norm": 2.0001354155359496e-15
+    },
+    {
+      "alpha": 0.3929071762649944,
+      "contrast": -0.05,
+      "cutoff": 42,
+      "energy": 1.4135071856673562,
+      "eps": 0.05,
+      "first_pressure_harmonic": [
+        -0.01258037567043072,
+        -4.397524011601206e-16
+      ],
+      "fit_residual": 4.782098587615177e-16,
+      "held_density_max": 2.220446049250313e-15,
+      "held_number_mean_mismatch": 1.1319070680748666e-16,
+      "held_pointwise_number_mismatch": 0.02008655348504007,
+      "local_pressure_delta": -0.04087654930877216,
+      "negative_Galerkin_amplitude": 1.8081990142866694e-14,
+      "outside_fit_fourier_max": 4.509849117987644e-17,
+      "parent_profile_range": [
+        1.3566321870306473,
+        1.4694999082214193
+      ],
+      "real_operator_boundary_norm": 1.9365357697989537e-15
+    },
+    {
+      "alpha": 0.39290717626491395,
+      "contrast": -0.05,
+      "cutoff": 60,
+      "energy": 1.413507185667335,
+      "eps": 0.05,
+      "first_pressure_harmonic": [
+        -0.012580375670430684,
+        -3.194059600142296e-16
+      ],
+      "fit_residual": 4.883380384986801e-16,
+      "held_density_max": 2.6645352591003757e-15,
+      "held_number_mean_mismatch": 1.5916087892087205e-16,
+      "held_pointwise_number_mismatch": 0.02008655348503874,
+      "local_pressure_delta": -0.040876549308768606,
+      "negative_Galerkin_amplitude": 7.342779529338152e-15,
+      "outside_fit_fourier_max": 4.969455046317695e-17,
+      "parent_profile_range": [
+        1.3566321870306495,
+        1.4694999082214166
+      ],
+      "real_operator_boundary_norm": 3.0465458453781666e-15
+    },
+    {
+      "alpha": 0.4288988426791265,
+      "contrast": -0.05,
+      "cutoff": 12,
+      "energy": 1.413507185667358,
+      "eps": 0.2,
+      "first_pressure_harmonic": [
+        -0.048906629849108096,
+        -1.3877787807814457e-16
+      ],
+      "fit_residual": 9.476251787531391e-17,
+      "held_density_max": 5.555545179447563e-08,
+      "held_number_mean_mismatch": 1.6653345369377348e-16,
+      "held_pointwise_number_mismatch": 0.08457366414044021,
+      "local_pressure_delta": -0.17456886563506657,
+      "negative_Galerkin_amplitude": 2.9671931746464036e-15,
+      "outside_fit_fourier_max": 1.7340611191987616e-08,
+      "parent_profile_range": [
+        1.3566321868431404,
+        1.4694999080076956
+      ],
+      "real_operator_boundary_norm": 1.4726213986033374e-08
+    },
+    {
+      "alpha": 0.42889884267914885,
+      "contrast": -0.05,
+      "cutoff": 24,
+      "energy": 1.4135071856673278,
+      "eps": 0.2,
+      "first_pressure_harmonic": [
+        -0.04890662984910864,
+        3.400058012914542e-16
+      ],
+      "fit_residual": 7.978258521168892e-17,
+      "held_density_max": 6.8833827526759706e-15,
+      "held_number_mean_mismatch": 1.0408340855860843e-17,
+      "held_pointwise_number_mismatch": 0.08457367209762634,
+      "local_pressure_delta": -0.17456886965971075,
+      "negative_Galerkin_amplitude": 6.3866764440729004e-15,
+      "outside_fit_fourier_max": 2.522129819533063e-15,
+      "parent_profile_range": [
+        1.3566321870306486,
+        1.469499908221417
+      ],
+      "real_operator_boundary_norm": 2.027039041783631e-15
+    },
+    {
+      "alpha": 0.4288988426792596,
+      "contrast": -0.05,
+      "cutoff": 42,
+      "energy": 1.4135071856673562,
+      "eps": 0.2,
+      "first_pressure_harmonic": [
+        -0.04890662984910849,
+        -1.6740081543176188e-15
+      ],
+      "fit_residual": 1.0883926878782166e-16,
+      "held_density_max": 2.6645352591003757e-15,
+      "held_number_mean_mismatch": 4.85722573273506e-17,
+      "held_pointwise_number_mismatch": 0.084573672097632,
+      "local_pressure_delta": -0.1745688696597295,
+      "negative_Galerkin_amplitude": 1.8074103774458834e-14,
+      "outside_fit_fourier_max": 4.667879159376055e-17,
+      "parent_profile_range": [
+        1.3566321870306473,
+        1.4694999082214193
+      ],
+      "real_operator_boundary_norm": 2.5649891389675e-15
+    },
+    {
+      "alpha": 0.42889884267917744,
+      "contrast": -0.05,
+      "cutoff": 60,
+      "energy": 1.413507185667335,
+      "eps": 0.2,
+      "first_pressure_harmonic": [
+        -0.048906629849108596,
+        -1.2091022627558345e-15
+      ],
+      "fit_residual": 1.263772958915196e-16,
+      "held_density_max": 2.4424906541753444e-15,
+      "held_number_mean_mismatch": 7.112366251504909e-17,
+      "held_pointwise_number_mismatch": 0.08457367209762667,
+      "local_pressure_delta": -0.1745688696597152,
+      "negative_Galerkin_amplitude": 7.236837105653145e-15,
+      "outside_fit_fourier_max": 6.364259309977613e-17,
+      "parent_profile_range": [
+        1.3566321870306495,
+        1.4694999082214166
+      ],
+      "real_operator_boundary_norm": 2.915392603161665e-15
+    },
+    {
+      "alpha": 0.594016970556251,
+      "contrast": 0.05,
+      "cutoff": 12,
+      "energy": 1.413507185667358,
+      "eps": 0.05,
+      "first_pressure_harmonic": [
+        -0.01231073828386895,
+        -4.597017211338539e-17
+      ],
+      "fit_residual": 1.6098822529640537e-16,
+      "held_density_max": 3.084401178909957e-08,
+      "held_number_mean_mismatch": 5.5077470362263625e-17,
+      "held_pointwise_number_mismatch": 0.021575418082138365,
+      "local_pressure_delta": -0.04810625865100737,
+      "negative_Galerkin_amplitude": 2.820047428645218e-15,
+      "outside_fit_fourier_max": 1.0497699725394634e-08,
+      "parent_profile_range": [
+        1.3566321868431404,
+        1.4694999080076956
+      ],
+      "real_operator_boundary_norm": 4.660616549418834e-09
+    },
+    {
+      "alpha": 0.5940169705562766,
+      "contrast": 0.05,
+      "cutoff": 24,
+      "energy": 1.4135071856673278,
+      "eps": 0.05,
+      "first_pressure_harmonic": [
+        -0.012310738283869074,
+        8.326672684688674e-17
+      ],
+      "fit_residual": 2.4279799536339276e-16,
+      "held_density_max": 5.551115123125783e-15,
+      "held_number_mean_mismatch": 4.8138576458356397e-17,
+      "held_pointwise_number_mismatch": 0.021575413824514333,
+      "local_pressure_delta": -0.04810625674697788,
+      "negative_Galerkin_amplitude": 6.489122353604097e-15,
+      "outside_fit_fourier_max": 1.307631298436504e-15,
+      "parent_profile_range": [
+        1.3566321870306486,
+        1.4694999082214169
+      ],
+      "real_operator_boundary_norm": 1.65117975324408e-15
+    },
+    {
+      "alpha": 0.5940169705564035,
+      "contrast": 0.05,
+      "cutoff": 42,
+      "energy": 1.4135071856673562,
+      "eps": 0.05,
+      "first_pressure_harmonic": [
+        -0.012310738283869041,
+        -4.38451358553138e-16
+      ],
+      "fit_residual": 4.417273573440197e-16,
+      "held_density_max": 2.220446049250313e-15,
+      "held_number_mean_mismatch": 1.1709383462843448e-17,
+      "held_pointwise_number_mismatch": 0.02157541382451522,
+      "local_pressure_delta": -0.048106256746982656,
+      "negative_Galerkin_amplitude": 1.796711542941733e-14,
+      "outside_fit_fourier_max": 5.761073919359834e-17,
+      "parent_profile_range": [
+        1.3566321870306473,
+        1.4694999082214193
+      ],
+      "real_operator_boundary_norm": 2.554116267445248e-15
+    },
+    {
+      "alpha": 0.5940169705563084,
+      "contrast": 0.05,
+      "cutoff": 60,
+      "energy": 1.413507185667335,
+      "eps": 0.05,
+      "first_pressure_harmonic": [
+        -0.012310738283869051,
+        -2.7538735181131813e-16
+      ],
+      "fit_residual": 4.872540641686402e-16,
+      "held_density_max": 2.220446049250313e-15,
+      "held_number_mean_mismatch": 1.8778381627448937e-16,
+      "held_pointwise_number_mismatch": 0.02157541382451411,
+      "local_pressure_delta": -0.048106256746979104,
+      "negative_Galerkin_amplitude": 7.211917173151465e-15,
+      "outside_fit_fourier_max": 4.812486947585159e-17,
+      "parent_profile_range": [
+        1.3566321870306495,
+        1.4694999082214166
+      ],
+      "real_operator_boundary_norm": 2.510345667638119e-15
+    },
+    {
+      "alpha": 0.6399791231625407,
+      "contrast": 0.05,
+      "cutoff": 12,
+      "energy": 1.413507185667358,
+      "eps": 0.2,
+      "first_pressure_harmonic": [
+        -0.046950632272379195,
+        -1.7694179454963432e-16
+      ],
+      "fit_residual": 1.2018209610304268e-14,
+      "held_density_max": 1.310227650819229e-06,
+      "held_number_mean_mismatch": 1.6479873021779667e-16,
+      "held_pointwise_number_mismatch": 0.09060625505031017,
+      "local_pressure_delta": -0.20518791493597077,
+      "negative_Galerkin_amplitude": 2.8642899718479046e-15,
+      "outside_fit_fourier_max": 5.116147718507015e-07,
+      "parent_profile_range": [
+        1.3566321868431404,
+        1.4694999080076956
+      ],
+      "real_operator_boundary_norm": 9.83831537469993e-08
+    },
+    {
+      "alpha": 0.6399791231826922,
+      "contrast": 0.05,
+      "cutoff": 24,
+      "energy": 1.4135071856673278,
+      "eps": 0.2,
+      "first_pressure_harmonic": [
+        -0.04695063227230283,
+        2.949029909160572e-16
+      ],
+      "fit_residual": 1.2141078501372466e-14,
+      "held_density_max": 1.0937917238607042e-12,
+      "held_number_mean_mismatch": 1.97758476261356e-16,
+      "held_pointwise_number_mismatch": 0.09060607929527087,
+      "local_pressure_delta": -0.20518785367387982,
+      "negative_Galerkin_amplitude": 6.376016746675079e-15,
+      "outside_fit_fourier_max": 4.2657775306822474e-13,
+      "parent_profile_range": [
+        1.3566321870306486,
+        1.4694999082214169
+      ],
+      "real_operator_boundary_norm": 4.556045399366559e-14
+    },
+    {
+      "alpha": 0.639979123182818,
+      "contrast": 0.05,
+      "cutoff": 42,
+      "energy": 1.4135071856673562,
+      "eps": 0.2,
+      "first_pressure_harmonic": [
+        -0.04695063227230226,
+        -1.6254358969902682e-15
+      ],
+      "fit_residual": 1.20643963029162e-14,
+      "held_density_max": 1.5987211554602254e-14,
+      "held_number_mean_mismatch": 3.469446951953614e-17,
+      "held_pointwise_number_mismatch": 0.09060607929519549,
+      "local_pressure_delta": -0.2051878536738745,
+      "negative_Galerkin_amplitude": 1.785378421161118e-14,
+      "outside_fit_fourier_max": 4.790313946477404e-17,
+      "parent_profile_range": [
+        1.3566321870306473,
+        1.4694999082214193
+      ],
+      "real_operator_boundary_norm": 2.456486047539063e-15
+    },
+    {
+      "alpha": 0.6399791231827233,
+      "contrast": 0.05,
+      "cutoff": 60,
+      "energy": 1.413507185667335,
+      "eps": 0.2,
+      "first_pressure_harmonic": [
+        -0.04695063227230267,
+        -9.957312752106873e-16
+      ],
+      "fit_residual": 1.209891287778968e-14,
+      "held_density_max": 1.509903313490213e-14,
+      "held_number_mean_mismatch": 2.0816681711721685e-17,
+      "held_pointwise_number_mismatch": 0.0906060792951906,
+      "local_pressure_delta": -0.20518785367385872,
+      "negative_Galerkin_amplitude": 7.269975252318787e-15,
+      "outside_fit_fourier_max": 5.751867990148918e-17,
+      "parent_profile_range": [
+        1.3566321870306495,
+        1.4694999082214166
+      ],
+      "real_operator_boundary_norm": 2.9247581850454488e-15
+    },
+    {
+      "alpha": 0.8094369608174521,
+      "contrast": 0.15,
+      "cutoff": 12,
+      "energy": 1.4079078880045603,
+      "eps": 0.05,
+      "first_pressure_harmonic": [
+        -0.011799959293874888,
+        -3.903127820947816e-17
+      ],
+      "fit_residual": 4.073093253620517e-16,
+      "held_density_max": 1.3005426580114943e-06,
+      "held_number_mean_mismatch": 2.1250362580715887e-17,
+      "held_pointwise_number_mismatch": 0.02284387766727991,
+      "local_pressure_delta": -0.055415559354381416,
+      "negative_Galerkin_amplitude": 2.6633207261317463e-15,
+      "outside_fit_fourier_max": 3.133789480988959e-07,
+      "parent_profile_range": [
+        1.2378479306980723,
+        1.5701403749987182
+      ],
+      "real_operator_boundary_norm": 2.567851183924182e-07
+    },
+    {
+      "alpha": 0.8094369609028054,
+      "contrast": 0.15,
+      "cutoff": 24,
+      "energy": 1.4079078880045302,
+      "eps": 0.05,
+      "first_pressure_harmonic": [
+        -0.011799959293969833,
+        7.806255641895632e-18
+      ],
+      "fit_residual": 6.689105202910239e-16,
+      "held_density_max": 8.834266651547296e-12,
+      "held_number_mean_mismatch": 2.207435623180487e-16,
+      "held_pointwise_number_mismatch": 0.022843703568874107,
+      "local_pressure_delta": -0.05541548964601595,
+      "negative_Galerkin_amplitude": 6.609848765380652e-15,
+      "outside_fit_fourier_max": 2.656918313856289e-12,
+      "parent_profile_range": [
+        1.2378479437293382,
+        1.5701403942767844
+      ],
+      "real_operator_boundary_norm": 6.039824403426215e-13
+    },
+    {
+      "alpha": 0.8094369609029456,
+      "contrast": 0.15,
+      "cutoff": 42,
+      "energy": 1.4079078880045586,
+      "eps": 0.05,
+      "first_pressure_harmonic": [
+        -0.011799959293969696,
+        -5.004677228193088e-16
+      ],
+      "fit_residual": 7.65453989917363e-16,
+      "held_density_max": 2.4424906541753444e-15,
+      "held_number_mean_mismatch": 1.1839487723541708e-16,
+      "held_pointwise_number_mismatch": 0.022843703568212526,
+      "local_pressure_delta": -0.055415489645782745,
+      "negative_Galerkin_amplitude": 2.1216049559649886e-14,
+      "outside_fit_fourier_max": 6.374614697538268e-17,
+      "parent_profile_range": [
+        1.2378479437293328,
+        1.5701403942767886
+      ],
+      "real_operator_boundary_norm": 2.2732477266632935e-15
+    },
+    {
+      "alpha": 0.8094369609028422,
+      "contrast": 0.15,
+      "cutoff": 60,
+      "energy": 1.4079078880045373,
+      "eps": 0.05,
+      "first_pressure_harmonic": [
+        -0.011799959293969787,
+        2.5717275531356165e-16
+      ],
+      "fit_residual": 8.698556715295851e-16,
+      "held_density_max": 3.1086244689504383e-15,
+      "held_number_mean_mismatch": 1.8388068845354155e-16,
+      "held_pointwise_number_mismatch": 0.022843703568211415,
+      "local_pressure_delta": -0.055415489645778415,
+      "negative_Galerkin_amplitude": 2.633288020387993e-14,
+      "outside_fit_fourier_max": 4.9505982590112597e-17,
+      "parent_profile_range": [
+        1.2378479437293386,
+        1.5701403942767822
+      ],
+      "real_operator_boundary_norm": 2.7599706730399138e-15
+    },
+    {
+      "alpha": 0.8504535733899649,
+      "contrast": 0.15,
+      "cutoff": 12,
+      "energy": 1.4079078880045603,
+      "eps": 0.2,
+      "first_pressure_harmonic": [
+        -0.043986928691519246,
+        -1.700029006457271e-16
+      ],
+      "fit_residual": 4.6007117266905426e-15,
+      "held_density_max": 2.8402502325386436e-05,
+      "held_number_mean_mismatch": 1.1015494072452725e-16,
+      "held_pointwise_number_mismatch": 0.09469190728708399,
+      "local_pressure_delta": -0.23306409267961453,
+      "negative_Galerkin_amplitude": 2.57557988193725e-15,
+      "outside_fit_fourier_max": 9.41026992084403e-06,
+      "parent_profile_range": [
+        1.2378479306980723,
+        1.5701403749987182
+      ],
+      "real_operator_boundary_norm": 2.656455546069266e-06
+    },
+    {
+      "alpha": 0.8504535799509074,
+      "contrast": 0.15,
+      "cutoff": 24,
+      "energy": 1.4079078880045302,
+      "eps": 0.2,
+      "first_pressure_harmonic": [
+        -0.043986928663206165,
+        3.122502256758253e-17
+      ],
+      "fit_residual": 4.717392766682296e-15,
+      "held_density_max": 7.312270788872866e-10,
+      "held_number_mean_mismatch": 1.708702623837155e-16,
+      "held_pointwise_number_mismatch": 0.0946881845280041,
+      "local_pressure_delta": -0.2330630181015807,
+      "negative_Galerkin_amplitude": 6.420392650964553e-15,
+      "outside_fit_fourier_max": 2.5047326732818977e-10,
+      "parent_profile_range": [
+        1.2378479437293382,
+        1.5701403942767844
+      ],
+      "real_operator_boundary_norm": 3.74108106103846e-11
+    },
+    {
+      "alpha": 0.8504535799510431,
+      "contrast": 0.15,
+      "cutoff": 42,
+      "energy": 1.4079078880045586,
+      "eps": 0.2,
+      "first_pressure_harmonic": [
+        -0.04398692866320511,
+        -1.880440247958859e-15
+      ],
+      "fit_residual": 4.7840957654723776e-15,
+      "held_density_max": 1.0436096431476471e-14,
+      "held_number_mean_mismatch": 1.0755285551056204e-16,
+      "held_pointwise_number_mismatch": 0.09468818447415184,
+      "local_pressure_delta": -0.23306301808821,
+      "negative_Galerkin_amplitude": 2.093938591092902e-14,
+      "outside_fit_fourier_max": 4.4331650393717744e-17,
+      "parent_profile_range": [
+        1.2378479437293328,
+        1.5701403942767886
+      ],
+      "real_operator_boundary_norm": 2.6085811621471513e-15
+    },
+    {
+      "alpha": 0.8504535799509425,
+      "contrast": 0.15,
+      "cutoff": 60,
+      "energy": 1.4079078880045373,
+      "eps": 0.2,
+      "first_pressure_harmonic": [
+        -0.04398692866320582,
+        9.922618282587337e-16
+      ],
+      "fit_residual": 4.830050275912282e-15,
+      "held_density_max": 9.769962616701378e-15,
+      "held_number_mean_mismatch": 1.0755285551056204e-16,
+      "held_pointwise_number_mismatch": 0.09468818447414695,
+      "local_pressure_delta": -0.23306301808819402,
+      "negative_Galerkin_amplitude": 2.6286008004084053e-14,
+      "outside_fit_fourier_max": 4.794750123967304e-17,
+      "parent_profile_range": [
+        1.2378479437293386,
+        1.5701403942767822
+      ],
+      "real_operator_boundary_norm": 2.8651498730356417e-15
+    },
+    {
+      "alpha": 0.23547058394431952,
+      "contrast": -0.15,
+      "cutoff": 12,
+      "energy": 1.4079078880045603,
+      "eps": 0.05,
+      "first_pressure_harmonic": [
+        -0.012633295117690953,
+        -4.575333167888829e-17
+      ],
+      "fit_residual": 4.454261605742313e-16,
+      "held_density_max": 4.0943733092824175e-07,
+      "held_number_mean_mismatch": 1.5569143196891844e-16,
+      "held_pointwise_number_mismatch": 0.018853158611215948,
+      "local_pressure_delta": -0.035067579855173725,
+      "negative_Galerkin_amplitude": 2.575283376172272e-15,
+      "outside_fit_fourier_max": 1.2605055618396915e-07,
+      "parent_profile_range": [
+        1.2378479306980723,
+        1.5701403749987182
+      ],
+      "real_operator_boundary_norm": 1.2846679735867998e-07
+    },
+    {
+      "alpha": 0.23547058391565068,
+      "contrast": -0.15,
+      "cutoff": 24,
+      "energy": 1.4079078880045302,
+      "eps": 0.05,
+      "first_pressure_harmonic": [
+        -0.012633295117704906,
+        3.2742905609062234e-17
+      ],
+      "fit_residual": 6.080849219834853e-16,
+      "held_density_max": 1.9757528946229286e-12,
+      "held_number_mean_mismatch": 4.7704895589362195e-18,
+      "held_pointwise_number_mismatch": 0.01885314979105046,
+      "local_pressure_delta": -0.03506757494474699,
+      "negative_Galerkin_amplitude": 6.583767378674275e-15,
+      "outside_fit_fourier_max": 7.971519471737466e-13,
+      "parent_profile_range": [
+        1.2378479437293382,
+        1.5701403942767844
+      ],
+      "real_operator_boundary_norm": 1.5346535403372426e-13
+    },
+    {
+      "alpha": 0.23547058391574152,
+      "contrast": -0.15,
+      "cutoff": 42,
+      "energy": 1.4079078880045586,
+      "eps": 0.05,
+      "first_pressure_harmonic": [
+        -0.012633295117704946,
+        -5.355958732078392e-16
+      ],
+      "fit_residual": 9.954445103078893e-16,
+      "held_density_max": 2.886579864025407e-15,
+      "held_number_mean_mismatch": 7.155734338404329e-17,
+      "held_pointwise_number_mismatch": 0.01885314979110375,
+      "local_pressure_delta": -0.03506757494477719,
+      "negative_Galerkin_amplitude": 2.1106708385066816e-14,
+      "outside_fit_fourier_max": 5.036004570558006e-17,
+      "parent_profile_range": [
+        1.2378479437293328,
+        1.5701403942767886
+      ],
+      "real_operator_boundary_norm": 2.448947906106182e-15
+    },
+    {
+      "alpha": 0.23547058391567366,
+      "contrast": -0.15,
+      "cutoff": 60,
+      "energy": 1.4079078880045373,
+      "eps": 0.05,
+      "first_pressure_harmonic": [
+        -0.012633295117704935,
+        2.469812548921979e-16
+      ],
+      "fit_residual": 1.3109819118850773e-15,
+      "held_density_max": 2.4424906541753444e-15,
+      "held_number_mean_mismatch": 2.168404344971009e-18,
+      "held_pointwise_number_mismatch": 0.01885314979110264,
+      "local_pressure_delta": -0.03506757494477453,
+      "negative_Galerkin_amplitude": 2.633034000022656e-14,
+      "outside_fit_fourier_max": 4.6135091436912517e-17,
+      "parent_profile_range": [
+        1.2378479437293386,
+        1.5701403942767822
+      ],
+      "real_operator_boundary_norm": 3.0063273346427897e-15
+    },
+    {
+      "alpha": 0.2545597444410835,
+      "contrast": -0.15,
+      "cutoff": 12,
+      "energy": 1.4079078880045603,
+      "eps": 0.2,
+      "first_pressure_harmonic": [
+        -0.049787169821575,
+        -2.0036056147532122e-16
+      ],
+      "fit_residual": 5.702365547910562e-16,
+      "held_density_max": 4.1621566990723835e-06,
+      "held_number_mean_mismatch": 1.474514954580286e-16,
+      "held_pointwise_number_mismatch": 0.07897699248453938,
+      "local_pressure_delta": -0.14842926397723544,
+      "negative_Galerkin_amplitude": 2.5143815339969036e-15,
+      "outside_fit_fourier_max": 1.9948257169425898e-06,
+      "parent_profile_range": [
+        1.2378479306980723,
+        1.5701403749987182
+      ],
+      "real_operator_boundary_norm": 4.581692681968342e-07
+    },
+    {
+      "alpha": 0.25455974483920096,
+      "contrast": -0.15,
+      "cutoff": 24,
+      "energy": 1.4079078880045302,
+      "eps": 0.2,
+      "first_pressure_harmonic": [
+        -0.049787169822678126,
+        1.1882855810441129e-16
+      ],
+      "fit_residual": 4.629204744681239e-16,
+      "held_density_max": 1.552846740082714e-11,
+      "held_number_mean_mismatch": 5.204170427930421e-17,
+      "held_pointwise_number_mismatch": 0.07897746916933435,
+      "local_pressure_delta": -0.14842949994284638,
+      "negative_Galerkin_amplitude": 6.457713940218991e-15,
+      "outside_fit_fourier_max": 5.879917609921085e-12,
+      "parent_profile_range": [
+        1.2378479437293382,
+        1.5701403942767844
+      ],
+      "real_operator_boundary_norm": 1.4780643250695633e-12
+    },
+    {
+      "alpha": 0.25455974483929633,
+      "contrast": -0.15,
+      "cutoff": 42,
+      "energy": 1.4079078880045586,
+      "eps": 0.2,
+      "first_pressure_harmonic": [
+        -0.04978716982267801,
+        -2.089474426814064e-15
+      ],
+      "fit_residual": 6.24659138702046e-16,
+      "held_density_max": 2.6645352591003757e-15,
+      "held_number_mean_mismatch": 1.1275702593849246e-16,
+      "held_pointwise_number_mismatch": 0.07897746917053516,
+      "local_pressure_delta": -0.14842949994341437,
+      "negative_Galerkin_amplitude": 2.1161103136124546e-14,
+      "outside_fit_fourier_max": 4.6200891846511185e-17,
+      "parent_profile_range": [
+        1.2378479437293328,
+        1.5701403942767886
+      ],
+      "real_operator_boundary_norm": 2.137900124893534e-15
+    },
+    {
+      "alpha": 0.2545597448392251,
+      "contrast": -0.15,
+      "cutoff": 60,
+      "energy": 1.4079078880045373,
+      "eps": 0.2,
+      "first_pressure_harmonic": [
+        -0.04978716982267817,
+        9.52363188311267e-16
+      ],
+      "fit_residual": 4.94995358681308e-16,
+      "held_density_max": 2.886579864025407e-15,
+      "held_number_mean_mismatch": 1.3010426069826053e-16,
+      "held_pointwise_number_mismatch": 0.07897746917053095,
+      "local_pressure_delta": -0.1484294999434027,
+      "negative_Galerkin_amplitude": 2.6232446222386365e-14,
+      "outside_fit_fourier_max": 4.7693953137117484e-17,
+      "parent_profile_range": [
+        1.2378479437293386,
+        1.5701403942767822
+      ],
+      "real_operator_boundary_norm": 2.7510242291670354e-15
+    }
+  ]
+}

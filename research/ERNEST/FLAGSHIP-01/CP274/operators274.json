@@ -1,0 +1,37 @@
+[
+  {
+    "lambda_": -0.15,
+    "projection_difference_l2_op": 0.017019886951293278,
+    "projector_replay_error": 8.0235685618185e-15,
+    "square_root_difference_l2_op": 0.09698181072091151,
+    "square_root_replay_error": 4.511074559919727e-14
+  },
+  {
+    "lambda_": -0.05,
+    "projection_difference_l2_op": 0.005672797865804863,
+    "projector_replay_error": 8.26296477690222e-15,
+    "square_root_difference_l2_op": 0.03223802795640518,
+    "square_root_replay_error": 5.042364356187476e-14
+  },
+  {
+    "lambda_": 0.0,
+    "projection_difference_l2_op": 0.0,
+    "projector_replay_error": 0.0,
+    "square_root_difference_l2_op": 0.0,
+    "square_root_replay_error": 0.0
+  },
+  {
+    "lambda_": 0.05,
+    "projection_difference_l2_op": 0.005672797865804719,
+    "projector_replay_error": 5.533779039044078e-15,
+    "square_root_difference_l2_op": 0.032238027956414624,
+    "square_root_replay_error": 4.39191931393755e-14
+  },
+  {
+    "lambda_": 0.15,
+    "projection_difference_l2_op": 0.01701988695129381,
+    "projector_replay_error": 7.389489450146363e-15,
+    "square_root_difference_l2_op": 0.09698181072091275,
+    "square_root_replay_error": 5.221382398019444e-14
+  }
+]

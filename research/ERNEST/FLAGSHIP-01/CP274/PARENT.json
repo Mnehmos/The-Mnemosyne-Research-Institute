@@ -1,0 +1,10 @@
+{
+  "commit": "c3669f952ae4e36451e8bae4c00a06bd9ed524c2",
+  "source_path": "research/ERNEST/FLAGSHIP-01/CP273",
+  "sha256": {
+    "README.md": "0514bccef5e300743b38902343c89572a2aa703ef2472f4855593ab4f313b140",
+    "certificate273.py": "c7945d207193f01a475127cdea8a57bc6d30e8972488acd61bba36b62f68d2c8",
+    "circle273.json": "7cd026cb0a69b3e883d26fb9dbbb95dc5eae0e587886552ad45aba1f6d730cb2",
+    "circle273.py": "e9387e6a3b09d431182b395796f321b38d72274aeb963a49e33341d854abccff"
+  }
+}
