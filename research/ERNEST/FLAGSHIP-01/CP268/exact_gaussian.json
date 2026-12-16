@@ -1,0 +1,50 @@
+[
+  {
+    "denominator_step": 500000,
+    "det_negative": true,
+    "floor": 1,
+    "margin_floor_1e7": 2499575,
+    "n_modes": 6,
+    "polynomial_order": 85
+  },
+  {
+    "denominator_step": 1000000,
+    "det_negative": true,
+    "floor": 1,
+    "margin_floor_1e7": 2499787,
+    "n_modes": 6,
+    "polynomial_order": 85
+  },
+  {
+    "denominator_step": 500000,
+    "det_negative": true,
+    "floor": 2,
+    "margin_floor_1e7": 623289,
+    "n_modes": 18,
+    "polynomial_order": 85
+  },
+  {
+    "denominator_step": 1000000,
+    "det_negative": true,
+    "floor": 2,
+    "margin_floor_1e7": 624144,
+    "n_modes": 18,
+    "polynomial_order": 85
+  },
+  {
+    "denominator_step": 500000,
+    "det_negative": true,
+    "floor": 3,
+    "margin_floor_1e7": 272840,
+    "n_modes": 38,
+    "polynomial_order": 85
+  },
+  {
+    "denominator_step": 1000000,
+    "det_negative": true,
+    "floor": 3,
+    "margin_floor_1e7": 275308,
+    "n_modes": 38,
+    "polynomial_order": 85
+  }
+]
