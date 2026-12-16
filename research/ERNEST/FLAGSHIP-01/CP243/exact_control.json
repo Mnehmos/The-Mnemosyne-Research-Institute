@@ -1,0 +1,73 @@
+{
+  "shifted_H_positive_minors": [
+    1,
+    2
+  ],
+  "examples": [
+    {
+      "slope_parameter": "2/5",
+      "psi": [
+        "20/29",
+        "21/29"
+      ],
+      "global_mean": "2",
+      "global_variance": "1",
+      "local_omega": "19/20",
+      "localized_fraction_exact": "400/841",
+      "localized_fraction": 0.4756242568370987,
+      "bound": "1/2"
+    },
+    {
+      "slope_parameter": "41/100",
+      "psi": [
+        "8200/11681",
+        "8319/11681"
+      ],
+      "global_mean": "2",
+      "global_variance": "1",
+      "local_omega": "8081/8200",
+      "localized_fraction_exact": "67240000/136445761",
+      "localized_fraction": 0.49279654792646876,
+      "bound": "1/2"
+    },
+    {
+      "slope_parameter": "414/1000",
+      "psi": [
+        "207000/292849",
+        "207151/292849"
+      ],
+      "global_mean": "2",
+      "global_variance": "1",
+      "local_omega": "206849/207000",
+      "localized_fraction_exact": "42849000000/85760536801",
+      "localized_fraction": 0.499635398731557,
+      "bound": "1/2"
+    },
+    {
+      "slope_parameter": "4142/10000",
+      "psi": [
+        "20710000/29289041",
+        "20710959/29289041"
+      ],
+      "global_mean": "2",
+      "global_variance": "1",
+      "local_omega": "20709041/20710000",
+      "localized_fraction_exact": "428904100000000/857847922699681",
+      "localized_fraction": 0.49997684746991283,
+      "bound": "1/2"
+    },
+    {
+      "slope_parameter": "41421/100000",
+      "psi": [
+        "8284200000/11715699241",
+        "8284300759/11715699241"
+      ],
+      "global_mean": "2",
+      "global_variance": "1",
+      "local_omega": "8284099241/8284200000",
+      "localized_fraction_exact": "68627969640000000000/137257608705567976081",
+      "localized_fraction": 0.49999391864107307,
+      "bound": "1/2"
+    }
+  ]
+}
