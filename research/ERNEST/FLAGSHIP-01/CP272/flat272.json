@@ -1,0 +1,20 @@
+{
+  "coeff": [
+    "-4/((1 + sqrt(2))*(2 + sqrt(2)*(1 + I)))",
+    "2*(3 + I)/(sqrt(2)*(8 + I) + sqrt(5)*(5 + I))"
+  ],
+  "energy_density_first_variation_max": 2.7755575615628914e-16,
+  "energy_density_second_order_max": [
+    0.007157728497403371,
+    0.0017894321243507871,
+    0.00044735803108797434
+  ],
+  "eps": [
+    0.1,
+    0.05,
+    0.025
+  ],
+  "exact_response_at_zero": "4*(-7*sqrt(5) - 10*sqrt(2) + sqrt(10) + 5)/(25*sqrt(2) + 16*sqrt(5) + 50 + 16*sqrt(10))",
+  "float_response_at_zero": -0.5038718044094315,
+  "norm_change_integrated": 0.0
+}
