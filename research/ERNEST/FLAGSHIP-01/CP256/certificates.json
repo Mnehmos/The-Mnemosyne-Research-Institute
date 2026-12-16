@@ -1,0 +1,68 @@
+[
+  {
+    "beta_E_over_16pi2": "39/2500",
+    "ell": "541/25",
+    "entry_error_upper": "3247/20000000000000000000000000000000000",
+    "kinds": [
+      "rho"
+    ],
+    "max_exact_ldl_pivot_approx": 0.009408468588103562,
+    "min_exact_ldl_pivot": "2521610650829079326169/1000000000000000000000000000000",
+    "min_exact_ldl_pivot_approx": 2.521610650829079e-09,
+    "n_terms": 6,
+    "yend": "22/45"
+  },
+  {
+    "beta_E_over_16pi2": "51/2500",
+    "ell": "16",
+    "entry_error_upper": "4379/20000000000000000000000000000000000",
+    "kinds": [
+      "rho"
+    ],
+    "max_exact_ldl_pivot_approx": 0.021862704927177914,
+    "min_exact_ldl_pivot": "3191716558880397795819/125000000000000000000000000000",
+    "min_exact_ldl_pivot_approx": 2.553373247104318e-08,
+    "n_terms": 6,
+    "yend": "97/200"
+  },
+  {
+    "beta_E_over_16pi2": "7/625",
+    "ell": "249/10",
+    "entry_error_upper": "2819/20000000000000000000000000000000000",
+    "kinds": [
+      "rho"
+    ],
+    "max_exact_ldl_pivot_approx": 0.004213374940880219,
+    "min_exact_ldl_pivot": "6556241719767306151763/1000000000000000000000000000000",
+    "min_exact_ldl_pivot_approx": 6.5562417197673066e-09,
+    "n_terms": 6,
+    "yend": "49/100"
+  },
+  {
+    "beta_E_over_16pi2": "9/100000",
+    "ell": "189/5",
+    "entry_error_upper": "2937/20000000000000000000000000000000000",
+    "kinds": [
+      "rho"
+    ],
+    "max_exact_ldl_pivot_approx": 0.00025768386066209805,
+    "min_exact_ldl_pivot": "1335942519208541016113/62500000000000000000000000000",
+    "min_exact_ldl_pivot_approx": 2.1375080307336657e-08,
+    "n_terms": 6,
+    "yend": "61/125"
+  },
+  {
+    "beta_E_over_16pi2": "29/2000",
+    "ell": "541/25",
+    "entry_error_upper": "3247/20000000000000000000000000000000000",
+    "kinds": [
+      "q0",
+      "rho"
+    ],
+    "max_exact_ldl_pivot_approx": 0.013909335563138258,
+    "min_exact_ldl_pivot": "359196706164154686493/500000000000000000000000000000",
+    "min_exact_ldl_pivot_approx": 7.183934123283093e-10,
+    "n_terms": 8,
+    "yend": "22/45"
+  }
+]

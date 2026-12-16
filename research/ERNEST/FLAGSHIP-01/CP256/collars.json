@@ -1,0 +1,32 @@
+[
+  {
+    "delta_ell": "1/10000",
+    "delta_y": "3/100000",
+    "derivative_I_ell_upper": 6.824368304311799,
+    "derivative_I_y_upper": 3.9186954652057513,
+    "derivative_maxrho_upper": 4.917384882550484,
+    "n": 512,
+    "name": "three",
+    "pass_check": true,
+    "prefix": [
+      -0.008160682729536921,
+      -0.006560687340762216
+    ],
+    "rho_lower": 0.0005082615117449516
+  },
+  {
+    "delta_ell": "3/100000",
+    "delta_y": "3/100000",
+    "derivative_I_ell_upper": 0.10656692258683305,
+    "derivative_I_y_upper": 0.3154525042456141,
+    "derivative_maxrho_upper": 0.015349108314947598,
+    "n": 512,
+    "name": "eleven",
+    "pass_check": true,
+    "prefix": [
+      -0.0013289100382456967,
+      -0.0013035888726357497
+    ],
+    "rho_lower": 5.395267505515721e-07
+  }
+]
