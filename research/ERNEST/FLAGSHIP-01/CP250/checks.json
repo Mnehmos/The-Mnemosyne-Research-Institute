@@ -1,0 +1,11 @@
+{
+  "rigorous_m_upper": 4,
+  "rigorous_F_lower": 0.5061728395061729,
+  "rigorous_AE_lower": 0.15250544662309368,
+  "rigorous_AN_lower": 3.9122624213141197,
+  "log_charge_deriv_upper": -8.030217930214375,
+  "dirac_four_current_fixtures": 256,
+  "max_four_current_component_disagreement": 5.329070518200751e-15,
+  "interpolant_cubic_check": true,
+  "num_runs": 10
+}
