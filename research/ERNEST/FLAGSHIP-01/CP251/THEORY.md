@@ -1,0 +1,28 @@
+# CP251: Directional negative null stress created by free paired Dirac evolution
+Levario Ramirez | Dec. 16, 2026 | Classical spherical Einstein–Dirac, zero torsion coupling.
+
+## Exact prepared family
+Adopt CP250's conformal (t,x) chart, orthonormal radial stress convention f=T_03, and future radial affine slopes U_s=exp(-2S)(R_t+s R_x), s=±1. Use S=0=S_x initially, P=R_t=-beta R/(1+(R/L)^2)^(3/2), L=1.5, V=S_t=P_R, F=1-2Gm/R, R_x=√(F+P²). Take the CP250 bump on 1<R<2 without its internal SU(2) rotation. Define a=√(eta sin(theta)/(8 |g0| cos²(theta)))√R bump(R) and paired chirality c_sigma=a exp(i sigma phi)(1, exp(i sigma theta)), sigma=±1; theta=.65, G=.1, eta=.75, g0=-1.5*pi*G is only an inherited normalization. The *evolution* coupling is zero. Put D=tan²(theta) eta bump²/(|g0|R²). Choose phi_x=-kappa*tan(theta)/(2R) on matter support and extend smoothly where the spinor vanishes. Thus |phi_x|<.385 there and its integrated phase comes from the actual solved slice, not from a frozen flat metric.
+
+The free Hamiltonian is H_sigma=-i sigma X c_sigma,x + sigma exp(S)Y c_sigma/R with Pauli X,Y. In the summed radial source the new phase terms contribute equally to rho and p_r: Delta rho=Delta p_r=2 phi_x sum_sigma c_sigma^† X c_sigma/R²=-kappa D/2. They give f=0 by equal chirality norms and do not alter p_t. Hence exactly
+rho=(1-kappa/2)D, p_r=-kappa D/2, p_t=D/2, f=0.
+For 0≤kappa<1 the null and dominant energy inequalities are strict inside the matter support, saturated in vacuum. Total vector charge density at the same areal label is unchanged, but its **total integral changes with the proper radial volume element**: the phrase fixed charge profile refers to the areal-label density, not exactly matched total charge. The ADM mass scales exactly as (1-kappa/2) since m_R=4*pi R² rho. The CP250 bound on the bump gives m(kappa=0)<4 using exp(-32(R-1.5)²) and tan(.65)<.77. Consequently F>0 throughout the exact launch slice, regular vacuum at center and Schwarzschild vacuum outside. Initial P<0 within the shell, U_-<0<U_+, and |U_-|≥2|P| irrespective of proximity to a marginal surface.
+
+## Why one direction turns negative
+Since c_-=conjugate(c_+) initially and Y is imaginary, c_-,t=-conjugate(c_+,t) at t=0. The terms built from summed chirality contractions in p_r and rho-p_r therefore have zero matter time derivative; only metric/radius normalization contributes. Specifically p_r,t=-(2V+2P/R)p_r and (rho-p_r)_t=-(V+3P/R)D. Stress conservation at f=S_x=0 gives f_t=p_r,x+2 R_x(p_r-p_t)/R. With q_s=rho+p_r+2s f, the exact initial ray derivative is
+(∂t+s∂x)q_s=-(2V+2P/R)2p_r-(V+3P/R)D+2s f_t+s(1-kappa)D_x.
+The sign of f is covariant T_03, not outward material flux. This expression was checked through direct four-component gamma-tensor differentiation after resolving the constraints, separately for both orientations.
+
+At kappa=1, put B(R)=1/R+(3-2R)/[(R-1)(2-R)]². Then f_t=-R_x D B and (∂t+s∂x)q_s / D=V-P/R-2s R_x B. On R in [1.62,1.70], B<−3.70, R_x>.86 from m<2 and F=1-2Gm/R, and 0≤V-P/R=3 beta (R/L)²/(1+(R/L)²)^(5/2)≤.375 for 0≤beta≤.5. Therefore the incoming derivative is <−5.9D and the outgoing derivative is >6.36D. Exact rational certificates are in verify_exact.py. At kappa=1 the initial radial NEC saturates; it is not itself the strictly positive-energy start used for the witness.
+
+## Strict launch and actual affine recovery
+Choose any fixed 0<beta≤.5. Write delta=1-kappa>0. At the common initial areal label r on the compact band let A_s(r) denote the preceding normalized derivative at kappa=1. By smooth local evolution and smooth dependence on the initial parameter on a compact annulus away from R=0,
+q_s(t,r;delta)/D(r)=delta+A_s(r)t+o(delta+t)
+uniformly along the corresponding radial ray family. On some common early interval about t=delta the incoming q_- is negative and the outgoing q_+ positive for sufficiently small delta. Ordinary density stays positive by continuity. This does not rely on a vanishing support width or increasing phase gradient. The local system consists of conformal metric wave equations and a first-order Dirac system with light characteristics and smooth lower-order terms on R>0; CP250 vacuum boundaries do not affect the early collar.
+
+Raychaudhuri in this convention is dU_s/dt=-4*pi G R q_s along x=x0+s t. At t=delta its incoming increment is
+Delta U_-=4*pi G r D(r) delta²[-1-A_-(r)/2]+o(delta²)>0.
+This is a gain over the *initial* slope after repaying the initially positive stress, not merely a decrease in focusing rate. Its order is delta² in this specified early limit and finite U_-(0)<0 still prevents a turn for sufficiently small delta. Outgoing affine slopes decrease, and the initial q_+ on the incoming tube has the same first derivative at delta=0 since q_+,x=0 there. This exact result is local and explicitly directional, not a no-go for the full equations. The separate numerical windows do not follow from the local estimates.
+
+## Interpretation and literature
+The pressure is prepared very close to radial tension saturation; the evolution generates the actual violation through a pressure-gradient-driven mixed stress. Strict initial classical DEC does not imply a positive-frequency quantum state, dynamical NEC preservation, ordinary matter realizability, or formation from less prepared data. The model has no torsion in this run. References: [Ventrella–Choptuik, numerical Einstein–massless–Dirac collapse](https://arxiv.org/abs/gr-qc/0304007); [Hayward, spherical quasi-local mass](https://arxiv.org/abs/gr-qc/9408002); [CP250 verified source](https://github.com/Mnehmos/The-Mnemosyne-Research-Institute/pull/271). These are comparison sources, not priority proof.
