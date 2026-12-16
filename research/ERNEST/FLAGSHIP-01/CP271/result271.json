@@ -1,0 +1,440 @@
+{
+  "center": 2.2955349025496243,
+  "cut_time": 0.026897038468222334,
+  "fd_errors": [
+    1.6383457364244328e-10,
+    4.0992563240842326e-11,
+    1.0318129381510483e-11
+  ],
+  "min_AC": 0.006503264370883818,
+  "results": [
+    {
+      "anchored": [
+        {
+          "conditional_H": 622.5390698197177,
+          "dim": 4,
+          "max_proxy_per_neg_plus_tail": 0.10580187388290768,
+          "max_proxy_per_negative": 0.1585237986308064,
+          "max_proxy_per_norm": 0.08378221557815119,
+          "max_unresolved": 0.44917475381903743,
+          "min_eig_mode_proxy": 0.04931583998712679,
+          "min_eigen_tail": 0.4247094694000523,
+          "min_negative": 0.14020090690534553,
+          "min_negative_plus_tail": 0.28994651003244276
+        },
+        {
+          "conditional_H": 103701.04254783665,
+          "dim": 8,
+          "max_proxy_per_neg_plus_tail": 0.11638462439810475,
+          "max_proxy_per_negative": 1.9918888512521562,
+          "max_proxy_per_norm": 0.09377754692515886,
+          "max_unresolved": 0.9972505065114642,
+          "min_eig_mode_proxy": 0.04110018456059837,
+          "min_eigen_tail": 0.9708301566690777,
+          "min_negative": 0.00044772478220012687,
+          "min_negative_plus_tail": 0.26966106550792085
+        },
+        {
+          "conditional_H": 4706772.9510857705,
+          "dim": 12,
+          "max_proxy_per_neg_plus_tail": 0.11929912511368317,
+          "max_proxy_per_negative": 25.871080283402044,
+          "max_proxy_per_norm": 0.09664159343324462,
+          "max_unresolved": 0.999999973219113,
+          "min_eig_mode_proxy": 0.002279743303501596,
+          "min_eigen_tail": 0.999999937570979,
+          "min_negative": 1.3019815154512618e-08,
+          "min_negative_plus_tail": 0.26209201061780907
+        },
+        {
+          "conditional_H": 101781161.1777833,
+          "dim": 16,
+          "max_proxy_per_neg_plus_tail": 0.11969104427368847,
+          "max_proxy_per_negative": 39794.13637975363,
+          "max_proxy_per_norm": 0.09684427051323093,
+          "max_unresolved": 1.0000000000031228,
+          "min_eig_mode_proxy": 0.001257866370192381,
+          "min_eigen_tail": 0.9999999999973884,
+          "min_negative": -1.7760435138921544e-12,
+          "min_negative_plus_tail": 0.2581861542401246
+        }
+      ],
+      "cut": 44,
+      "gauge_removed": [
+        {
+          "conditional_H": 596.4988000420558,
+          "dim": 4,
+          "max_proxy_per_neg_plus_tail": 0.10580187381452484,
+          "max_proxy_per_negative": 0.15852379829022048,
+          "max_proxy_per_norm": 0.08381835263846202,
+          "max_unresolved": 0.45303122298077764,
+          "min_eig_mode_proxy": 0.05048259567139928,
+          "min_eigen_tail": 0.4421931900865332,
+          "min_negative": 0.14367098740569045,
+          "min_negative_plus_tail": 0.3270314049940446
+        },
+        {
+          "conditional_H": 97908.89796687917,
+          "dim": 8,
+          "max_proxy_per_neg_plus_tail": 0.11638462435921683,
+          "max_proxy_per_negative": 1.991888870590895,
+          "max_proxy_per_norm": 0.09377841104374172,
+          "max_unresolved": 0.9973003630764584,
+          "min_eig_mode_proxy": 0.04110176995436864,
+          "min_eigen_tail": 0.9708847339867064,
+          "min_negative": 0.00044775026614491574,
+          "min_negative_plus_tail": 0.3058900266963534
+        },
+        {
+          "conditional_H": 4423534.574791576,
+          "dim": 12,
+          "max_proxy_per_neg_plus_tail": 0.11929912507553943,
+          "max_proxy_per_negative": 25.871289581222154,
+          "max_proxy_per_norm": 0.0966416569652947,
+          "max_unresolved": 0.9999999737979555,
+          "min_eig_mode_proxy": 0.002279755196774902,
+          "min_eigen_tail": 0.9999999389101846,
+          "min_negative": 1.3019573803296392e-08,
+          "min_negative_plus_tail": 0.2979026823305938
+        },
+        {
+          "conditional_H": 95452079.63017756,
+          "dim": 16,
+          "max_proxy_per_neg_plus_tail": 0.11969104422966652,
+          "max_proxy_per_negative": 27640.479115265807,
+          "max_proxy_per_norm": 0.09684479236967797,
+          "max_unresolved": 1.000000000016814,
+          "min_eig_mode_proxy": 0.0008735273916542644,
+          "min_eigen_tail": 0.9999999999940806,
+          "min_negative": -1.2439997078312004e-12,
+          "min_negative_plus_tail": 0.2937823923866987
+        }
+      ],
+      "n": 504,
+      "parent_negative": 1.5301487251760388e-13,
+      "q": 8
+    },
+    {
+      "anchored": [
+        {
+          "conditional_H": 622.5390698197177,
+          "dim": 4,
+          "max_proxy_per_neg_plus_tail": 0.10792547123350003,
+          "max_proxy_per_negative": 0.10863532189831077,
+          "max_proxy_per_norm": 0.08378221557815119,
+          "max_unresolved": 0.019530389603624573,
+          "min_eig_mode_proxy": 0.006187254450350551,
+          "min_eigen_tail": 0.002023183252081797,
+          "min_negative": 0.27754853281748704,
+          "min_negative_plus_tail": 0.2794288473501688
+        },
+        {
+          "conditional_H": 103701.04254783665,
+          "dim": 8,
+          "max_proxy_per_neg_plus_tail": 0.12065355012449264,
+          "max_proxy_per_negative": 0.19193574784366274,
+          "max_proxy_per_norm": 0.09377754692515886,
+          "max_unresolved": 0.7939607414229536,
+          "min_eig_mode_proxy": 0.02318162939995849,
+          "min_eigen_tail": 0.7573199764556703,
+          "min_negative": 0.02643134918708771,
+          "min_negative_plus_tail": 0.2652801815320913
+        },
+        {
+          "conditional_H": 4706772.9510857705,
+          "dim": 12,
+          "max_proxy_per_neg_plus_tail": 0.12486503102251939,
+          "max_proxy_per_negative": 2.070519462771459,
+          "max_proxy_per_norm": 0.09664159343324462,
+          "max_unresolved": 0.9996709276099249,
+          "min_eig_mode_proxy": 0.010019538866224363,
+          "min_eigen_tail": 0.9826579897814438,
+          "min_negative": 7.894547396552e-05,
+          "min_negative_plus_tail": 0.25812746415551435
+        },
+        {
+          "conditional_H": 101781161.1777833,
+          "dim": 16,
+          "max_proxy_per_neg_plus_tail": 0.12519094159925595,
+          "max_proxy_per_negative": 16.64520984983782,
+          "max_proxy_per_norm": 0.09684427051323093,
+          "max_unresolved": 0.9999999946104872,
+          "min_eig_mode_proxy": 5.816889096787298e-05,
+          "min_eigen_tail": 0.9999999458819063,
+          "min_negative": 2.7232282836306455e-09,
+          "min_negative_plus_tail": 0.25451252561156146
+        }
+      ],
+      "cut": 72,
+      "gauge_removed": [
+        {
+          "conditional_H": 596.4988000420558,
+          "dim": 4,
+          "max_proxy_per_neg_plus_tail": 0.10792547114883329,
+          "max_proxy_per_negative": 0.10863532180578363,
+          "max_proxy_per_norm": 0.08381835263846202,
+          "max_unresolved": 0.01992227789251133,
+          "min_eig_mode_proxy": 0.005404933275517616,
+          "min_eigen_tail": 0.002137584308451273,
+          "min_negative": 0.3133642752428262,
+          "min_negative_plus_tail": 0.3153258460749654
+        },
+        {
+          "conditional_H": 97908.89796687917,
+          "dim": 8,
+          "max_proxy_per_neg_plus_tail": 0.12065355008402139,
+          "max_proxy_per_negative": 0.19193574786896564,
+          "max_proxy_per_norm": 0.09377841104374172,
+          "max_unresolved": 0.7954004718523108,
+          "min_eig_mode_proxy": 0.023212549321372466,
+          "min_eigen_tail": 0.7591521605601822,
+          "min_negative": 0.02649353635862853,
+          "min_negative_plus_tail": 0.30089826058344005
+        },
+        {
+          "conditional_H": 4423534.574791576,
+          "dim": 12,
+          "max_proxy_per_neg_plus_tail": 0.12486503099195294,
+          "max_proxy_per_negative": 2.070519463645539,
+          "max_proxy_per_norm": 0.0966416569652947,
+          "max_unresolved": 0.9996750150203201,
+          "min_eig_mode_proxy": 0.01001970657359492,
+          "min_eigen_tail": 0.9826660107921491,
+          "min_negative": 7.894612696510846e-05,
+          "min_negative_plus_tail": 0.2932962101825679
+        },
+        {
+          "conditional_H": 95452079.63017756,
+          "dim": 16,
+          "max_proxy_per_neg_plus_tail": 0.12519094156583954,
+          "max_proxy_per_negative": 16.645923927528813,
+          "max_proxy_per_norm": 0.09684479236967797,
+          "max_unresolved": 0.9999999946551074,
+          "min_eig_mode_proxy": 5.815289956454103e-05,
+          "min_eigen_tail": 0.9999999460191881,
+          "min_negative": 2.705401269361936e-09,
+          "min_negative_plus_tail": 0.2894344108398179
+        }
+      ],
+      "n": 825,
+      "parent_negative": 1.6253878554910643e-13,
+      "q": 8
+    },
+    {
+      "anchored": [
+        {
+          "conditional_H": 622.5390698197177,
+          "dim": 4,
+          "max_proxy_per_neg_plus_tail": 0.10839766531490073,
+          "max_proxy_per_negative": 0.10843608505994287,
+          "max_proxy_per_norm": 0.08378221557815119,
+          "max_unresolved": 0.0010991335175714334,
+          "min_eig_mode_proxy": 0.005911799621787439,
+          "min_eigen_tail": 0.00011955203100080455,
+          "min_negative": 0.2780693577959905,
+          "min_negative_plus_tail": 0.27818840910787856
+        },
+        {
+          "conditional_H": 103701.04254783665,
+          "dim": 8,
+          "max_proxy_per_neg_plus_tail": 0.12152364725988826,
+          "max_proxy_per_negative": 0.1220807105236419,
+          "max_proxy_per_norm": 0.09377754692515886,
+          "max_unresolved": 0.14530927621516532,
+          "min_eig_mode_proxy": 0.003132380504857536,
+          "min_eigen_tail": 0.008207826125388548,
+          "min_negative": 0.2570669572545614,
+          "min_negative_plus_tail": 0.2621768297864763
+        },
+        {
+          "conditional_H": 4706772.9510857705,
+          "dim": 12,
+          "max_proxy_per_neg_plus_tail": 0.12566519049205946,
+          "max_proxy_per_negative": 0.16363185247436968,
+          "max_proxy_per_norm": 0.09664159343324462,
+          "max_unresolved": 0.9431744127942073,
+          "min_eig_mode_proxy": 0.003969202738917146,
+          "min_eigen_tail": 0.8871714100348137,
+          "min_negative": 0.003479972751927995,
+          "min_negative_plus_tail": 0.2564099933827547
+        },
+        {
+          "conditional_H": 101781161.1777833,
+          "dim": 16,
+          "max_proxy_per_neg_plus_tail": 0.1262677070486676,
+          "max_proxy_per_negative": 0.7154104952508792,
+          "max_proxy_per_norm": 0.09684427051323093,
+          "max_unresolved": 0.9999680516723439,
+          "min_eig_mode_proxy": 0.0004220964960107889,
+          "min_eigen_tail": 0.9957810396982091,
+          "min_negative": 1.2295762702888414e-05,
+          "min_negative_plus_tail": 0.2530991893543588
+        }
+      ],
+      "cut": 100,
+      "gauge_removed": [
+        {
+          "conditional_H": 596.4988000420558,
+          "dim": 4,
+          "max_proxy_per_neg_plus_tail": 0.10839766522388394,
+          "max_proxy_per_negative": 0.10843608500218226,
+          "max_proxy_per_norm": 0.08381835263846202,
+          "max_unresolved": 0.0011244846154464542,
+          "min_eig_mode_proxy": 0.0050770491508555496,
+          "min_eigen_tail": 0.00012450136818627049,
+          "min_negative": 0.3139052095517707,
+          "min_negative_plus_tail": 0.31402909599276907
+        },
+        {
+          "conditional_H": 97908.89796687917,
+          "dim": 8,
+          "max_proxy_per_neg_plus_tail": 0.12152364721053495,
+          "max_proxy_per_negative": 0.12208071041276651,
+          "max_proxy_per_norm": 0.09377841104374172,
+          "max_unresolved": 0.14622825871483044,
+          "min_eig_mode_proxy": 0.002613089160203969,
+          "min_eigen_tail": 0.009813035985444083,
+          "min_negative": 0.2915724875373553,
+          "min_negative_plus_tail": 0.2973145082210228
+        },
+        {
+          "conditional_H": 4423534.574791576,
+          "dim": 12,
+          "max_proxy_per_neg_plus_tail": 0.1256651904669613,
+          "max_proxy_per_negative": 0.16363185356873272,
+          "max_proxy_per_norm": 0.0966416569652947,
+          "max_unresolved": 0.9434903266713024,
+          "min_eig_mode_proxy": 0.003969793726319773,
+          "min_eigen_tail": 0.887351334191995,
+          "min_negative": 0.0034806888370676682,
+          "min_negative_plus_tail": 0.29125321129422627
+        },
+        {
+          "conditional_H": 95452079.63017756,
+          "dim": 16,
+          "max_proxy_per_neg_plus_tail": 0.12626770702376722,
+          "max_proxy_per_negative": 0.715410564533246,
+          "max_proxy_per_norm": 0.09684479236967797,
+          "max_unresolved": 0.9999683668670862,
+          "min_eig_mode_proxy": 0.0004220957699266883,
+          "min_eigen_tail": 0.9957817048462063,
+          "min_negative": 1.229575732521076e-05,
+          "min_negative_plus_tail": 0.2877432996386404
+        }
+      ],
+      "n": 1145,
+      "parent_negative": 4.3605386624945265e-13,
+      "q": 8
+    },
+    {
+      "anchored": [
+        {
+          "conditional_H": 622.5390698197056,
+          "dim": 4,
+          "max_proxy_per_neg_plus_tail": 0.10839766535270104,
+          "max_proxy_per_negative": 0.10843608507997858,
+          "max_proxy_per_norm": 0.08378221557815099,
+          "max_unresolved": 0.0010991334306089495,
+          "min_eig_mode_proxy": 0.00591179980901272,
+          "min_eigen_tail": 0.00011955291904457244,
+          "min_negative": 0.278069356153667,
+          "min_negative_plus_tail": 0.27818840835475134
+        },
+        {
+          "conditional_H": 103701.04254780356,
+          "dim": 8,
+          "max_proxy_per_neg_plus_tail": 0.12152364721520566,
+          "max_proxy_per_negative": 0.12208071033737342,
+          "max_proxy_per_norm": 0.09377754692516059,
+          "max_unresolved": 0.14530925673732112,
+          "min_eig_mode_proxy": 0.0031323770531112424,
+          "min_eigen_tail": 0.008207763512882783,
+          "min_negative": 0.2570669924939737,
+          "min_negative_plus_tail": 0.2621768245879841
+        },
+        {
+          "conditional_H": 4706772.95151434,
+          "dim": 12,
+          "max_proxy_per_neg_plus_tail": 0.12566519050036798,
+          "max_proxy_per_negative": 0.16363185205191602,
+          "max_proxy_per_norm": 0.09664159343325114,
+          "max_unresolved": 0.9431744137449452,
+          "min_eig_mode_proxy": 0.0039692033009666805,
+          "min_eigen_tail": 0.8871714116050662,
+          "min_negative": 0.00347997349791407,
+          "min_negative_plus_tail": 0.2564099910360471
+        },
+        {
+          "conditional_H": 101781161.41833538,
+          "dim": 16,
+          "max_proxy_per_neg_plus_tail": 0.12626770705859827,
+          "max_proxy_per_negative": 0.7154105151774678,
+          "max_proxy_per_norm": 0.09684427051325029,
+          "max_unresolved": 0.9999680517594802,
+          "min_eig_mode_proxy": 0.0004220960840023091,
+          "min_eigen_tail": 0.9957810401602336,
+          "min_negative": 1.229576544841196e-05,
+          "min_negative_plus_tail": 0.2530991892610215
+        }
+      ],
+      "cut": 100,
+      "gauge_removed": [
+        {
+          "conditional_H": 596.4988000420681,
+          "dim": 4,
+          "max_proxy_per_neg_plus_tail": 0.10839766526341361,
+          "max_proxy_per_negative": 0.10843608499025316,
+          "max_proxy_per_norm": 0.08381835263846218,
+          "max_unresolved": 0.0011244832207136274,
+          "min_eig_mode_proxy": 0.005077049044509048,
+          "min_eigen_tail": 0.00012450146506359685,
+          "min_negative": 0.31390520866370186,
+          "min_negative_plus_tail": 0.31402909520781164
+        },
+        {
+          "conditional_H": 97908.89796690877,
+          "dim": 8,
+          "max_proxy_per_neg_plus_tail": 0.12152364717669877,
+          "max_proxy_per_negative": 0.12208071029541617,
+          "max_proxy_per_norm": 0.0937784110437419,
+          "max_unresolved": 0.14622824635712636,
+          "min_eig_mode_proxy": 0.0026130860226831927,
+          "min_eigen_tail": 0.00981297980583455,
+          "min_negative": 0.29157251687125807,
+          "min_negative_plus_tail": 0.2973145025734004
+        },
+        {
+          "conditional_H": 4423534.574989136,
+          "dim": 12,
+          "max_proxy_per_neg_plus_tail": 0.12566519046759697,
+          "max_proxy_per_negative": 0.163631852215532,
+          "max_proxy_per_norm": 0.09664165696528758,
+          "max_unresolved": 0.9434903274240555,
+          "min_eig_mode_proxy": 0.003969793999278359,
+          "min_eigen_tail": 0.8873513351154532,
+          "min_negative": 0.0034806894547873635,
+          "min_negative_plus_tail": 0.2912532082194729
+        },
+        {
+          "conditional_H": 95452079.6791177,
+          "dim": 16,
+          "max_proxy_per_neg_plus_tail": 0.12626770702202486,
+          "max_proxy_per_negative": 0.7154105390634249,
+          "max_proxy_per_norm": 0.09684479236965213,
+          "max_unresolved": 0.9999683670308294,
+          "min_eig_mode_proxy": 0.0004220943183524625,
+          "min_eigen_tail": 0.995781711119202,
+          "min_negative": 1.2295739500615566e-05,
+          "min_negative_plus_tail": 0.2877432988908568
+        }
+      ],
+      "n": 1145,
+      "parent_negative": 1.6427024826779606e-13,
+      "q": 12
+    }
+  ],
+  "support": [
+    -0.158,
+    0.158
+  ]
+}

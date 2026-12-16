@@ -1,0 +1,32 @@
+[
+  {
+    "carrier": 0,
+    "complex_negative_fraction": 0.4210396598660413,
+    "real_negative_fraction": 0.4210396598660413,
+    "real_zero_fraction": 0.15792068026791733
+  },
+  {
+    "carrier": 4,
+    "complex_negative_fraction": 0.03139393346373551,
+    "real_negative_fraction": 0.4627658101655442,
+    "real_zero_fraction": 0.07446837966891168
+  },
+  {
+    "carrier": 16,
+    "complex_negative_fraction": 2.0497734132847304e-07,
+    "real_negative_fraction": 0.4999998731778451,
+    "real_zero_fraction": 2.5364430982780255e-07
+  },
+  {
+    "carrier": 64,
+    "complex_negative_fraction": 1.1498807672516409e-12,
+    "real_negative_fraction": 0.4999999999996885,
+    "real_zero_fraction": 6.229045673247013e-13
+  },
+  {
+    "carrier": 256,
+    "complex_negative_fraction": 4.680346765154789e-18,
+    "real_negative_fraction": 0.5,
+    "real_zero_fraction": 5.353970402375681e-19
+  }
+]
