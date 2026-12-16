@@ -1,0 +1,8 @@
+{
+  "unit_number_current": "1",
+  "radial_current": "4/5",
+  "angular_bilinear": "3/5",
+  "scoped_fake_gate_required_Q": "7/10",
+  "toy_weighted_cost": "871/2000",
+  "toy_action_supply": "233/400"
+}
