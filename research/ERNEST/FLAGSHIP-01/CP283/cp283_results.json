@@ -1,0 +1,54 @@
+{
+  "shape_A": "225/143",
+  "shape_B": "-60/11",
+  "shape_ratio": "-52/15",
+  "parameters": {
+    "r_minus": 1,
+    "Q_squared": 2,
+    "ads_L_squared": 25,
+    "e": "6/5",
+    "eta": "7/5",
+    "s": "0.88"
+  },
+  "predicted_scaled_H1": "13.824",
+  "predicted_scaled_H2": "6.912",
+  "levels": [
+    {
+      "ell": "0.01",
+      "scaled_H1": "14.247617481275",
+      "scaled_H2": "7.3571458845704",
+      "balanced_scaled": "-46.667428786622"
+    },
+    {
+      "ell": "0.001",
+      "scaled_H1": "13.866623500261",
+      "scaled_H2": "6.9559062530608",
+      "balanced_scaled": "-45.189005860429"
+    },
+    {
+      "ell": "0.0001",
+      "scaled_H1": "13.828264909345",
+      "scaled_H2": "6.9163846320993",
+      "balanced_scaled": "-45.043548532743"
+    },
+    {
+      "ell": "1.0e-5",
+      "scaled_H1": "13.82442651647",
+      "scaled_H2": "6.9124384033668",
+      "balanced_scaled": "-45.029026367281"
+    },
+    {
+      "ell": "1.0e-6",
+      "scaled_H1": "13.824042651902",
+      "scaled_H2": "6.9120438397383",
+      "balanced_scaled": "-45.027574386128"
+    },
+    {
+      "ell": "1.0e-7",
+      "scaled_H1": "13.824004265193",
+      "scaled_H2": "6.9120043839679",
+      "balanced_scaled": "-45.027429190367"
+    }
+  ],
+  "exact_symbolic_conservation": true
+}
