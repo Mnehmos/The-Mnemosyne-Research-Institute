@@ -1,0 +1,1325 @@
+[
+  {
+    "negative": 0.073593498493395,
+    "positive": 0.10156684977006433,
+    "negfrac": 0.42014930446874166,
+    "box_gap": 0.4000131757351116,
+    "signed_energy": 0.035607133777054045,
+    "positive_energy": 0.34630703228974585,
+    "negative_abs_energy": 0.3106998985126918,
+    "last_weight": 1.01345687824094e-07,
+    "svd_layout": 3.552713678800501e-14,
+    "L": 8,
+    "k_cut": 40,
+    "kappa": 0.99,
+    "beta": 0.025,
+    "dx": 0.0125,
+    "flat": false,
+    "N": 101,
+    "norm": 0.1751604073836867,
+    "reference_energy": 0.03560710600164189,
+    "norm_error": 5.912022738030487e-08,
+    "energy_error": 2.7775412157760027e-08,
+    "seed_adm": 1.68752380020303,
+    "projected_norm": 0.10156684977006307,
+    "tail_below_0p8": 0.008513729229653167,
+    "tail_above_R3": 0.005704006538023039,
+    "tail_R4_5": 0.0011311626482120342,
+    "tail_above_x4": 0.002332105831752443,
+    "old_frozen_stress": {
+      "gamma_error": 4.579669976578771e-16,
+      "band_rho": [
+        0.6619775480557865,
+        0.9970386792127671
+      ],
+      "band_q": [
+        1.3015628486195192,
+        1.904023338443857
+      ],
+      "band_dec": 0.022392247492053596,
+      "nonvac_min_q": -0.07507075972726097,
+      "nonvac_min_rho": -0.048297424437022514,
+      "nonvac_min_angular_NEC": -0.05923367755987477
+    },
+    "seed_stress": {
+      "gamma_error": 1.6653345369377348e-16,
+      "band_rho": [
+        0.04257153143817876,
+        0.10659195204219815
+      ],
+      "band_q": [
+        0.0008430006225383646,
+        0.0021107317236079837
+      ],
+      "band_dec": 0.0004215003112691823,
+      "nonvac_min_q": 2.8795069861740387e-05,
+      "nonvac_min_rho": 0.0014541510280176018,
+      "nonvac_min_angular_NEC": 0.0028939045211043334
+    },
+    "rebuild": {
+      "bare": {
+        "admissible": false,
+        "x_stop": 1.6125,
+        "areal_stop": 1.471879827081149
+      },
+      "equal_norm": {
+        "admissible": false,
+        "x_stop": 1.4625000000000001,
+        "areal_stop": 1.3856329388256874
+      },
+      "equal_signed_energy": {
+        "admissible": true,
+        "min_F": 0.8137461793183843,
+        "box_mass": 1.689005994687735,
+        "gamma_error": 5.551115123125783e-17,
+        "band_rho": [
+          0.06802921459901921,
+          0.10255305257558349
+        ],
+        "band_q": [
+          0.1337578146343258,
+          0.19584186405224763
+        ],
+        "band_dec": 0.0023006145637126524,
+        "nonvac_min_q": -0.007715434369355251,
+        "nonvac_min_rho": -0.004963509961138862,
+        "nonvac_min_angular_NEC": -0.006087303515721037,
+        "residual_negative_fraction": 4.768386706056159e-10
+      },
+      "fixed_point": {
+        "admissible": true,
+        "min_F": 0.8137553405936278,
+        "box_mass": 1.6889228477470302,
+        "gamma_error": 4.185020385794047e-17,
+        "band_rho": [
+          0.06802527222254162,
+          0.10254820263603143
+        ],
+        "band_q": [
+          0.1337502279371771,
+          0.1958326004508305
+        ],
+        "band_dec": 0.0023003165079061444,
+        "nonvac_min_q": -0.007715059774069241,
+        "nonvac_min_rho": -0.0049632507881844645,
+        "nonvac_min_angular_NEC": -0.006086972098970466,
+        "steps": 13,
+        "reduced_norm_fraction": 0.059616905977227165,
+        "residual_negfrac": 1.4616475687444232e-22,
+        "geometry_change": 6.51884324298635e-10,
+        "tail_norm_R3": 0.0003401680079248515
+      },
+      "initial_optical_note": "Stress is already negative in parts of the rebuilt slice outside the positive CP251 launch band; globally initially NEC-positive projected control not established.",
+      "iteration_log": [
+        {
+          "admissible": true,
+          "min_F": 0.8137461793183843,
+          "box_mass": 1.689005994687735,
+          "geometry_change": 0.0012411939011278683
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137525928852896,
+          "box_mass": 1.6889477850472114,
+          "geometry_change": 0.00037213010682157766
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137545167754493,
+          "box_mass": 1.6889303249628622,
+          "geometry_change": 0.00011157064855349397
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137550934009775,
+          "box_mass": 1.6889250899983128,
+          "geometry_change": 3.3450695948955556e-05
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137552664740517,
+          "box_mass": 1.6889235206597333,
+          "geometry_change": 1.0029050820481444e-05
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137553184107581,
+          "box_mass": 1.688923048494304,
+          "geometry_change": 3.0068680612060916e-06
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137553335778178,
+          "box_mass": 1.688922904122052,
+          "geometry_change": 9.015067294892987e-07
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137553384965389,
+          "box_mass": 1.6889228661153604,
+          "geometry_change": 2.7030325910892827e-07
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137553394907769,
+          "box_mass": 1.6889228549232118,
+          "geometry_change": 8.103009996318633e-08
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137553403881994,
+          "box_mass": 1.6889228504954439,
+          "geometry_change": 2.4302110990248593e-08
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137553403269868,
+          "box_mass": 1.688922843078087,
+          "geometry_change": 7.285608782936492e-09
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137553405654203,
+          "box_mass": 1.6889228486579524,
+          "geometry_change": 2.1813659767389026e-09
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137553405936278,
+          "box_mass": 1.6889228477470302,
+          "geometry_change": 6.51884324298635e-10
+        }
+      ]
+    }
+  },
+  {
+    "negative": 0.07359675601234983,
+    "positive": 0.10156363300844855,
+    "negfrac": 0.42016780405535076,
+    "box_gap": 0.2665558417034493,
+    "signed_energy": 0.035607176574217414,
+    "positive_energy": 0.34630272283269137,
+    "negative_abs_energy": 0.31069554625847395,
+    "last_weight": 2.4498436341618332e-08,
+    "svd_layout": 5.684341886080802e-14,
+    "L": 12,
+    "k_cut": 45,
+    "kappa": 0.99,
+    "beta": 0.025,
+    "dx": 0.0125,
+    "flat": false,
+    "N": 171,
+    "norm": 0.1751604073836867,
+    "reference_energy": 0.03560710600164189,
+    "norm_error": 1.836288833489963e-08,
+    "energy_error": 7.057257552650631e-08,
+    "seed_adm": 1.68752380020303,
+    "projected_norm": 0.10156363300844677,
+    "tail_below_0p8": 0.008514175879000671,
+    "tail_above_R3": 0.005767597935702475,
+    "tail_R4_5": 0.0011028880869888061,
+    "tail_above_x4": 0.0024179221668627245,
+    "old_frozen_stress": {
+      "gamma_error": 6.661338147750939e-16,
+      "band_rho": [
+        0.6635453944180247,
+        0.9956799659321569
+      ],
+      "band_q": [
+        1.3047401531792553,
+        1.9012923200628167
+      ],
+      "band_dec": 0.02235063565679407,
+      "nonvac_min_q": -0.07440487623760503,
+      "nonvac_min_rho": -0.048122559248918624,
+      "nonvac_min_angular_NEC": -0.059042680379034734
+    },
+    "seed_stress": {
+      "gamma_error": 1.6653345369377348e-16,
+      "band_rho": [
+        0.04257153143817876,
+        0.10659195204219815
+      ],
+      "band_q": [
+        0.0008430006225383646,
+        0.0021107317236079837
+      ],
+      "band_dec": 0.0004215003112691823,
+      "nonvac_min_q": 2.8795069861740387e-05,
+      "nonvac_min_rho": 0.0014541510280176018,
+      "nonvac_min_angular_NEC": 0.0028939045211043334
+    },
+    "rebuild": {
+      "bare": {
+        "admissible": false,
+        "x_stop": 1.6125,
+        "areal_stop": 1.4718769011814679
+      },
+      "equal_norm": {
+        "admissible": false,
+        "x_stop": 1.4625000000000001,
+        "areal_stop": 1.3856219394774436
+      },
+      "equal_signed_energy": {
+        "admissible": true,
+        "min_F": 0.8137670468308263,
+        "box_mass": 1.6890069955657379,
+        "gamma_error": 5.551115123125783e-17,
+        "band_rho": [
+          0.06819114694996563,
+          0.10241459299913704
+        ],
+        "band_q": [
+          0.13408592806184477,
+          0.19556342907097013
+        ],
+        "band_dec": 0.0022963658380864838,
+        "nonvac_min_q": -0.007646899728120649,
+        "nonvac_min_rho": -0.004945599669810228,
+        "nonvac_min_angular_NEC": -0.006067749475560132,
+        "residual_negative_fraction": 4.807697077424588e-10
+      },
+      "fixed_point": {
+        "admissible": true,
+        "min_F": 0.8137762079273592,
+        "box_mass": 1.6889238548115086,
+        "gamma_error": 5.724587470723463e-17,
+        "band_rho": [
+          0.06818719387671275,
+          0.1024097498947042
+        ],
+        "band_q": [
+          0.1340783203365018,
+          0.1955541801516688
+        ],
+        "band_dec": 0.0022960674169237028,
+        "nonvac_min_q": -0.007646531621296361,
+        "nonvac_min_rho": -0.004945343573231134,
+        "nonvac_min_angular_NEC": -0.006067421335814087,
+        "steps": 13,
+        "reduced_norm_fraction": 0.05961575895963698,
+        "residual_negfrac": 1.5004951325188682e-22,
+        "geometry_change": 6.507283600853953e-10,
+        "tail_norm_R3": 0.0003439547736120152
+      },
+      "initial_optical_note": "Stress is already negative in parts of the rebuilt slice outside the positive CP251 launch band; globally initially NEC-positive projected control not established.",
+      "iteration_log": [
+        {
+          "admissible": true,
+          "min_F": 0.8137670468308263,
+          "box_mass": 1.6890069955657379,
+          "geometry_change": 0.0012412371972827518
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137734604959064,
+          "box_mass": 1.688948786809158,
+          "geometry_change": 0.0003721430687979588
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137753841164158,
+          "box_mass": 1.6889313323876345,
+          "geometry_change": 0.0001115745673316848
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137759610944061,
+          "box_mass": 1.688926095357007,
+          "geometry_change": 3.345183291170173e-05
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137761339285596,
+          "box_mass": 1.6889245224007603,
+          "geometry_change": 1.0029442857328874e-05
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137761859187809,
+          "box_mass": 1.6889240517465172,
+          "geometry_change": 3.006947605799226e-06
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137762013010887,
+          "box_mass": 1.6889239159907523,
+          "geometry_change": 9.01563910415959e-07
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137762061477586,
+          "box_mass": 1.6889238721654203,
+          "geometry_change": 2.7026768067983653e-07
+        },
+        {
+          "admissible": true,
+          "min_F": 0.813776207306192,
+          "box_mass": 1.688923860387501,
+          "geometry_change": 8.10799942740914e-08
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137762077793655,
+          "box_mass": 1.6889238533507962,
+          "geometry_change": 2.430810175368947e-08
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137762079423622,
+          "box_mass": 1.6889238558278432,
+          "geometry_change": 7.2788328697726e-09
+        },
+        {
+          "admissible": true,
+          "min_F": 0.813776207911285,
+          "box_mass": 1.6889238549422882,
+          "geometry_change": 2.1805397487639766e-09
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137762079273592,
+          "box_mass": 1.6889238548115086,
+          "geometry_change": 6.507283600853953e-10
+        }
+      ]
+    }
+  },
+  {
+    "negative": 0.07359676591594054,
+    "positive": 0.10156364143055457,
+    "negfrac": 0.4201678166365213,
+    "box_gap": 0.2665558417037429,
+    "signed_energy": 0.035607106093693164,
+    "positive_energy": 0.34630314148611213,
+    "negative_abs_energy": 0.31069603539241897,
+    "last_weight": 3.410261819324662e-11,
+    "svd_layout": 4.263256414560601e-14,
+    "L": 12,
+    "k_cut": 75,
+    "kappa": 0.99,
+    "beta": 0.025,
+    "dx": 0.008,
+    "flat": false,
+    "N": 286,
+    "norm": 0.17516040738370017,
+    "reference_energy": 0.035607106001646016,
+    "norm_error": 3.720505847848443e-11,
+    "energy_error": 9.204714768173972e-11,
+    "seed_adm": 1.68752380020303,
+    "projected_norm": 0.1015636414305545,
+    "tail_below_0p8": 0.008574589535764371,
+    "tail_above_R3": 0.0057396465963558945,
+    "tail_R4_5": 0.001091045283445423,
+    "tail_above_x4": 0.0024211076580783163,
+    "old_frozen_stress": {
+      "gamma_error": 4.440892098500626e-16,
+      "band_rho": [
+        0.6305018510749584,
+        0.9848363221830296
+      ],
+      "band_q": [
+        1.2436368767833665,
+        1.882218075555611
+      ],
+      "band_dec": 0.01736682536655021,
+      "nonvac_min_q": -0.07126453403826725,
+      "nonvac_min_rho": -0.04658005061778992,
+      "nonvac_min_angular_NEC": -0.05780059569041673
+    },
+    "seed_stress": {
+      "gamma_error": 1.6653345369377348e-16,
+      "band_rho": [
+        0.03765303132811341,
+        0.10417061605241293
+      ],
+      "band_q": [
+        0.0007456045807544692,
+        0.0020627844762854675
+      ],
+      "band_dec": 0.0003728022903772346,
+      "nonvac_min_q": 2.5752116033074188e-05,
+      "nonvac_min_rho": 0.0013004818596704965,
+      "nonvac_min_angular_NEC": 0.002588087661324456
+    },
+    "rebuild": {
+      "bare": {
+        "admissible": false,
+        "x_stop": 1.616,
+        "areal_stop": 1.472498232042881
+      },
+      "equal_norm": {
+        "admissible": false,
+        "x_stop": 1.464,
+        "areal_stop": 1.38591998440561
+      },
+      "equal_signed_energy": {
+        "admissible": true,
+        "min_F": 0.8137517113574448,
+        "box_mass": 1.6890069845854443,
+        "gamma_error": 5.551115123125783e-17,
+        "band_rho": [
+          0.06479099558346985,
+          0.10129565438885092
+        ],
+        "band_q": [
+          0.12779785548524047,
+          0.19359481733105133
+        ],
+        "band_dec": 0.001784135681699217,
+        "nonvac_min_q": -0.007324117318179536,
+        "nonvac_min_rho": -0.004787048169371316,
+        "nonvac_min_angular_NEC": -0.005939943763089677,
+        "residual_negative_fraction": 4.807686696895982e-10
+      },
+      "fixed_point": {
+        "admissible": true,
+        "min_F": 0.8137608817257773,
+        "box_mass": 1.6889238376122477,
+        "gamma_error": 2.7755575615628914e-17,
+        "band_rho": [
+          0.06478713478422583,
+          0.10129085199118656
+        ],
+        "band_q": [
+          0.12779040023389746,
+          0.19358565397835487
+        ],
+        "band_dec": 0.0017838693345542112,
+        "nonvac_min_q": -0.007323775771390997,
+        "nonvac_min_rho": -0.0047868051505563555,
+        "nonvac_min_angular_NEC": -0.005939625701717835,
+        "steps": 13,
+        "reduced_norm_fraction": 0.05961569177965832,
+        "residual_negfrac": 1.807783833938512e-22,
+        "geometry_change": 8.574652099468949e-10,
+        "tail_norm_R3": 0.0003422876787974304
+      },
+      "initial_optical_note": "Stress is already negative in parts of the rebuilt slice outside the positive CP251 launch band; globally initially NEC-positive projected control not established.",
+      "iteration_log": [
+        {
+          "admissible": true,
+          "min_F": 0.8137517113574448,
+          "box_mass": 1.6890069845854443,
+          "geometry_change": 0.001241633706160039
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137581312806214,
+          "box_mass": 1.6889487754519092,
+          "geometry_change": 0.0003722461443642633
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137600571163326,
+          "box_mass": 1.6889313137510518,
+          "geometry_change": 0.00011160067805793261
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137606345253273,
+          "box_mass": 1.6889260787886617,
+          "geometry_change": 3.345826967637855e-05
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137608073085648,
+          "box_mass": 1.6889245129363375,
+          "geometry_change": 1.003092205653644e-05
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137608593641421,
+          "box_mass": 1.6889240403643426,
+          "geometry_change": 3.007418224676428e-06
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137608747951846,
+          "box_mass": 1.6889238975777916,
+          "geometry_change": 9.016612800838431e-07
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137608799964594,
+          "box_mass": 1.6889238521476873,
+          "geometry_change": 2.7034224214794733e-07
+        },
+        {
+          "admissible": true,
+          "min_F": 0.813760881061623,
+          "box_mass": 1.688923843705858,
+          "geometry_change": 8.104812865283861e-08
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137608814119958,
+          "box_mass": 1.6889238404931934,
+          "geometry_change": 2.4302009515864142e-08
+        },
+        {
+          "admissible": true,
+          "min_F": 0.813760881490113,
+          "box_mass": 1.6889238364253119,
+          "geometry_change": 7.290053449793277e-09
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137608815511133,
+          "box_mass": 1.688923839580291,
+          "geometry_change": 2.1924737581002773e-09
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137608817257773,
+          "box_mass": 1.6889238376122477,
+          "geometry_change": 8.574652099468949e-10
+        }
+      ]
+    }
+  },
+  {
+    "negative": 0.07359745821339593,
+    "positive": 0.10156293134121908,
+    "negfrac": 0.42017181167805207,
+    "box_gap": 0.13274495116156776,
+    "signed_energy": 0.03560718751620651,
+    "positive_energy": 0.3463016046890588,
+    "negative_abs_energy": 0.3106944171728523,
+    "last_weight": 1.0786574019497536e-08,
+    "svd_layout": 3.552713678800501e-14,
+    "L": 24,
+    "k_cut": 45,
+    "kappa": 0.99,
+    "beta": 0.025,
+    "dx": 0.0125,
+    "flat": false,
+    "N": 343,
+    "norm": 0.1751604073836867,
+    "reference_energy": 0.03560710600164189,
+    "norm_error": 1.7829071705111055e-08,
+    "energy_error": 8.151456461907847e-08,
+    "seed_adm": 1.68752380020303,
+    "projected_norm": 0.10156293134121894,
+    "tail_below_0p8": 0.008513846606826005,
+    "tail_above_R3": 0.005781265505841641,
+    "tail_R4_5": 0.0010974556109752114,
+    "tail_above_x4": 0.0024361784044186494,
+    "old_frozen_stress": {
+      "gamma_error": 4.440892098500626e-16,
+      "band_rho": [
+        0.6635360893866742,
+        0.9956845674057315
+      ],
+      "band_q": [
+        1.3047249282004734,
+        1.901302538335861
+      ],
+      "band_dec": 0.02234725057287501,
+      "nonvac_min_q": -0.07431941184971305,
+      "nonvac_min_rho": -0.0480801151284138,
+      "nonvac_min_angular_NEC": -0.059000524331971074
+    },
+    "seed_stress": {
+      "gamma_error": 1.6653345369377348e-16,
+      "band_rho": [
+        0.04257153143817876,
+        0.10659195204219815
+      ],
+      "band_q": [
+        0.0008430006225383646,
+        0.0021107317236079837
+      ],
+      "band_dec": 0.0004215003112691823,
+      "nonvac_min_q": 2.8795069861740387e-05,
+      "nonvac_min_rho": 0.0014541510280176018,
+      "nonvac_min_angular_NEC": 0.0028939045211043334
+    },
+    "rebuild": {
+      "bare": {
+        "admissible": false,
+        "x_stop": 1.6125,
+        "areal_stop": 1.4718776795145707
+      },
+      "equal_norm": {
+        "admissible": false,
+        "x_stop": 1.4625000000000001,
+        "areal_stop": 1.3856216364637162
+      },
+      "equal_signed_energy": {
+        "admissible": true,
+        "min_F": 0.8137678512096074,
+        "box_mass": 1.6890072149336737,
+        "gamma_error": 4.163336342344337e-17,
+        "band_rho": [
+          0.06819040516369804,
+          0.10241539085285004
+        ],
+        "band_q": [
+          0.1340847851558927,
+          0.1955651001058149
+        ],
+        "band_dec": 0.002296025171503374,
+        "nonvac_min_q": -0.007638140165255535,
+        "nonvac_min_rho": -0.00494125308101596,
+        "nonvac_min_angular_NEC": -0.006063436079404153,
+        "residual_negative_fraction": 4.819673458592803e-10
+      },
+      "fixed_point": {
+        "admissible": true,
+        "min_F": 0.813777012371982,
+        "box_mass": 1.6889240692848413,
+        "gamma_error": 5.551115123125783e-17,
+        "band_rho": [
+          0.0681864521241232,
+          0.1024105475395438
+        ],
+        "band_q": [
+          0.1340771776513758,
+          0.19555585101145537
+        ],
+        "band_dec": 0.0022957265968706064,
+        "nonvac_min_q": -0.007637772628082921,
+        "nonvac_min_rho": -0.0049409972918745045,
+        "nonvac_min_angular_NEC": -0.006063108269707549,
+        "steps": 13,
+        "reduced_norm_fraction": 0.05961553946984952,
+        "residual_negfrac": 1.426893445071099e-22,
+        "geometry_change": 6.534137675373586e-10,
+        "tail_norm_R3": 0.000344768866210709
+      },
+      "initial_optical_note": "Stress is already negative in parts of the rebuilt slice outside the positive CP251 launch band; globally initially NEC-positive projected control not established.",
+      "iteration_log": [
+        {
+          "admissible": true,
+          "min_F": 0.8137678512096074,
+          "box_mass": 1.6890072149336737,
+          "geometry_change": 0.001241223238118927
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137742645936383,
+          "box_mass": 1.6889490054556837,
+          "geometry_change": 0.0003721389323168012
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137761885344058,
+          "box_mass": 1.688931542568769,
+          "geometry_change": 0.00011157328648669917
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137767653774605,
+          "box_mass": 1.6889263096655707,
+          "geometry_change": 3.345148055289293e-05
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137769382447074,
+          "box_mass": 1.6889247450157479,
+          "geometry_change": 1.002929514326567e-05
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137769901716423,
+          "box_mass": 1.6889242754959164,
+          "geometry_change": 3.006944523153976e-06
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137770058596612,
+          "box_mass": 1.6889241292606274,
+          "geometry_change": 9.015253772393095e-07
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137770103549833,
+          "box_mass": 1.6889240886246095,
+          "geometry_change": 2.7030280791429107e-07
+        },
+        {
+          "admissible": true,
+          "min_F": 0.813777011832624,
+          "box_mass": 1.688924073150477,
+          "geometry_change": 8.103190984876107e-08
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137770120208183,
+          "box_mass": 1.6889240771481024,
+          "geometry_change": 2.4308302259967718e-08
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137770121953466,
+          "box_mass": 1.6889240717038936,
+          "geometry_change": 7.290485104505251e-09
+        },
+        {
+          "admissible": true,
+          "min_F": 0.81377701239608,
+          "box_mass": 1.6889240681739086,
+          "geometry_change": 3.188446839885728e-09
+        },
+        {
+          "admissible": true,
+          "min_F": 0.813777012371982,
+          "box_mass": 1.6889240692848413,
+          "geometry_change": 6.534137675373586e-10
+        }
+      ]
+    }
+  },
+  {
+    "negative": 0.07359746797125814,
+    "positive": 0.10156293937472559,
+    "negfrac": 0.42017182470856856,
+    "box_gap": 0.1327449511615757,
+    "signed_energy": 0.03560710612295159,
+    "positive_energy": 0.34630200586479654,
+    "negative_abs_energy": 0.31069489974184494,
+    "last_weight": 1.3219142620973993e-11,
+    "svd_layout": 2.842170943040401e-14,
+    "L": 24,
+    "k_cut": 75,
+    "kappa": 0.99,
+    "beta": 0.025,
+    "dx": 0.00625,
+    "flat": false,
+    "N": 572,
+    "norm": 0.17516040738370575,
+    "reference_energy": 0.03560710600164716,
+    "norm_error": 3.772201995211333e-11,
+    "energy_error": 1.2130443177715833e-10,
+    "seed_adm": 1.68752380020303,
+    "projected_norm": 0.10156293937472555,
+    "tail_below_0p8": 0.00859806835217654,
+    "tail_above_R3": 0.0057394337286255405,
+    "tail_R4_5": 0.0010881627328915336,
+    "tail_above_x4": 0.0024405529309021934,
+    "old_frozen_stress": {
+      "gamma_error": 4.440892098500626e-16,
+      "band_rho": [
+        0.636064655364282,
+        0.9955278775297584
+      ],
+      "band_q": [
+        1.2539609951865827,
+        1.9009936764325386
+      ],
+      "band_dec": 0.018168315541981506,
+      "nonvac_min_q": -0.07125233053703643,
+      "nonvac_min_rho": -0.0465601267270059,
+      "nonvac_min_angular_NEC": -0.05791410359568352
+    },
+    "seed_stress": {
+      "gamma_error": 1.6653345369377348e-16,
+      "band_rho": [
+        0.03844958571272825,
+        0.10659195204219815
+      ],
+      "band_q": [
+        0.0007613779349054939,
+        0.0021107317236079837
+      ],
+      "band_dec": 0.00038068896745274694,
+      "nonvac_min_q": 2.1666915006569257e-05,
+      "nonvac_min_rho": 0.0010941792078314667,
+      "nonvac_min_angular_NEC": 0.002177524958159649
+    },
+    "rebuild": {
+      "bare": {
+        "admissible": false,
+        "x_stop": 1.6125,
+        "areal_stop": 1.4718776391148496
+      },
+      "equal_norm": {
+        "admissible": false,
+        "x_stop": 1.4625000000000001,
+        "areal_stop": 1.3856227067349676
+      },
+      "equal_signed_energy": {
+        "admissible": true,
+        "min_F": 0.8137482752946772,
+        "box_mass": 1.689007201277729,
+        "gamma_error": 5.551115123125783e-17,
+        "band_rho": [
+          0.06536353661668504,
+          0.10239915950146275
+        ],
+        "band_q": [
+          0.1288605625857916,
+          0.19553311238121035
+        ],
+        "band_dec": 0.0018665106475784787,
+        "nonvac_min_q": -0.007322894608370574,
+        "nonvac_min_rho": -0.004784948037226724,
+        "nonvac_min_angular_NEC": -0.005951666470055865,
+        "residual_negative_fraction": 4.819664555573927e-10
+      },
+      "fixed_point": {
+        "admissible": true,
+        "min_F": 0.8137574525078677,
+        "box_mass": 1.688924055253791,
+        "gamma_error": 2.7755575615628914e-17,
+        "band_rho": [
+          0.06535965925996384,
+          0.10239431725707286
+        ],
+        "band_q": [
+          0.1288530797795997,
+          0.19552386538615096
+        ],
+        "band_dec": 0.0018662387403279718,
+        "nonvac_min_q": -0.0073225529407459355,
+        "nonvac_min_rho": -0.0047847050360317715,
+        "nonvac_min_angular_NEC": -0.005951347767363153,
+        "steps": 13,
+        "reduced_norm_fraction": 0.059615475066820516,
+        "residual_negfrac": 1.5920324040277789e-22,
+        "geometry_change": 6.775096039746131e-10,
+        "tail_norm_R3": 0.0003422741228545592
+      },
+      "initial_optical_note": "Stress is already negative in parts of the rebuilt slice outside the positive CP251 launch band; globally initially NEC-positive projected control not established.",
+      "iteration_log": [
+        {
+          "admissible": true,
+          "min_F": 0.8137482752946772,
+          "box_mass": 1.689007201277729,
+          "geometry_change": 0.0012422838922179213
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137547000946518,
+          "box_mass": 1.6889489918497564,
+          "geometry_change": 0.00037244545551606834
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137566272450912,
+          "box_mass": 1.6889315316514657,
+          "geometry_change": 0.00011166176546795192
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137572050312879,
+          "box_mass": 1.68892629732872,
+          "geometry_change": 3.347697198319288e-05
+        },
+        {
+          "admissible": true,
+          "min_F": 0.813757378343796,
+          "box_mass": 1.6889247247725576,
+          "geometry_change": 1.0036640239130534e-05
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137574302104229,
+          "box_mass": 1.6889242572374497,
+          "geometry_change": 3.0090609224320275e-06
+        },
+        {
+          "admissible": true,
+          "min_F": 0.813757445779849,
+          "box_mass": 1.6889241165477178,
+          "geometry_change": 9.02131602753542e-07
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137574505062516,
+          "box_mass": 1.688924073391785,
+          "geometry_change": 2.7046182982104483e-07
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137574518073274,
+          "box_mass": 1.6889240616253296,
+          "geometry_change": 8.108328652944863e-08
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137574522301675,
+          "box_mass": 1.6889240577870852,
+          "geometry_change": 2.4315188085211048e-08
+        },
+        {
+          "admissible": true,
+          "min_F": 0.813757452355237,
+          "box_mass": 1.6889240566543595,
+          "geometry_change": 7.290017700611884e-09
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137574524920479,
+          "box_mass": 1.6889240551148808,
+          "geometry_change": 2.368217622006341e-09
+        },
+        {
+          "admissible": true,
+          "min_F": 0.8137574525078677,
+          "box_mass": 1.688924055253791,
+          "geometry_change": 6.775096039746131e-10
+        }
+      ]
+    }
+  },
+  {
+    "negative": 0.07359749393246921,
+    "positive": 0.10156289579694561,
+    "negfrac": 0.42017201518083813,
+    "box_gap": 0.08825597400734997,
+    "signed_energy": 0.035607190892174734,
+    "positive_energy": 0.3463015524512236,
+    "negative_abs_energy": 0.3106943615590489,
+    "last_weight": 6.697463505685423e-09,
+    "svd_layout": 2.1316282072803006e-14,
+    "L": 36,
+    "k_cut": 45,
+    "kappa": 0.99,
+    "beta": 0.025,
+    "dx": 0.0125,
+    "flat": false,
+    "N": 515,
+    "norm": 0.1751604073836867,
+    "reference_energy": 0.03560710600164189,
+    "norm_error": 1.7654271891598405e-08,
+    "energy_error": 8.489053284627124e-08,
+    "seed_adm": 1.68752380020303,
+    "projected_norm": 0.10156289579694552,
+    "tail_below_0p8": 0.008513828125648703,
+    "tail_above_R3": 0.005781951709922742,
+    "tail_R4_5": 0.0010971978569988712,
+    "tail_above_x4": 0.002437100856120427,
+    "old_frozen_stress": {
+      "gamma_error": 4.440892098500626e-16,
+      "band_rho": [
+        0.6635332236004983,
+        0.9956891932357186
+      ],
+      "band_q": [
+        1.3047197939303103,
+        1.9013113424131987
+      ],
+      "band_dec": 0.0223466532706863,
+      "nonvac_min_q": -0.07429250992619096,
+      "nonvac_min_rho": -0.04806670158355506,
+      "nonvac_min_angular_NEC": -0.05898714820401464
+    },
+    "seed_stress": {
+      "gamma_error": 1.6653345369377348e-16,
+      "band_rho": [
+        0.04257153143817876,
+        0.10659195204219815
+      ],
+      "band_q": [
+        0.0008430006225383646,
+        0.0021107317236079837
+      ],
+      "band_dec": 0.0004215003112691823,
+      "nonvac_min_q": 2.8795069861740387e-05,
+      "nonvac_min_rho": 0.0014541510280176018,
+      "nonvac_min_angular_NEC": 0.0028939045211043334
+    }
+  },
+  {
+    "negative": 0.0696778808625609,
+    "positive": 0.0950969096149679,
+    "negfrac": 0.42286736132772224,
+    "box_gap": 0.2617993877991494,
+    "signed_energy": 0.033572219469931275,
+    "positive_energy": 0.3434741909785077,
+    "negative_abs_energy": 0.3099019715085764,
+    "last_weight": 7.372907744743806e-12,
+    "svd_layout": 0.0,
+    "L": 12,
+    "k_cut": 75,
+    "kappa": 0.99,
+    "beta": 0.025,
+    "dx": 0.008,
+    "flat": true,
+    "N": 286,
+    "norm": 0.1647747905727468,
+    "reference_energy": 0.03357221929841851,
+    "norm_error": 9.52180001512204e-11,
+    "energy_error": 1.7151276232585388e-10,
+    "seed_adm": 0.0,
+    "projected_norm": 0.09509690961496793,
+    "tail_below_0p8": 0.008412991816487407,
+    "tail_above_R3": 0.006437413001833836,
+    "tail_R4_5": 0.0012386441351932025,
+    "tail_above_x4": 0.002390625988078284,
+    "old_frozen_stress": {
+      "gamma_error": 4.510281037539698e-16,
+      "band_rho": [
+        0.706870875669098,
+        1.0816178604594482
+      ],
+      "band_q": [
+        1.3986633058439812,
+        2.0793335163660633
+      ],
+      "band_dec": 0.015078445494214776,
+      "nonvac_min_q": -0.067613705603113,
+      "nonvac_min_rho": -0.044184126719101546,
+      "nonvac_min_angular_NEC": -0.05477395666576344
+    },
+    "seed_stress": {
+      "gamma_error": 1.942890293094024e-16,
+      "band_rho": [
+        0.03778359157414686,
+        0.10425803789500777
+      ],
+      "band_q": [
+        0.0007481899321613583,
+        0.0020645156018813393
+      ],
+      "band_dec": 0.00037409496608067916,
+      "nonvac_min_q": 2.1122858850922827e-05,
+      "nonvac_min_rho": 0.0010667043719707178,
+      "nonvac_min_angular_NEC": 0.0021228473145159742
+    },
+    "halfline": {
+      "norm": 0.16477479036877676,
+      "negfrac": 0.42287183582654403,
+      "signed_energy": 0.033572219375791246
+    }
+  },
+  {
+    "negative": 0.06967855190719263,
+    "positive": 0.09509619679226121,
+    "negfrac": 0.42287154104106717,
+    "box_gap": 0.1308996938995747,
+    "signed_energy": 0.03357221311275377,
+    "positive_energy": 0.3434720441839062,
+    "negative_abs_energy": 0.30989983107115243,
+    "last_weight": 7.994773799050348e-09,
+    "svd_layout": 0.0,
+    "L": 24,
+    "k_cut": 45,
+    "kappa": 0.99,
+    "beta": 0.025,
+    "dx": 0.0125,
+    "flat": true,
+    "N": 343,
+    "norm": 0.16477479057270922,
+    "reference_energy": 0.03357221929841086,
+    "norm_error": 4.18732553769674e-08,
+    "energy_error": 6.185657090707064e-09,
+    "seed_adm": 0.0,
+    "projected_norm": 0.09509619679226107,
+    "tail_below_0p8": 0.008353009084421643,
+    "tail_above_R3": 0.006460069338550995,
+    "tail_R4_5": 0.0012309336422833947,
+    "tail_above_x4": 0.0024071009716983625,
+    "old_frozen_stress": {
+      "gamma_error": 4.440892098500626e-16,
+      "band_rho": [
+        0.7515444252971065,
+        1.0763449041480022
+      ],
+      "band_q": [
+        1.481762639240956,
+        2.0699709345166553
+      ],
+      "band_dec": 0.021326211353257074,
+      "nonvac_min_q": -0.07131588697256044,
+      "nonvac_min_rho": -0.04601051793847869,
+      "nonvac_min_angular_NEC": -0.05636309239067716
+    },
+    "seed_stress": {
+      "gamma_error": 1.6653345369377348e-16,
+      "band_rho": [
+        0.04405079447500441,
+        0.10319099791095557
+      ],
+      "band_q": [
+        0.0008722929599010998,
+        0.0020433860972467743
+      ],
+      "band_dec": 0.0004361464799505499,
+      "nonvac_min_q": 3.153629792453398e-05,
+      "nonvac_min_rho": 0.0015925830451894672,
+      "nonvac_min_angular_NEC": 0.0031693979414166677
+    },
+    "halfline": {
+      "norm": 0.16477479036858608,
+      "negfrac": 0.42287183582872356,
+      "signed_energy": 0.033572219375753776
+    }
+  },
+  {
+    "negative": 0.07513589005912383,
+    "positive": 0.11323075579057107,
+    "negfrac": 0.39888107430164516,
+    "box_gap": 0.2723996250536667,
+    "signed_energy": 0.07560897052908933,
+    "positive_energy": 0.367872572039699,
+    "negative_abs_energy": 0.29226360151060965,
+    "last_weight": 1.264953270569883e-09,
+    "svd_layout": 2.842170943040401e-14,
+    "L": 12,
+    "k_cut": 55,
+    "kappa": 0.0,
+    "beta": 0.025,
+    "dx": 0.01,
+    "flat": false,
+    "N": 210,
+    "norm": 0.18836664736176684,
+    "reference_energy": 0.0756089713475765,
+    "norm_error": 1.5120719398797888e-09,
+    "energy_error": 8.184871808092353e-10,
+    "seed_adm": 3.3416312875290552,
+    "projected_norm": 0.11323075579057125,
+    "tail_below_0p8": 0.008487124148734326,
+    "tail_above_R3": 0.004796181183904124,
+    "tail_R4_5": 0.0009019833879415432,
+    "tail_above_x4": 0.002395008147827879,
+    "old_frozen_stress": {
+      "gamma_error": 4.440892098500626e-16,
+      "band_rho": [
+        0.5781195040382089,
+        0.9269360450163692
+      ],
+      "band_q": [
+        1.1351748235920898,
+        1.7609283605372423
+      ],
+      "band_dec": 0.021064184484328008,
+      "nonvac_min_q": -0.0844582205014054,
+      "nonvac_min_rho": -0.05420315811181971,
+      "nonvac_min_angular_NEC": -0.06617720597293672
+    },
+    "seed_stress": {
+      "gamma_error": 2.5901998765883844e-16,
+      "band_rho": [
+        0.07520185117041037,
+        0.20561543951299932
+      ],
+      "band_q": [
+        0.07520185117041037,
+        0.20561543951299932
+      ],
+      "band_dec": 0.03760092558520518,
+      "nonvac_min_q": 0.002324421689237218,
+      "nonvac_min_rho": 0.002324421689237218,
+      "nonvac_min_angular_NEC": 0.0034866325338558275
+    }
+  },
+  {
+    "negative": 0.07372091916478597,
+    "positive": 0.10249500692168625,
+    "negfrac": 0.4183555981688615,
+    "box_gap": 0.26703100046441497,
+    "signed_energy": 0.03900475149509153,
+    "positive_energy": 0.34809670328546943,
+    "negative_abs_energy": 0.3090919517903779,
+    "last_weight": 4.476440924183786e-10,
+    "svd_layout": 2.842170943040401e-14,
+    "L": 12,
+    "k_cut": 55,
+    "kappa": 0.9,
+    "beta": 0.025,
+    "dx": 0.01,
+    "flat": false,
+    "N": 210,
+    "norm": 0.17621592813455605,
+    "reference_energy": 0.03900475039983954,
+    "norm_error": 2.048083827532743e-09,
+    "energy_error": 1.0952519863272059e-09,
+    "seed_adm": 1.8378972081418037,
+    "projected_norm": 0.10249500692168609,
+    "tail_below_0p8": 0.008542197877981076,
+    "tail_above_R3": 0.0056800237473532,
+    "tail_R4_5": 0.0010766633143115343,
+    "tail_above_x4": 0.0024172015982624126,
+    "old_frozen_stress": {
+      "gamma_error": 4.440892098500626e-16,
+      "band_rho": [
+        0.6371371425760993,
+        0.9864626379850522
+      ],
+      "band_q": [
+        1.2550770847323558,
+        1.8833486404770432
+      ],
+      "band_dec": 0.01919720041984274,
+      "nonvac_min_q": -0.0730313648323409,
+      "nonvac_min_rho": -0.04767814074776296,
+      "nonvac_min_angular_NEC": -0.058840599079355474
+    },
+    "seed_stress": {
+      "gamma_error": 1.942890293094024e-16,
+      "band_rho": [
+        0.04268960735694081,
+        0.1151215384992352
+      ],
+      "band_q": [
+        0.007761746792171079,
+        0.02093118881804293
+      ],
+      "band_dec": 0.0038808733960855393,
+      "nonvac_min_q": 0.00025782031725121463,
+      "nonvac_min_rho": 0.0014180117448816146,
+      "nonvac_min_angular_NEC": 0.002707113331137622
+    }
+  },
+  {
+    "negative": 0.07112993266827583,
+    "positive": 0.09754669699909634,
+    "negfrac": 0.4216940592691649,
+    "box_gap": 0.2647759031861965,
+    "signed_energy": 0.03428839906396153,
+    "positive_energy": 0.34484071341994277,
+    "negative_abs_energy": 0.31055231435598124,
+    "last_weight": 2.9842979783195328e-09,
+    "svd_layout": 3.552713678800501e-14,
+    "L": 12,
+    "k_cut": 55,
+    "kappa": 0.99,
+    "beta": 0.5,
+    "dx": 0.01,
+    "flat": false,
+    "N": 210,
+    "norm": 0.1686766321301873,
+    "reference_energy": 0.034288381849858676,
+    "norm_error": 2.4628151323868863e-09,
+    "energy_error": 1.721410285149272e-08,
+    "seed_adm": 1.6875238002030093,
+    "projected_norm": 0.09754669699909617,
+    "tail_below_0p8": 0.008959596591736632,
+    "tail_above_R3": 0.005857430949549731,
+    "tail_R4_5": 0.0011133948545384216,
+    "tail_above_x4": 0.0022984369868833615,
+    "old_frozen_stress": {
+      "gamma_error": 4.579669976578771e-16,
+      "band_rho": [
+        0.6631740036102214,
+        0.9944402609095102
+      ],
+      "band_q": [
+        1.3081150249307023,
+        1.907876290682088
+      ],
+      "band_dec": 0.01823298228974035,
+      "nonvac_min_q": -0.07542699009862085,
+      "nonvac_min_rho": -0.048604718152916955,
+      "nonvac_min_angular_NEC": -0.0599301220097042
+    },
+    "seed_stress": {
+      "gamma_error": 3.3306690738754696e-16,
+      "band_rho": [
+        0.039149474459796434,
+        0.09932984419816955
+      ],
+      "band_q": [
+        0.0007752371180156786,
+        0.0019669276078844444
+      ],
+      "band_dec": 0.0003876185590078393,
+      "nonvac_min_q": 2.237938360693907e-05,
+      "nonvac_min_rho": 0.0011301588721501427,
+      "nonvac_min_angular_NEC": 0.002249128052496816
+    }
+  }
+]
