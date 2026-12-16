@@ -1,0 +1,12 @@
+{
+  "Q_time_derivatives": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "96*A*L1 - 24*A1*L"
+  ],
+  "cancel_condition": "A1=4*L1*A/L",
+  "q5_without_angular": 0
+}
