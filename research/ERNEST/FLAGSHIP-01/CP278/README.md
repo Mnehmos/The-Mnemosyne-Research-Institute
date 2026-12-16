@@ -1,0 +1,32 @@
+# CP278 | Removing the second tail still does not give an exact match
+Levario Ramirez · 16 December 2026 · Flagship 01, Issue 14
+
+## Plain-language result
+Adding a second family of traveling modes lets a different state hide the smaller bound-state tail that exposed the previous attempt. It can do this without changing its total energy or norm. But even after matching both bound-mode contributions far away, a still smaller signal from the traveling modes cannot be hidden without breaking normalization. Exact matching is impossible in this two-pole family. A prescribed half-line model is not a collapsing star.
+
+## Constructing the improved match
+Use the CP277 reflecting Dirac kink \(H=J\partial_x+\sigma_x q\tanh x\) at \(q=8,10\), with normalized bound eigenmodes \(\phi_r,\phi_\ell\) at indices 4 and 2 and decay rates \(\eta=q-4,\ \lambda=q-2\). Its exactly solvable spectrum is established in [Charmchi and Gousheh](https://doi.org/10.1103/PhysRevD.89.025002). Let \(F_r,F_\ell\) be the normalized positive traveling packets of CP277 with momentum amplitudes \(e^{-s p^2}/(p^2+\eta^2)\) and \(e^{-s p^2}/(p^2+\lambda^2)\), respectively, \(s=3/25\). Each is built by applying \(B_q=\prod_{j=q}^1(-\partial_x+j\tanh x)\) to the upper Fourier integral and \(L_q B_q\) to the lower integral divided by \(E(p)=\sqrt{q^2+p^2}\), with \(L_q=\partial_x+q\tanh x\). Its pole gives exactly \(R_j\phi_j\), with time dependence \(e^{-itE_j}\). This residue is not a physical bound-mode occupation.
+
+The packets are orthogonal to the bound modes, not to each other; let \(G\) be their norm Gram matrix and \(K=H_c-E_rG\) the continuum energy excess. Put \(a=(z,1)^T\), \(U=zR_r\), \(W=a^TG a+R_\ell^2\). For the state
+\[
+  c\phi_r-R_\ell w\phi_\ell+w(zF_r+F_\ell),
+\]
+the effective lower-mode tail cancels identically. Equal total energy after normalization requires
+\[
+ K_{rr}z^2+2K_{r\ell}z+K_{\ell\ell}-(E_r-E_\ell) R_\ell^2=0 .
+\]
+The leading coefficient is \(c+wU\), not \(c\). \(K\) is positive definite because every real continuum momentum has energy at least \(q>E_r\). A rational certificate gives \((E_r-E_\ell)R_\ell^2>K_{\ell\ell}\) at both kink depths, yielding two distinct real nonzero roots. It uses \(E_r-E_\ell>1\), the exact associated-Legendre tail coefficient, \(\pi>3\), 17 positive terms of the exponential for a lower bound, and an upper bound on the weighted Gaussian energy integral from \(E(p)-E_r\le q+|p|\) and \((p^2+\lambda^2)^{-2}\le\lambda^{-4}\). Replayed lower/upper ratio floors are 1,605 and 5,805,675, respectively, in this normalization-independent comparison.
+
+Choose \(c=\sqrt{1-Wd^2}\), \(w=de^{i\theta}\), with \(\cos\theta=(W-U^2)d/(2cU)\). For sufficiently small \(d>0\), this makes \(|c+wU|=1\), the total norm one, and total mean energy \(E_r\). The lower-mode cancellation persists at each fixed finite time because the residue shares the bound phase. It removes the lower diagonal and mixed bound exponential terms from CP277, not every exterior term.
+
+\newpage
+
+## Obstruction after both residues are set
+Consider arbitrary complex coefficients in this two-bound-mode, two-packet family. After the two poles have been extracted at launch, the exterior spinor is \(Z_r\phi_r+Z_\ell\phi_\ell\) plus a faster remainder. Exact exterior density would fix \(|Z_r|=1\). The reference–lower cross term at exponent \(\eta+\lambda\) then requires \(\operatorname{Re}(\overline Z_rZ_\ell)=0\), since the two real leading spinor polarizations have nonzero dot product. The remaining lower diagonal is positive at exponent \(2\lambda=q+\eta\). The branch terms at that exponent have an extra inverse power of \(x\), so exact matching also requires \(Z_\ell=0\).
+
+Now rotate the entire launch state so \(Z_r=1\). Write \(A_R(p)\) for the coefficientwise real part of its weighted momentum amplitude; this is an even analytic function near \(p=iq\). If \(A_R\equiv0\), the reference residue contributed by the continuum is purely imaginary. The true bound coefficient would then have real part one and modulus at least one. Orthogonality leaves no norm for a nonzero continuum. Thus a nontrivial normalized exact candidate must have \(A_R\not\equiv0\).
+
+After subtracting poles, the upper spinor component \(U\) and lower Hamiltonian component \((H\psi)_V\) have remainders smaller than every exponential at launch, by arbitrarily high fixed contour shifts of their entire Gaussian multipliers apart from the already extracted poles. The other components have a branch at \(p=iq\). If \(A_R\) has zero order \(m\ge0\) there, the branch jump in the real part of the upper Hamiltonian remainder is a nonzero multiple of \((y-q)^{m+1/2}\) at \(p=iy\), because the Darboux multiplier tends to \(\prod_j(j+q)\ne0\). Laplace integration gives \(D e^{-qx}x^{-m-3/2}\) with \(D\ne0\). For the real part of the lower spinor remainder, the leading coefficient is \(D/(2q)\): in the exterior multiplier \((q+ip)/E=E/(q-ip)\), and coefficient errors from the kink are \(O(e^{-2x})\), including the differentiated polynomial. The two linear density terms therefore add with the same sign, not opposite signs. With upper reference leading coefficient \(C_r\ne0\) and lower/upper ratio \(4/E_r\), the resulting density coefficient at \(e^{-(q+\eta)x}x^{-m-3/2}\) is \(D C_r(1+2/q)\ne0\). Pure remainder products contain a faster-than-exponential factor and cannot cancel it. This contradicts exact exterior matching for any nontrivial state in the stated family.
+
+## Verification and limits
+The off-diagonal Gram entries are .992759/.997899, so treating packets as orthogonal would be a material mistake. Independent spatial integrals match both Gram and energy matrices within \(9.5\times10^{-13}\); both real roots at both depths satisfy all scalar budgets and residue cancellations. The actual branch integral approaches the analytic power and polarization: at \(x=192\), the scaled upper coefficient is within 2.3% and \(2q\) times the lower/upper branch ratio within .050% of one in all tested cases. The finite-radius density error is nonzero in all four examples. These checks supplement the contour/asymptotic argument; they do not set an experimental error budget. Related branch analysis for free positive-energy Dirac fields appears in [Barat and Kimball](https://arxiv.org/abs/quant-ph/0111060). No claim about all positive continuum preparations, a stellar source, nonlinear gravity, or collapse reversal. AI-assisted and not independently specialist-reviewed.
