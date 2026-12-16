@@ -1,0 +1,2 @@
+# CP280 initialization
+Rival models: arbitrary continuum spectra with bounded first energy moment sustain a bound-mode's exterior energy on long averages; or fixed local averages remove continuum uniformly. Failure tests: near-threshold wave packets whose width shrinks as T increases; bound–continuum cross terms; upstream zero-mode boundary case; gradient and operator-domain checks. Distinguish a sharp threshold rate from a false finite-time exclusion. No stellar evolution unless locally applicable assumptions are derived, not imposed.
