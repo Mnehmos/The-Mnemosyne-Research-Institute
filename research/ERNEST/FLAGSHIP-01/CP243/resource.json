@@ -1,0 +1,35 @@
+{
+  "omega": 2.214906366072625,
+  "variance": 3.0748674470009996,
+  "defect_eps": 3.0181340825593135e-05,
+  "E": 19.499999998842636,
+  "rows": [
+    {
+      "width": 0.12,
+      "h": 0.32679069926244597,
+      "mass_integral": 0.9183696366538174,
+      "limit": 2.0385694789289968,
+      "eta": 0.20862592356441764,
+      "needed_variance_exact_basis": 0.9398177524871278,
+      "excluded_by_resource": false
+    },
+    {
+      "width": 0.24,
+      "h": 0.3271025623498338,
+      "mass_integral": 1.8365058048294876,
+      "limit": 2.0389310753867598,
+      "eta": 0.4171988101218038,
+      "needed_variance_exact_basis": 2.5511520582556377,
+      "excluded_by_resource": false
+    },
+    {
+      "width": 0.48,
+      "h": 0.3283264016643025,
+      "mass_integral": 3.669895893371396,
+      "limit": 2.040350744844672,
+      "eta": 0.8336898233368748,
+      "needed_variance_exact_basis": 17.841695007051577,
+      "excluded_by_resource": true
+    }
+  ]
+}
