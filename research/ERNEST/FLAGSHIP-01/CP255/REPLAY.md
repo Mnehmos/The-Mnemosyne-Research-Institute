@@ -1,0 +1,2 @@
+# Offline replay
+Python 3, SymPy, NumPy 2.x, SciPy. Use OPENBLAS_NUM_THREADS=1. Run python certify.py and python independent.py; compare to certificate.json and independent.json. The exact certificate is platform-independent; floating-point diagnostics may vary. Full exploratory regeneration: OPENBLAS_NUM_THREADS=1 python explore.py > search.log; then robust.py. Compressed JSON is raw lossless output. Use sha256sum -c SHA256SUMS.txt before running comparisons. The retained failed rectangle proof is an interval-enclosure failure, not a physical negative result.
