@@ -1,0 +1,5 @@
+# Registered before computation
+1. Reject a fixed nonzero matter-frame infall speed as a route to vanishing inward launch slope if the exact product and root identities give a positive lower bound.
+2. Try to falsify the stronger claim that regular untrapped collapse cannot make both slopes small. Use a matched exact dust ball arbitrarily close to its maximum-expansion equator, with launch strictly later than maximum expansion. Track the first marginal sphere, not the event horizon.
+3. Independently check both affine Raychaudhuri budgets against the exact null tangent, keeping launch normalization fixed. Compare the available pre-marginality time and the minimum negative stress bound needed if an alternative model could preserve both that collar and that launch scale. No negative stress is inserted and no persistence is expected from dust.
+4. Derive an exact interior first-zero test with no weak-field expansion. Check connection/normalization terms, stress-flux sign, and distinguish strict onset from tangency.
