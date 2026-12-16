@@ -1,0 +1,8 @@
+{
+  "symbolic": true,
+  "time_reversal_pairs": 6,
+  "pde_reversal_below_1e_9": true,
+  "run_count": 34,
+  "weak_inflow_discriminator": true,
+  "zero_sampled_trapping": true
+}
