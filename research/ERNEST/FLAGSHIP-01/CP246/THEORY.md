@@ -1,0 +1,35 @@
+# CP246 theory | Opposite hidden phases at fixed initial stress
+The starting reduced equations and signs come from [CP245](https://github.com/Mnehmos/The-Mnemosyne-Research-Institute/pull/266) and [CP233](https://github.com/Mnehmos/The-Mnemosyne-Research-Institute/pull/254), both for the classical commuting massless spherical magnetic doublet. Use the same \(G=.1\), \(g_0=-3\pi G/2\), initially proper radial coordinate and smooth compact bump \(b(R)\) on \(1<R<2\). Use \(y(R)=.75b(R)^2\), \(a^2=R\sin\theta\,y/(8|g_0|\cos^2\theta)\), and the two chiral amplitudes \(c_\pm=a(1,e^{\pm i\theta})\). Here \(\pm\) on \(c\) denotes chirality, while \(\alpha\mapsto-\alpha\) labels separate full doublet initial data.
+
+## Exact phase pairs and initial constraints
+Rotate *both* chiral blocks by \(U_\alpha=e^{-i\alpha X/2}\) with \(X\) the Pauli matrix. It commutes with the current bilinear, leaves \(n_\pm, x_\pm\) and the axial scalar \(K=\delta^2-M^2\) fixed, and maps \((Q,Z_d)=(Q_0,0)\) into \((Q_0\cos\alpha,Q_0\sin\alpha)\). The original radial derivative is real-profile proportional. Thus \(\mathcal P_Y=\sum_s\Im(c_s^\dagger Y c_{s,x})=0\), \(\mathcal P_Z=0\), and \(f=T_{\hat t\hat r}=0\) initially. The constraints give \(m_x=4\pi R^2\rho\,R_x,\ R_x=\sqrt{1-2Gm/R}\) with \(R_t=S_t=S=0\) initially. Specifically,
+\[
+ \rho(\alpha)=\frac{\tan^2\theta\,y}{|g_0|R^2}
+      [\cos\alpha-\mathbf1_{\{g=g_0\}}y].
+\]
+This is even in \(\alpha\); \(p_r,p_\perp,f,R,m\) are likewise identical across each pair. Matter stays nonnegative **initially** for \(\cos\alpha\ge.75\) in the contact-on family. No claim about nonnegative ordinary density later, other signs of \(g\), or quantum-state preparation. The \(\alpha=0\) family exactly uses the archived initialization. Different \(|\alpha|\) and different couplings have different constrained mass profiles and must not be used as fixed-geometry comparisons.
+
+## Exact reversal symmetry, not an alternate future solution
+Let \(\mathcal T(R,S,R_t,S_t,c_+,c_-)=(R,S,-R_t,-S_t,c_-^*,c_+^*)\). Each solution \(\Phi(t,x)\) gives \(\mathcal T\Phi(-t,x)\). The radial Dirac operator's chirality sign flips when the blocks are exchanged; \(Y^*=-Y\) and conjugation compensates for the time derivative, with \(M\) invariant and \(\delta\) flipping sign so the contact Hamiltonian respects the same transformation. The diagonal stresses and \(W\) are even under this involution; \(f\) is odd. Both Einstein metric sources have the requisite parity. On data, \(\mathcal T U_\alpha c=U_{-\alpha}c\) for the parent conjugate profile, so the two preparations are each other's **time-reversed data**, not independently chosen arrows of time from generic infalling matter. Numerical forward vs backward replay verifies this for the exact archived RHS; nothing forces equal results when both members are evolved forward.
+
+## Early matched optical prediction and angular ledger
+At \(t=0\) the coupled matter equation gives \(Q_{t,+}=-\omega Z_{d,+}=-Q_{t,-}\), with \(\omega=8gM/R^2\). Angular capacity \(A^2=Q^2+Z_d^2\) has initial rate is \(-4\lambda M Z_d\), \(\lambda=e^S/R\); it flips sign even when \(g=0\). The same initial rate holds for \(K_t\). A larger initial \(Q_t\) is not evidence of a larger angular-capacity growth rate.
+
+Differentiate the exact own-ray equation \(D_\epsilon U_\epsilon=-4\pi GR(\rho+p_r+2\epsilon f)\), with \(U_\epsilon=e^{-2S}(R_t+\epsilon R_x)\) and \(D_\epsilon=\partial_t+\epsilon\partial_x\). Initial equality of the whole stress and metric functions gives \(\Delta f_t=0\) by radial momentum conservation; \(\rho_t=0\) separately for the two members by energy conservation at \(R_t=S_t=f=0\). Because \(p_r=\rho-2e^{-S}Q/R^3\), both matched null directions have the same signed initial difference
+\[
+ D_\epsilon^2(U_\epsilon^{+\alpha}-U_\epsilon^{-\alpha})_{t=0}
+  =\frac{16\pi G}{R^2}\,Q_{t,+}.
+\]
+The slopes and their first derivatives agree initially. A positive value makes inward \(U_-\) less negative in \(+\alpha\) at order \(t^2\), without implying crossing zero. For \(g=0\) the coefficient vanishes. In the smooth formal continuum, time reversal makes \(\Delta R\) and \(\Delta S\) odd in time at fixed radius; their first and third derivatives vanish in the contact-off pair because \(W_t=p_{\perp,t}=0\) at the matched slice. Thus \(\Delta R,\Delta S=O(t^5)\), and \(\Delta U_\epsilon=O(t^4)\) there, including on a corresponding ray locally. This is a short-time expansion, not a global error bound.
+
+Along a ray we independently integrate the exact sources from CP245:
+\[
+ D_\epsilon Q=-2\mathcal P_Z-\omega Z_d+\epsilon Q_x,\qquad
+ D_\epsilon(A^2)=4(-Q\mathcal P_Z+Z_d\mathcal P_Y)-4\lambda M Z_d+\epsilon (A^2)_x.
+\]
+Contact can directly move the orientation \(Q\) but creates no \(A^2\) explicitly; the angular-spatial terms respond indirectly through the solution. The three way split is along fixed-coordinate radial characteristic labels, not a conserved total particle energy and not a decomposition into new independent physical species.
+
+## Stronger exact result: equal free futures, not only a vanishing Taylor term
+Write the chiral doublet as columns \(C=[c_+,Zc_-]\), with the Pauli \(Z\) acting on spinor entries, and \(Z_f=\operatorname{diag}(1,-1)\) acting on the column label. Since \(ZXZ=-X\) and \(ZYZ=-Y\), the transformed free Hamiltonian \(H=-iX\partial_x+\lambda Y\) acts identically on the two columns. The source stresses at \(g=0\) are traces of column-summed Gram products; \(C\mapsto CU_f\) for any constant unitary \(U_f\) thus leaves the full metric RHS unchanged and commutes with the matter RHS. This is a covariance of the *torsion-free coupled model* at every time, not only a linear background argument. The contact contribution in this representation is \(-4g(\delta I-MX)CZ_f/R^2\), with \(\delta=\operatorname{tr}(Z_f C^\dagger C)\) and \(M=\operatorname{tr}(Z_f C^\dagger X C)\); it distinguishes the column label and need not respect a unitary which mixes columns.
+
+For the phase-paired initial data \(C_\alpha(R)=a(R)B_\alpha\), where \(B_\alpha\) is constant in \(R\). Both matrices \(B_{\pm\alpha}B_{\pm\alpha}^\dagger\) have the same Pauli components: norm, \(J=0\), \(Q=Q_0\cos\alpha\), and \(z_++z_-=0\) after stripping the radial \(a^2\). Hence \(B_{-\alpha}=B_\alpha U_f\) with a constant unitary \(U_f\) (choose it by solving this linear equation for the nonsingular tested matrices). The paired, separately constrained geometries initially agree, and the unitary maps the entire contact-off solution and its stress into the opposite phase with *identical metric and null expansions for its whole existence interval* in the same solution class. The finite code replay supports this directly. The distinction between this equal-future symmetry and the time-reversal map, which applies also at nonzero contact, is essential. This observation was motivated by the near-roundoff differences in the registered no-contact forward controls and tested against generic non-conjugate configurations as an additional check.
