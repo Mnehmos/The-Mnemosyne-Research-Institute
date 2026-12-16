@@ -1,0 +1,4 @@
+Issue: https://github.com/Mnehmos/The-Mnemosyne-Research-Institute/issues/14
+Previous verified checkpoint #259: 58b2fd5c10a8fc344ef5bb4c87d9a4741d305897
+prior233.py exact git blob: 914d1e0b36f9f6abe3e77996979909a095191b31
+Verified common branch master: ac4adb93c0391b1dc8ad17a1e443bdb324aa7dfa
