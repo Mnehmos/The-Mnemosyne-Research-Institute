@@ -1,0 +1,292 @@
+{
+  "8": {
+    "ref": 6.928203230275509,
+    "low": 5.291502622129181,
+    "cont_mean": 8.746494182922769,
+    "pole_to_bound_amplitude": 5.302162050840388,
+    "space_norm": 0.9999999999999898,
+    "space_energy": 8.746494182922664,
+    "overlaps": [
+      4.5755066648790306e-14,
+      3.660960441744783e-14,
+      2.3998164698500127e-14
+    ],
+    "controls": [
+      {
+        "pole": 3.2,
+        "tail_error": 1.4254686407033645e-05,
+        "signed_energy": 8.671701883953016,
+        "ratio_exponent": 1.5999999999999996
+      },
+      {
+        "pole": 4,
+        "tail_error": 1.1973945515553197e-05,
+        "signed_energy": 8.746494182922769,
+        "ratio_exponent": 0
+      },
+      {
+        "pole": 4.8,
+        "tail_error": 1.032237271514358e-05,
+        "signed_energy": 8.803286223660914,
+        "ratio_exponent": -1.5999999999999996
+      },
+      {
+        "pole": null,
+        "scaled_upper_tail": [
+          1.0887325882475497e-21,
+          1.397821166294294e-22
+        ],
+        "signed_energy": 9.072906145588266
+      }
+    ],
+    "contour_discrepancies": [
+      7.432543584841206e-11,
+      1.0816764419134113e-10,
+      1.5976022025026848e-10,
+      2.4109465445437326e-10
+    ],
+    "quad_discrepancies": [
+      1.2434510707415075e-13,
+      1.3944457969043214e-13,
+      1.5987214306498278e-13,
+      1.1599610978931935e-12
+    ],
+    "matched": [
+      {
+        "d": 0.001,
+        "time": 0.0,
+        "continuum_probability": 1e-06,
+        "lower_probability": 1.1109490297719116e-06,
+        "reference_probability": 0.9999978890509702,
+        "tail_condition": 0.0,
+        "density_at_center_diff": 7.852549885843191e-06,
+        "peak_finite_x_defect": 5.658822329020522e-05,
+        "far_relative_mismatch": [
+          1.7311498491152886e-14,
+          2.1961449322179093e-16,
+          3.00469859372674e-18
+        ]
+      },
+      {
+        "d": 0.001,
+        "time": 0.45,
+        "continuum_probability": 1e-06,
+        "lower_probability": 1.1109490297719116e-06,
+        "reference_probability": 0.9999978890509702,
+        "tail_condition": 0.0,
+        "density_at_center_diff": 0.009803663932607247,
+        "peak_finite_x_defect": 0.01619130149094307,
+        "far_relative_mismatch": [
+          -1.3393382686587219e-08,
+          -1.810251819131417e-09,
+          -2.4496272730557156e-10
+        ]
+      },
+      {
+        "d": 0.005,
+        "time": 0.0,
+        "continuum_probability": 2.5e-05,
+        "lower_probability": 2.7773725744297798e-05,
+        "reference_probability": 0.9999472262742558,
+        "tail_condition": 0.0,
+        "density_at_center_diff": 0.0001962608841010315,
+        "peak_finite_x_defect": 0.0014145900726848428,
+        "far_relative_mismatch": [
+          4.3278746211524143e-13,
+          5.490362330303623e-15,
+          7.511746485617169e-17
+        ]
+      },
+      {
+        "d": 0.005,
+        "time": 0.45,
+        "continuum_probability": 2.5e-05,
+        "lower_probability": 2.7773725744297798e-05,
+        "reference_probability": 0.9999472262742558,
+        "tail_condition": 0.0,
+        "density_at_center_diff": 0.04937211044542545,
+        "peak_finite_x_defect": 0.0811548890955251,
+        "far_relative_mismatch": [
+          -6.696752576557092e-08,
+          -9.051265794917762e-09,
+          -1.224813719805802e-09
+        ]
+      },
+      {
+        "d": 0.015,
+        "time": 0.0,
+        "continuum_probability": 0.000225,
+        "lower_probability": 0.0002499635316986801,
+        "reference_probability": 0.9995250364683012,
+        "tail_condition": 0.0,
+        "density_at_center_diff": 0.0017623814222839547,
+        "peak_finite_x_defect": 0.012722643491674752,
+        "far_relative_mismatch": [
+          3.8950871467335826e-12,
+          4.941326095101609e-14,
+          6.760571836362363e-16
+        ]
+      },
+      {
+        "d": 0.015,
+        "time": 0.45,
+        "continuum_probability": 0.000225,
+        "lower_probability": 0.0002499635316986801,
+        "reference_probability": 0.9995250364683012,
+        "tail_condition": 0.0,
+        "density_at_center_diff": 0.1506444611620733,
+        "peak_finite_x_defect": 0.24468728902395306,
+        "far_relative_mismatch": [
+          -2.0090700999469394e-07,
+          -2.7153845702630744e-08,
+          -3.6744417584873542e-09
+        ]
+      }
+    ]
+  },
+  "10": {
+    "ref": 8.0,
+    "low": 6.0,
+    "cont_mean": 10.792021393638228,
+    "pole_to_bound_amplitude": 108.50717673632904,
+    "space_norm": 0.999999999999992,
+    "space_energy": 10.792021393638127,
+    "overlaps": [
+      4.7684079692948214e-14,
+      4.2923997993187966e-14,
+      3.0267455356712025e-14
+    ],
+    "controls": [
+      {
+        "pole": 5.2,
+        "tail_error": 1.475282461527172e-05,
+        "signed_energy": 10.756663212752304,
+        "ratio_exponent": 1.5999999999999996
+      },
+      {
+        "pole": 6,
+        "tail_error": 1.306679566470681e-05,
+        "signed_energy": 10.792021393638228,
+        "ratio_exponent": 0
+      },
+      {
+        "pole": 6.8,
+        "tail_error": 1.1726617476726098e-05,
+        "signed_energy": 10.82033216844136,
+        "ratio_exponent": -1.5999999999999996
+      },
+      {
+        "pole": null,
+        "scaled_upper_tail": [
+          5.625582426979534e-19,
+          1.0898771193166617e-19
+        ],
+        "signed_energy": 10.985119098541535
+      }
+    ],
+    "contour_discrepancies": [
+      2.4792955885160823e-08,
+      3.435605821979433e-08,
+      4.884145712818895e-08,
+      2.75459013315202e-08
+    ],
+    "quad_discrepancies": [
+      6.146195288524106e-13,
+      7.30082663797818e-13,
+      8.357759799063032e-13,
+      4.575007043348936e-12
+    ],
+    "matched": [
+      {
+        "d": 0.001,
+        "time": 0.0,
+        "continuum_probability": 1e-06,
+        "lower_probability": 1.3960106968191146e-06,
+        "reference_probability": 0.9999976039893032,
+        "tail_condition": 0.0,
+        "density_at_center_diff": 0.0016012960221966493,
+        "peak_finite_x_defect": 0.0025678563970739643,
+        "far_relative_mismatch": [
+          5.709966744566214e-11,
+          6.828370743934139e-13,
+          9.005934104562987e-15
+        ]
+      },
+      {
+        "d": 0.001,
+        "time": 0.45,
+        "continuum_probability": 1e-06,
+        "lower_probability": 1.3960106968191146e-06,
+        "reference_probability": 0.9999976039893032,
+        "tail_condition": 0.0,
+        "density_at_center_diff": -0.0014022267107874006,
+        "peak_finite_x_defect": 0.012386723803782002,
+        "far_relative_mismatch": [
+          -1.4585340994139984e-08,
+          -1.6047484289657644e-09,
+          -2.129991752010693e-10
+        ]
+      },
+      {
+        "d": 0.005,
+        "time": 0.0,
+        "continuum_probability": 2.5e-05,
+        "lower_probability": 3.490026742047785e-05,
+        "reference_probability": 0.9999400997325794,
+        "tail_condition": 0.0,
+        "density_at_center_diff": 0.039093891803196,
+        "peak_finite_x_defect": 0.0628954731020479,
+        "far_relative_mismatch": [
+          1.4274916782443148e-09,
+          1.707092684705904e-11,
+          2.2514835259135136e-13
+        ]
+      },
+      {
+        "d": 0.005,
+        "time": 0.45,
+        "continuum_probability": 2.5e-05,
+        "lower_probability": 3.490026742047785e-05,
+        "reference_probability": 0.9999400997325794,
+        "tail_condition": 0.0,
+        "density_at_center_diff": 0.003777626629106967,
+        "peak_finite_x_defect": 0.07097686458764385,
+        "far_relative_mismatch": [
+          -7.702784831996274e-08,
+          -8.06498617017888e-09,
+          -1.0654888865260979e-09
+        ]
+      },
+      {
+        "d": 0.015,
+        "time": 0.0,
+        "continuum_probability": 0.000225,
+        "lower_probability": 0.0003141024067843007,
+        "reference_probability": 0.9994608975932157,
+        "tail_condition": 0.0,
+        "density_at_center_diff": 0.26241093252633796,
+        "peak_finite_x_defect": 0.45282015360838557,
+        "far_relative_mismatch": [
+          1.28474243516437e-08,
+          1.5363834040612978e-10,
+          2.026335171147629e-12
+        ]
+      },
+      {
+        "d": 0.015,
+        "time": 0.45,
+        "continuum_probability": 0.000225,
+        "lower_probability": 0.0003141024067843007,
+        "reference_probability": 0.9994608975932157,
+        "tail_condition": 0.0,
+        "density_at_center_diff": -0.012225382597415901,
+        "peak_finite_x_defect": 0.08762263710559104,
+        "far_relative_mismatch": [
+          -2.4980138298559606e-07,
+          -2.4365168988348388e-08,
+          -3.198369246107861e-09
+        ]
+      }
+    ]
+  }
+}
