@@ -1,0 +1,123 @@
+{
+  "equal_time": {
+    "0.00125": [
+      {
+        "baseline_at_cut": -0.019808604773802835,
+        "candidate_at_cut": -0.019808604773802835,
+        "common_cut": 0.026897038468222334,
+        "delta_at_cut": 0.0,
+        "eta": 0.0,
+        "max_positive_difference": 0.0
+      },
+      {
+        "baseline_at_cut": -0.018932059922790977,
+        "candidate_at_cut": -0.018930090333929568,
+        "common_cut": 0.025849304475726417,
+        "delta_at_cut": 1.969588861408522e-06,
+        "eta": -3.141592653589793,
+        "max_positive_difference": 1.969588861408522e-06
+      }
+    ],
+    "0.0025": [
+      {
+        "baseline_at_cut": -0.019808604728083018,
+        "candidate_at_cut": -0.019808604728083018,
+        "common_cut": 0.026897038401112974,
+        "delta_at_cut": 0.0,
+        "eta": 0.0,
+        "max_positive_difference": 0.0
+      },
+      {
+        "baseline_at_cut": -0.01893203801455866,
+        "candidate_at_cut": -0.01893006439977617,
+        "common_cut": 0.02584927817148227,
+        "delta_at_cut": 1.97361478249114e-06,
+        "eta": -3.141592653589793,
+        "max_positive_difference": 1.97361478249114e-06
+      }
+    ],
+    "0.005": [
+      {
+        "baseline_at_cut": -0.019808605929436215,
+        "candidate_at_cut": -0.019808605929436215,
+        "common_cut": 0.026897038395574197,
+        "delta_at_cut": 0.0,
+        "eta": 0.0,
+        "max_positive_difference": 0.0
+      },
+      {
+        "baseline_at_cut": -0.019808605929436215,
+        "candidate_at_cut": -0.019642978003297316,
+        "common_cut": 0.026897038395574197,
+        "delta_at_cut": 0.00016562792613889973,
+        "eta": -0.25,
+        "max_positive_difference": 0.00016562792613889973
+      },
+      {
+        "baseline_at_cut": -0.019590930701704368,
+        "candidate_at_cut": -0.019763983170162334,
+        "common_cut": 0.026637812962663456,
+        "delta_at_cut": -0.0001730524684579668,
+        "eta": 0.25,
+        "max_positive_difference": 0.0
+      },
+      {
+        "baseline_at_cut": -0.019808605929436215,
+        "candidate_at_cut": -0.019368170921482207,
+        "common_cut": 0.026897038395574197,
+        "delta_at_cut": 0.0004404350079540084,
+        "eta": -0.75,
+        "max_positive_difference": 0.0004404350079540084
+      },
+      {
+        "baseline_at_cut": -0.019132235929980326,
+        "candidate_at_cut": -0.01963650078189154,
+        "common_cut": 0.0260894866337766,
+        "delta_at_cut": -0.0005042648519112125,
+        "eta": 0.75,
+        "max_positive_difference": 0.0
+      },
+      {
+        "baseline_at_cut": -0.019808605929436215,
+        "candidate_at_cut": -0.019178025095396085,
+        "common_cut": 0.026897038395574197,
+        "delta_at_cut": 0.0006305808340401307,
+        "eta": -1.5,
+        "max_positive_difference": 0.0006305808340401307
+      },
+      {
+        "baseline_at_cut": -0.018578808996926027,
+        "candidate_at_cut": -0.01943585337545605,
+        "common_cut": 0.025424119159188865,
+        "delta_at_cut": -0.0008570443785300245,
+        "eta": 1.5,
+        "max_positive_difference": 0.0
+      },
+      {
+        "baseline_at_cut": -0.01893192009950844,
+        "candidate_at_cut": -0.018929923550506916,
+        "common_cut": 0.02584913641813847,
+        "delta_at_cut": 1.996549001525433e-06,
+        "eta": -3.141592653589793,
+        "max_positive_difference": 1.996549001525433e-06
+      },
+      {
+        "baseline_at_cut": -0.018773955694288438,
+        "candidate_at_cut": -0.0193938952287145,
+        "common_cut": 0.025659216137419897,
+        "delta_at_cut": -0.0006199395344260623,
+        "eta": 3.141592653589793,
+        "max_positive_difference": 0.0
+      }
+    ]
+  },
+  "launch": {
+    "at_x": 0.24,
+    "center_lower": 0.3242006344985371,
+    "center_max_reduction": 0.005710927163090356,
+    "center_q": 0.32991156166162744,
+    "grid_minimum_lower": 0.036990973390780765,
+    "minimum_unmodified": 0.04942285458124866,
+    "points": 9601
+  }
+}
