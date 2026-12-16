@@ -1,0 +1,122 @@
+[
+  {
+    "seed": [
+      0.0,
+      36.0,
+      0.12
+    ],
+    "reconstructed": true,
+    "extremum": {
+      "s": 2.4903789750404273,
+      "r": 2.2724878469900465,
+      "F": 0.06264809402437221,
+      "ordinary_rho": 0.07222036324083395,
+      "tau": 0.09770624318723597,
+      "angular_fraction": 0.32355475102351766,
+      "direct_initial_dD": -0.2790189810062576,
+      "geometry_dD": -0.27901898100625616
+    },
+    "old_s0": 2.2955349025496243,
+    "best_offset": 0.0,
+    "best_min_derivative": -0.27901898100625755,
+    "ref_at_best": 0.06264809402437221,
+    "rho_at_best": 0.07222036324083395,
+    "phase_peak": {
+      "offset": -0.23999999999999977,
+      "ratio": 1.45387254255836,
+      "cross_derivative": 0.10877082419997605,
+      "own_derivative": -5.46998376241831,
+      "radius_second_derivative": -2.7893772933091427,
+      "F": 0.47833738569028383,
+      "rho": 1.0635377186951944
+    },
+    "intervals": [],
+    "global_audit": {
+      "implied_total_energy": 19.500000005844676,
+      "enriched_neg_fraction": 3.499363768565588e-13,
+      "ADM_mass": 11.253325733246548,
+      "min_initial_density": -0.03970179731948671,
+      "max_initial_density": 1.1524510541061495
+    }
+  },
+  {
+    "seed": [
+      0.0,
+      36.0,
+      0.24
+    ],
+    "reconstructed": true,
+    "extremum": {
+      "s": 2.5926162648927207,
+      "r": 2.288872687598432,
+      "F": 0.06593728326849571,
+      "ordinary_rho": 0.07094028093909374,
+      "tau": 0.10142977085099959,
+      "angular_fraction": 0.2851045308230271,
+      "direct_initial_dD": -0.29174064933210714,
+      "geometry_dD": -0.2917406493321049
+    },
+    "old_s0": 2.2955349025496243,
+    "best_offset": 0.0,
+    "best_min_derivative": -0.291740649332107,
+    "ref_at_best": 0.06593728326849571,
+    "rho_at_best": 0.07094028093909371,
+    "phase_peak": {
+      "offset": -0.2400000000000002,
+      "ratio": 0.920993480857802,
+      "cross_derivative": -0.027725694877235196,
+      "own_derivative": -2.7329530274292937,
+      "radius_second_derivative": -1.3526136662760293,
+      "F": 0.22512205272708774,
+      "rho": 0.5507087102566687
+    },
+    "intervals": [],
+    "global_audit": {
+      "implied_total_energy": 19.50000000141697,
+      "enriched_neg_fraction": 3.7652806384999865e-13,
+      "ADM_mass": 11.261345624595753,
+      "min_initial_density": -0.19452774394780398,
+      "max_initial_density": 0.6022166633485861
+    }
+  },
+  {
+    "seed": [
+      0.6,
+      36.0,
+      0.24
+    ],
+    "reconstructed": true,
+    "extremum": {
+      "s": 2.5937810736902547,
+      "r": 2.2992081689677852,
+      "F": 0.07552523303718581,
+      "ordinary_rho": 0.06958227348632014,
+      "tau": 0.10898394456796841,
+      "angular_fraction": 0.21686990732348954,
+      "direct_initial_dD": -0.3148840630005734,
+      "geometry_dD": -0.3148840630005729
+    },
+    "old_s0": 2.2955349025496243,
+    "best_offset": 0.0,
+    "best_min_derivative": -0.31488406300057303,
+    "ref_at_best": 0.07552523303718581,
+    "rho_at_best": 0.06958227348632004,
+    "phase_peak": {
+      "offset": -0.2400000000000002,
+      "ratio": 0.85995751236268,
+      "cross_derivative": -0.04833197605535916,
+      "own_derivative": -2.696078113861967,
+      "radius_second_derivative": -1.3238730689033038,
+      "F": 0.23560857682813136,
+      "rho": 0.5376589674146087
+    },
+    "intervals": [],
+    "global_audit": {
+      "implied_total_energy": 19.5000000000411,
+      "enriched_neg_fraction": 3.9536278481725404e-13,
+      "ADM_mass": 11.530900238132428,
+      "min_initial_density": -0.18585485141387545,
+      "max_initial_density": 0.5911324130294492
+    }
+  }
+]
