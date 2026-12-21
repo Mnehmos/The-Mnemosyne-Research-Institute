@@ -1,0 +1,14 @@
+# MPL: gravitational identification and equivalence
+
+`review_2026-12-21/` holds an internal, AI-assisted review of MPL25 and the corrected MPL Papers I to III. **It is not
+peer review.** The manuscripts and source ledgers under review are not in this repository.
+
+| file | content |
+|---|---|
+| `MPL25_vs_NAVARRO_COMPARISON.md` | MPL25 against arXiv:2612.23408; two follow-on theorems, status PROOF-DRAFT |
+| `MPL_PAPERS_I-III_REVIEW.md` | findings and edits for Papers I to III |
+| `MPL_LEDGER_ADDENDUM_26.csv` | proposed ledger rows |
+| `code/`, `results/` | exact finite-field and numerical checks |
+
+Run from `review_2026-12-21/`: `python3 code/c01_jets.py 11 mpl` (about 5 minutes), `python3 code/c01_jets.py 5 low`,
+`python3 code/c01_jets.py 5 poly`, `python3 code/c02_checks.py`. Needs numpy and sympy.
