@@ -12,3 +12,6 @@ peer review.** The manuscripts and source ledgers under review are not in this r
 
 Run from `review_2026-12-21/`: `python3 code/c01_jets.py 11 mpl` (about 5 minutes), `python3 code/c01_jets.py 5 low`,
 `python3 code/c01_jets.py 5 poly`, `python3 code/c02_checks.py`. Needs numpy and sympy.
+
+`rigidity_2026-12-21/` continues that work: `RIGIDITY_NOTE.md` (three results, status PROOF-DRAFT), its ledger rows, and
+`code/r01_checks.py` (a few seconds; run from that directory).
