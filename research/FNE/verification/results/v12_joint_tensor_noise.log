@@ -1,0 +1,36 @@
+mz -6 done 40 s
+mz -5 done 80 s
+mz -4 done 132 s
+mz -3 done 184 s
+mz -2 done 238 s
+mz -1 done 268 s
+mz 0 done 300 s
+mz 1 done 332 s
+mz 2 done 367 s
+mz 3 done 412 s
+mz 4 done 456 s
+mz 5 done 495 s
+mz 6 done 549 s
+{
+ "mean_Tvv": 2.6645352591003757e-15,
+ "mean_Tuu": 1.3322676295501878e-15,
+ "mean_T00": -9.769962616701378e-15,
+ "sd_Tvv": 0.0007211433210312249,
+ "sd_Tuu": 0.0007211433207812596,
+ "sd_T00": 0.0010217331909812574,
+ "corr_vv_00": 0.4722746790306445,
+ "corr_vv_uu": 0.04937865497618456,
+ "SNR_vv": -3.694876152066592e-12
+}
+{'mean_Tvv': -0.000162, 'mean_Tuu': 0.000232, 'mean_T00': 0.000611, 'H': 1.163842, 'sd_Tvv': 1.3e-05, 'sd_Tuu': 0.002008, 'sd_T00': 0.002947, 'corr_vv_00': np.float64(-0.243526), 'corr_vv_uu': np.float64(-0.203324), 'SNR_vv': 12.563641, 'c': 0.0, 'delta': 1e-05, 'sd00_over_vac': 2.884154, 'sd00_over_absmean_vv': 18.14108}
+{'mean_Tvv': -0.000136, 'mean_Tuu': -1.2e-05, 'mean_T00': 0.000129, 'H': 0.175929, 'sd_Tvv': 5e-05, 'sd_Tuu': 0.000772, 'sd_T00': 0.001592, 'corr_vv_00': np.float64(-0.30908), 'corr_vv_uu': np.float64(-0.119985), 'SNR_vv': 2.699299, 'c': 0.0, 'delta': 0.0001, 'sd00_over_vac': 1.558504, 'sd00_over_absmean_vv': 11.725857}
+{'mean_Tvv': -0.00016, 'mean_Tuu': -1e-05, 'mean_T00': 0.000264, 'H': 0.973947, 'sd_Tvv': 2.2e-05, 'sd_Tuu': 0.00072, 'sd_T00': 0.00168, 'corr_vv_00': np.float64(-0.85712), 'corr_vv_uu': np.float64(-0.646188), 'SNR_vv': 7.109035, 'c': 0.01, 'delta': 1e-05, 'sd00_over_vac': 1.643831, 'sd00_over_absmean_vv': 10.529664}
+{'mean_Tvv': -0.000135, 'mean_Tuu': -3.7e-05, 'mean_T00': 8.4e-05, 'H': 0.168965, 'sd_Tvv': 5.5e-05, 'sd_Tuu': 0.000557, 'sd_T00': 0.001359, 'corr_vv_00': np.float64(-0.510819), 'corr_vv_uu': np.float64(-0.19964), 'SNR_vv': 2.466418, 'c': 0.01, 'delta': 0.0001, 'sd00_over_vac': 1.329985, 'sd00_over_absmean_vv': 10.072931}
+{'mean_Tvv': -0.000156, 'mean_Tuu': -6.1e-05, 'mean_T00': 0.000135, 'H': 0.830698, 'sd_Tvv': 4.2e-05, 'sd_Tuu': 0.000407, 'sd_T00': 0.001282, 'corr_vv_00': np.float64(-0.966429), 'corr_vv_uu': np.float64(-0.532563), 'SNR_vv': 3.718559, 'c': 0.03, 'delta': 1e-05, 'sd00_over_vac': 1.254845, 'sd00_over_absmean_vv': 8.232267}
+{'mean_Tvv': -0.000133, 'mean_Tuu': -5.6e-05, 'mean_T00': 3.9e-05, 'H': 0.160344, 'sd_Tvv': 6.6e-05, 'sd_Tuu': 0.000415, 'sd_T00': 0.001151, 'corr_vv_00': np.float64(-0.71672), 'corr_vv_uu': np.float64(-0.196578), 'SNR_vv': 2.018757, 'c': 0.03, 'delta': 0.0001, 'sd00_over_vac': 1.126506, 'sd00_over_absmean_vv': 8.641995}
+{'mean_Tvv': -0.000146, 'mean_Tuu': -8.5e-05, 'mean_T00': 6e-06, 'H': 0.643164, 'sd_Tvv': 9.1e-05, 'sd_Tuu': 0.000284, 'sd_T00': 0.000889, 'corr_vv_00': np.float64(-0.994384), 'corr_vv_uu': np.float64(0.015967), 'SNR_vv': 1.611559, 'c': 0.1, 'delta': 1e-05, 'sd00_over_vac': 0.870399, 'sd00_over_absmean_vv': 6.071366}
+{'mean_Tvv': -0.000128, 'mean_Tuu': -7.1e-05, 'mean_T00': -2.9e-05, 'H': 0.145624, 'sd_Tvv': 0.000105, 'sd_Tuu': 0.000332, 'sd_T00': 0.000857, 'corr_vv_00': np.float64(-0.906734), 'corr_vv_uu': np.float64(0.048585), 'SNR_vv': 1.21565, 'c': 0.1, 'delta': 0.0001, 'sd00_over_vac': 0.838946, 'sd00_over_absmean_vv': 6.710368}
+{'mean_Tvv': -0.000129, 'mean_Tuu': -8.2e-05, 'mean_T00': -8.4e-05, 'H': 0.502519, 'sd_Tvv': 0.000172, 'sd_Tuu': 0.000337, 'sd_T00': 0.00057, 'corr_vv_00': np.float64(-0.998717), 'corr_vv_uu': np.float64(0.322399), 'SNR_vv': 0.75105, 'c': 0.3, 'delta': 1e-05, 'sd00_over_vac': 0.557744, 'sd00_over_absmean_vv': 4.40946}
+{'mean_Tvv': -0.000116, 'mean_Tuu': -7.3e-05, 'mean_T00': -9e-05, 'H': 0.135387, 'sd_Tvv': 0.00018, 'sd_Tuu': 0.000357, 'sd_T00': 0.000566, 'corr_vv_00': np.float64(-0.970522), 'corr_vv_uu': np.float64(0.280587), 'SNR_vv': 0.641186, 'c': 0.3, 'delta': 0.0001, 'sd00_over_vac': 0.554368, 'sd00_over_absmean_vv': 4.894255}
+{'mean_Tvv': -0.0001, 'mean_Tuu': -6.9e-05, 'mean_T00': -0.000138, 'H': 0.465317, 'sd_Tvv': 0.000287, 'sd_Tuu': 0.000401, 'sd_T00': 0.000287, 'corr_vv_00': np.float64(-0.99954), 'corr_vv_uu': np.float64(0.365714), 'SNR_vv': 0.349795, 'c': 1.0, 'delta': 1e-05, 'sd00_over_vac': 0.280657, 'sd00_over_absmean_vv': 2.854046}
+{'mean_Tvv': -9.3e-05, 'mean_Tuu': -6.5e-05, 'mean_T00': -0.000134, 'H': 0.15212, 'sd_Tvv': 0.000292, 'sd_Tuu': 0.000406, 'sd_T00': 0.000288, 'corr_vv_00': np.float64(-0.986767), 'corr_vv_uu': np.float64(0.346873), 'SNR_vv': 0.320439, 'c': 1.0, 'delta': 0.0001, 'sd00_over_vac': 0.282022, 'sd00_over_absmean_vv': 3.083357}

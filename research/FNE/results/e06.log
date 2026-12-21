@@ -1,0 +1,5 @@
+t3inf 7.408470281273221e-05
+7.408563774479893e-05
+tau integral 8.582959700427313e-05
+{'L': 1.0, 'bmax': 10.0, 'direct_negtrace_one_spin': np.float64(0.00010409602817307864), 'frozen_prediction': np.float64(7.924954910124445e-05)}
+{'L': 0.7, 'bmax': 18.0, 'direct_negtrace_one_spin': np.float64(0.00018500087396622233), 'frozen_prediction': np.float64(0.00016303178216861048)}

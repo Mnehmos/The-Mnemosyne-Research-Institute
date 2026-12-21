@@ -1,0 +1,22 @@
+{
+ "spinor_max_residual": 8.337768966979474e-15,
+ "f_mass_times_2sqrtpi": 1.0,
+ "f_variance": 1.0,
+ "bound_unitSD": -0.00033595348367916134,
+ "bound_unitSD_times_96pi3": -1.0,
+ "A": "-0.0036137767706906",
+ "B": "2.406628274631",
+ "B_closed_form": "2.406628274631",
+ "two_spin_expectation": "-0.00044059604626",
+ "ratio_to_bound": "1.3114793198",
+ "A_enclosure_n": 200,
+ "A_enclosure": [
+  "-0.00362877519232",
+  "-0.00359878718051"
+ ],
+ "ratio_enclosure_rigorous": [
+  "1.3060394",
+  "1.3169224"
+ ],
+ "certified_violation": true
+}

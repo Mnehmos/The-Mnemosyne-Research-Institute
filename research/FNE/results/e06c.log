@@ -1,0 +1,4 @@
+{'na': 20, 'nb': 40, 'amax': 6.0, 'bmax': 10.0, 'negtrace_one_spin': np.float64(0.00010371228878284304)}
+{'na': 28, 'nb': 50, 'amax': 6.0, 'bmax': 10.0, 'negtrace_one_spin': np.float64(0.00010409602817307864)}
+{'na': 28, 'nb': 70, 'amax': 6.0, 'bmax': 14.0, 'negtrace_one_spin': np.float64(0.00010424155517618395)}
+{'na': 36, 'nb': 50, 'amax': 8.0, 'bmax': 10.0, 'negtrace_one_spin': np.float64(0.00010415685310848499)}
