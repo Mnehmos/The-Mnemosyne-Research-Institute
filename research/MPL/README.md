@@ -16,4 +16,6 @@ Run from `review_2026-12-21/`: `python3 code/c01_jets.py 11 mpl` (about 5 minute
 `rigidity_2026-12-21/` continues that work: `RIGIDITY_NOTE.md` (three results, status PROOF-DRAFT), its ledger rows, and
 `code/r01_checks.py` (a few seconds; run from that directory).
 
-`manuscript/` holds version 2 of MPL25 (`MPL25_v2.pdf`, `.tex`) and `CHANGES_v2.md`. It is a review draft, not a submission.
+`manuscript/` holds MPL25 version 3 (`MPL25_v3.pdf`, `.tex`, `CHANGES_v3.md`) and the earlier version 2. It is a review draft, not a submission.
+
+`witness_2026-12-22/` checks the rational witness (`w01_witness.py`, about 10 seconds) and reviews two companion notes.
