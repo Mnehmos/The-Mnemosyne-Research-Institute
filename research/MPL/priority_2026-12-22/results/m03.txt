@@ -1,0 +1,4 @@
+W, trC^3, tr*CC at C0: -208/3 214 -368
+nonzero 2x2 minors: 45 of 45
+example minor: -237771706399911/632659509248
+symbol on a=g: (Fraction(0, 1), Fraction(0, 1))

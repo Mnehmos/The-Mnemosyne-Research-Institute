@@ -1,0 +1,244 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}\usepackage{amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{definition}[theorem]{Definition}\newtheorem{remark}[theorem]{Remark}
+\DeclareMathOperator{\tr}{tr}\DeclareMathOperator{\WF}{WF}
+\newcommand{\dV}{\,dV_g}\newcommand{\D}{\mathcal D}\newcommand{\R}{\mathbb R}
+\title{\Large Hidden origins of a conserved nonvariational gravitational law:\\ microlocal obstructions}
+\author{Levario Ramirez\thanks{Principal investigator. AI-assisted derivation and drafting; see the disclosure.}}
+\date{Review draft, 22 December 2026\\[2pt]\small Not peer reviewed. Companion to MPL25 version 3.}
+\begin{document}\maketitle
+\begin{abstract}
+MPL25 exhibits a natural, identically conserved, trace-free tensor $H=\D_g(t)$ such that the law $Q+\lambda H=T$, with $Q=(G+\Lambda g)/\kappa$,
+has exactly Einstein's solutions for trace-free sources but has no metric action. We ask whether such a law can be the visible part of a
+larger variational system. Write the reduced linearised law as $L=A-BG_RB^*$. Its failure of reciprocity is $-B(G_R-G_A)B^*$. We show that this
+operator can be a nonzero differential operator only if the hidden causal propagator is singular, along the diagonal, in every direction of
+an open cone of covectors. This microlocal criterion excludes, for exact laws, finitely many hidden fields of any of the usual types
+(scalar, Proca, gauge-invariantly coupled gauge fields, linearised gravity), bulk fields coupled to a brane of dimension at least two, and
+non-tachyonic continua. It also excludes approximate origins: the large-mass expansion of any heavy sector on any background, the
+low-frequency expansion in flat space, the high-frequency regime, and the amplitude expansion about any background. Separately, for matter
+whose trace contains no curvature, no local modification of the matter action produces the rival's correction off shell. The obstruction
+appears at differential order seven and is certified in exact arithmetic. Escapes that remain are couplings on a worldline, tachyonic
+spectra, on-shell multiplier equivalences and nonminimal coupling.
+\end{abstract}
+
+\section{Introduction}
+Let $D=4$, signature $(-+++)$, $t=\tr_gQ=(4\Lambda-R)/\kappa$. MPL25 version~3~\cite{MPL25} constructs, from conformally invariant scalars
+$u_1,\dots,u_4,v$ built from the Weyl tensor, the operator $\D_g$ defined by
+\begin{equation}\label{D}
+\int\D_g(w)^{ab}h_{ab}\dV=\int W^KJ\,w\,\Theta_g(h)\dV,\qquad \Theta_g(h)=P_v(h)J-\sum_{i=1}^4P_{u_i}(h)J_i ,
+\end{equation}
+where $W=\tr C^2$, $J\dV=du_1\wedge\dots\wedge du_4$, $J_i$ replaces $du_i$ by $dv$, and $P_F$ is the linearisation of a scalar $F$. The tensor
+$H=\D_g(t)$ is polynomial, of order at most seven, conserved and trace-free. The rival law $S_\lambda=Q+\lambda H$ satisfies
+$S_\lambda[g]=T\iff Q[g]=T-\lambda\D_g(\tr_gT)$, and it is nowhere locally variational where $t\neq0$~\cite[Thm.~5]{MPL25}. The mechanism is due to
+Navarro and Navarro~\cite{NN}, who answered Takens' problem~\cite{Takens} in the negative.
+
+A law without an action can be the visible part of a law with one. Bateman's doubling~\cite{Bateman} gives every equation an action by adding a
+partner field. Lamb's string~\cite{Lamb} gives a positive-energy origin to local friction. The useful question is therefore restricted: which
+physically reasonable hidden systems can produce $S_\lambda$? A companion note~\cite{Proj} considered hidden fields $y$ with second variation
+$\begin{pmatrix}A&B\\B^*&C\end{pmatrix}$, eliminated them through the retarded response $\delta y=-G_RB^*\delta x$, and found
+\begin{equation}\label{skew}
+L=A-BG_RB^*,\qquad L-L^*=-BEB^*,\qquad E=G_R-G_A .
+\end{equation}
+It proved that if $C$ has invertible principal symbol on an open cone and the reduced law is exactly local, then $L=L^*$. This paper
+reformulates that result microlocally and extends it in several directions.
+
+\paragraph{What is not new.} Identity~\eqref{skew} is standard in causal and in-in effective dynamics~\cite{Galley,CH}, and $G_R^*=G_A$ is
+standard~\cite{BGP}. The one-dimensional ancestor of the obstruction is Bauer's theorem~\cite{Bauer}. The suppression of $H$ to order
+$\epsilon^{2r}$ about backgrounds with $r$-dimensional symmetry orbits, including its vanishing with first variation on stationary or
+homogeneous backgrounds, is in~\cite[p.~5]{NN}. MPL25's $H$ is an instance of their tensor, so their argument applies.
+
+\section{The microlocal obstruction}
+Let $K_E$ be the Schwartz kernel of $E$.
+\begin{definition}
+Hypothesis (M) holds on an open set $U$ if for each $x\in U$ there is a nonempty open cone $\Gamma_x\subset T^*_xM\setminus0$ with
+$(x,\xi;x,-\xi)\notin\WF(K_E)$ for all $\xi\in\Gamma_x$.
+\end{definition}
+\begin{theorem}\label{thm:M}
+Assume \eqref{skew} with $B$ differential, and (M) on $U$. If $L-L^*$ is a differential operator on $U$, it vanishes there. If the reduced
+Euler density is local of finite order, it is then locally variational.
+\end{theorem}
+\begin{proof}
+$P=L-L^*$ has kernel $K_P=-(B\otimes\bar B)K_E$, and differential operators do not enlarge wavefront sets. If $P=\sum a_\alpha\partial^\alpha\neq0$ at $x_0$,
+pair $K_P$ with $\chi(x)\chi(y)e^{-i(x\cdot\xi+y\cdot\eta)}$ along $(\xi,\eta)=(\lambda\zeta+\mu,-\lambda\zeta)$, $\mu$ bounded. The result is
+$\int e^{-ix\cdot\mu}\chi^2(x)\,p(x,-\lambda\zeta)\,dx$ plus lower powers of $\lambda$. It is not rapidly decreasing for $\zeta$ off the zero set of the top
+nonvanishing homogeneous part of $p(x_0,\cdot)$, a proper algebraic set. So $(x_0,\zeta;x_0,-\zeta)\in\WF(K_E)$ for an open dense set of $\zeta$,
+contradicting (M). Local variationality follows from self-adjointness by the homotopy formula~\cite{Olver}.
+\end{proof}
+If $CE=0$ and $\sigma(C)$ is invertible on $\Gamma_x$, elliptic regularity gives (M)~\cite[Thm.~8.3.1]{Hor}. This recovers~\cite{Proj}.
+
+\begin{corollary}\label{cor:types}
+(M) holds, with $\Gamma_x$ the non-null covectors, in each of these cases: (a) $C$ normally hyperbolic or symmetric hyperbolic~\cite{DH,Rad};
+(b) $E=QE'R$ with $Q,R$ differential and $E'$ as in (a), for example Proca, where $G_\pm=(1+m^{-2}d\delta)\tilde G_\pm$~\cite{Bar15};
+(c) gauge fields $y\mapsto y+R\varepsilon$, $CR=0$, coupled gauge-invariantly ($BR=0$), whenever a gauge fixing $C'=C+F^*F$ with $C'$ and $FR$
+normally hyperbolic exists. Examples are Maxwell, Yang--Mills and $p$-forms in Lorenz gauge, and linearised gravity about vacuum in harmonic
+gauge.
+\end{corollary}
+\begin{proof}
+(a) and (b) are immediate from the definitions. For (c), the source $s=-B^*\delta x$ satisfies $R^*s=0$, so $G'_Rs$ solves $C\delta y=s$ because the gauge
+condition propagates. Retarded solutions differ by $R\varepsilon$, which $B$ annihilates. Hence $L=A-BG'_RB^*$, and (a) applies to $C'$.
+\end{proof}
+
+\section{Branes and continua}
+\begin{theorem}\label{thm:brane}
+Let $\Sigma$ be a timelike submanifold of dimension $d\ge2$ in a bulk $N$. Let $y$ live on $N$ with normally hyperbolic $C$, and let
+$B=\iota^*\circ D$ with $D$ differential. Then (M) holds on $\Sigma$ with $\Gamma_x$ the spacelike covectors of $\Sigma$.
+\end{theorem}
+\begin{proof}
+$\WF(K_E)$ consists of pairs of nonzero null covectors. Conormals of the timelike $\Sigma$ are spacelike, so $\WF(K_E)\cap N^*(\Sigma\times\Sigma)=\emptyset$,
+and the restriction exists with $\WF$ contained in the tangential projections~\cite[Thm.~8.2.4]{Hor}. For null $\xi=\xi_\parallel+\xi_\perp$,
+$g(\xi_\parallel,\xi_\parallel)=-|\xi_\perp|^2\le0$, and $\xi_\parallel\neq0$ because $\xi_\perp$ is spacelike. So only causal brane covectors occur. Since
+$d\ge2$, the spacelike cone is nonempty.
+\end{proof}
+\begin{proposition}\label{prop:KL}
+On Minkowski space of dimension $d\ge2$, let $E=\int\rho(s)E_s\,ds$ with $\rho\ge0$ tempered and supported in $s\ge0$, and let $B$ be
+translation invariant. Then (M) holds with the spacelike cone.
+\end{proposition}
+\begin{proof}
+$\hat E_s(p)\propto\mathrm{sign}(p^0)\delta(p^2+s)$ is supported in the closed causal cone, hence so is the symbol of $BEB^*$. A distribution whose
+Fourier transform vanishes on an open cone has no wavefront set there.
+\end{proof}
+For $d=1$ the spacelike cone is empty, which is why Lamb's string and radiation reaction on worldlines~\cite{Lamb} escape. For a massless scalar in
+$4+1$ dimensions seen on a flat brane, $\hat E_{\rm brane}(p)=\mathrm{sign}(p^0)\theta(-p^2)/\sqrt{-p^2}$, which vanishes on spacelike $p$.
+Boundary branes (Randall--Sundrum, DGP~\cite{RS,DGP}) lead to Dirichlet-to-Neumann operators. Retarded and advanced problems agree microlocally in
+the evanescent region, so the same conclusion is expected there. We do not prove it.
+
+\section{Modified matter couplings}
+Ask whether Einstein's law with matter action $S_\psi+\lambda X[g,\psi]$ reproduces the rival off shell, that is,
+\begin{equation}\label{star}
+E_g(X)[g,\psi]=-\D_g(t_\psi),\qquad t_\psi=\tr_gT_\psi,\qquad\text{for all }g,\psi .
+\end{equation}
+\begin{theorem}\label{thm:matter}
+If $t_\psi$ is algebraic in $g$, with no metric derivatives, then \eqref{star} fails on every open set of jets where $t_\psi\neq0$ and the metric jet is
+generic. This holds for any local $X$, natural or not.
+\end{theorem}
+\begin{proof}
+Fix $\psi$ and let $\alpha(k)=\int\Phi\,\Theta_g(k)\dV$ with $\Phi=W^KJt_\psi$. With $\omega=du_1\wedge\dots\wedge du_4$ one has
+$\Theta_g(k)\dV=\delta_k(v\omega)-d\sigma(k)$, where $\sigma(k)=\sum_ivP_{u_i}(k)\hat\omega_i$. Hence
+\[d\alpha(h,k)=\int\big[\delta_h\Phi\,\Theta(k)-\delta_k\Phi\,\Theta(h)\big]\dV+\int d\Phi\wedge\big[\delta_h\sigma(k)-\delta_k\sigma(h)\big].\]
+Insert $h=e^{i\lambda\varphi}a$, $k=e^{-i\lambda\varphi}b$, $\xi=d\varphi$. $\Theta$ has order three. The top order of $\delta_h\Phi$ is four and comes only from
+$du_4$ in $J$. The second integral has order at most six. The $\lambda^7$ coefficient is
+\begin{equation}\label{S7}
+S_7(\xi)[a,b]=iW^Kt_\psi\,\ell(\xi)\big\{J(p_4[a]p_v[b]+p_v[a]p_4[b])-2J_4\,p_4[a]p_4[b]\big\},
+\end{equation}
+with $\ell(\xi)=(du_1\wedge du_2\wedge du_3\wedge\xi)/\dV$, $p_4=\sigma_3(P_{u_4})(\xi)=8|du_1|^2W^{-1}\langle du_1,\xi\rangle s_1$, and
+$p_v=8|du_2|^2W^{-1}\langle du_2,\xi\rangle s_2$, where $s_i=\sigma_2(P_{u_i})(\xi)$. Appendix~\ref{app} certifies in exact arithmetic that $s_1,s_2$ are
+independent. The remaining factors are nonzero polynomials on an irreducible space of jets, so $S_7\not\equiv0$, while variationality requires
+$d\alpha\equiv0$.
+\end{proof}
+\begin{remark}
+With $t$ the metric trace, the variation of $t$ enters only at order $\le5$. So \eqref{S7} with $t_\psi\to t$ is the order-seven skew symbol of
+$H$ itself. It gives a symbolic proof, independent of the conformal argument of~\cite{MPL25}, that $H$ is nowhere locally variational where $t\ne0$.
+\end{remark}
+\begin{proposition}[exact conformal test]\label{prop:conf}
+One has $\D_{e^{2\varphi}g}(w)^{ab}=e^{-6\varphi}\D_g(e^{-4(K+1)\varphi}w)^{ab}$. If \eqref{star} holds, then $t_\psi$ has conformal weight $-4(K+1)$.
+\end{proposition}
+\begin{proof}
+The identity follows from $W\mapsto e^{-4\varphi}W$, $J\mapsto e^{-4\varphi}J$ and $\Theta_{e^{2\varphi}g}(h)=e^{-4\varphi}\Theta_g(e^{-2\varphi}h)$. A variational
+trace-free operator scales as $e^{-6\varphi}$~\cite[Lemma~1(b)]{MPL25}, which needs no naturality. So $\D_g(m\varphi)=0$ for all $\varphi$, with
+$m=\delta_{2g}t_\psi-4(K+1)t_\psi$, and $m\equiv0$.
+\end{proof}
+For a canonical scalar, $m=2[(2K+3)X+8(K+1)V]\neq0$. For $P(X)$, weight $-4(K+1)$ forces $P=aX^2+bX^{2K+2}$. For comoving fluids it forces
+$\rho=an^{4/3}+bn^{4(K+1)/3}$, which is superluminal ($p=\tfrac{4K+1}3\rho$) for $K\ge1$. Theorem~\ref{thm:matter} excludes these survivors too.
+
+\section{Approximate origins}
+An approximation needs a small parameter: a hidden mass, a wavelength ratio, or an amplitude. We treat each in turn.
+\begin{theorem}[heavy sectors]\label{thm:heavy}
+Let $C_M=P-M^2$ with $P$ normally hyperbolic and independent of $M$, on any globally hyperbolic background. For smooth compactly supported $f$,
+$BE_MB^*f=O(M^{-N})$ on compact sets for every $N$. The reduced law has the expansion $A+\sum_nM^{-2(n+1)}BP^nB^*$, whose terms are all formally
+self-adjoint.
+\end{theorem}
+\begin{proof}
+Put $g=B^*f$ and $S_Ng=-\sum_{n<N}M^{-2(n+1)}P^ng$. Then $C_MS_Ng=g-M^{-2N}P^Ng$. Hence $E_Mg=M^{-2N}E_M(P^Ng)$. Energy estimates for $P-M^2$ are uniform in $M$,
+because the mass term enters the energy positively.
+\end{proof}
+In a $1+1$ model with variable speed and a potential, $|E_Mf|/|G_Rf|$ falls from $0.35$ at $M=1$ to $2.6\times10^{-13}$ at $M=12$
+(Appendix~\ref{app}).
+\begin{proposition}[low frequency, flat]\label{prop:low}
+Under the hypotheses of Proposition~\ref{prop:KL}, if a polynomial approximates the symbol of $BEB^*$ to order $N$ as $p\to0$, its homogeneous parts of
+degree $\le N$ vanish.
+\end{proposition}
+\begin{proof}
+The symbol vanishes on the open spacelike cone, so each homogeneous part does too, and therefore vanishes identically.
+\end{proof}
+\begin{proposition}[high frequency]\label{prop:high}
+Under (M) with the spacelike cone, $\langle e^{i\lambda\varphi}a,(L-L^*)e^{-i\lambda\varphi}b\rangle=O(\lambda^{-\infty})$ for spacelike $d\varphi$. For $S_\lambda$ the same
+pairing is $\lambda^7\int\lambda_cS_7+O(\lambda^6)$, where $\lambda_c$ is the coupling, and this is nonzero on an open set of spacelike $d\varphi$.
+\end{proposition}
+\begin{theorem}[amplitude expansion]\label{thm:amp}
+Let $g_\epsilon=g_0+\epsilon h$, with $C_\epsilon$ normally hyperbolic and all data smooth in $\epsilon$. Each Taylor coefficient $\partial_\epsilon^k(B_\epsilon E_\epsilon
+B_\epsilon^*)|_0$ that is a differential operator vanishes.
+\end{theorem}
+\begin{proof}
+$\delta G_R=-G_R\,\delta C\,G_R$. Telescoping writes $\partial^kE$ as a sum of products of the form (advanced factors)$\cdot E\cdot$(retarded factors), with
+differential operators in between. The canonical relations of $G_{R/A}$ are the diagonal together with null bicharacteristic pairs. That of $E$ is
+null bicharacteristic pairs only. Composition therefore keeps both endpoint covectors null, so (M) holds with the non-null cone, and
+Theorem~\ref{thm:M} applies.
+\end{proof}
+Hence, if $S_\lambda$ agreed with a reduced hidden law to $O(\epsilon^{n+1})$ about a generic $g_0$, then $S_7$ would vanish at $g_0$, which it does
+not. About backgrounds with $r$-dimensional orbits both sides are reciprocal through order $2r-1$~\cite{NN}, so agreement there carries no
+information. For long-wavelength limits ($L\gg\ell$) of periodic backgrounds, Bloch homogenisation places the low-frequency skew spectrum on the
+acoustic dispersion surface~\cite{CV}. Optical bands are gapped, and the argument of Proposition~\ref{prop:low} applies. This last step is a sketch,
+not a proof.
+
+\section{What remains}
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}\toprule
+route to $S_\lambda$ & status\\\midrule
+finitely many hidden fields, incl.\ gauge, Proca, linearised gravity & excluded (Thm~\ref{thm:M}, Cor.~\ref{cor:types})\\
+bulk field and brane of dimension $\ge2$; non-tachyonic continuum & excluded (Thm~\ref{thm:brane}, Prop.~\ref{prop:KL})\\
+minimally coupled matter, modified action, off shell & excluded (Thm~\ref{thm:matter})\\
+heavy sector, any background, all orders in $1/M$ & excluded (Thm~\ref{thm:heavy})\\
+amplitude expansion about any background & excluded (Thm~\ref{thm:amp})\\
+low frequency (flat), high frequency & excluded (Props.~\ref{prop:low}, \ref{prop:high})\\
+long wavelength on periodic backgrounds & excluded, sketch only\\
+worldline or endpoint coupling; tachyonic spectrum & escapes\\
+on-shell multiplier equivalence; nonminimal coupling & open\\
+long wavelength on non-homogenisable backgrounds & no approximation is defined\\\bottomrule
+\end{tabular}\end{center}
+The multiplier route is real: $S_\lambda=M_gQ$ with $M_g$ invertible~\cite[Thm.~5(i)]{MPL25}, so the rival is Einstein's law with an altered coupling
+to the trace of matter. Whether that coupling can come from an action in which matter's trace contains curvature is the sharpest open question.
+
+\section*{Priority}
+The microlocal ingredients (elliptic regularity, propagation of singularities, restriction, composition of canonical relations) are classical.
+Theorem~\ref{thm:M} is a direct application of them. We found no earlier statement of Theorems~\ref{thm:M}--\ref{thm:amp} for gravitational
+rivals, or of the order-seven symbol \eqref{S7}. The search covered arXiv through 22 December 2026 and was not exhaustive. No priority is
+claimed.
+
+\appendix
+\section{Computations}\label{app}\sloppy
+All scripts are in \texttt{research/MPL/priority\_2026-12-22/code/} and each runs in seconds. \texttt{m03\_symbol\_exact.py} works in exact rational
+arithmetic. At a rational Weyl tensor ($W=-208/3$) and a rational covector, with the Minkowski metric at the point, all 45 of the $2\times2$ minors of
+$(s_1,s_2)$ are nonzero, and both functionals vanish on $a=g$. \texttt{m01\_weights.py} (sympy) solves the weight conditions of
+Proposition~\ref{prop:conf}. \texttt{m04\_heavy\_toy.py} integrates $y_{tt}-(c^2y_x)_x+(M^2+q)y=f$ with $c=1+0.3\tanh x$, $q=\tfrac12e^{-x^2}$, and a
+time-asymmetric Gaussian source, by leapfrog with $\Delta x=0.01$. It compares retarded and advanced solutions at $t=0.5$, $|x|<3$.
+
+\section*{Disclosure}
+Levario Ramirez is the principal investigator. The projection note and the rigidity proposition it extends were derived with ChatGPT (OpenAI).
+This paper's results, the literature check and the computations were derived and written with Claude (Anthropic). Exact model versions are not
+certified. Agreement between AI systems is not independent review. No specialist has reviewed the proofs.
+
+\begin{thebibliography}{99}\small
+\bibitem{MPL25} L. Ramirez, \emph{Conserved laws can share Einstein's trace-free solutions; metric actions cannot}, review draft v3 (2026).
+\bibitem{NN} A. Navarro Garmendia and J. Navarro Garmendia, \emph{Identically conserved gravitational tensors need not be variational}, arXiv:2612.23408 (2026).
+\bibitem{Takens} F. Takens, in Lecture Notes in Math. 597, Springer (1977), 581--604.
+\bibitem{Proj} L. Ramirez, \emph{Can hidden fields account for a local failure of variationality?}, review draft (2026).
+\bibitem{Bateman} H. Bateman, Phys. Rev. 38 (1931) 815.
+\bibitem{Bauer} P. S. Bauer, Proc. Natl. Acad. Sci. 17 (1931) 311.
+\bibitem{Lamb} H. Lamb, Proc. London Math. Soc. 32 (1900) 208.
+\bibitem{Galley} C. R. Galley, Phys. Rev. Lett. 110 (2013) 174301.
+\bibitem{CH} E. Calzetta and B.-L. Hu, \emph{Nonequilibrium Quantum Field Theory}, Cambridge (2008).
+\bibitem{BGP} C. B\"ar, N. Ginoux and F. Pf\"affle, \emph{Wave Equations on Lorentzian Manifolds and Quantization}, EMS (2007).
+\bibitem{Bar15} C. B\"ar, Commun. Math. Phys. 333 (2015) 1585.
+\bibitem{Hor} L. H\"ormander, \emph{The Analysis of Linear Partial Differential Operators I}, Springer.
+\bibitem{DH} J. J. Duistermaat and L. H\"ormander, Acta Math. 128 (1972) 183.
+\bibitem{Rad} M. J. Radzikowski, Commun. Math. Phys. 179 (1996) 529.
+\bibitem{Olver} P. J. Olver, \emph{Applications of Lie Groups to Differential Equations}, 2nd ed., Springer (1993).
+\bibitem{RS} L. Randall and R. Sundrum, Phys. Rev. Lett. 83 (1999) 3370; 4690.
+\bibitem{DGP} G. Dvali, G. Gabadadze and M. Porrati, Phys. Lett. B 485 (2000) 208.
+\bibitem{CV} C. Conca and M. Vanninathan, SIAM J. Appl. Math. 57 (1997) 1639.
+\end{thebibliography}
+\end{document}
