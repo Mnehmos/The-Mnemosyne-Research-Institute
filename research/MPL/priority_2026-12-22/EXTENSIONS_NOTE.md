@@ -13,9 +13,9 @@ Notation as in MPL25 v3: Q = (G + Λg)/κ, t = tr Q, D_g(w) defined by
 2. **So it extends to gauge and constrained hidden fields.** Maxwell, Yang–Mills, p-forms and linearised gravity coupled
    gauge-invariantly, and Proca fields, all satisfy the condition. None of them can produce MPL25's rival exactly.
    (Corollary 2.)
-3. **What escapes is now sharp.** A continuum of hidden masses with growing spectral weight can put singularities in
-   every direction. That is exactly how Caldeira–Leggett friction works, and it is the same thing as an extra
-   dimension. Boundary couplings escape for a different reason: B is not a differential operator on the same base.
+3. **What escapes is now sharp.** Only couplings on a worldline or endpoint (0+1 dimensional), tachyonic spectral weight, or
+   nonlocal and approximate laws. An earlier draft listed continua and extra dimensions here. BRANE_NOTE.md shows they do not
+   escape in 1+1 or more dimensions.
 4. **The "modified matter coupling" route fails for ordinary matter.** If matter's trace contains no curvature (true of all
    minimally coupled scalars, k-essence and perfect fluids), no local term added to the matter action can produce the
    rival's correction −λ D_g(tr T) as an identity. The obstruction already shows at differential order 7. (Theorem 3.)
@@ -74,10 +74,9 @@ Bimetric theories in which a single diffeomorphism group acts on both metrics ne
 hidden metric has no gauge, so the question becomes whether its linearised operator is of type (b).
 
 **What escapes (M), sharply.**
-- *Continua.* E = ∫ ρ(m²) E_m dm² can be singular in every direction when ρ grows. In 0+1 dimensions,
-  ∫₀^∞ ω² · sin(ωt)/ω dω ∝ δ′(t), which is local friction. This is the Caldeira–Leggett mechanism, and a Kaluza–Klein tower
-  (an extra dimension) is the field-theory version.
-- *Non-differential B.* Coupling on a boundary or worldline, as in Lamb's string, Abraham–Lorentz–Dirac and braneworlds.
+- *Continua, in 0+1 dimensions only.* In 0+1 dimensions, ∫₀^∞ ω² · sin(ωt)/ω dω ∝ δ′(t), which is local friction (Caldeira–Leggett).
+  **Corrected in BRANE_NOTE.md:** in 1+1 or more dimensions, a non-tachyonic continuum or a bulk extra dimension does *not* escape.
+- *Non-differential B.* Coupling on a worldline or endpoint, as in Lamb's string and Abraham–Lorentz–Dirac. (Braneworlds of dimension ≥ 2 are excluded after all; see BRANE_NOTE.md.)
 - *Nonlocal or approximate reduced laws.* These are excluded by hypothesis, not by the argument.
 
 ## 3. Can a matter action produce T − λ D_g(tr T)?
@@ -110,10 +109,11 @@ p₄[a] = (8|du₁|²/W)⟨du₁, ξ⟩ s₁[a] and p_v[a] = (8|du₂|²/W)⟨du
 independent functionals of a, the coefficient of s₁s₂ is nonzero whenever J ℓ(ξ) ⟨du₁, ξ⟩ ⟨du₂, ξ⟩ t_ψ ≠ 0, so S₇ ≢ 0.
 Variationality needs dα ≡ 0. ∎
 
-*Genericity check.* `code/m02_symbol.py` builds s₁ and s₂ at a random Weyl tensor and covector, using the Minkowski metric at the
-point. The singular values of the normalised pair are 1.12 and 0.87, so they are independent. Both vanish on the conformal
-direction a = g, as they must. This is a floating-point check at one point, not an exact certificate. An exact finite-field version
-along the lines of `c01_jets.py` would make the proof complete.
+*Genericity check (exact).* `code/m03_symbol_exact.py` builds s₁ and s₂ in exact rational arithmetic at a rational Weyl tensor
+(W = −208/3) and a rational covector, using the Minkowski metric at the point. All 45 of the 2×2 minors of the pair are nonzero, so s₁ and s₂
+are independent, and both vanish exactly on the conformal direction a = g. The other factors (J, ℓ(ξ), ⟨du_i, ξ⟩, |du_i|²) depend on
+higher jets. Each is a nonzero polynomial on the irreducible space of jets (J by the v3 appendix witness), so all of them hold together on an
+open dense set. `code/m02_symbol.py` is the earlier floating-point version.
 
 Theorem 3 covers every minimally coupled scalar P(X, ψ), perfect fluids in comoving-coordinate form, and dust. Maxwell fields and
 radiation are trivial because t_ψ = 0 there, and then H = 0.
@@ -139,10 +139,10 @@ fluid in comoving form give different weight classes. Theorem 3 holds in both.
 | minimally coupled matter with a modified action, off-shell (★) | **excluded** (Thm 3) |
 | X equal to the target only modulo matter equations (on-shell, multiplier) | open; v3 Thm 5(i) shows a multiplier exists |
 | nonminimal coupling, where t_ψ contains curvature | open; the order count changes |
-| continuum hidden sector or extra dimension | allowed by Thm 1; the natural candidate |
+| continuum hidden sector or extra dimension | excluded for exact laws in ≥ 1+1 dimensions (BRANE_NOTE.md) |
 | leading local term of a nonlocal effective law | not addressed by any exact result |
 
-The concrete next problem is an extra-dimensional model, a bulk field with brane-localised coupling. Its brane-reduced linear
+The extra-dimensional model is now treated in BRANE_NOTE.md. The original next problem was an extra-dimensional model, a bulk field with brane-localised coupling. Its brane-reduced linear
 response should be computed and checked for whether it can contain D_g(t) at leading order in a derivative expansion.
 
 ## References added beyond PRIORITY_NOTE
