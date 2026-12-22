@@ -19,3 +19,5 @@ Run from `review_2026-12-21/`: `python3 code/c01_jets.py 11 mpl` (about 5 minute
 `manuscript/` holds MPL25 version 3 (`MPL25_v3.pdf`, `.tex`, `CHANGES_v3.md`) and the earlier version 2. It is a review draft, not a submission.
 
 `witness_2026-12-22/` checks the rational witness (`w01_witness.py`, about 10 seconds) and reviews two companion notes.
+
+`projection_2026-12-22/` asks whether a law without an action can be the visible part of a larger one with an action (`q01_projection.py`, about 2 seconds).
