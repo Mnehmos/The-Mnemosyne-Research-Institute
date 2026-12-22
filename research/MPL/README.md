@@ -23,3 +23,4 @@ Run from `review_2026-12-21/`: `python3 code/c01_jets.py 11 mpl` (about 5 minute
 `projection_2026-12-22/` asks whether a law without an action can be the visible part of a larger one with an action (`q01_projection.py`, about 2 seconds).
 
 `priority_2026-12-22/PRIORITY_NOTE.md` checks the projection results against the literature: what is already published (much of it in arXiv:2612.23408) and what may be new.
+`priority_2026-12-22/EXTENSIONS_NOTE.md` (PROOF-DRAFT) extends the hidden-field obstruction to gauge and Proca sectors and shows minimally coupled matter cannot produce the rival off-shell (`code/m01_weights.py`, `code/m02_symbol.py`, a few seconds each).
