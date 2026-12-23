@@ -1,0 +1,298 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}\usepackage{amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{definition}[theorem]{Definition}\newtheorem{remark}[theorem]{Remark}
+\DeclareMathOperator{\tr}{tr}\newcommand{\dV}{\,dV_g}\newcommand{\D}{\mathcal D}\newcommand{\E}{\mathcal E}
+\newcommand{\Lie}{\mathcal L}\newcommand{\R}{\mathbb R}
+\title{\Large Conserved laws can share Einstein's trace-free solutions;\\ metric actions cannot}
+\author{Levario Ramirez\thanks{Principal investigator. AI-assisted derivation and drafting; see the disclosure.}}
+\date{Review draft, version 3, 22 December 2026\\[2pt]\small Not peer reviewed. Replaces version 2 of the same date.}
+\begin{document}\maketitle
+\begin{abstract}
+Work in four Lorentzian dimensions and let $Q[g]=(G+\Lambda g)/\kappa$. We compare the law $Q[g]=T$ with rival laws
+$S[g]=T$, where $S$ is a natural tensor of finite order, in the sector of sources with $\tr T=0$. First, conservation alone
+does not single out Einstein's law there. A construction of Navarro and Navarro, applied to conformally invariant scalars,
+gives an identically conserved, trace-free tensor $H\neq0$, polynomial in the curvature and its derivatives and of order at most
+seven, such that $Q+\lambda H=T$ and $Q=T$ have exactly the same solutions whenever $\tr T=0$. The rival law can be written
+$M_g Q=T$ with $M_g$ an invertible linear differential operator, so it is Einstein's law with a modified coupling to the trace of
+matter. Second, an action does single out Einstein's law: if $S$ is locally variational and has the same formal solutions as $Q$ for
+all conserved trace-free sources, then $S=Q$. For real-analytic $S$ it suffices to compare genuine analytic solutions. If the
+tested traces fill any nonempty open interval, equality of ordinary smooth solutions already forces $S=Q$. For $\tr T\le0$ a conserved
+example again exists; it is smooth but not polynomial.
+\end{abstract}
+
+\section{Introduction}
+Matter reveals only part of a gravitational law. If $S[g]=T$ is a proposed field equation and the available matter is restricted,
+two different operators $S$ may allow exactly the same histories. We ask when this can happen for sources with vanishing trace, a
+class that contains vacuum and Maxwell fields.
+
+The answer depends on what is demanded of $S$. Consistency with conserved matter requires $\nabla_aS^{ab}\equiv0$ for every metric. A
+diffeomorphism-invariant metric action implies this identity, and whether the converse holds is an instance of Takens'
+problem~\cite{Takens}. Affirmative answers under low-order hypotheses are due to Anderson and Pohjanpelto~\cite{AP}. General
+affirmative claims were made by Deser~\cite{Deser}. Navarro and Navarro~\cite{NN} have recently exhibited nonvariational examples in
+every dimension $D\ge2$ and every signature. We show that the distinction has a consequence for solution sets.
+
+\medskip\noindent\textbf{Main result.} \emph{In the trace-free sector, a conserved law can share all of Einstein's solutions without
+being Einstein's law (Theorem~\ref{thm:cons}). A variational law cannot (Theorem~\ref{thm:var}).}
+
+\paragraph{Relation to Navarro and Navarro.} The conservation mechanism is theirs. Every conserved tensor constructed here is an
+instance of their Proposition~2.1 with a particular choice of scalars and weight. They also show that their own tensor leaves
+Einstein's equations with trace-free matter unchanged for formal power series about suitable backgrounds, remark that ``other
+branches are not excluded'', and ask whether an invertible local multiplier could make such equations variational. For
+the tensor constructed here, which differs from theirs in being trace-free, no other branch exists, and an invertible differential
+multiplier does exist in the trace-free sector. Neither statement is proved for their tensor. They announce lower-order
+examples than ours; we make no claim of minimal order.
+
+\paragraph{Conventions.} $D=4$, signature $(-+++)$, $\kappa>0$, and
+\[Q=\tfrac1\kappa(G+\Lambda g),\qquad t=\tr_gQ=\tfrac1\kappa(4\Lambda-R).\]
+All fields are smooth and all statements are local. A \emph{natural} tensor is a smooth, finite-order, diffeomorphism-covariant
+function of the metric jet. It is \emph{variational} if, on every coordinate ball, $\int S^{ab}\,\delta g_{ab}\dV$ is the variation of a
+local functional for all Lorentzian metrics and all compactly supported $\delta g$. \emph{Flat at $x$} means vanishing at $x$ to
+infinite order. We use that if $\varphi=d\varphi=0$ at $x$ then at $x$
+\begin{equation}\label{conf}
+G[e^{2\varphi}g]=G[g]-2\nabla\nabla\varphi+2g\,\Box\varphi,\qquad t[e^{2\varphi}g]=t[g]+\tfrac6\kappa\Box\varphi .
+\end{equation}
+
+
+\begin{lemma}\label{lem:facts}
+Let $B$ be a natural symmetric tensor that is variational. \textup{(a)} $\nabla_aB^{ab}\equiv0$. \textup{(b)} If $\tr_gB\equiv0$, then
+$B^{ab}[e^{2\varphi}g]=e^{-6\varphi}B^{ab}[g]$ for every function $\varphi$. Part \textup{(b)} holds without naturality, and on any open set of jets containing the path $e^{2s\varphi}g$, $0\le s\le1$.
+\end{lemma}
+\begin{proof}
+Let $\alpha_g(h)=\int B^{ab}h_{ab}\dV$, a closed one-form on metrics. (a) Let $X$ have compact support. Naturality gives
+$D\alpha_g[\Lie_Xg](h)+\alpha_g(\Lie_Xh)=0$. Closedness lets us exchange the arguments of $D\alpha_g$, so $D_g\{\alpha_g(\Lie_Xg)\}[h]=0$, and $\alpha_g(\Lie_Xg)$ does not change along paths of metrics. In a small chart, deform $g$ to a constant
+matrix near the support of $X$. There $B^{ab}$ has constant components, and $\alpha_g(\Lie_Xg)$ is the integral of a total derivative, hence zero. Integrate by parts. (b) The contraction of $\alpha$ with $2\varphi g$ vanishes identically. By
+Cartan's formula $\alpha$ is invariant under the flow $g\mapsto e^{2s\varphi}g$. The pairing scales by $e^{2\varphi}$ through $h$ and by $e^{4\varphi}$ through $dV_g$. A cutoff allows arbitrary local $\varphi$.
+\end{proof}
+
+\section{The conserved operator}
+Let $C$ be the Weyl tensor as an endomorphism of two-forms, ${*}$ the Hodge dual, and $W=\tr C^2$. Where $W\neq0$ put
+\begin{gather*}
+u_1=\frac{(\tr C^3)^2}{W^3},\quad u_2=\frac{(\tr {*}C\,C)^2}{W^2},\quad u_3=\frac{(\tr {*}C\,C^2)^2}{W^3},\quad
+u_4=\frac{|du_1|_g^4}{W},\quad v=\frac{|du_2|_g^4}{W}.
+\end{gather*}
+Under $g\mapsto e^{2\varphi}g$ both $W$ and $|du|_g^4$ acquire the factor $e^{-4\varphi}$. So all five scalars are \emph{pointwise}
+conformal invariants. The squares make them insensitive to orientation. Their orders are $2,2,2,3,3$. Write $P_F(h)=\delta_hF$ for the
+linearisation of a scalar $F$ and set
+\[J\dV=du_1\wedge du_2\wedge du_3\wedge du_4,\qquad J_i\dV=\text{the same with }du_i\text{ replaced by }dv .\]
+
+\begin{definition}\label{def}
+For an integer $K\ge0$ let $\D_g$ be the operator taking a function $w$ to the symmetric tensor $\D_g(w)$ determined by
+\begin{equation}\label{D}
+\int \D_g(w)^{ab}h_{ab}\dV=\int W^{K}J\,w\;\Theta_g(h)\dV,\qquad \Theta_g(h)=P_v(h)J-\sum_{i=1}^4P_{u_i}(h)J_i,
+\end{equation}
+for all compactly supported $h$. Fix $K$ large enough that the coefficients of $\D_g$ have no negative powers of $W$.
+\end{definition}
+
+Such $K$ exists. The products $J^2$ and $JJ_i$ are, up to sign, Gram determinants of the gradients, hence polynomial in $g^{-1}$, curvature
+and its derivatives apart from powers of $W^{-1}$. Taking the adjoint adds a bounded number of further powers of $W^{-1}$. So $\D_g$ has polynomial
+coefficients and is defined for every metric, including where $W=0$.
+
+\begin{lemma}\label{lem:D}
+For every metric $g$ and function $w$: \textup{(a)} $\nabla_a\D_g(w)^{ab}=0$; \textup{(b)} $\tr_g\D_g(w)=0$; \textup{(c)} $\D_g$ is natural, linear in $w$
+and of order at most three in $w$, with coefficients of order at most seven in $g$.
+\end{lemma}
+\begin{proof}
+(a) For $h=\Lie_Xg$ naturality gives $P_F(h)=dF(X)$. Contracting $dv\wedge du_1\wedge\dots\wedge du_4=0$ with $X$ gives
+$dv(X)J=\sum_idu_i(X)J_i$, so $\Theta_g(\Lie_Xg)=0$. Integrating \eqref{D} by parts gives (a). This is the argument of~\cite{NN}; there the
+weight is a natural pseudoscalar, but this step does not use its form. (b) For $h=2\varphi g$ all five linearisations vanish by
+conformal invariance. (c) $P_v$ and $P_{u_4}$ have order three, and $J,J_i$ have order at most four. Three derivatives are moved by the adjoint. Both
+identities hold on the dense set of jets with $W\neq0$ and extend by continuity.
+\end{proof}
+
+\begin{lemma}\label{lem:symbol}
+The set of metric jets at which $W\neq0$, $J\ne0$ and the cubic symbol $\sigma_3(\Theta_g)$ is nonzero is open and dense.
+\end{lemma}
+\begin{proof}
+Restricted to $W\ne0$ and after clearing $W$, each condition is the nonvanishing of a polynomial on a connected space of jets. It is
+therefore enough to exhibit one jet for all three. Appendix~\ref{app} gives an explicit rational one.
+\end{proof}
+
+\section{Conservation does not suffice}
+\begin{theorem}\label{thm:cons}
+Let $H[g]=\D_g(t)$ and $S_\lambda=Q+\lambda H$ with $\lambda\in\R$. Then $H$ is a natural symmetric tensor, polynomial in $g$, $g^{-1}$, curvature
+and its covariant derivatives, of order at most seven, with $\nabla_aH^{ab}\equiv0$, $\tr H\equiv0$ and $H\not\equiv0$. Moreover:
+\begin{enumerate}
+\item[\textup{(i)}] $S_\lambda=M_gQ$, where $M_g(B)=B+\lambda\D_g(\tr_gB)$ is an invertible differential operator with inverse
+$M_g^{-1}(B)=B-\lambda\D_g(\tr_gB)$.
+\item[\textup{(ii)}] For every symmetric $T$, $\;S_\lambda[g]=T\iff Q[g]=T-\lambda\D_g(\tr_gT)$.
+\item[\textup{(iii)}] If $\tr_gT=0$ on an open set, then $S_\lambda[g]=T\iff Q[g]=T$ there.
+\item[\textup{(iv)}] For $\lambda\neq0$, $S_\lambda$ is not variational on any nonempty open set of metric jets.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+The identities and the order follow from Lemma~\ref{lem:D}; $t$ has order two and is differentiated at most three times. For (i),
+$M_gQ=Q+\lambda\D_g(t)$ by definition, and $\tr\D_g=0$ gives $(\D_g\tr)^2=0$. Applying $M_g^{-1}$ to $S_\lambda=T$ gives (ii), and (iii) is the
+case $\tr_gT=0$.
+
+\emph{Nonvanishing.} Take a jet as in Lemma~\ref{lem:symbol} and replace $g$ by $e^{2\varphi}g$, where $\varphi$ vanishes at $x$ through fourth order.
+The $u_i$ and $v$ are unchanged. By conformal invariance $\Theta$ is altered only through factors of $\varphi$, which enter $\D_g$ at $x$ with
+at most three derivatives and so vanish. The derivatives of $t$ at $x$ are unchanged through second order, and its third
+derivatives change by $(6/\kappa)\partial^3\Box\varphi$. Symmetric cubics are all of the form $\partial^3\Box\varphi$, since the
+trace map on quintics is onto. So $H(x)$ changes by a nonzero multiple of $W^KJ\,\sigma_3(\Theta)$ contracted with an arbitrary cubic, which is nonzero
+for a suitable $\varphi$.
+
+\emph{(iv).} It suffices to treat $H$. The set of jets where the previous argument applies is dense, and $\varphi$ there may be taken arbitrarily small. So every nonempty open set of jets contains a path $e^{2s\varphi}g$ with
+$\varphi(x)=0$ and $H[e^{2\varphi}g](x)\neq H[g](x)$. As $\tr H\equiv0$, Lemma~\ref{lem:facts}(b) rules this out for a variational $H$.
+\end{proof}
+
+\begin{remark}[What the example means]
+By (ii), $S_\lambda=T$ is Einstein's equation with the modified source $T-\lambda\D_g(\tr T)$, which is again conserved and has the same trace
+as $T$. So the rival is not a new theory of the gravitational field in vacuum. It is a different, higher-derivative coupling
+to the trace of matter. Under a convention that identifies laws related by invertible operators acting on the field equations, it is Einstein's law
+in the trace-free sector. In that sector the operator $M_g$ is also a local multiplier, independent of the source, that turns a nonvariational form of the
+equations into a variational one.
+\end{remark}
+
+\begin{remark}[Telling the laws apart]
+Let $\lambda\neq0$. If $(g,T)$ solves one of the two laws, then by (ii) it solves the other exactly when $\D_g(\tr T)=0$. A pair with $\D_g(\tr T)\ne0$ may of course solve neither. For the formal class of all conserved sources this occurs: take
+$T=Q[g]$ with $H[g]\ne0$. For massive collisionless gas it follows from the claim, made in a companion manuscript that has not been peer
+reviewed~\cite{PI}, that Einstein--Vlasov solutions realise an open set of finite metric jets. Nothing below uses that claim.
+\end{remark}
+
+\section{An action suffices}
+\begin{definition}
+A \emph{formal history} of a law $S$ at $x$ is a pair $(g,T)$ of smooth fields near $x$, with $T$ symmetric and $\nabla_aT^{ab}=0$, such that
+$S[g]-T$ is flat at $x$. It is \emph{trace-free} if $\tr_gT$ is flat at $x$.
+\end{definition}
+
+\begin{lemma}\label{lem:affine}
+Let $\E(x,\partial^I\varphi)$, of order $m\ge1$ in one scalar field, be a variational scalar expression. Then for every covector $\eta$, $\E$ is
+affine along the direction $\eta^{\otimes m}$ in the space of $m$-th derivatives.
+\end{lemma}
+\begin{proof}
+The linearisation $\sum_I\E^I\partial_I$ is formally self-adjoint. Write $\E^{i_1\dots i_k}$ for its symmetric coefficients. Comparing terms of order
+$m-1$,
+\[(-1)^m\,m\,D_j\E^{ji_2\dots i_m}+(-1)^{m-1}\E^{i_2\dots i_m}=\E^{i_2\dots i_m}.\]
+The only terms with derivatives of $\varphi$ of order $m+1$ come from $D_j\E^{ji_2\dots i_m}$. So the part of
+$\partial^2\E/\partial\varphi_{ji_2\dots i_m}\partial\varphi_{k_1\dots k_m}$ symmetric in $(j,k_1,\dots,k_m)$ vanishes. Contracting every index with $\eta$ gives the claim.
+\end{proof}
+
+\begin{theorem}\label{thm:var}
+Let $S$ be a variational natural symmetric tensor of finite order, and suppose that $S$ and $Q$ have the same trace-free formal histories at every point. Then
+$S=Q$.
+\end{theorem}
+\begin{proof}
+By Lemma~\ref{lem:facts}(a), $S$ is identically conserved. Put $H=S-Q$, which is variational. Fix $g_0$, write $g=e^{2\varphi}g_0$ and $E[\varphi]=\tr_gH$. Since
+$\delta g=2g\,\delta\varphi$, the expression $2\sqrt{|g|}\,E$ is variational in $\varphi$. Let $m$ be the largest order of $E$ in $\varphi$ over all $g_0$.
+
+\emph{Step 1: $m\le2$.} Suppose $m\ge3$. Jets with $t\neq0$ are dense, so there is a jet with $t\ne0$ at which the order-$m$ symbol of $E$ is nonzero at some covector
+$\eta$. By Lemma~\ref{lem:affine}, $\tr S=t+E$ is affine and nonconstant along $\eta^{\otimes m}$. Moving along this line reaches a jet with $\tr S=0$. The symbol at $\eta$ and all
+lower derivatives, hence $t\neq0$, are unchanged. As $\eta$ is noncharacteristic there, the equation $\tr S[e^{2\varphi}g_0]=0$ can be solved for the highest $\eta$-derivative near this
+jet, and so has a formal power series solution with this $m$-jet. Let $g$ be a smooth metric with that Taylor series and let $T=S[g]$. This is a trace-free
+formal history of $S$, hence of $Q$. So $t(x)=\tr T(x)=0$, a contradiction.
+
+\emph{Step 2: $E=c\,t$, where $c$ depends on $\varphi$ only through $(\varphi,d\varphi)$.} Take a 2-jet of $\varphi$ with $t=0$ at $x$. The equation $t[e^{2\varphi}g_0]=0$ is of second order with
+noncharacteristic directions, so the jet extends to a series with $t$ flat. Let $g$ have that series. With $T=Q[g]$ we get a trace-free formal history of $Q$, hence of $S$, so $H$
+is flat at $x$ and $E(x)=0$. So $E$ vanishes whenever $t=0$. Let $\eta$ be non-null. Along $\eta\otimes\eta$ in the second derivatives, $t$ is affine and nonconstant, and $E$ is affine:
+by Lemma~\ref{lem:affine} if $m=2$, trivially if $m\le1$. Hence $E$ is a constant multiple of $t$ on each such line. The function $c=E/t$ is smooth, because $E$ vanishes on the
+regular hypersurface $t=0$. The directions $\eta\otimes\eta$ span, so $c$ is independent of the second derivatives.
+
+\emph{Step 3: $c$ is a number.} In terms of $\psi=e^\varphi$ the variational expression is
+\[\frac{2c}{\kappa}\sqrt{|g_0|}\,\bigl(6\Box_0\psi-R_0\psi+4\Lambda\psi^3\bigr),\qquad c=c(x,\psi,\partial\psi).\]
+Self-adjointness of a second-order linearisation $\E^{ab}\partial_a\partial_b+\E^a\partial_a+\E^0$ requires $D_b\E^{ab}=\E^a$. Fix $a$ and a coordinate system in which $g_0$ is
+diagonal at the point. The coefficient of $\psi_{bb}$, $b\ne a$, vanishes on the left and is a nonzero multiple of $\partial c/\partial\psi_a$ on the right. So $c=c(x,\psi)$. The condition then reduces to
+$\partial_bc+(\partial c/\partial\psi)\psi_b=0$ for all $\psi_b$, so $c$ depends on neither $x$ nor $\psi$. Thus the natural scalar $c[g]$ is constant on spacetime for every metric.
+Differentiating it and varying the highest metric derivatives that then appear shows, order by order, that $c$ depends on no jet variable. It is a universal constant.
+
+\emph{Step 4: $c=0$.} The tensor $H'=H-cQ$ is variational and trace-free. Lemma~\ref{lem:facts}(b) gives $H'^{ab}[e^{2\varphi}g]=e^{-6\varphi}H'^{ab}[g]$. Choose $g$ with $t$ flat at $x$, and a series $\varphi$ with $\varphi=d\varphi=0$ and $\Box\varphi=0$ at $x$, with prescribed nonzero trace-free Hessian there, such that
+$t[e^{2\varphi}g]$ is flat. This is possible as in Step 2. By Step 2, $H=0$ at $x$ for both metrics, so $H'=-cQ$ at $x$ for both. As $\varphi(x)=0$, covariance gives
+$c\,Q[e^{2\varphi}g](x)=c\,Q[g](x)$. By \eqref{conf} the two values of $Q$ differ by $-\frac2\kappa\nabla\nabla\varphi\neq0$. So $c=0$.
+
+\emph{Step 5: $H=0$.} Now $H=H'$ is conformally covariant. Given any $g$ and $x$, choose $\varphi$ with $t[e^{2\varphi}g]$ flat at $x$. Then $H[e^{2\varphi}g](x)=0$ by Step 2, so $H[g](x)=0$.
+\end{proof}
+
+\begin{corollary}\label{cor:analytic}
+Let $S$ be variational and real-analytic in the metric jet. If $S[g]=T$ and $Q[g]=T$ have the same local analytic solutions with $\nabla_aT^{ab}=0$ and $\tr_gT=0$, then $S=Q$.
+\end{corollary}
+\begin{proof}
+Every jet is the jet of an analytic $g_0$. The formal solutions used above solve noncharacteristic analytic equations with polynomial Cauchy data, so they converge by the
+Cauchy--Kovalevskaya theorem. All flat quantities then vanish identically.
+\end{proof}
+
+\begin{corollary}\label{cor:tau}
+Fix any $\tau_0\in\R$. Theorem~\ref{thm:var} and Corollary~\ref{cor:analytic} remain true with ``$\tr_gT=0$'' replaced by ``$\tr_gT=\tau_0$'' (for formal histories, ``$\tr_gT-\tau_0$ flat'').
+\end{corollary}
+\begin{proof}
+Subtract $\tfrac14\tau_0g^{ab}$ from $S$, $Q$ and $T$. All structural assumptions are preserved: the subtracted tensor is natural, conserved and variational. $Q$ becomes the Einstein response with $\Lambda$ replaced by $\Lambda-\kappa\tau_0/4$, and the traces of the sources become zero.
+\end{proof}
+Likewise $Q+\lambda\D_g(t-\tau_0)$ is a conserved rival with exactly Einstein's solutions for $\tr T=\tau_0$.
+
+The tensors $S_\lambda$ of Theorem~\ref{thm:cons} are analytic and satisfy every hypothesis of Theorem~\ref{thm:var} and of Corollary~\ref{cor:analytic} except variationality. So that hypothesis cannot
+be weakened to conservation.
+
+\section{Sources whose traces fill an interval}\label{sec:massive}
+Massive collisionless matter has $\tr T\le0$. The same pair of statements holds, with a smooth example in place of a polynomial one. The variational half needs only an open interval of traces, and it uses genuine smooth solutions.
+
+\begin{theorem}\label{thm:neg}
+Let $\beta:\R\to\R$ be smooth, zero for $t\le0$ and with $\beta'>0$ for $t>0$. Then $H_\beta[g]=\D_g(\beta(t))$ is natural, smooth, of order at most seven, identically conserved, trace-free, and not
+identically zero. For every $T$ with $\tr_gT\le0$ on an open set, $Q+H_\beta=T\iff Q=T$ there.
+\end{theorem}
+\begin{proof}
+The first statement follows as in Theorem~\ref{thm:cons}, choosing in the nonvanishing argument a jet with $t>0$, where $\beta'(t)\neq0$. If $Q+H_\beta=T$ or $Q=T$, taking the trace gives $t=\tr_gT\le0$. So
+$\beta(t)=0$ on the open set and $H_\beta=0$.
+\end{proof}
+Here too there is a recombination, but it depends on the source. If $\tau=\tr T\le0$ then $\beta(t)=\beta(t)-\beta(\tau)=(t-\tau)\,b(t,\tau)$ with $b$ smooth, and
+$Q+H_\beta-T=(1+\D_g\circ b\circ\tr)(Q-T)$, which is invertible because $\tr\D_g=0$.
+
+\begin{theorem}\label{thm:negvar}
+Let $S$ be a variational natural symmetric tensor of finite order and let $I\subset\R$ be a nonempty open interval. Suppose that for every local pair $(g,T)$ with $T$ symmetric, $\nabla_aT^{ab}=0$ and $\tr_gT\in I$ throughout its domain,
+$S[g]=T\iff Q[g]=T$. Then $S=Q$. In particular this holds if the laws agree for all conserved sources with $\tr_gT\le0$.
+\end{theorem}
+\begin{proof}
+Put $H=S-Q$, $E=\tr H$ and $s=\tr S=t+E$. If $t\in I$ at a point, take $T=Q[g]$ nearby; then $H=0$ there. If $s\in I$ at a point, take $T=S[g]$ nearby, which is conserved by Lemma~\ref{lem:facts}(a); again $H=0$, so $t=s\in I$. Hence at every jet
+\[t\in I\Rightarrow E=0,\qquad t\notin I\Rightarrow s\notin I .\]
+Fix $g_0$, write $g=e^{2\varphi}g_0$, and let $m$ be the order of $E$ in $\varphi$. Suppose $m\ge3$. Along a line $\eta^{\otimes m}$ in the $m$-th derivatives, $t$ is fixed and $E$ is affine by Lemma~\ref{lem:affine}. If $t\in I$, then $E=0$ on the line. If not, the affine function $s$ omits the
+interval $I$ and so is constant. Either way $E$ is constant on the line. These lines span, so $E$ has order less than $m$, a contradiction. So $m\le2$. Along $\eta\otimes\eta$ with $\eta$ non-null, $t$ is affine and nonconstant. $E$ is affine and vanishes on the open interval where $t\in I$, so it
+vanishes. Hence $\tr H\equiv0$. By \eqref{conf} every metric is conformal, near a given point, to one with $t\in I$ there, where $H=0$. Lemma~\ref{lem:facts}(b) gives $H\equiv0$.
+\end{proof}
+Agreement in one direction only is not enough. If $b$ is smooth, supported at curvatures $R$ for which $t\notin I$, and equal to a nonzero constant on some interval, then adding the variation of $\int b(R)\dV$ to $Q$ keeps every Einstein solution with $\tr T\in I$ but changes the law.
+
+\section{Limits and open questions}
+\begin{enumerate}
+\item \textbf{Sources are unrestricted.} Theorems~\ref{thm:var} and~\ref{thm:negvar} compare solutions for \emph{all} conserved sources with the stated trace condition. Maxwell fields, or a collisionless gas, supply fewer. Whether agreement on
+Einstein--Maxwell or Einstein--Vlasov histories alone forces a variational law to be Einstein's is open.
+\item \textbf{Formal and genuine solutions.} For smooth nonanalytic $S$, Theorem~\ref{thm:var} uses solutions to infinite order at a point. For a single trace value we do not know whether agreement of genuine smooth solutions suffices. For an interval of values it does, by Theorem~\ref{thm:negvar}.
+\item \textbf{Multipliers.} Theorem~\ref{thm:var} concerns $S$ itself. By Theorem~\ref{thm:cons}(i), a law that is only variational after an invertible operator has acted on it escapes the conclusion.
+\item \textbf{Dynamics.} Outside the protected sector the examples are high-order equations. We make no claim of well-posedness, stability or physical plausibility. They are logical tests, not proposals.
+\item \textbf{Dimension.} The proofs are written for $D=4$. We have not checked other dimensions.
+\item \textbf{Priority.} The construction in Section~2 is due to~\cite{NN}. The ingredients of Section~4 (Helmholtz conditions, conformal covariance, Cauchy--Kovalevskaya) are classical. A brief literature search found no earlier
+statement of Theorems~\ref{thm:cons}(iii) or~\ref{thm:var}. It was not exhaustive, and no priority is claimed.
+\end{enumerate}
+
+\appendix
+\section{Computer-assisted steps}\label{app}
+Lemma~\ref{lem:symbol} needs one metric jet at which $W$, $J$ and $\sigma_3(\Theta_g)$ are nonzero. The following rational jet can be checked by hand.
+
+\paragraph{Curvature.} In the ordered pairs $01,02,03,23,31,12$ take
+\[C=\begin{pmatrix}E&-B\\B&E\end{pmatrix},\quad {*}=\begin{pmatrix}0&-I\\I&0\end{pmatrix},\quad E=\begin{pmatrix}x&z&0\\z&y&0\\0&0&-x-y\end{pmatrix},\quad B=\begin{pmatrix}1&1&0\\1&-1&1\\0&1&0\end{pmatrix}\]
+at $(x,y,z)=(1,2,0)$, with vanishing Ricci tensor. Then $(\tr C^2,\tr C^3,\tr{*}C^2,\tr{*}C^3)=(16,-66,4,12)$ and
+\[M=\frac{\partial(u_1,u_2,u_3)}{\partial(x,y,z)}=\begin{pmatrix}-\frac{1485}{1024}&-\frac{10791}{4096}&0\\[2pt]-\frac14&-\frac1{32}&-\frac14\\[2pt]-\frac{45}{256}&\frac9{1024}&-\frac{27}{128}\end{pmatrix},\qquad\det M=\frac{43659}{4194304}\neq0 .\]
+\paragraph{Gradients.} Let $\xi=dX^0$. Changing the second metric derivatives by $h\,\xi\otimes\xi$, with $h$ spatial and trace-free, changes $E$ by $h/4$ and leaves $B$ unchanged. So the joint symbol of $(u_1,u_2,u_3)$ is onto at $\xi$, hence on an open cone of covectors. Pure powers from such a cone
+span. The third and then the fourth metric derivatives can therefore be chosen to give $u_1,u_2,u_3$ any prescribed first and then second derivatives. Prescribe
+\[du_1=(1,2,0,0),\quad du_2=(1,0,2,0),\quad du_3=(0,0,0,1),\quad du_4=\xi,\quad dv=0 .\]
+The last two are possible because $|du_1|^2=|du_2|^2=3$, and $\partial^2u_i(\nabla u_i,\cdot)$ is arbitrary. Then $J=-4$ and $J_i=0$.
+\paragraph{Test direction.} Let $h=h_0(X^0)^3/6$, where $h_0=4E(-\tfrac{2616}{49},\tfrac{1440}{49},\tfrac{320}7)$ in the spatial block and the argument is $M^{-1}(0,1,0)^t$. Then
+\[P_v(h)=\frac{4|du_2|^2}{W}\,g^{-1}(du_2,\xi)=-\tfrac34,\qquad J\,\Theta_g(h)=J^2P_v(h)=-12\neq0 .\]
+
+This witness comes from an AI-assisted audit of version 2. It was then confirmed by a separate program, which builds a metric 4-jet with these data in exact arithmetic modulo $2147483629$ and evaluates $J$ and $J\Theta_g(h)$ directly from the full curvature. It returns $-4$ and $-12$. Version 2 used pseudorandom jets
+instead; they remain a cross-check. All programs are in \texttt{research/MPL/} of the project repository: \texttt{witness\_2026-12-22/w01\_witness.py}, \texttt{review\_2026-12-21/code/c01\_jets.py} and \texttt{rigidity\_2026-12-21/code/r01\_checks.py}. The last checks \eqref{conf} and
+Step~3 of Theorem~\ref{thm:var} symbolically.
+
+\paragraph{Size of $K$.} The denominators of $u_1,\dots,u_4,v$ are at most $W^3,W^2,W^3,W^{17},W^{13}$, and each derivative or linearisation adds one power. So $J\Theta_g$ needs at most $29+40+18=87$ powers before the adjoint, which adds at most three. $K=100$ suffices.
+
+\section*{Disclosure}
+Levario Ramirez is the principal investigator. The first draft was derived and written with ChatGPT (OpenAI). Version 2 was derived and written with Claude (Anthropic). ChatGPT then audited version 2, supplying the rational witness, the proof of Lemma~\ref{lem:facts}(a), the shorter proof of
+Theorem~\ref{thm:cons}(iv) and the interval form of Theorem~\ref{thm:negvar}. Claude checked these and prepared this version, adding Corollary~\ref{cor:tau}. Exact model versions are not certified. Agreement between AI systems is not independent review. No specialist has reviewed the proofs.
+
+\begin{thebibliography}{9}
+\bibitem{NN} A. Navarro and J. Navarro, \emph{Identically conserved gravitational tensors need not be variational}, arXiv:2612.23408 (2026).
+\bibitem{Takens} F. Takens, \emph{Symmetries, conservation laws and variational principles}, in Geometry and Topology, Lecture Notes in Math. 597, Springer (1977), 581--604.
+\bibitem{AP} I. M. Anderson and J. Pohjanpelto, \emph{Variational principles for natural divergence-free tensors in metric field theories}, J. Geom. Phys. 62 (2012), 2376--2388, arXiv:1202.5811.
+\bibitem{Deser} S. Deser, \emph{All identically conserved gravitational tensors are metric variations of invariant actions}, Ann. Phys. 448 (2023), 169163, arXiv:2208.06731.
+\bibitem{PI} L. Ramirez, \emph{Identifying local gravitational laws with collisionless matter}, Paper I of this series, review draft (2026).
+\end{thebibliography}
+\end{document}

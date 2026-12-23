@@ -1,0 +1,91 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[T1]{fontenc}\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,tabularx,array,xcolor,colortbl}
+\usepackage[hidelinks]{hyperref}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\definecolor{ink}{HTML}{1F3A5F}\definecolor{pale}{HTML}{EEF3F8}
+\makeatletter\renewcommand\section{\@startsection{section}{1}{0pt}{-14pt plus -3pt}{5pt}{\large\bfseries\color{ink}}}\makeatother
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\renewcommand{\arraystretch}{1.25}
+\newcommand{\D}{\mathcal D}\DeclareMathOperator{\tr}{tr}
+\newcommand{\lead}[1]{\textbf{\color{ink}#1}}
+\let\oi\itemize\renewcommand{\itemize}{\oi\setlength{\itemsep}{1pt}\setlength{\parskip}{1pt}}\let\oe\enumerate\renewcommand{\enumerate}{\oe\setlength{\itemsep}{1pt}\setlength{\parskip}{1pt}}
+\begin{document}
+{\LARGE\bfseries\color{ink} Where the research stands\par}\vspace{4pt}
+{Gravity (MPL) and negative energy (FNE), 23 December 2026\par}
+{\small Prepared for Levario Ramirez by Claude (Anthropic). Not peer reviewed.\par}
+\vspace{6pt}\hrule\vspace{8pt}
+
+\section{The short version}
+\begin{enumerate}
+\item \lead{Gravity.} Conservation of energy and momentum is not enough to single out Einstein's law when matter is trace-free, such as light. Requiring the law to come from an action is enough.
+\item \lead{New today.} For simple laws, conservation \emph{is} enough after all. Any conserved law using at most three derivatives of the metric that shares Einstein's trace-free solutions must be Einstein's law. Our rival uses up to seven. So the line between ``enough'' and ``not enough'' is somewhere from four to seven.
+\item \lead{Negative energy.} A pair of electrons beats a published limit on negative energy by a factor of at least 1.86, in theory. This is still our strongest single result, because it contradicts a specific published formula.
+\item \lead{The cited papers do not undercut the main gravity results.} But they show that one thing I told you was new was partly known, and they gave us a much shorter proof.
+\item \lead{The weak point is the same everywhere.} No specialist has checked any of this.
+\end{enumerate}
+
+\section{What reading the papers changed}
+{\small\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{33mm}YY@{}}\toprule
+Paper & What it says & What it means for us\\\midrule
+\rowcolor{pale}Anderson \& Pohjanpelto (2012) & Every conserved law with at most three derivatives comes from an action. & Combined with our theorem, it gives today's new result.\\
+Deser (2022) & Claims \emph{every} conserved law comes from an action. & Navarro \& Navarro's example and ours both contradict this. Deser calls it a ``physicist's proof'' and says it treats only one of three cases.\\
+\rowcolor{pale}Navarro \& Navarro (2026), reread & Their extra term vanishes wherever spacetime has a symmetry. & I had presented this as new for our rival. The basic observation is theirs. We add that ours is also invisible to first order.\\
+von Blanckenburg, Giulini \& Schwartz (2025) & The trace-free part of Einstein's tensor has no action. & Not the same result as ours. Their rescaling idea replaces a long step in our paper with a few lines.\\
+\rowcolor{pale}Case, Lin \& Yuan (2017) & Studies curvature quantities that come from an action under rescaling. & Uses a related tool, not our result. Now cited.\\
+Takens (1977) & Posed the original question. & I could not get a copy. We know it only through the other papers.\\\bottomrule
+\end{tabularx}}
+
+I read Deser and the 2025 paper in full. For Anderson--Pohjanpelto and Case--Lin--Yuan I read the introductions, definitions and main statements, not every proof. A web search found no earlier version of our main theorem. That is encouraging, but it does not prove we are first.
+
+\section{Gravity: what we have}
+\lead{The question.} Suppose someone proposes a different law of gravity. Can matter reveal the difference?
+
+\lead{The rival.} Add an extra term $H$ to Einstein's law. It conserves energy and momentum, is not zero, and leaves every solution with trace-free matter exactly as it was. We have an explicit example where the test quantity is $-12$; zero would have meant failure.
+
+\lead{How seriously to take it.} It is a logical counterexample, not a new theory. It amounts to Einstein's law with matter's trace coupled differently. Around flat space, stationary black holes or standard cosmologies its first-order effect is exactly zero.
+
+\lead{How much is enough to force Einstein's law:}
+\begin{center}\small\begin{tabular}{@{}lll@{}}\toprule
+What the rival law must satisfy & Is it forced to be Einstein's? & Basis\\\midrule
+Conserved, up to 3 derivatives & Yes & new today; uses a published theorem\\
+Conserved, 4 to 6 derivatives & Unknown & open\\
+Conserved, up to 7 derivatives & No & our explicit rival\\
+Comes from an action, any order & Yes & our main theorem\\\bottomrule
+\end{tabular}\end{center}
+Every row assumes the two laws share all solutions with conserved, trace-free matter. For the ``yes'' rows, solutions are compared as Taylor series at a point.
+
+\lead{Can a missing action be hidden?} If hidden fields are fixed locally by visible ones, no. If energy can escape, as with friction, yes. Near a static spacetime, that second route needs a law with a built-in arrow of time.
+
+\lead{The checks.} All seven computer runs were repeated from scratch and matched exactly. They catch algebra mistakes. They do not replace the proofs.
+
+\section{Negative energy: what we have}
+\lead{The question.} Quantum physics allows small patches of negative energy. Published inequalities limit how much. Do those limits hold for electrons?
+
+{\small\begin{tabularx}{\textwidth}{@{}Y l Y@{}}\toprule
+Result & Status & What it rests on\\\midrule
+\rowcolor{pale}Two electrons exceed the published limit by a factor between 1.862 and 1.878 & Proven internally & computer-assisted proof with rigorous error bounds\\
+One sufficiently heavy fermion also exceeds it & Proven internally & same method; rechecked in December\\
+\rowcolor{pale}Without a limit on resources, stacking more fermions makes the negative energy unbounded & Proven internally & written proof\\
+With limited momentum $P$, the largest negative energy grows like $2\sqrt{SP}$, with an exact constant & Proven internally & proved during the audit; it had been a conjecture. $S$ is fixed by the detector's shape\\
+\rowcolor{pale}Which detector shapes give a finite limit & Main theorems checked & three pieces not re-proven\\
+Reconstruction and classification paper (Paper II) & Incomplete & two source documents missing; one proof attempt failed\\\bottomrule
+\end{tabularx}}
+
+These are statements about free electrons in theory. They do not show that such states can be made, that they survive real interactions, or that a stable source of negative energy exists. ``Proven internally'' means we have a full argument, but nobody outside has checked it.
+
+\section{How much to trust each claim}
+\begin{itemize}
+\item \lead{Most solid:} the explicit gravity rival and the two-electron counterexample. Both come down to specific numbers that anyone can recompute.
+\item \lead{Probably right, needs an expert:} the theorem that having an action forces Einstein's law, and today's result, which depends on it.
+\item \lead{Unfinished:} FNE Paper II, and gravity with only light or only massive gas as matter.
+\item \lead{Unknown:} whether we are first with any of this.
+\end{itemize}
+
+\section{What I would do next}
+\begin{enumerate}
+\item \lead{Close the four-to-seven gap.} It is a sharp question with a definite answer. Navarro and Navarro announce a five-derivative conserved example, so a lower-order rival may exist.
+\item \lead{Finish FNE Paper III.} The hard part is done. What remains is two routine steps and bringing the text up to date.
+\item \lead{Get one specialist to read the gravity theorem.} More AI checking adds little now. This one needs your go-ahead, since it means contacting someone.
+\end{enumerate}
+I need two files from you to finish FNE Paper II: \textbf{FNE-U26} and \textbf{FNE-002}.
+\end{document}

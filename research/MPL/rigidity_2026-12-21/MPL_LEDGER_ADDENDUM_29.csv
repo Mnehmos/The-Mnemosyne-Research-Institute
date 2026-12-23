@@ -1,0 +1,4 @@
+Key,Branch,Source_record,Original_ID,Date,Report_or_reference,Title,Source_status,Statement,Scope,Test,Originality,Related_keys,Relation,Review_note
+P-13,C,,,2026-12-22,Certificate; MPL25_v3.pdf,Rational witness,Internally cross-checked,An explicit rational metric jet has J=-4 and J Theta(h)=-12.,Lemma 4 of v3,Separate end-to-end program,Not applicable,P-04,Verification,Replaces random jets
+P-14,C,,,2026-12-22,Rigidity; MPL25_v3.pdf,Interval rigidity,Proof draft,Agreement for all conserved sources with trace in one open interval forces a variational law to be Einstein.,D=4; genuine smooth pairs,Line-by-line check by a second AI lineage,Priority open,P-05,Strengthening,Supersedes P-05 in D=4
+P-15,C,,,2026-12-22,MPL25_v3.pdf,Any single trace value,Proof draft,Trace-free rigidity holds for any one constant trace value by shifting the cosmological constant.,D=4; formal or analytic histories,Written proof,Priority open,P-08,Corollary,

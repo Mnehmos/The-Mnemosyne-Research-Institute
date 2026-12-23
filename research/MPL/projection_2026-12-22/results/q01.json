@@ -1,0 +1,50 @@
+{
+ "eliminated_operator": "a*b + a*s**2 + b*s**2 - g**2 + s**4",
+ "self_adjoint": true,
+ "trajectory_residual": "0",
+ "wave_eq": true,
+ "string_force_plus_friction": "0",
+ "bateman": "gamma*Derivative(x(t), t) + k*x(t) + Derivative(x(t), (t, 2))",
+ "stationary": [
+  {
+   "W_nonzero": true,
+   "J_zero": true,
+   "Ji_zero": true,
+   "Theta_zero": true
+  },
+  {
+   "W_nonzero": true,
+   "J_zero": true,
+   "Ji_zero": true,
+   "Theta_zero": true
+  },
+  {
+   "W_nonzero": true,
+   "J_zero": true,
+   "Ji_zero": true,
+   "Theta_zero": true
+  }
+ ],
+ "stationary_redraws": 5,
+ "generic_control": [
+  {
+   "W_nonzero": true,
+   "J_zero": false,
+   "Ji_zero": false,
+   "Theta_zero": false
+  },
+  {
+   "W_nonzero": true,
+   "J_zero": false,
+   "Ji_zero": false,
+   "Theta_zero": false
+  },
+  {
+   "W_nonzero": true,
+   "J_zero": false,
+   "Ji_zero": false,
+   "Theta_zero": false
+  }
+ ],
+ "generic_control_redraws": 2
+}

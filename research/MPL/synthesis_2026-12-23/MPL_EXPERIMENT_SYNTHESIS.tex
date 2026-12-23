@@ -1,0 +1,144 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[T1]{fontenc}\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,tabularx,array,xcolor,colortbl}
+\usepackage[hidelinks]{hyperref}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\definecolor{ink}{HTML}{1F3A5F}\definecolor{pale}{HTML}{EEF3F8}
+\makeatletter\renewcommand\section{\@startsection{section}{1}{0pt}{-14pt plus -3pt}{5pt}{\large\bfseries\color{ink}}}\makeatother
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\renewcommand{\arraystretch}{1.25}
+\newcommand{\D}{\mathcal D}\DeclareMathOperator{\tr}{tr}
+\newcommand{\lead}[1]{\textbf{\color{ink}#1}}
+\let\oi\itemize\renewcommand{\itemize}{\oi\setlength{\itemsep}{1pt}\setlength{\parskip}{1pt}}\let\oe\enumerate\renewcommand{\enumerate}{\oe\setlength{\itemsep}{1pt}\setlength{\parskip}{1pt}}
+\begin{document}
+{\LARGE\bfseries\color{ink} What the MPL experiments show\par}\vspace{4pt}
+{Synthesis of the computational checks behind MPL25 and its companion notes, 21--23 December 2026\par}
+{\small Principal investigator: Levario Ramirez. Prepared by Claude (Anthropic). Internal working report. Not peer reviewed.\par}
+\vspace{6pt}\hrule\vspace{8pt}
+
+\section{Summary}
+The question was whether matter can tell Einstein's law of gravity apart from a rival law. Here every ``experiment'' is a
+calculation on a computer. None is a laboratory measurement.
+
+\begin{enumerate}
+\item \lead{The rival law is real as mathematics.} An extra term exists that conserves energy and momentum, is not zero, and leaves every solution with
+trace-free matter (such as light or vacuum) unchanged. An explicit example gives $-12$ where zero would have meant failure.
+\item \lead{The rival is less exotic than it first looked.} It is Einstein's law with a different coupling to the trace of matter. Its extra term
+is also invisible, to first order, around every spacetime with a continuous symmetry.
+\item \lead{Requiring an action removes the rival.} This is a written proof, not an experiment. The computations support individual steps of it.
+\item \lead{A missing action can be hidden, but only in limited ways.} Friction is the standard example.
+\item \lead{Everything reproduces.} All seven runs were repeated on 23 December from a clean copy. All seven output files were identical to the stored ones.
+\end{enumerate}
+No independent specialist has checked the proofs, and agreement between AI systems does not count as such a check.
+
+\section{The experiments at a glance}
+{\small\begin{tabularx}{\textwidth}{@{}l Y Y l@{}}\toprule
+ & Question & Result & Kind\\\midrule
+\rowcolor{pale}E1 & Does the rival's extra term have the claimed properties? & Yes, in 3 versions $\times$ 3 random metrics & exact, mod $p$\\
+E2 & Is there one explicit example that can be checked by hand? & Yes: $J=-4$, $J\Theta(h)=-12$ & exact\\
+\rowcolor{pale}E3 & Do laws with an action behave along special directions as the proof needs? & Yes at orders 2 and 4; a law without an action fails, as it should & symbolic\\
+E4 & Are the conformal formulas in the uniqueness proof right? & Yes & symbolic\\
+\rowcolor{pale}E5 & Do modified $f(R)$ laws have extra vacuum solutions? & One was followed numerically & numerical\\
+E6 & Do two claims of Paper III hold up? & One formula confirmed; one constant is very loose & numerical\\
+\rowcolor{pale}E7 & Can a missing action be hidden, and where is the rival invisible? & Oscillator and string identities hold; rival vanishes on symmetric metrics & symbolic; mod $p$\\\bottomrule
+\end{tabularx}}
+
+``Exact, mod $p$'' means exact integer arithmetic modulo the prime $p=2147483629$. A nonzero result there proves that the quantity is nonzero. A zero result
+at random points is strong evidence for an identity, but the proof has to be written separately. In this work it is.
+
+\section{Setting}
+Einstein's law is $Q[g]=T$ with $Q=(G+\Lambda g)/\kappa$ and trace $t=\tr Q=(4\Lambda-R)/\kappa$. The rival is
+\[S_\lambda=Q+\lambda H,\qquad H=\D_g(t),\]
+where $\D_g$ is built from five scalars $u_1,\dots,u_4,v$ that do not change when the metric is rescaled. $J$ is the determinant of the gradients of $u_1,\dots,u_4$, and
+$J_i$ is the same with $du_i$ replaced by $dv$. The key combination is $\Theta(h)=P_v(h)J-\sum_iP_{u_i}(h)J_i$, where $P_F(h)$ is the change of $F$ when the metric changes by $h$. The
+conservation mechanism is due to Navarro and Navarro (arXiv:2612.23408).
+
+\section{Results}
+\lead{E1. Structure of the extra term.} Three versions were tested: the original order-19 construction, a low-order one, and the polynomial one now used. For each, on three random
+metrics:
+\begin{itemize}
+\item rescaling the metric gives exactly $0$, so the term is trace-free;
+\item moving the coordinates gives exactly $0$, so the term is conserved;
+\item a random change gives a nonzero value, equal to the Navarro--Navarro formula;
+\item the highest-derivative part is nonzero.
+\end{itemize}
+The first two would be meaningless if everything vanished. The last two are the controls that rule this out.
+
+\lead{E2. An explicit witness.} A companion note proposed a rational example. A separate program built a metric with that curvature and those gradients and evaluated everything from the full
+curvature. It found the invariants $(16,-66,4,12)$, $\det M=43659/4194304$, $J=-4$ and $J\Theta(h)=-12$, all as claimed. The witness replaces random metrics in the paper.
+
+\lead{E3. The action test.} If a scalar equation of order $m$ comes from an action, it is linear along each pure direction $\eta^{\otimes m}$. The second derivative along such a
+direction was $0$ for examples of order 2 and 4. For a control with no action it was $2a^4\neq0$.
+
+\lead{E4. The uniqueness proof.} Symbolic algebra confirmed the shift of $G$ and $t$ under rescaling, and the step showing that the multiplier $c$ in $\tr(S-Q)=c\,t$ must be constant.
+
+\lead{E5. $f(R)$ gravity.} With a small smooth bump added to the law, a vacuum history was followed from $R=-2.000$ to $R=-1.967$. Vacuum in Einstein's law with $\Lambda=0$ requires $R=0$, so this is
+an extra solution. The constraint held to $3.5\times10^{-9}$. The pressure equation held only to $3.4\times10^{-3}$, limited by finite differences. The general claim rests on the written proof.
+
+\lead{E6. Paper III.} The predicted $v^2$ coefficient matched direct integration to about $10^{-7}$ for three pulse shapes. The upper bound on cost is true but far from tight:
+
+\begin{center}\small\begin{tabular}{@{}rrrr@{}}\toprule
+$N$ & explicit cost & cost$/(N+1)$ & lower bound\\\midrule
+1 & $7.99\times10^6$ & $4.00\times10^6$ & 0.93\\
+3 & $1.89\times10^6$ & $4.71\times10^5$ & 1.86\\
+5 & $1.95\times10^6$ & $3.25\times10^5$ & 2.79\\
+8 & $2.48\times10^6$ & $2.76\times10^5$ & 3.72\\
+12 & $3.35\times10^6$ & $2.58\times10^5$ & 5.58\\\bottomrule
+\end{tabular}\end{center}
+At $N=12$ the two bounds differ by a factor of about $6\times10^5$, so the true constant is essentially unknown. Paper III should say so.
+
+\lead{E7. Hidden actions.} Three calculations and one search:
+\begin{itemize}
+\item Two coupled oscillators: removing one leaves $x''''+(a+b)x''+(ab-g^2)x=0$, which still has an action. Hiding a finite reciprocal partner here does not destroy it.
+\item An endless string: its pull on the oscillator is exactly friction, $-\sqrt{\rho T}\,x'$. Here the reciprocity leaves with the outgoing wave.
+\item A formal partner variable gives an action to the damped oscillator, and the same trick works for any equation. So the unrestricted question has no content.
+\item Three random stationary metrics gave $J=J_i=\Theta=0$. Three generic metrics gave nonzero values for all of them.
+\end{itemize}
+
+\section{What the results mean together}
+{\small\begin{tabularx}{\textwidth}{@{}Y l Y@{}}\toprule
+Statement & Status & Support\\\midrule
+\rowcolor{pale}A conserved rival shares all of Einstein's trace-free solutions & Proof draft & written proof; E1, E2\\
+The rival equals Einstein's law with source $T-\lambda\D_g(\tr T)$ & Proof draft & algebra from E1's trace-free property\\
+\rowcolor{pale}A law with an action and the same trace-free solutions is Einstein's & Proof draft & written proof; E3, E4 check steps\\
+The same holds if traces fill any open interval, or take any one fixed value & Proof draft & written proof only\\
+\rowcolor{pale}The rival is invisible to first order at metrics with a continuous symmetry & Proof draft & written proof; E7\\
+Eliminating locally determined hidden fields keeps an action & Proof draft & written proof only\\
+\rowcolor{pale}Near a static metric, a time-symmetric law cannot lose its action to a passive hidden system & Proof draft & written proof only\\\bottomrule
+\end{tabularx}}
+
+For uniqueness at trace zero (or any one fixed trace value), all conserved sources with that trace are allowed. Solutions are compared as Taylor series at a point, or as genuine solutions if the law is analytic.
+
+Taken together: \textbf{conservation alone does not single out Einstein's law in the trace-free sector, but having an action does.} The rival that shows this is a
+logical counterexample. It is not a proposed theory of gravity, and first-order tests around flat space, stationary black holes or standard cosmologies could not detect it.
+
+\section{Limits, and runs that failed}
+\begin{itemize}
+\item \lead{Discarded run (E6).} The first pulse shape drove the radius negative, which breaks an assumption of Paper III. It was replaced by one close to the paper's own profile.
+\item \lead{Crashed run (E7).} The first version stopped when a metric had no usable square root modulo $p$. Such metrics are now redrawn: 5 redraws for stationary and 2 for generic metrics. This does not depend on the outcome being tested.
+\item \lead{Small samples.} Three metrics per case. The experiments guard against algebra mistakes; they do not replace the proofs.
+\item \lead{Shared code.} E1, E2 and E7 use the same curvature routine. E2 also has a separate symbolic check of the curvature invariants, but a second implementation would be stronger.
+\item \lead{Not covered.} Maxwell fields alone, a massive gas alone, dimensions other than four, and genuine smooth solutions at a single trace value for non-analytic laws.
+\item \lead{Unread sources.} Takens, Anderson--Pohjanpelto, Deser, and Case--Lin--Yuan are cited in this work but have not been read. No claim of priority is made.
+\end{itemize}
+
+\section{What should happen next}
+\begin{enumerate}
+\item Read the four unread sources. An overlap would change what MPL25 can claim.
+\item Have a specialist check the uniqueness theorem (MPL25 v3, Theorem 10), especially steps 1, 3 and 4.
+\item Add the invisibility result to MPL25 as a remark, since it limits what the rival means.
+\end{enumerate}
+
+\section*{Reproducing the experiments}
+Folders are inside \texttt{research/MPL/} of the project repository. Times are from the 23 December rerun, with all runs sharing four processor cores.
+
+{\small\begin{tabularx}{\textwidth}{@{}l Y r@{}}\toprule
+ & Command (run inside the folder named first) & Time\\\midrule
+\rowcolor{pale}E1 & \texttt{review\_2026-12-21}: \texttt{python3 code/c01\_jets.py 11 mpl} & 272 s\\
+E1 & \texttt{review\_2026-12-21}: \texttt{python3 code/c01\_jets.py 5 low} & 8 s\\
+\rowcolor{pale}E1 & \texttt{review\_2026-12-21}: \texttt{python3 code/c01\_jets.py 5 poly} & 8 s\\
+E2 & \texttt{witness\_2026-12-22}: \texttt{python3 w01\_witness.py} & 16 s\\
+\rowcolor{pale}E3, E6 & \texttt{review\_2026-12-21}: \texttt{python3 code/c02\_checks.py} & 4 s\\
+E4, E5 & \texttt{rigidity\_2026-12-21}: \texttt{python3 code/r01\_checks.py} & 5 s\\
+\rowcolor{pale}E7 & \texttt{projection\_2026-12-22}: \texttt{python3 q01\_projection.py} & 6 s\\\bottomrule
+\end{tabularx}}
+\end{document}

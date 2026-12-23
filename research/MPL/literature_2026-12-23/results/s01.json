@@ -1,0 +1,26 @@
+[
+ {
+  "k": 48,
+  "W": true,
+  "R": true,
+  "gradients": true,
+  "P": true,
+  "P_nonzero": true
+ },
+ {
+  "k": 7,
+  "W": true,
+  "R": true,
+  "gradients": true,
+  "P": true,
+  "P_nonzero": true
+ },
+ {
+  "k": 42,
+  "W": true,
+  "R": true,
+  "gradients": true,
+  "P": true,
+  "P_nonzero": true
+ }
+]
