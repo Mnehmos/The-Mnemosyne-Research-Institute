@@ -1,0 +1,4 @@
+W, trC^3, tr*CC at C0: -53 38627/9 -424/3
+plus (s1,s2) = (Fraction(8505974416, 71014329), Fraction(-416, 159))
+cross (s1,s2) = (Fraction(36890793604, 213042987), Fraction(-3680, 477))
+gauge xi(x)e2 sym: (Fraction(0, 1), Fraction(0, 1))

@@ -27,3 +27,4 @@ Run from `review_2026-12-21/`: `python3 code/c01_jets.py 11 mpl` (about 5 minute
 `priority_2026-12-22/BRANE_NOTE.md` (PROOF-DRAFT): extra dimensions and non-tachyonic continua cannot produce the rival exactly; `code/m03_symbol_exact.py` certifies EXTENSIONS Theorem 3 exactly (under a second).
 `priority_2026-12-22/APPROX_NOTE.md` (PROOF-DRAFT): the rival is not an approximate term from heavy hidden fields (any background, all orders), nor from any non-tachyonic sector at low frequency in flat space or at high frequency; `code/m04_heavy_toy.py` (about 1 s).
 `manuscript/MPL25_hidden_origins.tex`/`.pdf`: review-draft paper (6 pp.) collecting the priority_2026-12-22 results; `priority_2026-12-22/LOWFREQ_NOTE.md` treats the massless low-frequency case.
+`priority_2026-12-22/NONMINIMAL_NOTE.md` (PROOF-DRAFT): nonminimal couplings of metric order ≤ 6 (incl. f(R)L_m) and 4-form couplings cannot produce the rival; `code/m05_null_tt.py`. Paper updated to draft 2.

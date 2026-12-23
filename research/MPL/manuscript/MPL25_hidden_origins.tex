@@ -9,7 +9,7 @@
 \newcommand{\dV}{\,dV_g}\newcommand{\D}{\mathcal D}\newcommand{\R}{\mathbb R}
 \title{\Large Hidden origins of a conserved nonvariational gravitational law:\\ microlocal obstructions}
 \author{Levario Ramirez\thanks{Principal investigator. AI-assisted derivation and drafting; see the disclosure.}}
-\date{Review draft, 22 December 2026\\[2pt]\small Not peer reviewed. Companion to MPL25 version 3.}
+\date{Review draft 2, 23 December 2026\\[2pt]\small Not peer reviewed. Companion to MPL25 version 3.}
 \begin{document}\maketitle
 \begin{abstract}
 MPL25 exhibits a natural, identically conserved, trace-free tensor $H=\D_g(t)$ such that the law $Q+\lambda H=T$, with $Q=(G+\Lambda g)/\kappa$,
@@ -21,8 +21,9 @@ an open cone of covectors. This microlocal criterion excludes, for exact laws, f
 non-tachyonic continua. It also excludes approximate origins: the large-mass expansion of any heavy sector on any background, the
 low-frequency expansion in flat space, the high-frequency regime, and the amplitude expansion about any background. Separately, for matter
 whose trace contains no curvature, no local modification of the matter action produces the rival's correction off shell. The obstruction
-appears at differential order seven and is certified in exact arithmetic. Escapes that remain are couplings on a worldline, tachyonic
-spectra, on-shell multiplier equivalences and nonminimal coupling.
+appears at differential order seven and is certified in exact arithmetic. Nonminimal couplings of metric order at most six, including $f(R)\mathcal L_m$ and all Weyl--matter couplings of that order, are
+excluded, and so is the natural order-seven family. Escapes that remain are couplings on a worldline, tachyonic spectra, on-shell multiplier
+equivalences and couplings of order at least seven.
 \end{abstract}
 
 \section{Introduction}
@@ -144,6 +145,37 @@ $m=\delta_{2g}t_\psi-4(K+1)t_\psi$, and $m\equiv0$.
 For a canonical scalar, $m=2[(2K+3)X+8(K+1)V]\neq0$. For $P(X)$, weight $-4(K+1)$ forces $P=aX^2+bX^{2K+2}$. For comoving fluids it forces
 $\rho=an^{4/3}+bn^{4(K+1)/3}$, which is superluminal ($p=\tfrac{4K+1}3\rho$) for $K\ge1$. Theorem~\ref{thm:matter} excludes these survivors too.
 
+
+\section{Nonminimal couplings}
+Let $S_m=S_\psi+\lambda X+O(\lambda^2)$ with $S_\psi$ minimally coupled, $t_\psi\not\equiv0$, and $X$ any local functional with $T_X=E_g(X)$.
+\begin{lemma}\label{lem:match}
+If the coupled system has the rival's formal solutions for all small $\lambda$, then $T_X=-\D_g(t_\psi)$ on every formal Einstein--matter history.
+\end{lemma}
+\begin{proof}
+The rival's source $T-\lambda\D_g(\tr T)$ is identically conserved, so each formal Einstein--matter history extends to a formal rival family. On it the
+coupled metric equation equals $-\lambda(\D_g(t_\psi)+T_X)+O(\lambda^2)$.
+\end{proof}
+\begin{theorem}\label{thm:order}
+If $T_X$ depends on at most the $6$-jet of $g$ and the $7$-jet of $\psi$, the coupled system is not equivalent to the rival with standard matter.
+\end{theorem}
+\begin{proof}
+At $x_0$, in normal coordinates, change $\partial^7g$ by $\xi^{\otimes7}\otimes a$ with $\xi$ null and $a$ transverse-traceless. This lies in the kernel of the
+prolonged Einstein symbol. Compensate in $\partial^8\psi$. Every jet that $T_X$ sees is unchanged. $\D_g(t_\psi)(x_0)$ changes by the order-seven
+symbol $iW^Kt_\psi\ell(\xi)[J(p_4[a]\pi_v+p_v[a]\pi_4)-2J_4p_4[a]\pi_4]$, with $\pi_v=\sigma_3(P_v)^*(\xi)$ and $\pi_4=\sigma_3(P_{u_4})^*(\xi)$. This is nonzero
+because $s_1,s_2$ are nonzero on both polarisations for null $\xi$ (Appendix~\ref{app}). This contradicts Lemma~\ref{lem:match}.
+\end{proof}
+Weyl couplings are allowed. Theorem~\ref{thm:order} therefore excludes $f(R)\mathcal L_m$~\cite{BBHL}, $f(R,T)$, $f(R,\mathcal L_m)$, $\xi R\phi^2$,
+$R_{ab}T^{ab}$ and Weyl--matter couplings of order at most six. $f(R)\mathcal L_m$ also fails more directly: it gives matter an extra force,
+$\nabla^aT_{ab}\propto f'(g_{ab}\mathcal L_m-T_{ab})\nabla^aR$, whereas the rival's matter is conserved.
+\begin{proposition}\label{prop:form}
+For $\omega=du_1\wedge\dots\wedge du_4$ and $\Psi(u,v,\psi)$, one has $E_g(\int\Psi\omega)=\Theta^*(\partial_v\Psi)-\sum_iP_{u_i}^*(\partial_\psi\Psi K_i)$ and
+$E_\psi(\int\Psi\omega)=\partial_\psi\Psi\,J$, where $K_i\dV$ is $\omega$ with $du_i\to d\psi$. No coupling $X=\int\Psi\omega$ reproduces the rival with standard matter.
+\end{proposition}
+\begin{proof}
+The matter equation gains $\lambda\partial_\psi\Psi J$, and $J\ne0$ generically, so $\partial_\psi\Psi=0$. Then $Q-\lambda T_X$ is variational with Einstein's
+trace-free histories, so $T_X=0$ by~\cite[Thm.~10]{MPL25}.
+\end{proof}
+
 \section{Approximate origins}
 An approximation needs a small parameter: a hidden mass, a wavelength ratio, or an amplitude. We treat each in turn.
 \begin{theorem}[heavy sectors]\label{thm:heavy}
@@ -191,16 +223,17 @@ route to $S_\lambda$ & status\\\midrule
 finitely many hidden fields, incl.\ gauge, Proca, linearised gravity & excluded (Thm~\ref{thm:M}, Cor.~\ref{cor:types})\\
 bulk field and brane of dimension $\ge2$; non-tachyonic continuum & excluded (Thm~\ref{thm:brane}, Prop.~\ref{prop:KL})\\
 minimally coupled matter, modified action, off shell & excluded (Thm~\ref{thm:matter})\\
+nonminimal couplings of metric order $\le6$; 4-form couplings & excluded (Thm~\ref{thm:order}, Prop.~\ref{prop:form})\\
 heavy sector, any background, all orders in $1/M$ & excluded (Thm~\ref{thm:heavy})\\
 amplitude expansion about any background & excluded (Thm~\ref{thm:amp})\\
 low frequency (flat), high frequency & excluded (Props.~\ref{prop:low}, \ref{prop:high})\\
 long wavelength on periodic backgrounds & excluded, sketch only\\
 worldline or endpoint coupling; tachyonic spectrum & escapes\\
-on-shell multiplier equivalence; nonminimal coupling & open\\
+on-shell multiplier equivalence; couplings of metric order $\ge7$ & open\\
 long wavelength on non-homogenisable backgrounds & no approximation is defined\\\bottomrule
 \end{tabular}\end{center}
 The multiplier route is real: $S_\lambda=M_gQ$ with $M_g$ invertible~\cite[Thm.~5(i)]{MPL25}, so the rival is Einstein's law with an altered coupling
-to the trace of matter. Whether that coupling can come from an action in which matter's trace contains curvature is the sharpest open question.
+to the trace of matter. By Theorem~\ref{thm:order}, any action producing that coupling must reach the rival's own differential order, and the natural family of Proposition~\ref{prop:form} fails. The remaining routes are couplings of order at least seven and multipliers acting on the gravitational equation, which merely disguise Einstein's law.
 
 \section*{Priority}
 The microlocal ingredients (elliptic regularity, propagation of singularities, restriction, composition of canonical relations) are classical.
@@ -213,7 +246,7 @@ claimed.
 All scripts are in \texttt{research/MPL/priority\_2026-12-22/code/} and each runs in seconds. \texttt{m03\_symbol\_exact.py} works in exact rational
 arithmetic. At a rational Weyl tensor ($W=-208/3$) and a rational covector, with the Minkowski metric at the point, all 45 of the $2\times2$ minors of
 $(s_1,s_2)$ are nonzero, and both functionals vanish on $a=g$. \texttt{m01\_weights.py} (sympy) solves the weight conditions of
-Proposition~\ref{prop:conf}. \texttt{m04\_heavy\_toy.py} integrates $y_{tt}-(c^2y_x)_x+(M^2+q)y=f$ with $c=1+0.3\tanh x$, $q=\tfrac12e^{-x^2}$, and a
+Proposition~\ref{prop:conf}. \texttt{m05\_null\_tt.py} shows, exactly, that $s_1,s_2\ne0$ on both transverse-traceless polarisations for $\xi=(1,1,0,0)$ and vanish on a gauge mode. \texttt{m04\_heavy\_toy.py} integrates $y_{tt}-(c^2y_x)_x+(M^2+q)y=f$ with $c=1+0.3\tanh x$, $q=\tfrac12e^{-x^2}$, and a
 time-asymmetric Gaussian source, by leapfrog with $\Delta x=0.01$. It compares retarded and advanced solutions at $t=0.5$, $|x|<3$.
 
 \section*{Disclosure}
@@ -239,6 +272,7 @@ certified. Agreement between AI systems is not independent review. No specialist
 \bibitem{Olver} P. J. Olver, \emph{Applications of Lie Groups to Differential Equations}, 2nd ed., Springer (1993).
 \bibitem{RS} L. Randall and R. Sundrum, Phys. Rev. Lett. 83 (1999) 3370; 4690.
 \bibitem{DGP} G. Dvali, G. Gabadadze and M. Porrati, Phys. Lett. B 485 (2000) 208.
+\bibitem{BBHL} O. Bertolami, C. G. B\"ohmer, T. Harko and F. S. N. Lobo, Phys. Rev. D 75 (2007) 104016.
 \bibitem{CV} C. Conca and M. Vanninathan, SIAM J. Appl. Math. 57 (1997) 1639.
 \end{thebibliography}
 \end{document}
