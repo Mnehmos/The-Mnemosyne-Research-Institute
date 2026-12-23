@@ -21,3 +21,5 @@ Run from `review_2026-12-21/`: `python3 code/c01_jets.py 11 mpl` (about 5 minute
 `witness_2026-12-22/` checks the rational witness (`w01_witness.py`, about 10 seconds) and reviews two companion notes.
 
 `projection_2026-12-22/` asks whether a law without an action can be the visible part of a larger one with an action (`q01_projection.py`, about 2 seconds).
+
+`synthesis_2026-12-23/` is a four-page PDF summary of all the computational checks, rerun and reproduced on 23 December.
