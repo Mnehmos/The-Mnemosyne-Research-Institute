@@ -1,0 +1,4 @@
+Key,Branch,Source_record,Original_ID,Date,Report_or_reference,Title,Source_status,Statement,Scope,Test,Originality,Related_keys,Relation,Review_note
+P-19,C,,,2026-12-23,MPL25_v4.pdf,Low-order conserved rigidity,Proof draft,A natural conserved tensor of order at most 3 with Einstein's trace-free formal histories is Einstein's.,D=4,Corollary of arXiv:1202.5811 Theorem 1 and P-08,Priority open,P-08,Corollary,Rival order lies between 4 and 7
+P-20,C,,,2026-12-23,MPL25_v4.pdf,Scaling proof of nonvariationality,Proof draft,Constant rescaling excludes an action for H.,D=4,Weights checked mod p,Idea from arXiv:2509.02490,P-04,Shorter proof,
+P-21,C,,,2026-12-23,arXiv:2612.23408,Credit correction to P-18,Correction,Vanishing on regions with a Killing field was already noted by Navarro and Navarro for their tensor; only the first-order statement for ours is added.,D=4,Read in full,Partly known,P-18,Correction,PROJECTION_NOTE section 6 overstated novelty
