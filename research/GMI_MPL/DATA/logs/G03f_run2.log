@@ -1,0 +1,15 @@
+{'case': 'rho=3>d=1', 'N': 6, 'exact_tau': np.float64(12.799999999999965), 'residual': 1.4210854715202004e-14, 'reliable': True, 'bound': np.float64(24576.0), 'log_ratio': 7.56008046502183}
+{'case': 'rho=3>d=1', 'N': 10, 'exact_tau': np.float64(54.95256971606198), 'residual': 2.2737367544323206e-13, 'reliable': True, 'bound': np.float64(10485760.0), 'log_ratio': 12.159058259813241}
+{'case': 'rho=3>d=1', 'N': 20, 'exact_tau': np.float64(2618.1284664041054), 'residual': 2.773958840407431e-11, 'reliable': True, 'bound': np.float64(21990232555520.0), 'log_ratio': 22.851404480248856}
+{'case': 'rho=3>d=1', 'N': 40, 'exact_tau': np.float64(9899286.190775841), 'residual': 2.7567148208618164e-07, 'reliable': True, 'bound': np.float64(4.835703278458517e+25), 'log_ratio': 43.03268068834605}
+{'case': 'rho=3>d=1', 'N': 60, 'exact_tau': np.float64(44947222725.67171), 'residual': 0.00250244140625, 'reliable': False, 'bound': np.float64(7.975367974709495e+37), 'log_ratio': 62.74325141931857}
+{'case': 'rho=3>d=1', 'N': 80, 'exact_tau': np.float64(229995710997553.06), 'residual': 18.0, 'reliable': False, 'bound': np.float64(1.1692013098647223e+50), 'log_ratio': 82.21649374742398}
+{'case': 'rho=3>d=1', 'N': 120, 'exact_tau': np.float64(1883297490020739.0), 'residual': 307.0, 'reliable': False, 'bound': np.float64(2.1202164777340612e+74), 'log_ratio': 135.97101445779649}
+{'case': 'rho=0.8<d=1', 'N': 6, 'exact_tau': np.float64(3.394773662551442), 'residual': 4.884981308350689e-15, 'reliable': True, 'bound': np.float64(204.07334399999996), 'log_ratio': 4.09624236773132}
+{'case': 'rho=0.8<d=1', 'N': 10, 'exact_tau': np.float64(4.4601125805151085), 'residual': 7.549516567451064e-15, 'reliable': True, 'bound': np.float64(3570.4672266239986), 'log_ratio': 6.685277734033882}
+{'case': 'rho=0.8<d=1', 'N': 20, 'exact_tau': np.float64(6.211586954917823), 'residual': 5.3290705182007514e-14, 'reliable': True, 'bound': np.float64(2549647.243279213), 'log_ratio': 12.925049160001942}
+{'case': 'rho=0.8<d=1', 'N': 40, 'exact_tau': np.float64(8.319387249904594), 'residual': 2.2737367544323206e-13, 'reliable': True, 'bound': np.float64(650070106516.1293), 'log_ratio': 25.08175744592572}
+{'case': 'rho=0.8<d=1', 'N': 60, 'exact_tau': np.float64(9.710534649489869), 'residual': 7.984723993104126e-13, 'reliable': True, 'bound': np.float64(1.2430870912628051e+17), 'log_ratio': 37.088333113822415}
+{'case': 'rho=0.8<d=1', 'N': 80, 'exact_tau': np.float64(10.763190317868949), 'residual': 7.176481631177012e-13, 'reliable': True, 'bound': np.float64(2.112955716929458e+22), 'log_ratio': 49.02882781811338}
+{'case': 'rho=0.8<d=1', 'N': 120, 'exact_tau': np.float64(12.331396497557424), 'residual': 1.5418777365994174e-12, 'reliable': True, 'bound': np.float64(5.1508850548807384e+32), 'log_ratio': 72.80974296013098}
+fitted d log tau/dN = 0.41188790974302836 on N [20 40]  bound log(1/q)= 1.3862943611198906  recalled SIS V= 0.4319456220014431

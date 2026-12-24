@@ -1,0 +1,17 @@
+n_rows = 377
+master_ids_unique = True
+master_ids_contiguous = True
+duplicate_(source,original_id) = []
+n_related_unresolved = 0
+json_unparseable = []
+json_vs_column_mismatches = {}
+rows_ledger_only_inherited = 334
+synthesis_claim_334_of_377 = True
+DD_class_counts = {'Unresolved': 139, 'Established': 127, 'Invalid': 6, 'n/a (definition)': 7, 'n/a (index)': 3, 'Application': 62, 'n/a (audit/verification)': 28, 'Candidate original': 3, 'Extension': 2}
+source_rowcount_vs_name = {'GMI_LEDGER_156': 156, 'MPL_W_103': 103, 'MPL_O_84': 84, 'MPL_O_LEDGER_21': 34}
+candidate_original_rows = [('M-0081', 'GMI-B-027', 'Moment criterion'), ('M-0088', 'GMI-B-034', 'Minimum focusing'), ('M-0366', 'MPL-107', 'Metric jet openness')]
+invalid_rows = [('M-0019', 'UL-019', 'F1: Scalar Visibility / Energy Transfer Law (Candidate A)', ''), ('M-0020', 'UL-020', 'F2: Exact Valuation Equality Without Non-Cancellation', ''), ('M-0021', 'UL-021', 'F3: Single-Scalar Coupling of (D, B, R) (Candidate C)', ''), ('M-0022', 'UL-022', 'F4: Universal Passive Ceiling 1/10 Under Active Gain', ''), ('M-0023', 'UL-023', 'F5: Universal 1/2 Lower Bound on D_R / K_R', ''), ('M-0024', 'UL-024', 'F6: Finite Taylor Order Implies Analytic Detectability', '')]
+proved_but_invalid = []
+topic_hits = {'MPL25': [], 'MPL19': ['M-0363', 'M-0364', 'M-0365', 'M-0366', 'M-0367', 'M-0368'], 'MPL21': ['M-0372', 'M-0373', 'M-0374', 'M-0375', 'M-0376', 'M-0377'], 'Memory/switching': [], 'autocatalytic': []}
+related unresolved sample []
+mismatch examples []

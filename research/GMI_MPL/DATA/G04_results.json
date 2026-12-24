@@ -1,0 +1,153 @@
+{
+ "G04a": {
+  "dq_coeffs": {
+   "0": "0",
+   "1": "0",
+   "2": "0",
+   "3": "0",
+   "4": "0",
+   "5": "-A**2*V/15",
+   "6": "0",
+   "7": "A**2*V*(40*A**2 + 3)/315"
+  },
+  "dp_coeffs": {
+   "0": "0",
+   "1": "0",
+   "2": "0",
+   "3": "0",
+   "4": "0",
+   "5": "0",
+   "6": "A*V**2/90",
+   "7": "0"
+  },
+  "t5_matches_minus_A2V_over_15": true,
+  "zero_below_t5": true
+ },
+ "G04b": {
+  "omega=1": {
+   "identity_holds": true,
+   "lhs": "-(-a1*v2 + a2*v1)**2/15",
+   "order4_zero": true
+  },
+  "omega=2": {
+   "identity_holds": true,
+   "lhs": "-(-a1*v2 + a2*v1)**2/15",
+   "order4_zero": true
+  },
+  "curvature_A_unit_plane": "4",
+  "curvature_B_unit_plane": "-8",
+  "general_pairs_x4_x5_formula": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "G04c": {
+  "dq_coeffs": {
+   "0": "0",
+   "1": "0",
+   "2": "0",
+   "3": "0",
+   "4": "0",
+   "5": "0",
+   "6": "0",
+   "7": "-A**2*V/105",
+   "8": "0"
+  },
+  "seventh_derivative": "-48*A**2*V",
+  "matches_minus48A2V": true,
+  "zero_through_t6": true
+ },
+ "G04d": [
+  {
+   "n": 1,
+   "d": 1,
+   "dom": 1,
+   "quartics": 1,
+   "rank": 1,
+   "onto": 1,
+   "kernel": 0,
+   "formula": 0
+  },
+  {
+   "n": 2,
+   "d": 3,
+   "dom": 6,
+   "quartics": 5,
+   "rank": 5,
+   "onto": 1,
+   "kernel": 1,
+   "formula": 1
+  },
+  {
+   "n": 3,
+   "d": 6,
+   "dom": 21,
+   "quartics": 15,
+   "rank": 15,
+   "onto": 1,
+   "kernel": 6,
+   "formula": 6
+  },
+  {
+   "n": 4,
+   "d": 10,
+   "dom": 55,
+   "quartics": 35,
+   "rank": 35,
+   "onto": 1,
+   "kernel": 20,
+   "formula": 20
+  },
+  {
+   "n": 5,
+   "d": 15,
+   "dom": 120,
+   "quartics": 70,
+   "rank": 70,
+   "onto": 1,
+   "kernel": 50,
+   "formula": 50
+  },
+  {
+   "n": 6,
+   "d": 21,
+   "dom": 231,
+   "quartics": 126,
+   "rank": 126,
+   "onto": 1,
+   "kernel": 105,
+   "formula": 105
+  }
+ ],
+ "G04e": {
+  "radial_offaxis": {
+   "max_diff_t_le_1": 5.845324224651449e-14,
+   "max_diff_t_le_20": 1.3961609646173656e-12,
+   "small_t_ratio_to_minus_A2Vt5_over15": [
+    -0.0,
+    3.1622563364160547e-06,
+    -0.0,
+    2.823443157514335e-07,
+    -2.3129646346357426e-08
+   ]
+  },
+  "transverse": {
+   "max_diff_t_le_1": 0.001327347545799551,
+   "max_diff_t_le_20": 0.19806029880303921,
+   "small_t_ratio_to_minus_A2Vt5_over15": [
+    1.000253151188127,
+    0.9995563912971929,
+    0.9988701966608398,
+    0.9979893362284731,
+    0.9968644935369626
+   ]
+  }
+ },
+ "G04f": {
+  "trials": 20000,
+  "max_ratio": 0.9999999708128321,
+  "equality_case_ratio": 1.0000000000000002
+ }
+}

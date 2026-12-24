@@ -1,0 +1,20 @@
+{
+ "G05a": {
+  "reduction_matches": true,
+  "EL": "(a + b)*Derivative(x(t), (t, 2)) + (a*b - g**2)*x(t) + Derivative(x(t), (t, 4))",
+  "EL_matches_unforced": true
+ },
+ "G05b_symbolic": {
+  "force": "-sqrt(T)*sqrt(rho)*Derivative(X(t), t)",
+  "matches": true
+ },
+ "G05b_fd": {
+  "max_rel_err": 3.9520273280764986e-06,
+  "n_samples": 40
+ },
+ "G05c": {
+  "identity_err": 3.469446951953614e-18,
+  "max_entry_beyond_bandwidth10": 0.02023949391006589,
+  "note": "illustration only: discretised 0+1-D hidden oscillator gives a nonlocal antisymmetric part"
+ }
+}

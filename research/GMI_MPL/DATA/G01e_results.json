@@ -1,0 +1,15 @@
+{
+ "968/1000": {
+  "certified_J": 28,
+  "witness": "P27-P26",
+  "subintervals": 5
+ },
+ "9677/10000": {
+  "certified_J": 32,
+  "witness": "P31-P30",
+  "subintervals": 7
+ },
+ "967/1000": {
+  "status": "stopped, not certified; see G01f"
+ }
+}

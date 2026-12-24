@@ -1,0 +1,66 @@
+{
+ "G06a": {
+  "diff_at_points": [
+   "0",
+   "0",
+   "0"
+  ],
+  "holds": true,
+  "sec": 0.9
+ },
+ "G06b": {
+  "G_at_p_plus_2H_zero": true,
+  "R_at_p": "0"
+ },
+ "G06c": {
+  "slope": "24/kappa",
+  "predicted": "24/kappa",
+  "holds": true
+ },
+ "G06d": [
+  {
+   "dim": 2,
+   "deg": 3,
+   "Lambda": "0",
+   "n_unknowns": 56,
+   "general_solution_c": "k0",
+   "free_params": [
+    "k0"
+   ],
+   "sec": 0.6
+  },
+  {
+   "dim": 2,
+   "deg": 3,
+   "Lambda": "1/3",
+   "n_unknowns": 56,
+   "general_solution_c": "k0",
+   "free_params": [
+    "k0"
+   ],
+   "sec": 0.4
+  },
+  {
+   "dim": 4,
+   "deg": 2,
+   "Lambda": "1/3",
+   "n_unknowns": 55,
+   "general_solution_c": "k0",
+   "free_params": [
+    "k0"
+   ],
+   "sec": 0.9
+  },
+  {
+   "dim": 4,
+   "deg": 2,
+   "Lambda": "0",
+   "n_unknowns": 55,
+   "general_solution_c": "k0",
+   "free_params": [
+    "k0"
+   ],
+   "sec": 0.5
+  }
+ ]
+}

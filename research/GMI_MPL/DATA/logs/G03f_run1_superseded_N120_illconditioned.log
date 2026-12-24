@@ -1,0 +1,13 @@
+{'case': 'rho=3>d=1', 'N': 6, 'exact_tau': np.float64(12.799999999999965), 'bound': np.float64(24576.0), 'log_ratio': 7.56008046502183}
+{'case': 'rho=3>d=1', 'N': 10, 'exact_tau': np.float64(54.95256971606198), 'bound': np.float64(10485760.0), 'log_ratio': 12.159058259813241}
+{'case': 'rho=3>d=1', 'N': 20, 'exact_tau': np.float64(2618.1284664041054), 'bound': np.float64(21990232555520.0), 'log_ratio': 22.851404480248856}
+{'case': 'rho=3>d=1', 'N': 40, 'exact_tau': np.float64(9899286.190775841), 'bound': np.float64(4.835703278458517e+25), 'log_ratio': 43.03268068834605}
+{'case': 'rho=3>d=1', 'N': 80, 'exact_tau': np.float64(229995710997553.06), 'bound': np.float64(1.1692013098647223e+50), 'log_ratio': 82.21649374742398}
+{'case': 'rho=3>d=1', 'N': 120, 'exact_tau': np.float64(1883297490020739.0), 'bound': np.float64(2.1202164777340612e+74), 'log_ratio': 135.97101445779649}
+{'case': 'rho=0.8<d=1', 'N': 6, 'exact_tau': np.float64(3.394773662551442), 'bound': np.float64(204.07334399999996), 'log_ratio': 4.09624236773132}
+{'case': 'rho=0.8<d=1', 'N': 10, 'exact_tau': np.float64(4.4601125805151085), 'bound': np.float64(3570.4672266239986), 'log_ratio': 6.685277734033882}
+{'case': 'rho=0.8<d=1', 'N': 20, 'exact_tau': np.float64(6.211586954917823), 'bound': np.float64(2549647.243279213), 'log_ratio': 12.925049160001942}
+{'case': 'rho=0.8<d=1', 'N': 40, 'exact_tau': np.float64(8.319387249904594), 'bound': np.float64(650070106516.1293), 'log_ratio': 25.08175744592572}
+{'case': 'rho=0.8<d=1', 'N': 80, 'exact_tau': np.float64(10.763190317868949), 'bound': np.float64(2.112955716929458e+22), 'log_ratio': 49.02882781811338}
+{'case': 'rho=0.8<d=1', 'N': 120, 'exact_tau': np.float64(12.331396497557424), 'bound': np.float64(5.1508850548807384e+32), 'log_ratio': 72.80974296013098}
+fitted d log tau/dN = 0.23829784261011114  bound log(1/q)= 1.3862943611198906

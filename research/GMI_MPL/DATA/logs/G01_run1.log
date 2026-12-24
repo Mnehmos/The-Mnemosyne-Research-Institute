@@ -1,0 +1,8 @@
+G01b {'generator_identity': 'm_{j+1} = c m_{j-1} - (2 mu b/a + k(1-(-1)^j)/(j a)) m_j', '2mub_over_a_with_X=2mu': '11*X/9', '2k_over_ja_k=1': '20/(9 j)  (k=1)', 'matches_source': True, 'induction_directions': 'm_even <= P_even uses c>=0, m_{odd} >= P_odd, coef>0; m_odd >= P_odd uses m_{even}<=P_even, 11X/9>=0; extra (k-k0) term uses m_odd>=0'}
+G01a {'degree_P18': 17, 'n_coeffs': 36, 'all_negative': True, 'max_coeff': '-3089443879540787/423649116483973380', 'claimed_max': '-3089443879540787/423649116483973380', 'max_matches_claim': True, 'P18_at_0': '-340759/12405393', 'P18_at_1': '-202475796575798233510/1951230258860988573', 'real_roots_in_[0,1]': 0, 'seconds': 0.04}
+G01c {'smallest_even_j_with_P_j<0_on_[0,1]': 18}
+G01d 1 {'jmax_tried': 18, 'plain_smallest_j': 18, 'strong_smallest_J': 12, 'n_subintervals': 3, 'witnesses': ['P11-P10'], 'seconds': 0.4}
+G01d 99/100 {'jmax_tried': 40, 'plain_smallest_j': 18, 'strong_smallest_J': 12, 'n_subintervals': 4, 'witnesses': ['P11-P10'], 'seconds': 0.5}
+G01d 49/50 {'jmax_tried': 50, 'plain_smallest_j': 18, 'strong_smallest_J': 14, 'n_subintervals': 4, 'witnesses': ['P13-P12'], 'seconds': 0.9}
+G01d 39/40 {'jmax_tried': 70, 'plain_smallest_j': 20, 'strong_smallest_J': 16, 'n_subintervals': 4, 'witnesses': ['P15-P14'], 'seconds': 1.5}
+G01d 97/100 {'jmax_tried': 80, 'plain_smallest_j': 26, 'strong_smallest_J': 20, 'n_subintervals': 4, 'witnesses': ['P19-P18'], 'seconds': 3.0}
